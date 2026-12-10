@@ -1,0 +1,2649 @@
+{
+    "course": "pediatrics-i",
+    "topic": "Ethics in Pediatrics",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "EIP-001",
+            "question": "What is ethics?",
+            "options": {
+                "A": "The study of diseases",
+                "B": "Moral principles that guide right and wrong behaviour",
+                "C": "The study of drugs",
+                "D": "The treatment of patients"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-002",
+            "question": "Nursing ethics refers to the moral principles that guide nurses in providing what?",
+            "options": {
+                "A": "Safe, respectful and quality care",
+                "B": "Financial assistance",
+                "C": "Religious instruction",
+                "D": "Social entertainment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-003",
+            "question": "Paediatric care refers to healthcare services provided to which group?",
+            "options": {
+                "A": "Pregnant women only",
+                "B": "Adults and elderly people",
+                "C": "Infants, children and adolescents",
+                "D": "Healthcare workers"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EIP-004",
+            "question": "What is the main purpose of ethics in paediatric nursing?",
+            "options": {
+                "A": "To protect the hospital's reputation only",
+                "B": "To promote children's rights, dignity and well-being",
+                "C": "To allow parents to make every decision without question",
+                "D": "To reduce nurses' responsibilities"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-005",
+            "question": "Children are considered vulnerable patients mainly because they often depend on adults for what?",
+            "options": {
+                "A": "Employment",
+                "B": "Financial investments",
+                "C": "Protection and healthcare decisions",
+                "D": "Political representation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EIP-006",
+            "question": "Which of the following is a major goal of ethics in paediatric care?",
+            "options": {
+                "A": "Promoting the best interests of the child",
+                "B": "Preventing children from asking questions",
+                "C": "Giving priority to wealthy families",
+                "D": "Avoiding parental involvement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-007",
+            "question": "Which principle means doing good for the patient?",
+            "options": {
+                "A": "Justice",
+                "B": "Autonomy",
+                "C": "Beneficence",
+                "D": "Confidentiality"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EIP-008",
+            "question": "Which principle means avoiding unnecessary harm?",
+            "options": {
+                "A": "Non-maleficence",
+                "B": "Fidelity",
+                "C": "Justice",
+                "D": "Veracity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-009",
+            "question": "Autonomy in paediatric care involves respecting the child's ability to do what?",
+            "options": {
+                "A": "Make every decision independently regardless of maturity",
+                "B": "Participate in decisions according to age and understanding",
+                "C": "Refuse all medical treatment",
+                "D": "Avoid communication with parents"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-010",
+            "question": "Justice in healthcare means providing what?",
+            "options": {
+                "A": "Preferential treatment to wealthy patients",
+                "B": "Equal and fair care without discrimination",
+                "C": "Treatment based on religion",
+                "D": "Care only to cooperative children"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-011",
+            "question": "Confidentiality refers to the responsibility to do what?",
+            "options": {
+                "A": "Share every patient's information",
+                "B": "Protect personal and medical information",
+                "C": "Hide medical errors",
+                "D": "Avoid documenting treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-012",
+            "question": "Informed consent is best described as what?",
+            "options": {
+                "A": "Permission obtained without explanation",
+                "B": "Voluntary permission after adequate information is provided",
+                "C": "A nurse's personal decision",
+                "D": "A parent's verbal instruction without understanding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-013",
+            "question": "Which ethical principle emphasises telling the truth?",
+            "options": {
+                "A": "Veracity",
+                "B": "Justice",
+                "C": "Autonomy",
+                "D": "Fidelity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-014",
+            "question": "Fidelity in nursing refers to what?",
+            "options": {
+                "A": "Maintaining professional commitments and responsibilities",
+                "B": "Giving all patients identical medication",
+                "C": "Keeping every secret regardless of danger",
+                "D": "Allowing parents to control nurses"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-015",
+            "question": "Respect for human dignity requires nurses to do what?",
+            "options": {
+                "A": "Treat children according to their family income",
+                "B": "Treat every child with respect and compassion",
+                "C": "Ignore children's fears",
+                "D": "Prioritise older children at all times"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-016",
+            "question": "Which of the following is an objective of paediatric ethics?",
+            "options": {
+                "A": "Encouraging discrimination",
+                "B": "Protecting confidentiality and privacy",
+                "C": "Preventing parental participation",
+                "D": "Avoiding ethical discussions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-017",
+            "question": "Which document recognised children's specific rights to protection, healthcare and participation in decisions?",
+            "options": {
+                "A": "Belmont Report",
+                "B": "Nuremberg Code",
+                "C": "United Nations Convention on the Rights of the Child",
+                "D": "Hippocratic Oath"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EIP-018",
+            "question": "The Nuremberg Code was established in which year?",
+            "options": {
+                "A": "1947",
+                "B": "1964",
+                "C": "1979",
+                "D": "1989"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-019",
+            "question": "The Declaration of Helsinki was established in which year?",
+            "options": {
+                "A": "1948",
+                "B": "1964",
+                "C": "1979",
+                "D": "1989"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-020",
+            "question": "The Belmont Report emphasised which three major principles?",
+            "options": {
+                "A": "Autonomy, fidelity and confidentiality",
+                "B": "Respect for persons, beneficence and justice",
+                "C": "Privacy, consent and advocacy",
+                "D": "Veracity, fidelity and non-maleficence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-021",
+            "question": "The United Nations Convention on the Rights of the Child was adopted in which year?",
+            "options": {
+                "A": "1947",
+                "B": "1964",
+                "C": "1979",
+                "D": "1989"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "EIP-022",
+            "question": "Which period marked a major turning point in paediatric medical ethics?",
+            "options": {
+                "A": "Ancient period",
+                "B": "Middle Ages",
+                "C": "20th century",
+                "D": "18th century"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EIP-023",
+            "question": "Which of the following is a characteristic of ethical paediatric care?",
+            "options": {
+                "A": "Humiliating children who refuse treatment",
+                "B": "Respecting children's dignity",
+                "C": "Ignoring parental concerns",
+                "D": "Discriminating against disabled children"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-024",
+            "question": "Ethical paediatric care should be guided primarily by the child's what?",
+            "options": {
+                "A": "Family wealth",
+                "B": "Best interests",
+                "C": "Social status",
+                "D": "Academic performance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-025",
+            "question": "Which of the following is NOT a goal of paediatric ethics?",
+            "options": {
+                "A": "Protecting children from abuse",
+                "B": "Ensuring fair healthcare access",
+                "C": "Promoting professional integrity",
+                "D": "Encouraging unnecessary medical procedures"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "EIP-026",
+            "question": "The principle of beneficence requires healthcare workers to do what?",
+            "options": {
+                "A": "Promote the patient's health and welfare",
+                "B": "Disclose confidential information to friends",
+                "C": "Ignore the patient's preferences",
+                "D": "Avoid all medical procedures"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-027",
+            "question": "Which of the following is an example of non-maleficence?",
+            "options": {
+                "A": "Preventing unnecessary pain and injury",
+                "B": "Giving preferential treatment to rich patients",
+                "C": "Sharing a patient's diagnosis publicly",
+                "D": "Ignoring signs of abuse"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-028",
+            "question": "Respecting a child's developing ability to express preferences demonstrates which principle?",
+            "options": {
+                "A": "Justice",
+                "B": "Autonomy",
+                "C": "Fidelity",
+                "D": "Veracity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-029",
+            "question": "Providing treatment without discrimination based on disability demonstrates what?",
+            "options": {
+                "A": "Justice",
+                "B": "Confidentiality",
+                "C": "Fidelity",
+                "D": "Autonomy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-030",
+            "question": "A nurse protects a child's laboratory results from unauthorised people. Which principle is demonstrated?",
+            "options": {
+                "A": "Beneficence",
+                "B": "Confidentiality",
+                "C": "Justice",
+                "D": "Veracity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-031",
+            "question": "A nurse explains a procedure honestly to a child using simple language. Which principle is demonstrated?",
+            "options": {
+                "A": "Veracity",
+                "B": "Justice",
+                "C": "Fidelity",
+                "D": "Non-maleficence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-032",
+            "question": "A nurse keeps a professional promise made to a patient. This demonstrates what?",
+            "options": {
+                "A": "Fidelity",
+                "B": "Autonomy",
+                "C": "Justice",
+                "D": "Beneficence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-033",
+            "question": "Which principle is most directly concerned with preventing psychological trauma during procedures?",
+            "options": {
+                "A": "Justice",
+                "B": "Non-maleficence",
+                "C": "Fidelity",
+                "D": "Veracity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-034",
+            "question": "Which ethical principle supports the provision of equal treatment to children from different socioeconomic backgrounds?",
+            "options": {
+                "A": "Autonomy",
+                "B": "Justice",
+                "C": "Confidentiality",
+                "D": "Fidelity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-035",
+            "question": "In paediatric care, autonomy is described as developing because children differ in what?",
+            "options": {
+                "A": "Income and family size",
+                "B": "Age, maturity and understanding",
+                "C": "Religion only",
+                "D": "Physical appearance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-036",
+            "question": "The best-interest principle requires decisions to prioritise the child's what?",
+            "options": {
+                "A": "Parents' convenience",
+                "B": "Overall welfare and safety",
+                "C": "Family reputation",
+                "D": "Financial contribution"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-037",
+            "question": "Which principle is involved when a nurse advocates for a child whose parents refuse necessary treatment?",
+            "options": {
+                "A": "Beneficence",
+                "B": "Fidelity only",
+                "C": "Confidentiality only",
+                "D": "Veracity only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-038",
+            "question": "A nurse explains the risks and benefits of an intervention accurately. This supports which principle?",
+            "options": {
+                "A": "Veracity",
+                "B": "Justice",
+                "C": "Fidelity",
+                "D": "Confidentiality"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-039",
+            "question": "Which principle is most relevant when a nurse must decide whether to disclose abuse to protect a child?",
+            "options": {
+                "A": "Confidentiality balanced with safeguarding duties",
+                "B": "Justice alone",
+                "C": "Fidelity alone",
+                "D": "Veracity alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-040",
+            "question": "Which of the following is an example of respect for human dignity?",
+            "options": {
+                "A": "Speaking respectfully to a frightened child",
+                "B": "Laughing at a child's fears",
+                "C": "Exposing a child unnecessarily",
+                "D": "Ignoring a child's questions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-041",
+            "question": "What does child-centred care mean?",
+            "options": {
+                "A": "Focusing only on parental preferences",
+                "B": "Placing the child's needs, rights and welfare at the centre of care",
+                "C": "Allowing children to make every decision alone",
+                "D": "Avoiding family involvement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-042",
+            "question": "Which principle requires the nurse to consider whether the benefits of treatment outweigh its risks?",
+            "options": {
+                "A": "Beneficence",
+                "B": "Justice",
+                "C": "Fidelity",
+                "D": "Confidentiality"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-043",
+            "question": "A nurse refuses to discriminate against a child because of the family's religion. This demonstrates what?",
+            "options": {
+                "A": "Justice",
+                "B": "Autonomy",
+                "C": "Non-maleficence",
+                "D": "Fidelity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-044",
+            "question": "Which principle supports the child's right to ask questions and express concerns?",
+            "options": {
+                "A": "Autonomy",
+                "B": "Justice",
+                "C": "Fidelity",
+                "D": "Confidentiality"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-045",
+            "question": "A nurse avoids carrying out an unnecessary painful procedure. Which principle is demonstrated?",
+            "options": {
+                "A": "Non-maleficence",
+                "B": "Veracity",
+                "C": "Justice",
+                "D": "Fidelity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-046",
+            "question": "What is the main difference between beneficence and non-maleficence?",
+            "options": {
+                "A": "Beneficence means doing good; non-maleficence means avoiding harm",
+                "B": "Both mean keeping secrets",
+                "C": "Beneficence means fairness; non-maleficence means equality",
+                "D": "Both mean obtaining consent"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-047",
+            "question": "Which of the following is a supporting nursing duty in paediatric ethics?",
+            "options": {
+                "A": "Deception",
+                "B": "Fidelity and trust",
+                "C": "Discrimination",
+                "D": "Coercion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-048",
+            "question": "Which principle is demonstrated when a nurse gives truthful information about a child's diagnosis?",
+            "options": {
+                "A": "Veracity",
+                "B": "Justice",
+                "C": "Autonomy",
+                "D": "Fidelity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-049",
+            "question": "Which ethical principle is most closely linked to maintaining a trusting professional relationship?",
+            "options": {
+                "A": "Fidelity",
+                "B": "Justice",
+                "C": "Non-maleficence",
+                "D": "Beneficence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-050",
+            "question": "Which of the following best describes professional accountability?",
+            "options": {
+                "A": "Avoiding responsibility for mistakes",
+                "B": "Accepting responsibility and following professional standards",
+                "C": "Allowing parents to perform nursing duties",
+                "D": "Keeping no patient records"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-051",
+            "question": "The ethical principle of justice requires fair access to what?",
+            "options": {
+                "A": "Quality healthcare",
+                "B": "Private hospital rooms only",
+                "C": "Expensive medication only",
+                "D": "Specialist treatment for wealthy families"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-052",
+            "question": "Which principle requires nurses to respect a competent mother's healthcare decisions?",
+            "options": {
+                "A": "Autonomy",
+                "B": "Justice",
+                "C": "Confidentiality",
+                "D": "Fidelity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-053",
+            "question": "Which principle is most relevant when nurses protect children from exploitation in research?",
+            "options": {
+                "A": "Justice",
+                "B": "Veracity only",
+                "C": "Fidelity only",
+                "D": "Privacy only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-054",
+            "question": "Which action best demonstrates beneficence in newborn care?",
+            "options": {
+                "A": "Providing appropriate warmth, feeding and monitoring",
+                "B": "Ignoring feeding difficulties",
+                "C": "Delaying necessary care",
+                "D": "Refusing to assess the newborn"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-055",
+            "question": "Ethical principles are particularly useful in nursing because they help nurses do what?",
+            "options": {
+                "A": "Avoid all difficult decisions",
+                "B": "Identify and resolve ethical dilemmas",
+                "C": "Replace clinical knowledge",
+                "D": "Avoid communicating with families"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-056",
+            "question": "What is informed consent?",
+            "options": {
+                "A": "Permission given after adequate information is understood",
+                "B": "Permission obtained through threats",
+                "C": "A treatment order written by a nurse",
+                "D": "A child's silence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-057",
+            "question": "In most cases, who provides legal permission for a child who lacks legal capacity?",
+            "options": {
+                "A": "A visitor",
+                "B": "A parent or authorised legal guardian",
+                "C": "Any adult relative",
+                "D": "Another patient"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-058",
+            "question": "What is paediatric assent?",
+            "options": {
+                "A": "A child's affirmative agreement to participate in care",
+                "B": "A parent's refusal of treatment",
+                "C": "A nurse's permission",
+                "D": "A hospital discharge form"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-059",
+            "question": "Is paediatric assent generally legally binding on its own?",
+            "options": {
+                "A": "Yes, in every situation",
+                "B": "No, it is primarily an ethical requirement",
+                "C": "Yes, regardless of age",
+                "D": "It replaces all parental consent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-060",
+            "question": "What is the main purpose of seeking assent from a child?",
+            "options": {
+                "A": "To transfer all legal responsibility to the child",
+                "B": "To respect the child's developing autonomy and dignity",
+                "C": "To avoid explaining procedures to parents",
+                "D": "To make treatment optional"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-061",
+            "question": "Which of the following is essential for valid informed consent?",
+            "options": {
+                "A": "Adequate information",
+                "B": "Threats",
+                "C": "Deception",
+                "D": "Bribery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-062",
+            "question": "Which information should be explained before obtaining informed consent?",
+            "options": {
+                "A": "Nature and purpose of the intervention",
+                "B": "Only the hospital's address",
+                "C": "The nurse's personal opinions",
+                "D": "Unrelated family information"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-063",
+            "question": "Informed consent should be given how?",
+            "options": {
+                "A": "Under pressure",
+                "B": "Voluntarily and without coercion",
+                "C": "Through deception",
+                "D": "Without understanding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-064",
+            "question": "Which of the following is NOT a component of valid informed consent?",
+            "options": {
+                "A": "Understanding",
+                "B": "Voluntariness",
+                "C": "Adequate information",
+                "D": "Threatening the parent"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "EIP-065",
+            "question": "A signed consent form alone proves that valid informed consent has been obtained. Is this statement correct?",
+            "options": {
+                "A": "Yes, always",
+                "B": "No, the information and understanding must also be documented",
+                "C": "Yes, if the nurse signs it",
+                "D": "No, because written consent is never useful"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-066",
+            "question": "What does the absence of an objection from a child mean?",
+            "options": {
+                "A": "The child has automatically given assent",
+                "B": "The child understands everything",
+                "C": "It does not automatically mean the child has assented",
+                "D": "The child has refused treatment"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EIP-067",
+            "question": "Which of the following is an example of dissent?",
+            "options": {
+                "A": "A child willingly agrees",
+                "B": "A child verbally or behaviourally objects",
+                "C": "A parent signs a consent form",
+                "D": "A child asks a question"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-068",
+            "question": "What should a nurse do when a child expresses fear before a procedure?",
+            "options": {
+                "A": "Threaten the child",
+                "B": "Listen, explain and provide reassurance",
+                "C": "Ignore the child",
+                "D": "Proceed without communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-069",
+            "question": "Which approach is most appropriate when communicating with an infant or child below two years?",
+            "options": {
+                "A": "Use complex medical language",
+                "B": "Maintain a friendly environment and gentle approach",
+                "C": "Threaten the child",
+                "D": "Expect formal verbal assent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-070",
+            "question": "Which action can help put a very young child at ease?",
+            "options": {
+                "A": "Smiling and speaking gently",
+                "B": "Shouting instructions",
+                "C": "Using frightening language",
+                "D": "Ignoring the caregiver"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-071",
+            "question": "Which method is particularly useful when preparing a young child for a procedure?",
+            "options": {
+                "A": "Age-appropriate play and visual aids",
+                "B": "Long written medical documents",
+                "C": "Technical lectures",
+                "D": "Threats"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-072",
+            "question": "When caring for a very young child, the nurse should pay attention to what?",
+            "options": {
+                "A": "Non-verbal signs of distress",
+                "B": "Only the parent's financial status",
+                "C": "The child's school results",
+                "D": "Visitors' opinions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-073",
+            "question": "Who generally provides consent for an infant who lacks legal capacity?",
+            "options": {
+                "A": "The infant",
+                "B": "An authorised parent or legal guardian",
+                "C": "A hospital visitor",
+                "D": "A sibling of any age"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-074",
+            "question": "Which of the following best describes the nurse's role in assent?",
+            "options": {
+                "A": "Force the child to agree",
+                "B": "Explain procedures in age-appropriate language and encourage questions",
+                "C": "Avoid speaking to the child",
+                "D": "Obtain assent through bribery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-075",
+            "question": "Which method can help a nurse assess a parent's understanding of a procedure?",
+            "options": {
+                "A": "Teach-back",
+                "B": "Threatening",
+                "C": "Guessing",
+                "D": "Avoiding questions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-076",
+            "question": "What should be done if a child is frightened but the treatment is essential?",
+            "options": {
+                "A": "Provide psychological preparation and compassionate care",
+                "B": "Abandon treatment automatically",
+                "C": "Punish the child",
+                "D": "Ignore the fear"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-077",
+            "question": "A child's dissent should generally be respected when the procedure is what?",
+            "options": {
+                "A": "Elective and non-therapeutic",
+                "B": "Life-saving and urgently necessary",
+                "C": "Essential emergency treatment",
+                "D": "Necessary to prevent serious harm"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-078",
+            "question": "According to the document, a child's strong refusal of an elective cosmetic procedure should generally be what?",
+            "options": {
+                "A": "Ignored",
+                "B": "Honoured",
+                "C": "Punished",
+                "D": "Hidden from the parents"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-079",
+            "question": "What may happen when a child refuses essential emergency treatment?",
+            "options": {
+                "A": "The treatment must always be abandoned",
+                "B": "The dissent may be gently overridden through appropriate parental consent and compassionate care",
+                "C": "The child must be discharged",
+                "D": "The nurse should use threats"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-080",
+            "question": "What is the purpose of explaining a procedure to a child before carrying it out?",
+            "options": {
+                "A": "To increase fear",
+                "B": "To promote understanding and reduce anxiety",
+                "C": "To avoid parental consent",
+                "D": "To transfer responsibility to the child"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-081",
+            "question": "Which of the following is an inappropriate way to obtain assent?",
+            "options": {
+                "A": "Explaining honestly",
+                "B": "Encouraging questions",
+                "C": "Using threats or deception",
+                "D": "Respecting concerns"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EIP-082",
+            "question": "Which of the following should be documented during the consent and assent process?",
+            "options": {
+                "A": "The child's concerns and preferences",
+                "B": "Only the nurse's opinion",
+                "C": "Unrelated patient information",
+                "D": "Visitors' conversations"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-083",
+            "question": "Which Nigerian law is referred to in the document regarding emergency medical treatment?",
+            "options": {
+                "A": "National Health Act 2014",
+                "B": "Labour Act 1987",
+                "C": "Companies Act",
+                "D": "Evidence Act only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-084",
+            "question": "Under Section 20(1) of the National Health Act 2014, a healthcare provider should not refuse what?",
+            "options": {
+                "A": "Emergency medical treatment",
+                "B": "Routine hospital meals",
+                "C": "School admission",
+                "D": "Private accommodation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-085",
+            "question": "Which of the following is a responsibility of the nurse before a procedure?",
+            "options": {
+                "A": "Verify that appropriate consent has been obtained",
+                "B": "Assume consent exists",
+                "C": "Ignore the parent's questions",
+                "D": "Avoid documenting the procedure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-086",
+            "question": "Why should children be encouraged to ask questions before procedures?",
+            "options": {
+                "A": "To discourage participation",
+                "B": "To promote understanding and participation",
+                "C": "To delay treatment unnecessarily",
+                "D": "To replace medical assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-087",
+            "question": "A mature adolescent's participation in healthcare decisions should be what?",
+            "options": {
+                "A": "Discouraged",
+                "B": "Encouraged according to understanding and applicable law",
+                "C": "Completely ignored",
+                "D": "Replaced by a visitor's decision"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-088",
+            "question": "Which factor determines how much a child can participate in healthcare decisions?",
+            "options": {
+                "A": "Age and cognitive maturity",
+                "B": "Clothing style",
+                "C": "Family income alone",
+                "D": "Number of siblings"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-089",
+            "question": "What is the most appropriate response when a child remains silent during an explanation?",
+            "options": {
+                "A": "Assume the child has agreed",
+                "B": "Check understanding and willingness",
+                "C": "Record automatic assent",
+                "D": "Ignore the child"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-090",
+            "question": "Which of the following best describes parental authority in paediatric care?",
+            "options": {
+                "A": "It is unlimited",
+                "B": "It should be exercised in the child's best interests",
+                "C": "It permits parents to expose children to serious harm",
+                "D": "It removes the nurse's duty to advocate"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-091",
+            "question": "Confidentiality in paediatric care involves protecting what?",
+            "options": {
+                "A": "Only the parent's name",
+                "B": "The child's personal and medical information",
+                "C": "Hospital furniture",
+                "D": "The nurse's private life"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-092",
+            "question": "Which of the following is confidential information?",
+            "options": {
+                "A": "A child's laboratory results",
+                "B": "A hospital's public opening hours",
+                "C": "General health education posters",
+                "D": "Public vaccination schedules"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-093",
+            "question": "Why is confidentiality important in adolescent care?",
+            "options": {
+                "A": "It prevents adolescents from seeking help",
+                "B": "It encourages trust and honest communication",
+                "C": "It removes the need for assessment",
+                "D": "It allows abuse to remain hidden"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-094",
+            "question": "Which of the following is an example of sensitive adolescent information?",
+            "options": {
+                "A": "Sexual and reproductive health information",
+                "B": "The hospital's location",
+                "C": "General health campaigns",
+                "D": "Public holiday dates"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-095",
+            "question": "What is the difference between privacy and confidentiality?",
+            "options": {
+                "A": "Privacy concerns personal space; confidentiality concerns protecting information",
+                "B": "Both mean sharing information",
+                "C": "Privacy applies only to adults",
+                "D": "Confidentiality means avoiding treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-096",
+            "question": "A nurse discusses a child's diagnosis with friends outside the hospital. This is a breach of what?",
+            "options": {
+                "A": "Justice",
+                "B": "Confidentiality",
+                "C": "Beneficence",
+                "D": "Autonomy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-097",
+            "question": "With whom may a child's health information appropriately be shared for treatment?",
+            "options": {
+                "A": "Anyone who asks",
+                "B": "Relevant healthcare professionals involved in the child's care",
+                "C": "All hospital visitors",
+                "D": "Friends of the family"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-098",
+            "question": "Is confidentiality absolute in paediatric care?",
+            "options": {
+                "A": "Yes, under all circumstances",
+                "B": "No, safeguarding and legal duties may require disclosure",
+                "C": "Yes, even in serious danger",
+                "D": "No, all information must be public"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-099",
+            "question": "Which situation may justify disclosure of a child's confidential information?",
+            "options": {
+                "A": "A neighbour's curiosity",
+                "B": "Suspected abuse requiring safeguarding action",
+                "C": "A visitor's request",
+                "D": "A nurse's personal interest"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-100",
+            "question": "What should be disclosed when sharing information for safeguarding?",
+            "options": {
+                "A": "Every detail about the child",
+                "B": "Only the necessary information to appropriate people",
+                "C": "Information to the general public",
+                "D": "Unrelated family details"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-101",
+            "question": "What should a nurse do if an adolescent asks for complete secrecy before disclosing abuse?",
+            "options": {
+                "A": "Promise never to tell anyone",
+                "B": "Explain the limits of confidentiality before proceeding",
+                "C": "Immediately end the consultation",
+                "D": "Tell the entire family"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-102",
+            "question": "Why should nurses avoid promising absolute secrecy to a child?",
+            "options": {
+                "A": "The child may never speak again",
+                "B": "Some information may need to be disclosed to protect the child",
+                "C": "Confidentiality is unimportant",
+                "D": "Parents must receive all information automatically"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-103",
+            "question": "Which of the following is an appropriate way to respond to an adolescent who discloses abuse?",
+            "options": {
+                "A": "Listen calmly and without judgement",
+                "B": "Blame the adolescent",
+                "C": "Laugh at the disclosure",
+                "D": "Accuse the child of lying"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-104",
+            "question": "Which action should be avoided when a child discloses abuse?",
+            "options": {
+                "A": "Listening carefully",
+                "B": "Asking necessary, non-leading questions",
+                "C": "Repeatedly interrogating the child",
+                "D": "Assessing immediate safety"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EIP-105",
+            "question": "What is the main reason for documenting a disclosure of abuse?",
+            "options": {
+                "A": "To blame the child",
+                "B": "To maintain an accurate professional record of the disclosure and response",
+                "C": "To share the story with visitors",
+                "D": "To avoid reporting"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-106",
+            "question": "Which detail should be included in documentation of abuse disclosure?",
+            "options": {
+                "A": "Date and time of disclosure",
+                "B": "The nurse's unrelated personal problems",
+                "C": "Rumours about the family",
+                "D": "Unverified assumptions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-107",
+            "question": "How should a nurse document a child's exact statement?",
+            "options": {
+                "A": "Replace it with personal assumptions",
+                "B": "Record the child's words as accurately as possible",
+                "C": "Write only the nurse's opinion",
+                "D": "Avoid recording it"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-108",
+            "question": "Which of the following is an appropriate reason to share information with a social worker?",
+            "options": {
+                "A": "The social worker is involved in protecting the child",
+                "B": "The social worker is a family friend",
+                "C": "The social worker is curious",
+                "D": "The information is interesting"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-109",
+            "question": "What is the nurse's responsibility when a child's confidentiality conflicts with safety?",
+            "options": {
+                "A": "Protect secrecy at all costs",
+                "B": "Balance privacy with the duty to protect the child",
+                "C": "Disclose everything publicly",
+                "D": "Ignore the risk"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-110",
+            "question": "Which of the following may increase an adolescent's willingness to disclose sensitive information?",
+            "options": {
+                "A": "A safe and non-judgmental environment",
+                "B": "Threatening language",
+                "C": "Public questioning",
+                "D": "Automatic disclosure to all relatives"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-111",
+            "question": "Which of the following is an inappropriate disclosure of patient information?",
+            "options": {
+                "A": "Sharing necessary information with the safeguarding team",
+                "B": "Reporting suspected abuse through proper channels",
+                "C": "Discussing the child's case with unrelated visitors",
+                "D": "Referring the child to a social worker"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EIP-112",
+            "question": "Which law is identified in the document as containing confidentiality provisions for health information?",
+            "options": {
+                "A": "National Health Act 2014",
+                "B": "Companies Act",
+                "C": "Electoral Act",
+                "D": "Road Traffic Act"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-113",
+            "question": "Which of the following is an example of protecting privacy during examination?",
+            "options": {
+                "A": "Exposing the child unnecessarily",
+                "B": "Providing appropriate covering and a private examination area",
+                "C": "Allowing visitors to watch",
+                "D": "Discussing the examination publicly"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-114",
+            "question": "When should a nurse explain the limits of confidentiality?",
+            "options": {
+                "A": "Only after a complaint",
+                "B": "Before or during sensitive discussions where disclosure may become necessary",
+                "C": "Never",
+                "D": "Only after discharge"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-115",
+            "question": "Which statement about adolescent confidentiality is correct?",
+            "options": {
+                "A": "Adolescents have no privacy interests",
+                "B": "Their privacy should be respected while safeguarding duties are maintained",
+                "C": "All information must always be shared with parents",
+                "D": "Confidentiality prevents abuse reporting"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-116",
+            "question": "What does the best-interest principle mean?",
+            "options": {
+                "A": "Prioritising the convenience of adults",
+                "B": "Making decisions that promote the child's overall welfare",
+                "C": "Following every parental request",
+                "D": "Avoiding medical treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-117",
+            "question": "Which of the following should be considered when determining a child's best interests?",
+            "options": {
+                "A": "Health and safety",
+                "B": "Family wealth only",
+                "C": "Parents' social status only",
+                "D": "Hospital income"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-118",
+            "question": "Which factor is relevant when assessing the best interests of a child?",
+            "options": {
+                "A": "The child's age and maturity",
+                "B": "The nurse's favourite patient",
+                "C": "The family's popularity",
+                "D": "The child's clothing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-119",
+            "question": "Which of the following is a major challenge to achieving the best interests of children?",
+            "options": {
+                "A": "Adequate healthcare facilities",
+                "B": "Poverty and inadequate resources",
+                "C": "Effective health education",
+                "D": "Skilled healthcare workers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-120",
+            "question": "What should a nurse do when parental decisions place a child at serious risk of harm?",
+            "options": {
+                "A": "Ignore the situation",
+                "B": "Advocate for the child and follow appropriate legal procedures",
+                "C": "Automatically discharge the child",
+                "D": "Avoid informing senior staff"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-121",
+            "question": "Which Nigerian law recognises the best interests of the child as a primary consideration?",
+            "options": {
+                "A": "Child's Rights Act 2003",
+                "B": "Companies Act",
+                "C": "Labour Act",
+                "D": "Copyright Act"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-122",
+            "question": "Under the Child's Rights Act, the general definition of a child is a person below what age?",
+            "options": {
+                "A": "12 years",
+                "B": "16 years",
+                "C": "18 years",
+                "D": "21 years"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EIP-123",
+            "question": "Which of the following is a right recognised for children?",
+            "options": {
+                "A": "Right to healthcare",
+                "B": "Right to exploitation",
+                "C": "Right to neglect",
+                "D": "Right to discrimination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-124",
+            "question": "Which of the following is a form of child abuse?",
+            "options": {
+                "A": "Appropriate discipline without harm",
+                "B": "Sexual abuse",
+                "C": "Safe supervision",
+                "D": "Health education"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-125",
+            "question": "Which of the following is a form of child neglect?",
+            "options": {
+                "A": "Providing adequate nutrition",
+                "B": "Failing to provide necessary medical care",
+                "C": "Attending immunisation appointments",
+                "D": "Providing safe accommodation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-126",
+            "question": "Physical abuse involves what?",
+            "options": {
+                "A": "Unintentional school absence only",
+                "B": "Deliberate physical harm or injury",
+                "C": "Routine health education",
+                "D": "Appropriate feeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-127",
+            "question": "Emotional abuse may involve what?",
+            "options": {
+                "A": "Consistent emotional support",
+                "B": "Repeated humiliation, threats or rejection",
+                "C": "Encouraging communication",
+                "D": "Reassurance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-128",
+            "question": "Sexual abuse involves what?",
+            "options": {
+                "A": "Age-appropriate health education",
+                "B": "Sexual exploitation or activity involving a child",
+                "C": "Routine physical examination with consent",
+                "D": "General hygiene education"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-129",
+            "question": "Which of the following may be a warning sign of possible physical abuse?",
+            "options": {
+                "A": "Repeated unexplained injuries",
+                "B": "Good school attendance",
+                "C": "Regular growth monitoring",
+                "D": "Appropriate immunisation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-130",
+            "question": "Which behaviour may indicate that a child is experiencing abuse?",
+            "options": {
+                "A": "Sudden withdrawal or fearfulness",
+                "B": "Consistent happiness in all settings",
+                "C": "Improved appetite only",
+                "D": "Regular school attendance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-131",
+            "question": "Are warning signs alone proof that abuse has occurred?",
+            "options": {
+                "A": "Yes, always",
+                "B": "No, they are indicators that require careful assessment",
+                "C": "Yes, if the child is quiet",
+                "D": "No, so they should be ignored"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-132",
+            "question": "What is safeguarding?",
+            "options": {
+                "A": "Only punishing perpetrators",
+                "B": "Preventive and responsive measures to protect children's safety and welfare",
+                "C": "Keeping all family problems secret",
+                "D": "Treating only physical injuries"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-133",
+            "question": "What is the main focus of child protection?",
+            "options": {
+                "A": "Preventing and responding to abuse, neglect and exploitation",
+                "B": "Improving hospital decoration",
+                "C": "Reducing school fees",
+                "D": "Promoting adult employment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-134",
+            "question": "What should a nurse do first when a child appears to be in immediate danger?",
+            "options": {
+                "A": "Ensure immediate safety and arrange urgent care",
+                "B": "Ask the child to go home",
+                "C": "Ignore the disclosure",
+                "D": "Wait until the next appointment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-135",
+            "question": "Which professional may assist with safeguarding and family support?",
+            "options": {
+                "A": "Social worker",
+                "B": "Hospital cashier",
+                "C": "Security visitor only",
+                "D": "Unrelated patient"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-136",
+            "question": "Which of the following is an appropriate response to suspected child abuse?",
+            "options": {
+                "A": "Follow reporting and referral procedures",
+                "B": "Conduct a public confrontation",
+                "C": "Promise secrecy",
+                "D": "Send the child away without assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-137",
+            "question": "Should a nurse wait until abuse is conclusively proven before raising a safeguarding concern?",
+            "options": {
+                "A": "Yes, always",
+                "B": "No, reasonable suspicion should be handled through appropriate procedures",
+                "C": "Yes, unless the parents agree",
+                "D": "No, but only if the media is involved"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-138",
+            "question": "Which action should a nurse avoid when handling a child abuse disclosure?",
+            "options": {
+                "A": "Listening calmly",
+                "B": "Using leading questions and repeated interrogation",
+                "C": "Recording objective findings",
+                "D": "Arranging appropriate referral"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-139",
+            "question": "What should be done if the alleged perpetrator is a parent?",
+            "options": {
+                "A": "Automatically inform the alleged perpetrator",
+                "B": "Consider the child's safety and involve appropriate safeguarding professionals",
+                "C": "Send the child home immediately",
+                "D": "Promise to keep everything secret"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-140",
+            "question": "If the alleged perpetrator is not a parent, what may the nurse encourage if safe?",
+            "options": {
+                "A": "The child to tell a trusted parent or adult",
+                "B": "The child to confront the perpetrator alone",
+                "C": "The child to hide the abuse permanently",
+                "D": "The child to withdraw from healthcare"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-141",
+            "question": "If an adolescent fears telling safe parents about abuse, what can the nurse offer?",
+            "options": {
+                "A": "A supported disclosure in the presence of relevant healthcare professionals",
+                "B": "A public announcement",
+                "C": "An immediate confrontation without preparation",
+                "D": "A promise that nobody will ever know"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-142",
+            "question": "Before involving parents in an abuse disclosure, the nurse should establish what?",
+            "options": {
+                "A": "Whether the parents are safe to involve",
+                "B": "Whether the parents are wealthy",
+                "C": "Whether the parents know the hospital manager",
+                "D": "Whether the parents are popular"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-143",
+            "question": "Why may a nurse be present when an adolescent tells their parents about abuse?",
+            "options": {
+                "A": "To support the child and help manage a potentially negative reaction",
+                "B": "To punish the parents",
+                "C": "To force the child to speak",
+                "D": "To replace the social worker"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-144",
+            "question": "Which professional may be involved when an adolescent discloses abuse?",
+            "options": {
+                "A": "Paediatrician",
+                "B": "Unrelated visitor",
+                "C": "Hospital driver only",
+                "D": "Other patients"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-145",
+            "question": "Which of the following is important when examining a child who has disclosed sexual abuse?",
+            "options": {
+                "A": "Respecting bodily integrity and privacy",
+                "B": "Unnecessary exposure",
+                "C": "Ignoring the child's fears",
+                "D": "Allowing unrelated people into the room"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-146",
+            "question": "What should a nurse explain to a child who discloses abuse?",
+            "options": {
+                "A": "That the abuse is not their fault",
+                "B": "That the child caused the abuse",
+                "C": "That they should feel ashamed",
+                "D": "That they must remain silent"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-147",
+            "question": "What is the purpose of involving appropriate legal or child-protection authorities?",
+            "options": {
+                "A": "To protect the child and follow legal procedures",
+                "B": "To embarrass the child",
+                "C": "To punish the child",
+                "D": "To avoid medical treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-148",
+            "question": "Which of the following is an appropriate source of support for a child experiencing abuse?",
+            "options": {
+                "A": "Hospital social worker or safeguarding team",
+                "B": "Unrelated members of the public",
+                "C": "The alleged perpetrator alone",
+                "D": "Other patients"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-149",
+            "question": "Which action best supports a child who is afraid of parental reaction?",
+            "options": {
+                "A": "Listen, reassure and assess whether involving the parents is safe",
+                "B": "Force immediate disclosure",
+                "C": "Dismiss the fear",
+                "D": "Automatically inform the alleged abuser"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-150",
+            "question": "What is the nurse's responsibility after reporting suspected abuse?",
+            "options": {
+                "A": "End all involvement immediately",
+                "B": "Continue appropriate care, referral and follow-up",
+                "C": "Share the story publicly",
+                "D": "Ignore the child's emotional needs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-151",
+            "question": "Which group is included in paediatric care?",
+            "options": {
+                "A": "Infants",
+                "B": "Children",
+                "C": "Adolescents",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "EIP-152",
+            "question": "Which approach is most appropriate when caring for a newborn?",
+            "options": {
+                "A": "Gentle handling and protection of warmth",
+                "B": "Complex verbal explanations",
+                "C": "Expecting verbal assent",
+                "D": "Leaving the newborn uncovered"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-153",
+            "question": "Which action demonstrates respectful newborn care?",
+            "options": {
+                "A": "Promoting skin-to-skin contact where appropriate",
+                "B": "Ignoring the mother's concerns",
+                "C": "Delaying necessary assessment",
+                "D": "Separating mother and newborn without reason"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-154",
+            "question": "Which intervention is recommended shortly after birth when mother and newborn are stable?",
+            "options": {
+                "A": "Early breastfeeding",
+                "B": "Delayed feeding for several days",
+                "C": "Routine separation",
+                "D": "Avoiding skin-to-skin contact"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-155",
+            "question": "Which action is important in newborn care?",
+            "options": {
+                "A": "Assessing breathing and warmth",
+                "B": "Ignoring respiratory distress",
+                "C": "Avoiding observation",
+                "D": "Delaying emergency care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-156",
+            "question": "When caring for an infant, the nurse should pay particular attention to what?",
+            "options": {
+                "A": "Feeding, growth and development",
+                "B": "Employment status",
+                "C": "Political opinions",
+                "D": "Academic examination scores"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-157",
+            "question": "Which nursing action supports an infant's welfare?",
+            "options": {
+                "A": "Monitoring growth and development",
+                "B": "Ignoring feeding problems",
+                "C": "Withholding immunisation information",
+                "D": "Avoiding caregiver education"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-158",
+            "question": "Which of the following is an important aspect of infant care?",
+            "options": {
+                "A": "Immunisation",
+                "B": "Discrimination",
+                "C": "Unnecessary isolation",
+                "D": "Public disclosure of medical information"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-159",
+            "question": "Which approach is most appropriate for toddlers?",
+            "options": {
+                "A": "Simple communication, reassurance and caregiver involvement",
+                "B": "Technical lectures",
+                "C": "Expecting adult-level understanding",
+                "D": "Ignoring non-verbal communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-160",
+            "question": "Which approach is appropriate for preschool children?",
+            "options": {
+                "A": "Use simple explanations and play",
+                "B": "Use only complex medical terminology",
+                "C": "Avoid answering questions",
+                "D": "Threaten the child"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-161",
+            "question": "Which approach is suitable for school-age children?",
+            "options": {
+                "A": "Encourage questions and explain procedures clearly",
+                "B": "Exclude the child from all communication",
+                "C": "Assume they understand every procedure",
+                "D": "Use deception"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-162",
+            "question": "Which approach should be encouraged when caring for adolescents?",
+            "options": {
+                "A": "Respect developing autonomy and privacy",
+                "B": "Ignore their opinions",
+                "C": "Discuss sensitive issues publicly",
+                "D": "Automatically share every disclosure with classmates"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-163",
+            "question": "Which age group generally requires increasing involvement in healthcare decisions as maturity develops?",
+            "options": {
+                "A": "Adolescents",
+                "B": "Newborns",
+                "C": "Young infants",
+                "D": "Neonates only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-164",
+            "question": "What should a nurse do when a child is afraid of a procedure?",
+            "options": {
+                "A": "Offer reassurance and explain what will happen",
+                "B": "Laugh at the child",
+                "C": "Use threats",
+                "D": "Ignore the child's reaction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-165",
+            "question": "What is the purpose of family-centred care?",
+            "options": {
+                "A": "Involve families appropriately while protecting the child's interests",
+                "B": "Allow parents to override all safety concerns",
+                "C": "Exclude the child from care",
+                "D": "Transfer all nursing duties to parents"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-166",
+            "question": "Which of the following is an important part of antenatal care?",
+            "options": {
+                "A": "Monitoring maternal and fetal health",
+                "B": "Ignoring maternal health",
+                "C": "Avoiding health education",
+                "D": "Refusing risk assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-167",
+            "question": "Which action supports safe delivery?",
+            "options": {
+                "A": "Monitoring maternal condition and fetal wellbeing",
+                "B": "Ignoring complications",
+                "C": "Avoiding skilled assistance",
+                "D": "Delaying emergency referral"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-168",
+            "question": "Which of the following is an important postnatal nursing responsibility?",
+            "options": {
+                "A": "Educating mothers about newborn care",
+                "B": "Avoiding breastfeeding advice",
+                "C": "Ignoring maternal recovery",
+                "D": "Refusing follow-up"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-169",
+            "question": "Exclusive breastfeeding is generally recommended for the first how many months?",
+            "options": {
+                "A": "Two months",
+                "B": "Four months",
+                "C": "Six months",
+                "D": "Twelve months"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EIP-170",
+            "question": "After six months, complementary feeding should generally be introduced alongside what?",
+            "options": {
+                "A": "Continued breastfeeding",
+                "B": "Complete avoidance of milk",
+                "C": "Only sugary drinks",
+                "D": "No other food"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-171",
+            "question": "Which of the following is part of child welfare monitoring?",
+            "options": {
+                "A": "Growth and developmental assessment",
+                "B": "Ignoring weight changes",
+                "C": "Avoiding developmental questions",
+                "D": "Disregarding nutrition"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-172",
+            "question": "Which of the following may indicate a need for urgent assessment in a child?",
+            "options": {
+                "A": "Difficulty breathing",
+                "B": "Normal play",
+                "C": "Regular feeding",
+                "D": "Appropriate sleep"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-173",
+            "question": "Which action promotes equitable paediatric care?",
+            "options": {
+                "A": "Providing appropriate treatment regardless of social background",
+                "B": "Prioritising wealthy families",
+                "C": "Refusing care based on disability",
+                "D": "Discriminating by religion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-174",
+            "question": "Which of the following is a challenge to providing ethical MCH care?",
+            "options": {
+                "A": "Shortage of staff and medical supplies",
+                "B": "Adequate training",
+                "C": "Effective referral systems",
+                "D": "Good health education"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-175",
+            "question": "Which action can improve ethical MCH practice?",
+            "options": {
+                "A": "Training healthcare workers in ethical decision-making",
+                "B": "Discouraging communication",
+                "C": "Ignoring safeguarding concerns",
+                "D": "Avoiding documentation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-176",
+            "question": "What should a nurse do when a family has limited resources that affect a child's care?",
+            "options": {
+                "A": "Explore available support and appropriate referral options",
+                "B": "Blame the family",
+                "C": "Refuse all care",
+                "D": "Ignore the child's needs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-177",
+            "question": "Which of the following is important in caring for children with disabilities?",
+            "options": {
+                "A": "Respect and non-discrimination",
+                "B": "Exclusion from services",
+                "C": "Unnecessary isolation",
+                "D": "Ignoring their communication needs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-178",
+            "question": "Which action demonstrates child advocacy?",
+            "options": {
+                "A": "Speaking up to protect the child's rights and safety",
+                "B": "Ignoring unsafe treatment",
+                "C": "Avoiding parental discussions",
+                "D": "Refusing to report abuse"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-179",
+            "question": "Which of the following is an important nursing responsibility in paediatric care?",
+            "options": {
+                "A": "Accurate documentation",
+                "B": "Avoiding patient records",
+                "C": "Sharing records with visitors",
+                "D": "Guessing clinical findings"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-180",
+            "question": "What should guide healthcare decisions throughout childhood?",
+            "options": {
+                "A": "The child's best interests, rights and developmental needs",
+                "B": "The nurse's personal preference",
+                "C": "Family reputation alone",
+                "D": "The hospital's convenience"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-181",
+            "question": "What is an ethical dilemma?",
+            "options": {
+                "A": "A situation involving conflicting moral obligations or principles",
+                "B": "A routine nursing procedure",
+                "C": "A hospital timetable",
+                "D": "A medical diagnosis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-182",
+            "question": "Ethical dilemmas in MCH commonly arise when what happens?",
+            "options": {
+                "A": "Parental wishes conflict with the child's health needs",
+                "B": "All healthcare workers agree",
+                "C": "Every treatment is successful",
+                "D": "No decisions are required"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-183",
+            "question": "Which is an example of maternal autonomy versus fetal wellbeing?",
+            "options": {
+                "A": "A pregnant woman refuses a recommended Caesarean section",
+                "B": "A child receives immunisation",
+                "C": "A newborn is weighed",
+                "D": "A mother attends antenatal care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-184",
+            "question": "Which ethical principles are involved when a pregnant woman refuses a recommended Caesarean section?",
+            "options": {
+                "A": "Autonomy, beneficence and non-maleficence",
+                "B": "Justice and fidelity only",
+                "C": "Confidentiality only",
+                "D": "Veracity only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-185",
+            "question": "What should a nurse do when a pregnant woman refuses a recommended intervention?",
+            "options": {
+                "A": "Explain risks and benefits and explore her reasons",
+                "B": "Threaten her",
+                "C": "Ignore her decision",
+                "D": "Force the procedure without discussion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-186",
+            "question": "Which ethical dilemma may arise when a mother refuses blood transfusion because of religious beliefs?",
+            "options": {
+                "A": "Refusal of treatment",
+                "B": "Resource allocation",
+                "C": "Confidentiality",
+                "D": "Research ethics"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-187",
+            "question": "Which principles are involved when a mother refuses blood transfusion?",
+            "options": {
+                "A": "Autonomy, beneficence and non-maleficence",
+                "B": "Justice only",
+                "C": "Fidelity only",
+                "D": "Confidentiality only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-188",
+            "question": "What should healthcare workers do when a mother refuses blood transfusion?",
+            "options": {
+                "A": "Explain consequences and discuss acceptable alternatives",
+                "B": "Insult her beliefs",
+                "C": "Stop all other care",
+                "D": "Hide the risks"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-189",
+            "question": "Parental refusal of life-saving treatment for a child creates a conflict between parental authority and what?",
+            "options": {
+                "A": "The child's best interests",
+                "B": "Hospital decoration",
+                "C": "Nurse's personal beliefs",
+                "D": "Visitor preferences"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-190",
+            "question": "Which principles are involved when parents refuse necessary life-saving treatment for their child?",
+            "options": {
+                "A": "Beneficence, non-maleficence and best interests",
+                "B": "Confidentiality alone",
+                "C": "Fidelity alone",
+                "D": "Justice alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-191",
+            "question": "What should healthcare workers do when parental refusal places a child at serious risk?",
+            "options": {
+                "A": "Follow appropriate child-protection and legal procedures",
+                "B": "Automatically accept the refusal",
+                "C": "Discharge the child",
+                "D": "Avoid consultation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-192",
+            "question": "Which ethical dilemma involves deciding whether to protect information or disclose it to prevent harm?",
+            "options": {
+                "A": "Confidentiality versus disclosure",
+                "B": "Justice versus fairness",
+                "C": "Fidelity versus trust",
+                "D": "Veracity versus honesty"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-193",
+            "question": "Which situation may require disclosure of confidential information?",
+            "options": {
+                "A": "An adolescent discloses sexual abuse",
+                "B": "A child asks for a toy",
+                "C": "A parent asks about visiting hours",
+                "D": "A visitor requests directions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-194",
+            "question": "Which ethical issue may arise when a pregnant adolescent requires urgent obstetric care but a guardian is unavailable?",
+            "options": {
+                "A": "Consent and emergency treatment",
+                "B": "Research funding",
+                "C": "Staff promotion",
+                "D": "Hospital decoration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-195",
+            "question": "What should healthcare workers avoid when a child requires emergency care?",
+            "options": {
+                "A": "Unnecessary delay because a guardian is unavailable",
+                "B": "Appropriate emergency treatment",
+                "C": "Safety assessment",
+                "D": "Clinical monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-196",
+            "question": "Which ethical dilemma may arise when two premature newborns require the same limited resource?",
+            "options": {
+                "A": "Resource allocation",
+                "B": "Confidentiality",
+                "C": "Maternal autonomy",
+                "D": "Research consent"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-197",
+            "question": "What should guide fair allocation of scarce healthcare resources?",
+            "options": {
+                "A": "Clinical urgency and expected benefit using fair criteria",
+                "B": "Family wealth",
+                "C": "Religion",
+                "D": "Personal friendship"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-198",
+            "question": "Which of the following is an example of cultural or religious conflict in paediatric care?",
+            "options": {
+                "A": "Parents refusing immunisation because of beliefs",
+                "B": "A child receiving routine growth monitoring",
+                "C": "A mother attending antenatal care",
+                "D": "A newborn receiving warmth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-199",
+            "question": "How should nurses respond to parental refusal of immunisation based on misconceptions?",
+            "options": {
+                "A": "Provide respectful education and accurate information",
+                "B": "Shame the parents",
+                "C": "Refuse all future care",
+                "D": "Use threats"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-200",
+            "question": "Which ethical issue is involved when children participate in medical research?",
+            "options": {
+                "A": "Research ethics and protection of participants",
+                "B": "Staff promotion",
+                "C": "Hospital admission fees",
+                "D": "Routine discharge"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-201",
+            "question": "What is required before conducting research involving children?",
+            "options": {
+                "A": "Appropriate ethical approval and parental permission where required",
+                "B": "Only verbal approval from a visitor",
+                "C": "No documentation",
+                "D": "Automatic enrolment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-202",
+            "question": "Which principle is important in research involving children?",
+            "options": {
+                "A": "Minimising risk",
+                "B": "Increasing discomfort",
+                "C": "Coercion",
+                "D": "Discrimination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-203",
+            "question": "What should be ensured when children participate in research?",
+            "options": {
+                "A": "Voluntary participation and appropriate assent",
+                "B": "Forced participation",
+                "C": "No explanation",
+                "D": "Unnecessary risk"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-204",
+            "question": "Which of the following is an example of a life-limiting illness ethical issue?",
+            "options": {
+                "A": "Decisions about palliative care and treatment burdens",
+                "B": "School admission",
+                "C": "Routine immunisation scheduling",
+                "D": "Hospital visiting hours"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-205",
+            "question": "What should guide end-of-life care for a child?",
+            "options": {
+                "A": "Comfort, dignity and relief of suffering",
+                "B": "Punishment",
+                "C": "Family reputation",
+                "D": "Financial status"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-206",
+            "question": "What is the first step in resolving an ethical dilemma?",
+            "options": {
+                "A": "Identify the ethical problem",
+                "B": "Implement a decision immediately",
+                "C": "Ignore the situation",
+                "D": "Discharge the patient"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-207",
+            "question": "After identifying an ethical problem, what should the nurse do?",
+            "options": {
+                "A": "Gather relevant clinical information",
+                "B": "Avoid further assessment",
+                "C": "Blame the family",
+                "D": "Discuss it publicly"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-208",
+            "question": "Why should nurses identify the ethical principles involved in a dilemma?",
+            "options": {
+                "A": "To understand the values and duties in conflict",
+                "B": "To avoid responsibility",
+                "C": "To delay treatment unnecessarily",
+                "D": "To replace clinical assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-209",
+            "question": "When should a nurse consult senior professionals or an ethics committee?",
+            "options": {
+                "A": "When a complex ethical dilemma requires guidance",
+                "B": "Only after leaving the hospital",
+                "C": "Never",
+                "D": "Only when a visitor requests it"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-210",
+            "question": "Which of the following should be included when documenting an ethical decision?",
+            "options": {
+                "A": "Relevant information, discussions and actions taken",
+                "B": "Personal gossip",
+                "C": "Unverified rumours",
+                "D": "Unrelated information"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-211",
+            "question": "Which of the following is a role of the nurse in resolving ethical dilemmas?",
+            "options": {
+                "A": "Advocating for the patient's best interests",
+                "B": "Avoiding communication",
+                "C": "Ignoring patient rights",
+                "D": "Concealing relevant clinical information"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-212",
+            "question": "What should nurses do when cultural beliefs conflict with a child's safety?",
+            "options": {
+                "A": "Respect beliefs while protecting the child's health and rights",
+                "B": "Ignore the child's safety",
+                "C": "Automatically condemn the family",
+                "D": "Avoid all communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-213",
+            "question": "Which of the following is an appropriate approach to a complex ethical dilemma?",
+            "options": {
+                "A": "Identify the problem, gather facts, consider options and evaluate the decision",
+                "B": "Make a rushed decision without information",
+                "C": "Follow personal preference only",
+                "D": "Avoid documentation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-214",
+            "question": "Which of the following is a possible solution to resource shortages?",
+            "options": {
+                "A": "Referral and advocacy for appropriate resources",
+                "B": "Discrimination",
+                "C": "Concealing the shortage",
+                "D": "Refusing to assess patients"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-215",
+            "question": "What should a nurse do when parental and clinical opinions differ about a child's treatment?",
+            "options": {
+                "A": "Communicate, counsel and seek appropriate consultation",
+                "B": "Argue aggressively",
+                "C": "Ignore the parents",
+                "D": "Stop treatment without review"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-216",
+            "question": "Which principle is especially important when deciding how to distribute limited healthcare resources?",
+            "options": {
+                "A": "Justice",
+                "B": "Confidentiality",
+                "C": "Fidelity",
+                "D": "Veracity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-217",
+            "question": "What should be considered when choosing between treatment options for a child?",
+            "options": {
+                "A": "Benefits, risks and burdens",
+                "B": "The nurse's convenience only",
+                "C": "The family's popularity",
+                "D": "The hospital's appearance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-218",
+            "question": "Which of the following is a professional responsibility during an ethical dilemma?",
+            "options": {
+                "A": "Maintaining confidentiality within legal and safety limits",
+                "B": "Sharing information with everyone",
+                "C": "Avoiding accountability",
+                "D": "Making promises that cannot be kept"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-219",
+            "question": "What is the purpose of ethical consultation?",
+            "options": {
+                "A": "To obtain guidance in difficult decisions",
+                "B": "To avoid clinical responsibility",
+                "C": "To delay all care",
+                "D": "To transfer every decision to visitors"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-220",
+            "question": "What should a nurse do after implementing an ethical decision?",
+            "options": {
+                "A": "Evaluate the outcome and document the process",
+                "B": "Forget the case",
+                "C": "Avoid follow-up",
+                "D": "Share the case publicly"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-221",
+            "question": "A 10-month-old infant is brought to the hospital for immunisation. The infant begins crying when the nurse approaches. What is the most appropriate nursing action?",
+            "options": {
+                "A": "Shout at the infant to stop crying",
+                "B": "Maintain a friendly environment, smile, speak gently and involve the caregiver",
+                "C": "Force the infant to remain still without reassurance",
+                "D": "Ignore the infant's distress"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-222",
+            "question": "A nurse needs to perform a procedure on a 20-month-old child. The child cannot understand a detailed explanation or provide meaningful verbal assent. What should the nurse do?",
+            "options": {
+                "A": "Obtain the child's verbal signature",
+                "B": "Ignore the child's feelings because they are too young",
+                "C": "Obtain appropriate parental consent while using a gentle approach and observing the child's distress",
+                "D": "Allow any visitor to authorise the procedure"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EIP-223",
+            "question": "A 4-year-old child is scheduled for a blood test and appears frightened. Which approach is most appropriate?",
+            "options": {
+                "A": "Explain using simple words, reassurance and play",
+                "B": "Use complicated medical terminology",
+                "C": "Threaten the child with punishment",
+                "D": "Perform the procedure without any explanation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-224",
+            "question": "A 9-year-old child is admitted for surgery. The parents have consented, but the child keeps asking whether the operation will hurt. What should the nurse do?",
+            "options": {
+                "A": "Tell the child not to ask questions",
+                "B": "Ignore the questions because the parents have consented",
+                "C": "Give false reassurance that there will be no discomfort",
+                "D": "Explain honestly in age-appropriate language and allow the child to express concerns"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "EIP-225",
+            "question": "A 12-year-old child strongly refuses an elective cosmetic procedure that has no therapeutic benefit. What is the most ethical response?",
+            "options": {
+                "A": "Force the procedure because the parent agrees",
+                "B": "Respect the child's dissent and discuss the concerns",
+                "C": "Threaten the child",
+                "D": "Obtain consent from a hospital visitor"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-226",
+            "question": "A 10-year-old child refuses an essential emergency procedure that is needed to prevent serious harm. What should the healthcare team do?",
+            "options": {
+                "A": "Abandon the procedure immediately",
+                "B": "Punish the child for refusing",
+                "C": "Explain, provide emotional support and follow appropriate parental consent and emergency procedures",
+                "D": "Ignore the child's distress and use threats"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EIP-227",
+            "question": "A 15-year-old girl tells a nurse that an adult neighbour has been sexually abusing her. She begs the nurse not to tell anyone. What should the nurse do first?",
+            "options": {
+                "A": "Promise absolute secrecy",
+                "B": "Tell other patients about the disclosure",
+                "C": "Accuse the girl of lying",
+                "D": "Listen calmly, explain confidentiality limits and assess her immediate safety"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "EIP-228",
+            "question": "A 16-year-old adolescent discloses abuse by a family friend and is afraid to tell her parents because they may become angry. What is the most appropriate nursing action if the parents are assessed as safe to involve?",
+            "options": {
+                "A": "Encourage and support a disclosure in the presence of the relevant healthcare professionals, if the adolescent agrees",
+                "B": "Force her to tell them alone",
+                "C": "Immediately send her home without support",
+                "D": "Tell the parents without considering her safety"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-229",
+            "question": "A 14-year-old girl discloses that her father is sexually abusing her. She begs the nurse not to tell anyone. What should the nurse do?",
+            "options": {
+                "A": "Immediately inform the father",
+                "B": "Ask the girl to apologise to her father",
+                "C": "Protect the girl, avoid alerting the alleged perpetrator and follow safeguarding and reporting procedures",
+                "D": "Send the girl home with her father"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EIP-230",
+            "question": "A child discloses sexual abuse during a private consultation. The nurse wants to protect the child's privacy. Which action is appropriate?",
+            "options": {
+                "A": "Discuss the case with other patients",
+                "B": "Share necessary information only with authorised professionals involved in safeguarding and care",
+                "C": "Post the information on a noticeboard",
+                "D": "Tell unrelated relatives"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-231",
+            "question": "A nurse examines an adolescent who has disclosed sexual abuse. Which action best demonstrates respect for the child's dignity?",
+            "options": {
+                "A": "Expose the child unnecessarily",
+                "B": "Allow unrelated people to observe the examination",
+                "C": "Avoid explaining the examination",
+                "D": "Explain the examination, obtain appropriate consent or assent and protect bodily privacy"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "EIP-232",
+            "question": "A 13-year-old girl says she is afraid to tell her mother about abuse by a neighbour. The nurse confirms that the mother is not involved and is a safe person. What is the best action?",
+            "options": {
+                "A": "Educate and encourage the adolescent, then offer supported communication with her mother in a safe setting",
+                "B": "Tell the adolescent to keep the abuse secret",
+                "C": "Force an immediate confrontation",
+                "D": "Ignore the adolescent's fear"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-233",
+            "question": "A 6-year-old child is brought to the clinic with repeated unexplained bruises. The caregiver gives inconsistent explanations. What should the nurse do?",
+            "options": {
+                "A": "Assume the child is lying",
+                "B": "Ignore the injuries",
+                "C": "Assess the child carefully, document objective findings and follow safeguarding procedures",
+                "D": "Accuse the caregiver publicly"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EIP-234",
+            "question": "A 7-year-old child is admitted with severe dehydration. The parents refuse treatment because of their religious beliefs, placing the child at serious risk. Which principle should guide the nurse's advocacy?",
+            "options": {
+                "A": "Confidentiality alone",
+                "B": "The best interests of the child, beneficence and non-maleficence",
+                "C": "The parents' convenience only",
+                "D": "Fidelity to the parents regardless of harm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-235",
+            "question": "A mother with postpartum haemorrhage refuses a recommended blood transfusion because of her religious beliefs. What should the nurse do?",
+            "options": {
+                "A": "Insult her religious beliefs",
+                "B": "Force the transfusion without discussion",
+                "C": "Stop all treatment",
+                "D": "Explain the risks, discuss acceptable alternatives and involve senior clinicians while respecting her informed decision"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "EIP-236",
+            "question": "A pregnant woman refuses a recommended Caesarean section despite being informed of the risks. Which ethical principle is particularly relevant to her right to make an informed decision?",
+            "options": {
+                "A": "Autonomy",
+                "B": "Justice",
+                "C": "Confidentiality",
+                "D": "Fidelity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EIP-237",
+            "question": "Two premature newborns require the same available incubator, but only one is immediately available. Which approach demonstrates justice?",
+            "options": {
+                "A": "Give it to the wealthier family",
+                "B": "Give it to the family known personally by the nurse",
+                "C": "Allocate according to clinical urgency and fair, non-discriminatory criteria",
+                "D": "Give it to the first family to complain"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EIP-238",
+            "question": "A nurse is caring for a newborn whose mother is stable and wants to breastfeed. Which action supports the newborn's welfare?",
+            "options": {
+                "A": "Delay breastfeeding without reason",
+                "B": "Encourage early breastfeeding and skin-to-skin contact where appropriate",
+                "C": "Discourage maternal contact",
+                "D": "Avoid providing breastfeeding education"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EIP-239",
+            "question": "A nurse notices that a school-age child is repeatedly missing immunisation appointments because the family cannot afford transportation. Which action best demonstrates beneficence and justice?",
+            "options": {
+                "A": "Blame the parents",
+                "B": "Discontinue the child's healthcare",
+                "C": "Ignore the missed appointments",
+                "D": "Explore available support and help the family access immunisation services"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "EIP-240",
+            "question": "A nurse has completed the assessment of an adolescent who disclosed abuse. The nurse has assessed safety, informed the appropriate professionals, arranged referral and provided support. What should the nurse do next as part of professional accountability?",
+            "options": {
+                "A": "Document the disclosure, relevant times, observations, advice, referrals and actions taken",
+                "B": "Delete all notes to protect confidentiality",
+                "C": "Discuss the case with friends",
+                "D": "Avoid follow-up because the referral has been made"
+            },
+            "answer": "A"
+        }
+    ]
+}

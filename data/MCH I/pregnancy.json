@@ -1,0 +1,2649 @@
+{
+    "course": "mch-i",
+    "topic": "Pregnancy",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "PREG-001",
+            "question": "Pregnancy is divided into which three categories of signs?",
+            "options": {
+                "A": "Early, middle and late signs",
+                "B": "Presumptive, probable and positive signs",
+                "C": "Maternal, fetal and placental signs",
+                "D": "Primary, secondary and tertiary signs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-002",
+            "question": "Which category of pregnancy signs is indicative of pregnancy but is neither probable nor positive?",
+            "options": {
+                "A": "Presumptive signs",
+                "B": "Probable signs",
+                "C": "Positive signs",
+                "D": "Confirmatory signs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-003",
+            "question": "Probable signs of pregnancy are described in the notes as:",
+            "options": {
+                "A": "Evidently clear signs related to the growing zygote",
+                "B": "Possible signs of pregnancy",
+                "C": "Signs experienced only by the fetus",
+                "D": "Signs that occur only during labour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-004",
+            "question": "Positive signs of pregnancy are described as:",
+            "options": {
+                "A": "Symptoms reported by the woman",
+                "B": "Signs that may have other diagnoses",
+                "C": "Evidently clear signs related to the growing zygote",
+                "D": "Changes that occur only in the breasts"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-005",
+            "question": "Which of the following is a presumptive sign of pregnancy?",
+            "options": {
+                "A": "Fetal heart rate",
+                "B": "Visualization of the fetus by ultrasound",
+                "C": "Amenorrhoea",
+                "D": "Palpable fetal parts"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-006",
+            "question": "Which of the following is a probable sign of pregnancy?",
+            "options": {
+                "A": "Nausea and vomiting",
+                "B": "Hegar's sign",
+                "C": "Fetal movements seen by the examiner",
+                "D": "Fetal skeleton on X-ray"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-007",
+            "question": "Which of the following is a positive sign of pregnancy?",
+            "options": {
+                "A": "Fatigue",
+                "B": "Quickening",
+                "C": "Positive pregnancy test",
+                "D": "Visualization of the fetus by ultrasound"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PREG-008",
+            "question": "Which category contains signs that are more directly related to the developing fetus?",
+            "options": {
+                "A": "Presumptive",
+                "B": "Probable",
+                "C": "Positive",
+                "D": "Subjective"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-009",
+            "question": "Which statement best distinguishes presumptive signs from positive signs?",
+            "options": {
+                "A": "Presumptive signs are experienced by the woman, while positive signs provide direct evidence of the fetus",
+                "B": "Presumptive signs are always more accurate",
+                "C": "Positive signs are based only on the woman's complaints",
+                "D": "Both categories are identical"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-010",
+            "question": "A woman reports nausea, fatigue and missed menstruation. These findings are mainly classified as:",
+            "options": {
+                "A": "Positive signs",
+                "B": "Presumptive signs",
+                "C": "Probable signs",
+                "D": "Diagnostic procedures"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-011",
+            "question": "Fertilization is described in the notes as a:",
+            "options": {
+                "A": "Lay term",
+                "B": "Medical term",
+                "C": "Type of implantation",
+                "D": "Stage of labour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-012",
+            "question": "Which term is identified as the lay term for fertilization?",
+            "options": {
+                "A": "Implantation",
+                "B": "Conception",
+                "C": "Gestation",
+                "D": "Ovulation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-013",
+            "question": "A zygote is best described in the notes as:",
+            "options": {
+                "A": "The developed placenta",
+                "B": "The fusion of male and female gametes",
+                "C": "The lining of the uterus",
+                "D": "The umbilical cord"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-014",
+            "question": "The female gamete involved in fertilization is the:",
+            "options": {
+                "A": "Spermatozoon",
+                "B": "Oocyte",
+                "C": "Zygote",
+                "D": "Embryo"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-015",
+            "question": "The male gamete involved in fertilization is the:",
+            "options": {
+                "A": "Oocyte",
+                "B": "Ovum",
+                "C": "Spermatozoon",
+                "D": "Zygote"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-016",
+            "question": "Pregnancy begins, according to the notes, with:",
+            "options": {
+                "A": "Ovulation",
+                "B": "Menstruation",
+                "C": "Implantation",
+                "D": "Quickening"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-017",
+            "question": "The process leading to pregnancy occurs earlier as a result of:",
+            "options": {
+                "A": "The female and male gametes merging",
+                "B": "The placenta forming",
+                "C": "The fetus beginning to move",
+                "D": "The uterus enlarging"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-018",
+            "question": "Which structure results from the fusion of the male and female gametes?",
+            "options": {
+                "A": "Placenta",
+                "B": "Zygote",
+                "C": "Decidua",
+                "D": "Amniotic sac"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-019",
+            "question": "The developing human is referred to as an embryo during the:",
+            "options": {
+                "A": "First 8 weeks",
+                "B": "First 12 weeks",
+                "C": "First 16 weeks",
+                "D": "First 20 weeks"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-020",
+            "question": "According to the notes, the term foetus is used from:",
+            "options": {
+                "A": "Conception to 4 weeks",
+                "B": "The first 8 weeks only",
+                "C": "Beyond 8 weeks until birth",
+                "D": "The 20th week until birth"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-021",
+            "question": "Which of the following is listed among symptoms that may occur in early pregnancy?",
+            "options": {
+                "A": "Severe bleeding",
+                "B": "Nausea and vomiting",
+                "C": "Fetal heart sounds",
+                "D": "Palpable fetal parts"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-022",
+            "question": "Which symptom is also listed as an early pregnancy symptom?",
+            "options": {
+                "A": "Excessive tiredness and fatigue",
+                "B": "Cervical effacement",
+                "C": "Fetal engagement",
+                "D": "Uterine contractions during labour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-023",
+            "question": "A pregnant woman develops an unusual desire for certain foods that she would not normally seek out. This is included among:",
+            "options": {
+                "A": "Positive signs",
+                "B": "Early pregnancy symptoms",
+                "C": "Pelvic signs",
+                "D": "Signs of fetal distress"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-024",
+            "question": "Frequent urination in early pregnancy is particularly noted to occur:",
+            "options": {
+                "A": "Only during the day",
+                "B": "Particularly during the night",
+                "C": "Only during labour",
+                "D": "Only after delivery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-025",
+            "question": "Which combination contains only symptoms listed in the notes as possible early pregnancy symptoms?",
+            "options": {
+                "A": "Nausea, fatigue, food cravings and frequent urination",
+                "B": "Fetal heart rate, quickening and ballottement",
+                "C": "Hegar's sign, Chadwick's sign and Goodell's sign",
+                "D": "Fetal skeleton, fetal parts and ultrasound visualization"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-026",
+            "question": "Which of the following is NOT listed among the early pregnancy symptoms in the notes?",
+            "options": {
+                "A": "Nausea and vomiting",
+                "B": "Excessive fatigue",
+                "C": "Food cravings",
+                "D": "Palpable fetal parts"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PREG-027",
+            "question": "Amenorrhoea is classified under which category of pregnancy signs in the notes?",
+            "options": {
+                "A": "Presumptive",
+                "B": "Probable",
+                "C": "Positive",
+                "D": "Confirmatory"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-028",
+            "question": "Amenorrhoea is listed as appearing approximately during which time?",
+            "options": {
+                "A": "Second week after LMP",
+                "B": "Fourth week after LMP",
+                "C": "Eighth week after LMP",
+                "D": "Twelfth week after LMP"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-029",
+            "question": "Which of the following is listed as a different diagnosis for amenorrhoea?",
+            "options": {
+                "A": "Urinary tract infection",
+                "B": "Anaemia",
+                "C": "Pelvic congestion",
+                "D": "Intestinal movement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-030",
+            "question": "Besides anaemia, which other condition is listed as a different diagnosis for amenorrhoea?",
+            "options": {
+                "A": "Irregular flow",
+                "B": "Malaria",
+                "C": "Tumour",
+                "D": "Circulatory problems"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-031",
+            "question": "A woman misses her expected menstrual period. According to the notes, this may be a presumptive sign because:",
+            "options": {
+                "A": "It directly confirms the presence of a fetus",
+                "B": "It is indicative of pregnancy but may have other explanations",
+                "C": "It is detected only by ultrasound",
+                "D": "It proves that implantation has occurred"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-032",
+            "question": "Nausea and vomiting are listed as occurring mainly during which period?",
+            "options": {
+                "A": "First to second week",
+                "B": "Fourth to fourteenth week",
+                "C": "Sixteenth to twenty-fourth week",
+                "D": "Twenty-eighth to fortieth week"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-033",
+            "question": "Which condition is listed as a different diagnosis for nausea and vomiting?",
+            "options": {
+                "A": "Pelvic congestion",
+                "B": "Malaria",
+                "C": "Tumour",
+                "D": "UTI"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-034",
+            "question": "Another different diagnosis listed for nausea and vomiting is:",
+            "options": {
+                "A": "Systemic infection",
+                "B": "Intestinal movement",
+                "C": "Anaemia",
+                "D": "Contraceptive pill use"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-035",
+            "question": "A woman at 8 weeks' gestation reports nausea and vomiting. Which category of pregnancy sign does this represent?",
+            "options": {
+                "A": "Positive",
+                "B": "Probable",
+                "C": "Presumptive",
+                "D": "Confirmatory"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-036",
+            "question": "Mastodynia is described in the notes as:",
+            "options": {
+                "A": "Painful uterine contractions",
+                "B": "Tingling sensation, nodularity and enlargement of the breasts and nipples",
+                "C": "Excessive salivation",
+                "D": "Softening of the cervix"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-037",
+            "question": "Mastodynia is listed as appearing around the:",
+            "options": {
+                "A": "First to second week",
+                "B": "Third to fourth week",
+                "C": "Eighth to twelfth week",
+                "D": "Eighteenth to twentieth week"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-038",
+            "question": "Which of the following is listed as a different diagnosis for mastodynia?",
+            "options": {
+                "A": "Contraceptive pill",
+                "B": "Malaria",
+                "C": "UTI",
+                "D": "Intestinal movement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-039",
+            "question": "A woman reports tingling sensations and enlargement of her breasts and nipples. This is described as:",
+            "options": {
+                "A": "Quickening",
+                "B": "Mastodynia",
+                "C": "Ballottement",
+                "D": "Amenorrhoea"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-040",
+            "question": "Frequency of micturition is listed as a presumptive sign occurring around the:",
+            "options": {
+                "A": "Third to fourth week",
+                "B": "Sixth to twelfth week",
+                "C": "Sixteenth to twentieth week",
+                "D": "Twenty-fourth to twenty-eighth week"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-041",
+            "question": "Which condition is listed as a different diagnosis for increased frequency of micturition?",
+            "options": {
+                "A": "Anaemia",
+                "B": "UTI",
+                "C": "Malaria",
+                "D": "Tumour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-042",
+            "question": "A pregnant woman complains of frequent urination. Before attributing it to pregnancy, which alternative diagnosis is specifically listed in the notes?",
+            "options": {
+                "A": "Urinary tract infection",
+                "B": "Hydatidiform mole",
+                "C": "Pelvic congestion",
+                "D": "Intestinal movement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-043",
+            "question": "Fatigue and tiredness are classified in the notes as:",
+            "options": {
+                "A": "Presumptive signs",
+                "B": "Probable signs",
+                "C": "Positive signs",
+                "D": "Fetal signs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-044",
+            "question": "Which of the following is listed as a different diagnosis for fatigue and tiredness?",
+            "options": {
+                "A": "Anaemia",
+                "B": "Hydatidiform mole",
+                "C": "Choriocarcinoma",
+                "D": "Tumour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-045",
+            "question": "Another different diagnosis for fatigue and tiredness is:",
+            "options": {
+                "A": "Circulatory problems",
+                "B": "Intestinal movement",
+                "C": "UTI",
+                "D": "Pelvic congestion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-046",
+            "question": "Darkening of the areola is included among which category of pregnancy signs?",
+            "options": {
+                "A": "Presumptive",
+                "B": "Probable",
+                "C": "Positive",
+                "D": "Confirmatory"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-047",
+            "question": "The appearance of Montgomery tubercles is listed under:",
+            "options": {
+                "A": "Presumptive signs",
+                "B": "Probable signs",
+                "C": "Positive signs",
+                "D": "Signs of labour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-048",
+            "question": "Which of the following is a presumptive sign associated with changes in the breasts?",
+            "options": {
+                "A": "Fetal heart rate",
+                "B": "Darkening of the areola",
+                "C": "Hegar's sign",
+                "D": "Ballottement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-049",
+            "question": "Elevated body temperature is listed among the:",
+            "options": {
+                "A": "Positive signs",
+                "B": "Probable signs",
+                "C": "Presumptive signs",
+                "D": "Signs of fetal maturity"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-050",
+            "question": "Pya lism, or excessive salivation, is classified as a:",
+            "options": {
+                "A": "Positive sign",
+                "B": "Probable sign",
+                "C": "Presumptive sign",
+                "D": "Definite fetal sign"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-051",
+            "question": "Quickening refers to:",
+            "options": {
+                "A": "The first perception of fetal movement by the mother",
+                "B": "Fetal heart sounds detected by ultrasound",
+                "C": "Softening of the cervix",
+                "D": "Movement of the uterus during labour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-052",
+            "question": "Quickening is listed as occurring around the:",
+            "options": {
+                "A": "Sixth to eighth week",
+                "B": "Tenth to twelfth week",
+                "C": "Eighteenth to twentieth week",
+                "D": "Twenty-eighth to thirtieth week"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-053",
+            "question": "Which of the following is listed as a different diagnosis for quickening?",
+            "options": {
+                "A": "UTI",
+                "B": "Intestinal movement",
+                "C": "Anaemia",
+                "D": "Pelvic congestion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-054",
+            "question": "A woman at 19 weeks reports that she can feel movements in her abdomen for the first time. This is most consistent with:",
+            "options": {
+                "A": "Ballottement",
+                "B": "Quickening",
+                "C": "Hegar's sign",
+                "D": "Osiander's sign"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-055",
+            "question": "Skin pigmentation changes associated with pregnancy include:",
+            "options": {
+                "A": "Chloasma, striae gravidarum and linea nigra",
+                "B": "Hegar's sign and Goodell's sign",
+                "C": "Mastodynia and ptyalism",
+                "D": "Amenorrhoea and quickening"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-056",
+            "question": "Which of the following is a skin pigmentation change listed among presumptive signs?",
+            "options": {
+                "A": "Chadwick's sign",
+                "B": "Linea nigra",
+                "C": "Hegar's sign",
+                "D": "Ballottement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-057",
+            "question": "Chloasma is included in the notes among:",
+            "options": {
+                "A": "Positive signs",
+                "B": "Probable signs",
+                "C": "Presumptive signs",
+                "D": "Fetal heart signs"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-058",
+            "question": "Striae gravidarum is listed together with which other skin changes?",
+            "options": {
+                "A": "Chloasma and linea nigra",
+                "B": "Hegar's and Goodell's signs",
+                "C": "Mastodynia and ptyalism",
+                "D": "Quickening and ballottement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-059",
+            "question": "Which of the following is NOT listed among the skin pigmentation changes?",
+            "options": {
+                "A": "Chloasma",
+                "B": "Striae gravidarum",
+                "C": "Linea nigra",
+                "D": "Chadwick's sign"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PREG-060",
+            "question": "Which statement about presumptive signs is correct?",
+            "options": {
+                "A": "They are all detected by ultrasound",
+                "B": "They may indicate pregnancy but do not establish it conclusively",
+                "C": "They are all caused by fetal heart activity",
+                "D": "They can only be detected by a doctor"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-061",
+            "question": "Enlargement of the uterus is classified in the notes as a:",
+            "options": {
+                "A": "Presumptive sign",
+                "B": "Probable sign",
+                "C": "Positive sign",
+                "D": "Fetal sign"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-062",
+            "question": "The notes attribute uterine enlargement during pregnancy to:",
+            "options": {
+                "A": "Progesterone alone causing uterine contraction",
+                "B": "Oestrogen and progesterone causing hypertrophy",
+                "C": "Increased fetal movement",
+                "D": "Reduced blood supply to the uterus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-063",
+            "question": "A change in the shape of the uterus is listed under:",
+            "options": {
+                "A": "Presumptive signs",
+                "B": "Probable signs",
+                "C": "Positive signs",
+                "D": "Symptoms of labour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-064",
+            "question": "Which of the following is a probable sign of pregnancy?",
+            "options": {
+                "A": "Food cravings",
+                "B": "Fatigue",
+                "C": "Enlargement of the uterus",
+                "D": "Fetal movements seen by the examiner"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-065",
+            "question": "The presence of human chorionic gonadotropin (hCG) in blood is listed as a:",
+            "options": {
+                "A": "Presumptive sign",
+                "B": "Probable sign",
+                "C": "Positive sign",
+                "D": "Sign of labour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-066",
+            "question": "According to the notes, hCG may be detected in the blood around the:",
+            "options": {
+                "A": "First to second week",
+                "B": "Fourth to twelfth week",
+                "C": "Sixteenth to twenty-fourth week",
+                "D": "Twenty-eighth to fortieth week"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-067",
+            "question": "The notes list the presence of hCG in urine around the:",
+            "options": {
+                "A": "Fourth to sixth week",
+                "B": "Sixth to twelfth week",
+                "C": "Sixteenth to twentieth week",
+                "D": "Twenty-fourth to twenty-eighth week"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-068",
+            "question": "Which hormone is detected by pregnancy tests?",
+            "options": {
+                "A": "FSH",
+                "B": "LH",
+                "C": "hCG",
+                "D": "Oxytocin"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-069",
+            "question": "Which conditions are listed as different diagnoses associated with the presence of hCG?",
+            "options": {
+                "A": "UTI and anaemia",
+                "B": "Hydatidiform mole and choriocarcinoma",
+                "C": "Malaria and systemic infection",
+                "D": "Pelvic congestion and tumour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-070",
+            "question": "A positive pregnancy test is classified in the notes as a:",
+            "options": {
+                "A": "Presumptive sign",
+                "B": "Probable sign",
+                "C": "Positive sign",
+                "D": "Fetal sign"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-071",
+            "question": "Which condition is listed as a different diagnosis associated with a positive pregnancy test?",
+            "options": {
+                "A": "Molar pregnancy",
+                "B": "UTI",
+                "C": "Anaemia",
+                "D": "Intestinal movement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-072",
+            "question": "Why is a positive pregnancy test not classified as a positive sign of pregnancy in the notes?",
+            "options": {
+                "A": "It detects fetal movements",
+                "B": "It detects hCG, which may also be associated with other conditions",
+                "C": "It directly visualizes the fetal skeleton",
+                "D": "It detects fetal heart sounds"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-073",
+            "question": "Hegar's sign refers to:",
+            "options": {
+                "A": "Darkening of the vaginal mucosa",
+                "B": "Softening and compressibility of the uterine isthmus",
+                "C": "Pulsation in the lateral fornices",
+                "D": "Softening of the cervix"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-074",
+            "question": "Hegar's sign is listed as appearing around the:",
+            "options": {
+                "A": "First to fourth week",
+                "B": "Sixth to twelfth week",
+                "C": "Sixteenth to twentieth week",
+                "D": "Twenty-fourth to twenty-eighth week"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-075",
+            "question": "Which part of the uterus is affected in Hegar's sign?",
+            "options": {
+                "A": "Fundus",
+                "B": "Cervix",
+                "C": "Isthmus",
+                "D": "Body of the vagina"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-076",
+            "question": "Which description best identifies Hegar's sign?",
+            "options": {
+                "A": "Softening and compressibility of the isthmus",
+                "B": "Darkening of the vulva",
+                "C": "Pulsation in the lateral fornices",
+                "D": "Painless uterine contractions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-077",
+            "question": "Chadwick's sign is also written in the notes as:",
+            "options": {
+                "A": "Jacquemier's sign",
+                "B": "Hegar's sign",
+                "C": "Osiander's sign",
+                "D": "Goodell's sign"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-078",
+            "question": "Chadwick's sign involves:",
+            "options": {
+                "A": "Softening of the uterine isthmus",
+                "B": "Bluish discoloration of the vulva and vaginal mucosa",
+                "C": "Pulsation in the lateral fornices",
+                "D": "Softening of the cervix"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-079",
+            "question": "The bluish discoloration in Chadwick's sign is associated with:",
+            "options": {
+                "A": "Reduced vascularity",
+                "B": "Increased vascularity",
+                "C": "Reduced blood volume",
+                "D": "Uterine contraction"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-080",
+            "question": "Chadwick's sign may involve which structure in addition to the vulva and vaginal mucosa?",
+            "options": {
+                "A": "Intra-vaginal cervix",
+                "B": "Placenta",
+                "C": "Fallopian tube",
+                "D": "Umbilical cord"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-081",
+            "question": "Chadwick's sign is listed as appearing from about:",
+            "options": {
+                "A": "Two weeks",
+                "B": "Four weeks",
+                "C": "Six weeks",
+                "D": "Sixteen weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-082",
+            "question": "Which condition is listed as a different diagnosis for Chadwick's sign?",
+            "options": {
+                "A": "Pelvic congestion",
+                "B": "Malaria",
+                "C": "UTI",
+                "D": "Anaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-083",
+            "question": "A bluish discoloration of the vulva and vaginal mucosa is observed in a woman suspected of being pregnant. This is:",
+            "options": {
+                "A": "Hegar's sign",
+                "B": "Chadwick's sign",
+                "C": "Goodell's sign",
+                "D": "Osiander's sign"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-084",
+            "question": "Osiander's sign refers to:",
+            "options": {
+                "A": "Softening of the uterine isthmus",
+                "B": "Pulsation in the lateral fornices",
+                "C": "Darkening of the areola",
+                "D": "Painless uterine contractions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-085",
+            "question": "Osiander's sign is listed as appearing from the:",
+            "options": {
+                "A": "Fourth week",
+                "B": "Sixth week",
+                "C": "Eighth week",
+                "D": "Sixteenth week"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-086",
+            "question": "Which condition is listed as a different diagnosis for Osiander's sign?",
+            "options": {
+                "A": "Tumour",
+                "B": "UTI",
+                "C": "Anaemia",
+                "D": "Malaria"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-087",
+            "question": "A woman has noticeable pulsation in the lateral fornices during examination. Which probable sign does this describe?",
+            "options": {
+                "A": "Hegar's sign",
+                "B": "Osiander's sign",
+                "C": "Goodell's sign",
+                "D": "Chadwick's sign"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-088",
+            "question": "Goodell's sign involves:",
+            "options": {
+                "A": "Softening of the cervix",
+                "B": "Softening of the uterine isthmus",
+                "C": "Bluish discoloration of the vulva",
+                "D": "Pulsation in the lateral fornices"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-089",
+            "question": "According to the notes, the cervix in Goodell's sign changes from:",
+            "options": {
+                "A": "The softness of the lips to the firmness of the nose",
+                "B": "The non-pregnant firmness of the tip of the nose to the softness of the lips",
+                "C": "The softness of the abdomen to the firmness of the uterus",
+                "D": "The firmness of the lips to the softness of the nose"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-090",
+            "question": "Goodell's sign is classified under:",
+            "options": {
+                "A": "Presumptive signs",
+                "B": "Probable signs",
+                "C": "Positive signs",
+                "D": "Fetal signs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-091",
+            "question": "Which of the following pairs consists of cervical or uterine softening signs?",
+            "options": {
+                "A": "Hegar's and Goodell's signs",
+                "B": "Chadwick's and Osiander's signs",
+                "C": "Quickening and ballottement",
+                "D": "Amenorrhoea and mastodynia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-092",
+            "question": "Which pair is correctly matched?",
+            "options": {
+                "A": "Hegar's sign — softening of the cervix",
+                "B": "Goodell's sign — softening of the cervix",
+                "C": "Osiander's sign — bluish vaginal mucosa",
+                "D": "Chadwick's sign — uterine isthmus compressibility"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-093",
+            "question": "Braxton Hicks contractions are described in the notes as:",
+            "options": {
+                "A": "Painful contractions of labour",
+                "B": "Painless contractions",
+                "C": "Fetal movements",
+                "D": "Uterine pulsations"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-094",
+            "question": "Braxton Hicks contractions are listed as appearing around the:",
+            "options": {
+                "A": "Sixth week",
+                "B": "Eighth week",
+                "C": "Sixteenth week",
+                "D": "Twenty-fourth week"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-095",
+            "question": "Braxton Hicks contractions are included under which category in the notes?",
+            "options": {
+                "A": "Presumptive signs",
+                "B": "Probable signs",
+                "C": "Positive signs",
+                "D": "Confirmatory signs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-096",
+            "question": "Ballottement of the fetus is listed as occurring during which period?",
+            "options": {
+                "A": "Fourth to eighth week",
+                "B": "Sixth to twelfth week",
+                "C": "Sixteenth to twenty-eighth week",
+                "D": "Thirty-sixth to fortieth week"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-097",
+            "question": "The notes identify which two forms of fetal ballottement?",
+            "options": {
+                "A": "Internal and external",
+                "B": "Direct and indirect",
+                "C": "Early and late",
+                "D": "Primary and secondary"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-098",
+            "question": "External ballottement is specifically associated with approximately which week in the notes?",
+            "options": {
+                "A": "Eighth week",
+                "B": "Twelfth week",
+                "C": "Twentieth week",
+                "D": "Twenty-fourth week"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-099",
+            "question": "Which of the following is a probable sign involving movement of the fetus during examination?",
+            "options": {
+                "A": "Quickening",
+                "B": "Ballottement",
+                "C": "Ptyalism",
+                "D": "Mastodynia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-100",
+            "question": "Funic souffle is described as:",
+            "options": {
+                "A": "A sound produced by maternal breathing",
+                "B": "A blowing sound through the umbilical arteries",
+                "C": "A sound produced by intestinal movement",
+                "D": "A sound caused by uterine contractions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-101",
+            "question": "The funic souffle is synchronous with the:",
+            "options": {
+                "A": "Maternal pulse",
+                "B": "Fetal heart rate",
+                "C": "Maternal respiratory rate",
+                "D": "Uterine contractions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-102",
+            "question": "Funic souffle is listed as appearing around the:",
+            "options": {
+                "A": "Fourth to eighth week",
+                "B": "Sixth to tenth week",
+                "C": "Twelfth to sixteenth week",
+                "D": "Twenty-fourth to twenty-eighth week"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-103",
+            "question": "Which explanation is listed as a different diagnosis or cause associated with funic souffle?",
+            "options": {
+                "A": "Increased blood flow to the uterus",
+                "B": "Intestinal movement",
+                "C": "Anaemia",
+                "D": "Pelvic congestion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-104",
+            "question": "Which of the following is a probable sign involving a blowing sound?",
+            "options": {
+                "A": "Funic souffle",
+                "B": "Osiander's sign",
+                "C": "Chadwick's sign",
+                "D": "Goodell's sign"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-105",
+            "question": "Which of the following is NOT classified as a probable sign in the notes?",
+            "options": {
+                "A": "Hegar's sign",
+                "B": "Osiander's sign",
+                "C": "Braxton Hicks contractions",
+                "D": "Amenorrhoea"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PREG-106",
+            "question": "Which of the following is NOT a presumptive sign?",
+            "options": {
+                "A": "Quickening",
+                "B": "Fatigue",
+                "C": "Mastodynia",
+                "D": "Hegar's sign"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PREG-107",
+            "question": "Which of the following is NOT a positive sign?",
+            "options": {
+                "A": "Fetal heart rate",
+                "B": "Visualization of the fetus by ultrasound",
+                "C": "Palpable fetal parts",
+                "D": "Positive pregnancy test"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PREG-108",
+            "question": "Visualization of the fetus by ultrasound is listed as occurring around the:",
+            "options": {
+                "A": "Fourth week",
+                "B": "Sixth week",
+                "C": "Twelfth week",
+                "D": "Sixteenth week"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-109",
+            "question": "Visualization of the fetal skeleton by X-ray is listed as occurring around the:",
+            "options": {
+                "A": "Sixth week",
+                "B": "Twelfth week",
+                "C": "Sixteenth week",
+                "D": "Twenty-fourth week"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-110",
+            "question": "Which method is listed for visualizing the fetus at approximately six weeks?",
+            "options": {
+                "A": "X-ray",
+                "B": "Ultrasound",
+                "C": "Abdominal palpation",
+                "D": "Fetoscope"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-111",
+            "question": "Which method is listed for visualization of the fetal skeleton at approximately sixteen weeks?",
+            "options": {
+                "A": "Ultrasound",
+                "B": "Doppler only",
+                "C": "X-ray",
+                "D": "Pinnard's stethoscope"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-112",
+            "question": "Fetal heart rate may be detected by ultrasound from approximately the:",
+            "options": {
+                "A": "Fourth week",
+                "B": "Sixth week",
+                "C": "Twelfth week",
+                "D": "Sixteenth week"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-113",
+            "question": "According to the notes, fetal heart rate may be detected by fetoscope around the:",
+            "options": {
+                "A": "Eighth week",
+                "B": "Twelfth week",
+                "C": "Sixteenth week",
+                "D": "Twentieth week"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PREG-114",
+            "question": "Which of the following is listed as a positive sign of pregnancy?",
+            "options": {
+                "A": "Fetal heart rate",
+                "B": "Maternal nausea",
+                "C": "Breast enlargement",
+                "D": "Amenorrhoea"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-115",
+            "question": "The notes distinguish the fetal heart rate from uterine souffle because uterine souffle is:",
+            "options": {
+                "A": "Synchronous with the maternal pulse rate",
+                "B": "Synchronous with fetal movements",
+                "C": "Always faster than the fetal heart rate",
+                "D": "Heard only during labour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-116",
+            "question": "Palpable fetal parts and visible fetal movements are listed as occurring around the:",
+            "options": {
+                "A": "Twelfth week",
+                "B": "Sixteenth week",
+                "C": "Twenty-fourth week",
+                "D": "Thirty-sixth week"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-117",
+            "question": "Which of the following is a positive sign based on direct physical evidence of the fetus?",
+            "options": {
+                "A": "Fatigue",
+                "B": "Palpable fetal parts",
+                "C": "Amenorrhoea",
+                "D": "Nausea and vomiting"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-118",
+            "question": "Which of the following combinations contains only positive signs listed in the notes?",
+            "options": {
+                "A": "Amenorrhoea, nausea and fatigue",
+                "B": "Hegar's sign, Chadwick's sign and Goodell's sign",
+                "C": "Ultrasound visualization, fetal heart rate and palpable fetal parts",
+                "D": "Quickening, mastodynia and frequent urination"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-119",
+            "question": "Which of the following findings provides direct visualization of the developing fetus?",
+            "options": {
+                "A": "Positive pregnancy test",
+                "B": "Ultrasound visualization",
+                "C": "Darkening of the areola",
+                "D": "Uterine enlargement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-120",
+            "question": "Which finding is listed as a positive sign at approximately twenty-four weeks?",
+            "options": {
+                "A": "Fetal skeleton visible by X-ray",
+                "B": "Palpable fetal parts and visible fetal movements",
+                "C": "Hegar's sign",
+                "D": "Quickening"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-121",
+            "question": "A woman has missed her period but has no other findings. Which category best describes this finding?",
+            "options": {
+                "A": "Positive",
+                "B": "Probable",
+                "C": "Presumptive",
+                "D": "Confirmatory"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-122",
+            "question": "A woman at 10 weeks has nausea, vomiting and fatigue. Which interpretation is most appropriate based on the notes?",
+            "options": {
+                "A": "These are positive signs",
+                "B": "These are presumptive signs",
+                "C": "These are definite fetal signs",
+                "D": "These confirm fetal heart activity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-123",
+            "question": "A woman presents with missed menstruation and breast enlargement. What is the correct classification of these findings?",
+            "options": {
+                "A": "Both are positive signs",
+                "B": "Both are probable signs",
+                "C": "Both are presumptive signs",
+                "D": "One is positive and one is probable"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-124",
+            "question": "During examination, a clinician identifies softening and compressibility of the uterine isthmus. Which sign is present?",
+            "options": {
+                "A": "Goodell's sign",
+                "B": "Hegar's sign",
+                "C": "Chadwick's sign",
+                "D": "Osiander's sign"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-125",
+            "question": "During a vaginal examination, a bluish discoloration of the vaginal mucosa is observed. Which sign does this suggest?",
+            "options": {
+                "A": "Hegar's sign",
+                "B": "Goodell's sign",
+                "C": "Chadwick's sign",
+                "D": "Ballottement"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-126",
+            "question": "A woman suspected of pregnancy has a softened cervix that feels like the softness of the lips. Which sign is being described?",
+            "options": {
+                "A": "Osiander's sign",
+                "B": "Goodell's sign",
+                "C": "Hegar's sign",
+                "D": "Funic souffle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-127",
+            "question": "A clinician detects pulsation in the lateral fornices from about the eighth week. Which sign is this?",
+            "options": {
+                "A": "Chadwick's sign",
+                "B": "Hegar's sign",
+                "C": "Osiander's sign",
+                "D": "Goodell's sign"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-128",
+            "question": "A woman at 17 weeks experiences painless uterine contractions. Which probable sign is consistent with this finding?",
+            "options": {
+                "A": "Quickening",
+                "B": "Braxton Hicks contractions",
+                "C": "Ballottement",
+                "D": "Funic souffle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-129",
+            "question": "A clinician performs an examination and detects fetal ballottement. According to the notes, which period is most consistent with this finding?",
+            "options": {
+                "A": "Sixteenth to twenty-eighth week",
+                "B": "Fourth to eighth week",
+                "C": "Sixth to twelfth week",
+                "D": "Thirty-sixth to fortieth week"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-130",
+            "question": "A pregnant woman at 19 weeks reports that she feels fetal movements. Which presumptive sign is this?",
+            "options": {
+                "A": "Ballottement",
+                "B": "Quickening",
+                "C": "Funic souffle",
+                "D": "Hegar's sign"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-131",
+            "question": "A woman has a positive pregnancy test, but further assessment is required because the notes list another condition that may also produce this finding. Which condition is it?",
+            "options": {
+                "A": "UTI",
+                "B": "Molar pregnancy",
+                "C": "Anaemia",
+                "D": "Pelvic congestion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-132",
+            "question": "A woman has elevated hCG levels, but pregnancy is not the only possible explanation. Which pair of conditions should be considered according to the notes?",
+            "options": {
+                "A": "Malaria and UTI",
+                "B": "Hydatidiform mole and choriocarcinoma",
+                "C": "Anaemia and circulatory problems",
+                "D": "Tumour and intestinal movement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-133",
+            "question": "A woman presents with nausea and vomiting at 8 weeks. Which two alternative diagnoses are specifically listed in the notes?",
+            "options": {
+                "A": "Malaria and systemic infection",
+                "B": "Anaemia and circulatory problems",
+                "C": "UTI and pelvic congestion",
+                "D": "Tumour and intestinal movement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-134",
+            "question": "A woman reports breast tingling, nodularity and enlargement. She is also taking contraceptive pills. Which interpretation is consistent with the notes?",
+            "options": {
+                "A": "Mastodynia may occur as a presumptive sign, but contraceptive pills are a different diagnosis",
+                "B": "The finding is a positive sign of pregnancy",
+                "C": "The finding confirms fetal development",
+                "D": "The finding is a positive sign of labour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-135",
+            "question": "A woman reports frequent urination at 8 weeks. Which alternative diagnosis should be considered from the notes?",
+            "options": {
+                "A": "Choriocarcinoma",
+                "B": "UTI",
+                "C": "Tumour",
+                "D": "Pelvic congestion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-136",
+            "question": "A clinician hears a blowing sound through the umbilical arteries that occurs in synchrony with the fetal heart rate. Which finding is this?",
+            "options": {
+                "A": "Uterine souffle",
+                "B": "Funic souffle",
+                "C": "Osiander's sign",
+                "D": "Braxton Hicks contractions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-137",
+            "question": "A clinician detects fetal heart activity by ultrasound at six weeks. How should this finding be classified?",
+            "options": {
+                "A": "Presumptive",
+                "B": "Probable",
+                "C": "Positive",
+                "D": "Subjective"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-138",
+            "question": "A woman at 24 weeks has fetal parts palpated and fetal movements observed by the examiner. Which category does this represent?",
+            "options": {
+                "A": "Presumptive",
+                "B": "Probable",
+                "C": "Positive",
+                "D": "Possible"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-139",
+            "question": "A woman has amenorrhoea, nausea and breast tenderness. Her pregnancy test is positive. Which statement is most accurate according to the notes?",
+            "options": {
+                "A": "All findings are positive signs",
+                "B": "The symptoms are presumptive, while the positive pregnancy test is a probable sign",
+                "C": "The symptoms are probable, while the test is a positive sign",
+                "D": "All findings are definite evidence of the fetus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-140",
+            "question": "Which finding provides the clearest direct evidence of pregnancy among the following options?",
+            "options": {
+                "A": "Missed menstruation",
+                "B": "Positive pregnancy test",
+                "C": "Nausea and vomiting",
+                "D": "Visualization of the fetus by ultrasound"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PREG-141",
+            "question": "Pregnancy is typically divided into how many trimesters?",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Five"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-142",
+            "question": "Each trimester is described in the notes as lasting approximately:",
+            "options": {
+                "A": "10 weeks",
+                "B": "12 weeks",
+                "C": "14 weeks",
+                "D": "16 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-143",
+            "question": "According to the notes, the total duration based on three 14-week trimesters is:",
+            "options": {
+                "A": "36 weeks",
+                "B": "40 weeks",
+                "C": "42 weeks",
+                "D": "44 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-144",
+            "question": "The average duration of pregnancy is approximately:",
+            "options": {
+                "A": "28 weeks",
+                "B": "32 weeks",
+                "C": "40 weeks",
+                "D": "42 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-145",
+            "question": "The first trimester is considered to cover the first:",
+            "options": {
+                "A": "8 weeks",
+                "B": "10 weeks",
+                "C": "12–14 weeks",
+                "D": "16–20 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-146",
+            "question": "The first two weeks used in calculating pregnancy are counted from:",
+            "options": {
+                "A": "The date of conception",
+                "B": "The first day of the last menstrual period",
+                "C": "The date of implantation",
+                "D": "The date of the first ultrasound"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-147",
+            "question": "The first two weeks of pregnancy calculation occur before:",
+            "options": {
+                "A": "Implantation",
+                "B": "Ovulation",
+                "C": "Conception",
+                "D": "Fertilization testing"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-148",
+            "question": "Fertilization usually occurs during which week in the notes?",
+            "options": {
+                "A": "First week",
+                "B": "Second week",
+                "C": "Third week",
+                "D": "Fourth week"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-149",
+            "question": "Implantation takes place during approximately the:",
+            "options": {
+                "A": "Second week",
+                "B": "Third week",
+                "C": "Fourth week",
+                "D": "Fifth week"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-150",
+            "question": "During the fourth week, the fertilized egg reaches the uterus and:",
+            "options": {
+                "A": "Begins labour",
+                "B": "Burrows into the uterine wall",
+                "C": "Forms the fetal skeleton",
+                "D": "Produces breast milk"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-151",
+            "question": "At the fourth week, the zygote develops into a:",
+            "options": {
+                "A": "Morula only",
+                "B": "Blastocyst",
+                "C": "Foetus",
+                "D": "Placenta"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-152",
+            "question": "The placenta begins to form during approximately the:",
+            "options": {
+                "A": "Second week",
+                "B": "Fourth week",
+                "C": "Eighth week",
+                "D": "Twelfth week"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-153",
+            "question": "The embryonic period begins during the:",
+            "options": {
+                "A": "Third week",
+                "B": "Fourth week",
+                "C": "Fifth week",
+                "D": "Eighth week"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-154",
+            "question": "During the fifth week, which organs begin to form?",
+            "options": {
+                "A": "Brain, spinal cord and heart",
+                "B": "Teeth and permanent hair",
+                "C": "Fully developed lungs only",
+                "D": "Reproductive organs only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-155",
+            "question": "The three embryonic layers are:",
+            "options": {
+                "A": "Ectoderm, mesoderm and endoderm",
+                "B": "Amnion, chorion and decidua",
+                "C": "Placenta, uterus and cervix",
+                "D": "Epidermis, dermis and hypodermis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-156",
+            "question": "Which embryonic layer gives rise to the skin, central and peripheral nervous systems and eyes?",
+            "options": {
+                "A": "Mesoderm",
+                "B": "Endoderm",
+                "C": "Ectoderm",
+                "D": "Trophoblast"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-157",
+            "question": "The mesoderm gives rise to the:",
+            "options": {
+                "A": "Skin and eyes only",
+                "B": "Heart, bones, muscles and kidneys",
+                "C": "Lungs, intestine and bladder",
+                "D": "Placenta and amniotic fluid"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-158",
+            "question": "Which embryonic layer serves as the starting point for development of the lungs, intestine and bladder?",
+            "options": {
+                "A": "Ectoderm",
+                "B": "Mesoderm",
+                "C": "Endoderm",
+                "D": "Trophoblast"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-159",
+            "question": "During the sixth week, which developmental changes occur?",
+            "options": {
+                "A": "Basic facial features develop and arms and legs begin to grow",
+                "B": "The fetus becomes fully mature",
+                "C": "The placenta stops developing",
+                "D": "Labour begins"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-160",
+            "question": "During the eighth week, the embryo starts to:",
+            "options": {
+                "A": "Produce breast milk",
+                "B": "Move",
+                "C": "Engage in the pelvis",
+                "D": "Develop a fully mature respiratory system"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-161",
+            "question": "By the end of the first trimester, the foetus is approximately:",
+            "options": {
+                "A": "1 inch long",
+                "B": "2 inches long",
+                "C": "3 inches long",
+                "D": "5 inches long"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-162",
+            "question": "According to the notes, the foetus weighs approximately how much at the end of the first trimester?",
+            "options": {
+                "A": "10 g",
+                "B": "20 g",
+                "C": "28 g",
+                "D": "100 g"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-163",
+            "question": "Which statement about morning sickness is correct?",
+            "options": {
+                "A": "It usually becomes worse after the first trimester",
+                "B": "It typically improves after the first trimester",
+                "C": "It occurs only during the third trimester",
+                "D": "It is experienced by every pregnant woman"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-164",
+            "question": "The second trimester covers which weeks of pregnancy?",
+            "options": {
+                "A": "Weeks 1–12",
+                "B": "Weeks 13–28",
+                "C": "Weeks 20–36",
+                "D": "Weeks 28–40"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-165",
+            "question": "During the second trimester, most women generally feel:",
+            "options": {
+                "A": "More energetic",
+                "B": "More fatigued throughout the day",
+                "C": "More nauseated than in the first trimester",
+                "D": "Ready for labour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-166",
+            "question": "During the second trimester, morning sickness usually:",
+            "options": {
+                "A": "Begins for the first time",
+                "B": "Subsides and eventually fades away",
+                "C": "Becomes permanently severe",
+                "D": "Changes into labour pain"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-167",
+            "question": "The uterus can expand up to how many times its normal size during pregnancy, according to the notes?",
+            "options": {
+                "A": "5 times",
+                "B": "10 times",
+                "C": "15 times",
+                "D": "20 times"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PREG-168",
+            "question": "Quickening is usually felt around which period in the second trimester?",
+            "options": {
+                "A": "Fourth month, around 20th–21st week",
+                "B": "Second month, around 8th week",
+                "C": "Sixth month, around 28th week",
+                "D": "Ninth month, around 36th week"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-169",
+            "question": "In a woman who has been pregnant before, quickening may be felt as early as approximately the:",
+            "options": {
+                "A": "12th week",
+                "B": "16th week",
+                "C": "19th week",
+                "D": "28th week"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-170",
+            "question": "The third trimester covers which period of pregnancy?",
+            "options": {
+                "A": "Weeks 13–20",
+                "B": "Weeks 20–28",
+                "C": "Weeks 28–40",
+                "D": "Weeks 36–42"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-171",
+            "question": "During pregnancy, the decidua becomes:",
+            "options": {
+                "A": "Thinner and less vascular",
+                "B": "Thicker with increased vascularization",
+                "C": "Completely inactive",
+                "D": "Detached from the uterus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-172",
+            "question": "The decidua combines with the trophoblast to produce:",
+            "options": {
+                "A": "Oxytocin",
+                "B": "Relaxin",
+                "C": "Prolactin",
+                "D": "Insulin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-173",
+            "question": "Relaxin promotes:",
+            "options": {
+                "A": "Endometrial relaxation",
+                "B": "Uterine contraction",
+                "C": "Milk production",
+                "D": "Fetal movement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-174",
+            "question": "The myometrium increases in size during pregnancy through:",
+            "options": {
+                "A": "Atrophy and degeneration",
+                "B": "Hypertrophy and hyperplasia",
+                "C": "Fibrosis only",
+                "D": "Reduced cell division"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-175",
+            "question": "The weight of the uterus increases from approximately 50–60 g to:",
+            "options": {
+                "A": "200 g",
+                "B": "500 g",
+                "C": "1,000 g",
+                "D": "2,000 g"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-176",
+            "question": "At term, approximately how much does uterine blood flow increase to?",
+            "options": {
+                "A": "50 ml/min",
+                "B": "100–200 ml/min",
+                "C": "450–700 ml/min",
+                "D": "900–1,000 ml/min"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-177",
+            "question": "At term, approximately what percentage of uterine blood supply perfuses the placenta?",
+            "options": {
+                "A": "0.2",
+                "B": "0.4",
+                "C": "0.6",
+                "D": "0.8"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PREG-178",
+            "question": "At term, approximately what percentage of uterine blood supply perfuses the myometrium?",
+            "options": {
+                "A": "0.1",
+                "B": "0.2",
+                "C": "0.5",
+                "D": "0.8"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-179",
+            "question": "Spiral arteries are remodelled into uteroplacental arteries at approximately:",
+            "options": {
+                "A": "8 weeks",
+                "B": "12 weeks",
+                "C": "16 weeks",
+                "D": "28 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-180",
+            "question": "The flow of blood through enlarged uterine arteries produces:",
+            "options": {
+                "A": "Funic souffle",
+                "B": "Uterine souffle",
+                "C": "Fetal heart sounds",
+                "D": "Bowel sounds"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-181",
+            "question": "At approximately 10 weeks, the uterus is described as being shaped like a:",
+            "options": {
+                "A": "Pear",
+                "B": "Orange",
+                "C": "Grapefruit",
+                "D": "Sphere"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-182",
+            "question": "At approximately 12 weeks, the uterus becomes like a grapefruit and:",
+            "options": {
+                "A": "Remains deep in the pelvis",
+                "B": "Rises out of the pelvis and becomes upright",
+                "C": "Descends into the pelvic cavity",
+                "D": "Returns to its non-pregnant size"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-183",
+            "question": "At approximately 20 weeks, the uterine fundus can be palpated at the level of the:",
+            "options": {
+                "A": "Symphysis pubis",
+                "B": "Umbilicus",
+                "C": "Xiphisternum",
+                "D": "Pelvic inlet"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-184",
+            "question": "At approximately 30 weeks, the uterine fundus can be palpated:",
+            "options": {
+                "A": "At the symphysis pubis",
+                "B": "At the umbilicus",
+                "C": "Midway between the umbilicus and xiphisternum",
+                "D": "At the xiphisternum"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-185",
+            "question": "At approximately 38 weeks, the uterus reaches the level of the:",
+            "options": {
+                "A": "Symphysis pubis",
+                "B": "Umbilicus",
+                "C": "Xiphisternum",
+                "D": "Pelvic outlet"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-186",
+            "question": "Cervical vascularity increases during pregnancy, causing the cervix to become:",
+            "options": {
+                "A": "Pale",
+                "B": "Bluish",
+                "C": "Yellowish",
+                "D": "Black"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-187",
+            "question": "Increased progesterone during pregnancy causes increased secretion of:",
+            "options": {
+                "A": "Thin watery discharge",
+                "B": "Thick, viscous mucus",
+                "C": "Blood-stained fluid",
+                "D": "Breast milk"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-188",
+            "question": "The thick cervical mucus forms a plug known as the:",
+            "options": {
+                "A": "Decidua",
+                "B": "Operculum",
+                "C": "Myometrium",
+                "D": "Chorion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-189",
+            "question": "During pregnancy, the vaginal muscle layers undergo:",
+            "options": {
+                "A": "Atrophy",
+                "B": "Hypertrophy",
+                "C": "Complete degeneration",
+                "D": "Calcification"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-190",
+            "question": "Increased blood supply to the vagina causes its colour to change to:",
+            "options": {
+                "A": "White",
+                "B": "Yellow",
+                "C": "Violet",
+                "D": "Green"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-191",
+            "question": "Increased glycogen in vaginal epithelial cells is acted upon by Doderlein's bacilli to produce:",
+            "options": {
+                "A": "Alkaline fluid",
+                "B": "Lactic acid",
+                "C": "Hydrochloric acid",
+                "D": "Bile"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-192",
+            "question": "The vaginal pH during pregnancy is approximately:",
+            "options": {
+                "A": "2.0–3.0",
+                "B": "4.5–5.0",
+                "C": "6.5–7.0",
+                "D": "8.0–9.0"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-193",
+            "question": "The heart enlarges by approximately what percentage during pregnancy?",
+            "options": {
+                "A": "0.02",
+                "B": "0.05",
+                "C": "0.1",
+                "D": "0.2"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-194",
+            "question": "Cardiac output increases from approximately 5 L/min to:",
+            "options": {
+                "A": "5.5 L/min",
+                "B": "6 L/min",
+                "C": "7 L/min",
+                "D": "9 L/min"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-195",
+            "question": "The maternal heart rate increases by approximately:",
+            "options": {
+                "A": "2–5%",
+                "B": "10–20%",
+                "C": "25–30%",
+                "D": "40–50%"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-196",
+            "question": "Blood volume increases by approximately what percentage in a singleton pregnancy?",
+            "options": {
+                "A": "5–10%",
+                "B": "15–20%",
+                "C": "30–50%",
+                "D": "60–80%"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-197",
+            "question": "Total iron requirement during pregnancy is approximately:",
+            "options": {
+                "A": "300 mg",
+                "B": "500 mg",
+                "C": "750 mg",
+                "D": "1,000 mg"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PREG-198",
+            "question": "During pregnancy, tidal volume increases by approximately:",
+            "options": {
+                "A": "5–10%",
+                "B": "10–20%",
+                "C": "30–40%",
+                "D": "50–60%"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-199",
+            "question": "Relaxation of the intestines during pregnancy results in reduced peristalsis and:",
+            "options": {
+                "A": "Diarrhoea",
+                "B": "Constipation",
+                "C": "Increased gastric emptying",
+                "D": "Increased appetite only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-200",
+            "question": "According to the notes, the optimal weight gain during pregnancy is approximately:",
+            "options": {
+                "A": "5 kg",
+                "B": "8 kg",
+                "C": "12.5 kg",
+                "D": "20 kg"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-201",
+            "question": "Pregnancy is described as the period during which a fetus develops inside the:",
+            "options": {
+                "A": "Ovary",
+                "B": "Uterus",
+                "C": "Fallopian tube",
+                "D": "Cervix"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-202",
+            "question": "According to the notes, pregnancy lasts approximately:",
+            "options": {
+                "A": "20–24 weeks",
+                "B": "28–32 weeks",
+                "C": "38–40 weeks",
+                "D": "42–44 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-203",
+            "question": "Pregnancy duration is measured from the:",
+            "options": {
+                "A": "Date of conception",
+                "B": "Date of implantation",
+                "C": "Last menstrual period",
+                "D": "Date of first fetal movement"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-204",
+            "question": "The nine-month period of pregnancy is divided into how many trimesters?",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Five"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-205",
+            "question": "Which of the following is listed as a method of diagnosing pregnancy?",
+            "options": {
+                "A": "Chest X-ray",
+                "B": "Ultrasound",
+                "C": "Electrocardiography",
+                "D": "Liver function test"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-206",
+            "question": "The blood and urine tests used to confirm pregnancy detect:",
+            "options": {
+                "A": "Progesterone",
+                "B": "Oestrogen",
+                "C": "Human chorionic gonadotrophin",
+                "D": "Oxytocin"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-207",
+            "question": "During pregnancy, the decidua thickens and becomes more vascular under the influence of:",
+            "options": {
+                "A": "Relaxin",
+                "B": "Insulin",
+                "C": "Prolactin",
+                "D": "Oxytocin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-208",
+            "question": "Relaxin promotes which of the following changes in pregnancy?",
+            "options": {
+                "A": "Endometrial relaxation",
+                "B": "Cervical closure",
+                "C": "Reduced uterine blood supply",
+                "D": "Suppression of breast development"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-209",
+            "question": "The increase in the size of the myometrium during pregnancy is associated with:",
+            "options": {
+                "A": "Atrophy and necrosis",
+                "B": "Hyperplasia and hypertrophy",
+                "C": "Reduced vascularity",
+                "D": "Loss of muscle cells"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-210",
+            "question": "According to the notes, the weight of the uterus increases from approximately 50–60 g to:",
+            "options": {
+                "A": "200–300 g",
+                "B": "400–500 g",
+                "C": "700–800 g",
+                "D": "1,000 g"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PREG-211",
+            "question": "Uterine blood supply increases from about 50 ml/min at 10 weeks to approximately how much at term?",
+            "options": {
+                "A": "100–150 ml/min",
+                "B": "200–300 ml/min",
+                "C": "450–700 ml/min",
+                "D": "900–1,000 ml/min"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-212",
+            "question": "At term, approximately what percentage of uterine blood flow perfuses the placenta?",
+            "options": {
+                "A": "0.2",
+                "B": "0.4",
+                "C": "0.6",
+                "D": "0.8"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PREG-213",
+            "question": "At term, approximately what percentage of uterine blood flow perfuses the myometrium?",
+            "options": {
+                "A": "0.1",
+                "B": "0.2",
+                "C": "0.5",
+                "D": "0.8"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-214",
+            "question": "The spiral arteries are remodelled into uteroplacental arteries at approximately:",
+            "options": {
+                "A": "8 weeks",
+                "B": "12 weeks",
+                "C": "16 weeks",
+                "D": "28 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-215",
+            "question": "Increased blood flow through enlarged uterine arteries produces:",
+            "options": {
+                "A": "Uterine souffle",
+                "B": "Fetal bradycardia",
+                "C": "Cervical effacement",
+                "D": "Maternal hypotension"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-216",
+            "question": "At approximately 10 weeks, the uterus is described as being shaped like a/an:",
+            "options": {
+                "A": "Apple",
+                "B": "Orange",
+                "C": "Grapefruit",
+                "D": "Pear"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-217",
+            "question": "At 12 weeks, the uterus rises out of the pelvis and becomes:",
+            "options": {
+                "A": "Flat and horizontal",
+                "B": "Upright",
+                "C": "Smaller and softer",
+                "D": "Fixed in the pelvis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-218",
+            "question": "At approximately 20 weeks, the uterine fundus can be palpated at the level of the:",
+            "options": {
+                "A": "Symphysis pubis",
+                "B": "Iliac crest",
+                "C": "Umbilicus",
+                "D": "Xiphisternum"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-219",
+            "question": "At 30 weeks, the uterine fundus is usually palpable:",
+            "options": {
+                "A": "At the symphysis pubis",
+                "B": "Midway between the umbilicus and xiphisternum",
+                "C": "At the xiphisternum",
+                "D": "Below the pelvic brim"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-220",
+            "question": "At approximately 38 weeks, the descent of the presenting part into the pelvis may cause:",
+            "options": {
+                "A": "Increased fundal height",
+                "B": "Lightening",
+                "C": "Increased uterine size",
+                "D": "Cervical closure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-221",
+            "question": "The bluish colour of the cervix during pregnancy is mainly associated with increased:",
+            "options": {
+                "A": "Keratin production",
+                "B": "Vascularity",
+                "C": "Cervical muscle tone",
+                "D": "Mucus acidity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-222",
+            "question": "The thick, viscous cervical mucus forms a plug known as the:",
+            "options": {
+                "A": "Decidua",
+                "B": "Operculum",
+                "C": "Colostrum",
+                "D": "Amnion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-223",
+            "question": "In a primigravida, cervical effacement may occur approximately how long before delivery?",
+            "options": {
+                "A": "Two weeks",
+                "B": "Six weeks",
+                "C": "Three months",
+                "D": "Immediately after conception"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-224",
+            "question": "During pregnancy, the vaginal colour changes to violet mainly because of increased:",
+            "options": {
+                "A": "Blood supply",
+                "B": "Vaginal acidity",
+                "C": "Muscle contraction",
+                "D": "Mucus production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-225",
+            "question": "Increased glycogen in vaginal epithelial cells is acted upon by Doderlein's bacilli to produce:",
+            "options": {
+                "A": "Alkaline fluid",
+                "B": "Lactic acid",
+                "C": "Hydrochloric acid",
+                "D": "Bile"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-226",
+            "question": "According to the notes, the vaginal pH during pregnancy is approximately:",
+            "options": {
+                "A": "1.0–2.0",
+                "B": "2.5–3.0",
+                "C": "4.5–5.0",
+                "D": "7.5–8.0"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-227",
+            "question": "The heart enlarges by approximately what percentage during pregnancy, according to the notes?",
+            "options": {
+                "A": "0.02",
+                "B": "0.05",
+                "C": "0.1",
+                "D": "0.25"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-228",
+            "question": "Cardiac output increases from approximately 5 L/min to:",
+            "options": {
+                "A": "5.5 L/min",
+                "B": "6 L/min",
+                "C": "7 L/min",
+                "D": "9 L/min"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-229",
+            "question": "The maternal heart rate increases by approximately:",
+            "options": {
+                "A": "1–2 beats/min",
+                "B": "3–5 beats/min",
+                "C": "10–15 beats/min",
+                "D": "25–30 beats/min"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-230",
+            "question": "Arterial blood pressure during pregnancy is described as reducing by approximately:",
+            "options": {
+                "A": "0.02",
+                "B": "0.05",
+                "C": "0.1",
+                "D": "0.3"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-231",
+            "question": "Peripheral vascular resistance begins to reduce from approximately which week of pregnancy?",
+            "options": {
+                "A": "2nd week",
+                "B": "5th week",
+                "C": "16th week",
+                "D": "30th week"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-232",
+            "question": "Supine hypotension in late pregnancy occurs mainly because of compression of the:",
+            "options": {
+                "A": "Aorta by the fetal head",
+                "B": "Inferior vena cava by the uterus",
+                "C": "Renal artery by the placenta",
+                "D": "Pulmonary artery by the ribs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-233",
+            "question": "A pregnant woman experiencing dizziness and light-headedness while lying supine should be advised to:",
+            "options": {
+                "A": "Sleep flat on her back",
+                "B": "Sleep on her left side",
+                "C": "Sleep sitting upright only",
+                "D": "Avoid sleeping at night"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-234",
+            "question": "Blood volume increases by approximately what percentage in a singleton pregnancy?",
+            "options": {
+                "A": "5–10%",
+                "B": "10–15%",
+                "C": "30–50%",
+                "D": "70–80%"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-235",
+            "question": "Iron demand during pregnancy increases from approximately 2 mg to:",
+            "options": {
+                "A": "3 mg",
+                "B": "4 mg",
+                "C": "6 mg",
+                "D": "10 mg"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-236",
+            "question": "The increased tendency for blood clotting during pregnancy is associated with reduced:",
+            "options": {
+                "A": "Plasma fibrinolytic activity",
+                "B": "Red blood cell production",
+                "C": "Cardiac output",
+                "D": "Blood volume"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-237",
+            "question": "The white blood cell count begins to rise from approximately:",
+            "options": {
+                "A": "2 months",
+                "B": "5 months",
+                "C": "7 months",
+                "D": "9 months"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PREG-238",
+            "question": "During pregnancy, tidal volume increases by approximately:",
+            "options": {
+                "A": "5–10%",
+                "B": "10–15%",
+                "C": "30–40%",
+                "D": "60–70%"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PREG-239",
+            "question": "The urinary changes described in the notes include elevation of the bladder trigone at approximately the:",
+            "options": {
+                "A": "First month",
+                "B": "Fourth month",
+                "C": "Sixth month",
+                "D": "Ninth month"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PREG-240",
+            "question": "Which gastrointestinal change may occur because of relaxation of the intestine and reduced peristalsis?",
+            "options": {
+                "A": "Diarrhoea",
+                "B": "Constipation",
+                "C": "Increased intestinal contractions",
+                "D": "Reduced appetite in all women"
+            },
+            "answer": "B"
+        }
+    ]
+}

@@ -1,0 +1,1769 @@
+{
+    "course": "mch-i",
+    "topic": "Theories in MCH",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "TIM-001",
+            "question": "Orem's Self-Care Theory was proposed by:",
+            "options": {
+                "A": "Erik Erikson",
+                "B": "Dorothea Orem",
+                "C": "Jean Piaget",
+                "D": "Sister Callista Roy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-002",
+            "question": "The main idea of Orem's Self-Care Theory is that individuals should be able to:",
+            "options": {
+                "A": "Depend entirely on healthcare workers",
+                "B": "Take care of themselves to maintain health and well-being",
+                "C": "Avoid all health-related responsibilities",
+                "D": "Depend only on family members for healthcare"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-003",
+            "question": "According to Orem, self-care activities are performed by individuals to maintain their:",
+            "options": {
+                "A": "Social status",
+                "B": "Health and well-being",
+                "C": "Financial independence",
+                "D": "Academic performance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-004",
+            "question": "Orem's theory explains that individuals have the ability and responsibility to perform activities that:",
+            "options": {
+                "A": "Maintain their health and well-being",
+                "B": "Prevent them from seeking healthcare",
+                "C": "Replace professional nursing care completely",
+                "D": "Eliminate all illnesses"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-005",
+            "question": "According to Orem, nursing intervention becomes necessary when an individual:",
+            "options": {
+                "A": "Can perform all self-care activities independently",
+                "B": "Is unable to meet their self-care needs",
+                "C": "Has no interest in healthcare services",
+                "D": "Is physically healthy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-006",
+            "question": "Which of the following may cause an individual to become unable to meet their self-care needs?",
+            "options": {
+                "A": "Good health education",
+                "B": "Illness, weakness or lack of knowledge",
+                "C": "Adequate nutrition",
+                "D": "Regular exercise"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-007",
+            "question": "Which of the following is an example of a self-care activity?",
+            "options": {
+                "A": "Avoiding prescribed medication",
+                "B": "Eating a balanced diet",
+                "C": "Missing antenatal appointments",
+                "D": "Ignoring personal hygiene"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-008",
+            "question": "Maintaining personal hygiene is classified under Orem's theory as:",
+            "options": {
+                "A": "Self-care",
+                "B": "Self-care deficit",
+                "C": "Wholly compensatory care",
+                "D": "Environmental feedback"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-009",
+            "question": "Taking prescribed medications correctly is an example of:",
+            "options": {
+                "A": "Self-care",
+                "B": "Role confusion",
+                "C": "Social isolation",
+                "D": "Self-concept deficit"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-010",
+            "question": "Attending antenatal clinics is considered a self-care activity because it helps the pregnant woman to:",
+            "options": {
+                "A": "Avoid all medical interventions",
+                "B": "Maintain and monitor her health",
+                "C": "Become dependent on the nurse",
+                "D": "Prevent the need for childbirth preparation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-011",
+            "question": "Self-care deficit occurs when an individual:",
+            "options": {
+                "A": "Has the ability to meet all personal needs",
+                "B": "Is unable to meet their own self-care needs",
+                "C": "Receives adequate health education",
+                "D": "Performs activities independently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-012",
+            "question": "A mother who has undergone caesarean section and cannot bathe herself immediately after surgery is an example of:",
+            "options": {
+                "A": "Self-care deficit",
+                "B": "Self-actualisation",
+                "C": "Role confusion",
+                "D": "Cognitive development"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-013",
+            "question": "A pregnant woman who lacks knowledge about nutrition and consequently does not eat properly demonstrates:",
+            "options": {
+                "A": "Self-care deficit",
+                "B": "Interdependence mode",
+                "C": "Object permanence",
+                "D": "Generativity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-014",
+            "question": "How many nursing systems did Orem identify?",
+            "options": {
+                "A": "One",
+                "B": "Two",
+                "C": "Three",
+                "D": "Four"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-015",
+            "question": "In the wholly compensatory nursing system, the nurse:",
+            "options": {
+                "A": "Provides almost all the care because the patient cannot care for themselves",
+                "B": "Only gives health education",
+                "C": "Allows the patient to provide all care independently",
+                "D": "Provides care only when family members are absent"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-016",
+            "question": "Which nursing system involves both the nurse and patient participating in care?",
+            "options": {
+                "A": "Wholly compensatory",
+                "B": "Partly compensatory",
+                "C": "Supportive-educative",
+                "D": "Interdependence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-017",
+            "question": "In the supportive-educative nursing system, the nurse primarily:",
+            "options": {
+                "A": "Takes over all patient responsibilities",
+                "B": "Teaches and supports the patient to perform self-care independently",
+                "C": "Prevents the patient from making decisions",
+                "D": "Provides care without involving the patient"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-018",
+            "question": "A nurse teaches a pregnant woman about nutrition, personal hygiene, exercise and danger signs of pregnancy. This is an application of Orem's theory in:",
+            "options": {
+                "A": "Antenatal care",
+                "B": "School health",
+                "C": "Immunization campaigns only",
+                "D": "Rehabilitation of older adults only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-019",
+            "question": "Teaching a mother about perineal hygiene and recognition of postpartum complications is an application of Orem's theory in:",
+            "options": {
+                "A": "Antenatal care",
+                "B": "Postnatal care",
+                "C": "Family planning only",
+                "D": "Labour monitoring"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-020",
+            "question": "A nurse demonstrates breastfeeding positioning and attachment, then supervises the mother until she can breastfeed independently. This best illustrates:",
+            "options": {
+                "A": "Supportive-educative nursing",
+                "B": "Wholly compensatory nursing",
+                "C": "Role confusion",
+                "D": "Social isolation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-021",
+            "question": "Erikson's Psychosocial Developmental Theory was proposed by:",
+            "options": {
+                "A": "Sigmund Freud",
+                "B": "Erik Erikson",
+                "C": "Jean Piaget",
+                "D": "Dorothea Orem"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-022",
+            "question": "Erikson's theory explains that human development occurs through how many stages?",
+            "options": {
+                "A": "Five",
+                "B": "Six",
+                "C": "Seven",
+                "D": "Eight"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "TIM-023",
+            "question": "According to Erikson, each stage involves a:",
+            "options": {
+                "A": "Physical illness",
+                "B": "Psychosocial crisis or challenge",
+                "C": "Cognitive examination",
+                "D": "Reproductive change"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-024",
+            "question": "How an individual handles the psychosocial crisis at each stage influences their:",
+            "options": {
+                "A": "Personality and future development",
+                "B": "Blood group",
+                "C": "Physical height only",
+                "D": "Intelligence quotient alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-025",
+            "question": "The first stage of Erikson's theory is:",
+            "options": {
+                "A": "Autonomy vs Shame and Doubt",
+                "B": "Trust vs Mistrust",
+                "C": "Initiative vs Guilt",
+                "D": "Identity vs Role Confusion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-026",
+            "question": "Trust vs Mistrust occurs during:",
+            "options": {
+                "A": "Infancy (0–1 year)",
+                "B": "Early childhood (1–3 years)",
+                "C": "Preschool age (3–6 years)",
+                "D": "School age (6–12 years)"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-027",
+            "question": "An infant develops trust when their needs are consistently met through:",
+            "options": {
+                "A": "Neglect and restricted attention",
+                "B": "Love, feeding, warmth, comfort and protection",
+                "C": "Punishment and criticism",
+                "D": "Separation from caregivers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-028",
+            "question": "Inconsistent care and neglect during infancy may result in:",
+            "options": {
+                "A": "Trust",
+                "B": "Mistrust",
+                "C": "Autonomy",
+                "D": "Industry"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-029",
+            "question": "An infant who successfully passes through the trust vs mistrust stage develops:",
+            "options": {
+                "A": "Fidelity",
+                "B": "Hope and a sense of security",
+                "C": "Wisdom",
+                "D": "Love"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-030",
+            "question": "The second stage of Erikson's theory is:",
+            "options": {
+                "A": "Initiative vs Guilt",
+                "B": "Trust vs Mistrust",
+                "C": "Autonomy vs Shame and Doubt",
+                "D": "Industry vs Inferiority"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-031",
+            "question": "Autonomy vs Shame and Doubt occurs during:",
+            "options": {
+                "A": "0–1 year",
+                "B": "1–3 years",
+                "C": "3–6 years",
+                "D": "6–12 years"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-032",
+            "question": "During the autonomy stage, children begin to:",
+            "options": {
+                "A": "Develop independence and perform activities on their own",
+                "B": "Develop mature sexual relationships",
+                "C": "Reflect on their entire lives",
+                "D": "Focus mainly on academic achievement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-033",
+            "question": "Shame and doubt may develop when children are constantly:",
+            "options": {
+                "A": "Encouraged to explore",
+                "B": "Praised for their efforts",
+                "C": "Criticised, punished or made to feel incapable",
+                "D": "Allowed to make simple choices"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-034",
+            "question": "A child who successfully passes through the autonomy vs shame and doubt stage develops:",
+            "options": {
+                "A": "Willpower and confidence",
+                "B": "Mistrust and fear",
+                "C": "Despair",
+                "D": "Stagnation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-035",
+            "question": "Initiative vs Guilt occurs during:",
+            "options": {
+                "A": "Infancy",
+                "B": "Early childhood",
+                "C": "Preschool age (3–6 years)",
+                "D": "Adolescence"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-036",
+            "question": "Children in the initiative vs guilt stage commonly become more:",
+            "options": {
+                "A": "Passive and dependent",
+                "B": "Curious, active and imaginative",
+                "C": "Withdrawn from social interaction",
+                "D": "Concerned with retirement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-037",
+            "question": "Initiative refers to the ability of a child to:",
+            "options": {
+                "A": "Avoid all new activities",
+                "B": "Take the lead, explore, ask questions and initiate activities",
+                "C": "Depend entirely on adults",
+                "D": "Reflect on past achievements"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-038",
+            "question": "A child who is constantly discouraged and criticised for their ideas may develop:",
+            "options": {
+                "A": "Initiative",
+                "B": "Guilt",
+                "C": "Integrity",
+                "D": "Intimacy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-039",
+            "question": "Industry vs Inferiority occurs during:",
+            "options": {
+                "A": "1–3 years",
+                "B": "3–6 years",
+                "C": "6–12 years",
+                "D": "12–18 years"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-040",
+            "question": "A child who successfully passes through the industry vs inferiority stage develops a sense of:",
+            "options": {
+                "A": "Competence and confidence in their abilities",
+                "B": "Mistrust and insecurity",
+                "C": "Isolation and loneliness",
+                "D": "Despair and regret"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-041",
+            "question": "Piaget's Cognitive Developmental Theory was proposed by:",
+            "options": {
+                "A": "Erik Erikson",
+                "B": "Jean Piaget",
+                "C": "Sigmund Freud",
+                "D": "Dorothea Orem"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-042",
+            "question": "Piaget's theory mainly explains how children develop their ability to:",
+            "options": {
+                "A": "Form emotional relationships",
+                "B": "Think, understand, reason and solve problems",
+                "C": "Adapt physically to illness",
+                "D": "Perform self-care activities"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-043",
+            "question": "According to Piaget, children acquire knowledge and develop thinking abilities as they:",
+            "options": {
+                "A": "Grow and gain experiences",
+                "B": "Reach adulthood only",
+                "C": "Begin formal education",
+                "D": "Develop reproductive maturity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-044",
+            "question": "Piaget believed that children:",
+            "options": {
+                "A": "Think exactly like adults",
+                "B": "Do not think like adults",
+                "C": "Cannot learn through experience",
+                "D": "Develop intelligence only after adolescence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-045",
+            "question": "Piaget identified how many stages of cognitive development?",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Five"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-046",
+            "question": "The first stage of Piaget's cognitive development theory is the:",
+            "options": {
+                "A": "Preoperational stage",
+                "B": "Sensorimotor stage",
+                "C": "Concrete operational stage",
+                "D": "Formal operational stage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-047",
+            "question": "The sensorimotor stage occurs between:",
+            "options": {
+                "A": "Birth and 1 year",
+                "B": "0–2 years",
+                "C": "2–7 years",
+                "D": "7–11 years"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-048",
+            "question": "During the sensorimotor stage, babies learn mainly through:",
+            "options": {
+                "A": "Abstract reasoning",
+                "B": "Their senses and physical activities",
+                "C": "Complex mathematical operations",
+                "D": "Hypothetical situations"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-049",
+            "question": "Which of the following is a way babies learn during the sensorimotor stage?",
+            "options": {
+                "A": "Touching objects",
+                "B": "Solving algebraic problems",
+                "C": "Understanding political concepts",
+                "D": "Evaluating abstract theories"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-050",
+            "question": "Object permanence means that a child understands that an object:",
+            "options": {
+                "A": "Exists only when being touched",
+                "B": "Continues to exist even when it cannot be seen",
+                "C": "Changes whenever it is hidden",
+                "D": "Disappears permanently when removed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-051",
+            "question": "The preoperational stage occurs between:",
+            "options": {
+                "A": "0–2 years",
+                "B": "2–7 years",
+                "C": "7–11 years",
+                "D": "11 years and above"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-052",
+            "question": "During the preoperational stage, children begin to use:",
+            "options": {
+                "A": "Abstract logic only",
+                "B": "Language, symbols and imagination",
+                "C": "Advanced scientific reasoning",
+                "D": "Complex mathematical operations"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-053",
+            "question": "Which of the following is characteristic of the preoperational stage?",
+            "options": {
+                "A": "Pretend play",
+                "B": "Advanced conservation reasoning",
+                "C": "Formal abstract reasoning",
+                "D": "Complete understanding of another person's perspective"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-054",
+            "question": "Children in the preoperational stage may have difficulty with:",
+            "options": {
+                "A": "Using language",
+                "B": "Imagination",
+                "C": "Logical reasoning and understanding another person's point of view",
+                "D": "Asking questions"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-055",
+            "question": "When explaining a medical procedure to a preschool child, the nurse should use:",
+            "options": {
+                "A": "Complex medical terminology",
+                "B": "Simple language and age-appropriate explanations",
+                "C": "Abstract scientific concepts",
+                "D": "Long written instructions only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-056",
+            "question": "The concrete operational stage occurs between:",
+            "options": {
+                "A": "2–7 years",
+                "B": "7–11 years",
+                "C": "11–15 years",
+                "D": "15–18 years"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-057",
+            "question": "During the concrete operational stage, children begin to think logically about:",
+            "options": {
+                "A": "Abstract possibilities only",
+                "B": "Concrete objects and real-life situations",
+                "C": "Imaginary events only",
+                "D": "Unfamiliar philosophical ideas"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-058",
+            "question": "Which of the following is an ability developed during the concrete operational stage?",
+            "options": {
+                "A": "Conservation",
+                "B": "Object permanence only",
+                "C": "Abstract hypothetical reasoning",
+                "D": "Mature sexual interest"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-059",
+            "question": "The formal operational stage begins at approximately:",
+            "options": {
+                "A": "2 years",
+                "B": "7 years",
+                "C": "11 years",
+                "D": "18 years"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-060",
+            "question": "During the formal operational stage, adolescents develop:",
+            "options": {
+                "A": "Only sensory learning",
+                "B": "Abstract thinking, reasoning and the ability to consider hypothetical situations",
+                "C": "Dependence on physical objects for all learning",
+                "D": "Inability to consider future consequences"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-061",
+            "question": "Roy's Adaptation Theory was proposed by:",
+            "options": {
+                "A": "Dorothea Orem",
+                "B": "Sister Callista Roy",
+                "C": "Jean Piaget",
+                "D": "Ramona Mercer"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-062",
+            "question": "The main idea of Roy's Adaptation Theory is that individuals are:",
+            "options": {
+                "A": "Passive recipients of care",
+                "B": "Adaptive systems that respond to environmental changes",
+                "C": "Completely independent of their environment",
+                "D": "Unable to adjust to illness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-063",
+            "question": "According to Roy, individuals must adapt to changes in their environment to maintain:",
+            "options": {
+                "A": "Social status",
+                "B": "Health and well-being",
+                "C": "Financial independence",
+                "D": "Academic achievement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-064",
+            "question": "Which of the following may require an individual to adapt according to Roy's theory?",
+            "options": {
+                "A": "Pregnancy",
+                "B": "Childbirth",
+                "C": "Illness",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "TIM-065",
+            "question": "The nurse's responsibility in Roy's theory is to help individuals:",
+            "options": {
+                "A": "Avoid all environmental changes",
+                "B": "Adapt positively to changes",
+                "C": "Become dependent on healthcare workers",
+                "D": "Ignore psychological and social needs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-066",
+            "question": "How many modes of adaptation are identified in Roy's theory?",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Five"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-067",
+            "question": "The first mode of adaptation in Roy's theory is the:",
+            "options": {
+                "A": "Self-concept mode",
+                "B": "Role function mode",
+                "C": "Physiological-physical mode",
+                "D": "Interdependence mode"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-068",
+            "question": "The physiological-physical mode involves:",
+            "options": {
+                "A": "Relationships with other people",
+                "B": "Physical functioning of the body",
+                "C": "Personal identity only",
+                "D": "Social responsibilities only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-069",
+            "question": "Which of the following is an example of the physiological-physical mode?",
+            "options": {
+                "A": "Nutrition",
+                "B": "Body image",
+                "C": "Family relationships",
+                "D": "Personal identity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-070",
+            "question": "Monitoring a pregnant woman's blood pressure, weight, nutrition and haemoglobin level is an application of the:",
+            "options": {
+                "A": "Self-concept mode",
+                "B": "Physiological-physical mode",
+                "C": "Role function mode",
+                "D": "Interdependence mode"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-071",
+            "question": "The self-concept mode involves how individuals:",
+            "options": {
+                "A": "Perform family responsibilities",
+                "B": "Perceive and feel about themselves",
+                "C": "Exchange financial support",
+                "D": "Adapt to physical surroundings only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-072",
+            "question": "Which of the following is an example of the self-concept mode?",
+            "options": {
+                "A": "Body image",
+                "B": "Elimination",
+                "C": "Family income",
+                "D": "Newborn immunization"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-073",
+            "question": "Counselling a pregnant woman who experiences anxiety about body changes, labour and motherhood is an application of the:",
+            "options": {
+                "A": "Physiological-physical mode",
+                "B": "Self-concept mode",
+                "C": "Role function mode",
+                "D": "Interdependence mode"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-074",
+            "question": "The role function mode involves:",
+            "options": {
+                "A": "Physical functioning only",
+                "B": "The roles individuals perform in society and the family",
+                "C": "Personal identity only",
+                "D": "Giving and receiving emotional support only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-075",
+            "question": "Becoming a mother and taking responsibility for a newborn are examples of:",
+            "options": {
+                "A": "Role function",
+                "B": "Self-concept",
+                "C": "Physiological-physical adaptation",
+                "D": "Cognitive development"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-076",
+            "question": "Teaching a first-time mother about newborn care, breastfeeding and parenting responsibilities supports adaptation in the:",
+            "options": {
+                "A": "Interdependence mode",
+                "B": "Role function mode",
+                "C": "Self-concept mode",
+                "D": "Physiological-physical mode"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-077",
+            "question": "The interdependence mode involves:",
+            "options": {
+                "A": "Physical nutrition and elimination",
+                "B": "Relationships, support and giving and receiving love and assistance",
+                "C": "Academic performance",
+                "D": "Body image alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-078",
+            "question": "Encouraging husbands, partners and relatives to provide emotional and physical support to a mother is an application of the:",
+            "options": {
+                "A": "Physiological-physical mode",
+                "B": "Self-concept mode",
+                "C": "Role function mode",
+                "D": "Interdependence mode"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "TIM-079",
+            "question": "A woman who feels anxious about her new role as a mother receives counselling, reassurance and support from a nurse. This is consistent with Roy's emphasis on:",
+            "options": {
+                "A": "Adaptation",
+                "B": "Punishment",
+                "C": "Self-care deficit only",
+                "D": "Cognitive stages"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-080",
+            "question": "Roy's Adaptation Theory is especially useful in maternal and child health because it helps nurses:",
+            "options": {
+                "A": "Focus only on physical illness",
+                "B": "Help mothers, babies and families adjust to changes",
+                "C": "Ignore family relationships",
+                "D": "Prevent individuals from making decisions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-081",
+            "question": "General Systems Theory is associated with:",
+            "options": {
+                "A": "Sigmund Freud",
+                "B": "Ludwig von Bertalanffy",
+                "C": "Jean Piaget",
+                "D": "Dorothea Orem"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-082",
+            "question": "The main idea of General Systems Theory is that every individual or family is a system made up of:",
+            "options": {
+                "A": "Unrelated parts",
+                "B": "Interconnected parts that depend on one another",
+                "C": "Independent individuals only",
+                "D": "Physical components only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-083",
+            "question": "According to General Systems Theory, a system consists of different components that:",
+            "options": {
+                "A": "Work separately",
+                "B": "Work together to achieve a common goal",
+                "C": "Have no influence on one another",
+                "D": "Function without an environment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-084",
+            "question": "A change in one part of a system can:",
+            "options": {
+                "A": "Never affect other parts",
+                "B": "Affect the other parts of the system",
+                "C": "Affect only the individual responsible",
+                "D": "Automatically improve every outcome"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-085",
+            "question": "In General Systems Theory, an individual should be understood as:",
+            "options": {
+                "A": "A completely isolated person",
+                "B": "Part of a larger system",
+                "C": "Independent of family and society",
+                "D": "A system without external influences"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-086",
+            "question": "Which of the following best illustrates a family as a system?",
+            "options": {
+                "A": "The health of the mother can affect the father, children and the entire family",
+                "B": "Each family member is completely unaffected by others",
+                "C": "Only the father influences family health",
+                "D": "The health of a newborn has no effect on parents"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-087",
+            "question": "In General Systems Theory, the resources or information entering a system are called:",
+            "options": {
+                "A": "Outputs",
+                "B": "Inputs",
+                "C": "Feedback",
+                "D": "Processes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-088",
+            "question": "Which of the following is an example of an input in a healthcare system?",
+            "options": {
+                "A": "Healthy newborn",
+                "B": "Food",
+                "C": "Reduced maternal mortality",
+                "D": "Improved child growth"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-089",
+            "question": "Money, healthcare services and health education are examples of:",
+            "options": {
+                "A": "Inputs",
+                "B": "Outputs",
+                "C": "Feedback",
+                "D": "Environmental outcomes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-090",
+            "question": "The activities that occur within a system to transform inputs into outcomes are called:",
+            "options": {
+                "A": "Outputs",
+                "B": "Process or throughput",
+                "C": "Feedback",
+                "D": "Environment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-091",
+            "question": "Which of the following is an example of process or throughput in maternal and child health?",
+            "options": {
+                "A": "Antenatal care",
+                "B": "Healthy mother",
+                "C": "Reduced infant mortality",
+                "D": "Family income"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-092",
+            "question": "Immunization and breastfeeding are examples of:",
+            "options": {
+                "A": "Inputs",
+                "B": "Process or throughput",
+                "C": "Outputs",
+                "D": "Environmental factors"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-093",
+            "question": "The results produced by a system are called:",
+            "options": {
+                "A": "Inputs",
+                "B": "Outputs",
+                "C": "Processes",
+                "D": "Feedback"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-094",
+            "question": "Which of the following is an example of an output in maternal and child health?",
+            "options": {
+                "A": "Healthcare services",
+                "B": "Health education",
+                "C": "Healthy newborn",
+                "D": "Family income"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-095",
+            "question": "Information about outcomes that helps a system identify what is working and what needs improvement is called:",
+            "options": {
+                "A": "Input",
+                "B": "Process",
+                "C": "Feedback",
+                "D": "Environment"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-096",
+            "question": "A nurse monitors a baby's weight to determine whether a feeding programme is effective. This is an example of:",
+            "options": {
+                "A": "Input",
+                "B": "Feedback",
+                "C": "Environment",
+                "D": "Throughput"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-097",
+            "question": "External factors that influence a system are referred to as:",
+            "options": {
+                "A": "Outputs",
+                "B": "Processes",
+                "C": "Environment",
+                "D": "Feedback"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-098",
+            "question": "Which of the following is an example of an environmental factor in General Systems Theory?",
+            "options": {
+                "A": "Family income",
+                "B": "Healthy newborn",
+                "C": "Immunization",
+                "D": "Reduced maternal mortality"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-099",
+            "question": "According to General Systems Theory, child health depends on factors such as nutrition, parental care, immunization, sanitation and:",
+            "options": {
+                "A": "Environment",
+                "B": "Blood group alone",
+                "C": "Maternal age alone",
+                "D": "Delivery position alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-100",
+            "question": "A nurse managing a pregnant woman with anaemia also assesses her diet, family income, food availability and access to antenatal services. This approach reflects:",
+            "options": {
+                "A": "General Systems Theory",
+                "B": "Freud's Psychosexual Theory",
+                "C": "Piaget's Cognitive Theory",
+                "D": "Orem's Self-Care Theory"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-101",
+            "question": "In the lecture notes, Social Relations Theory is presented as the idea that human health and development are influenced by:",
+            "options": {
+                "A": "Genetics alone",
+                "B": "Relationships and interactions with other people",
+                "C": "Physical environment alone",
+                "D": "Individual decisions alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-102",
+            "question": "Social Relations Theory emphasises that individuals:",
+            "options": {
+                "A": "Exist independently of society",
+                "B": "Do not exist independently of society",
+                "C": "Are unaffected by family relationships",
+                "D": "Develop without social interaction"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-103",
+            "question": "According to the theory, health, behaviour, development and well-being are influenced by relationships with:",
+            "options": {
+                "A": "Family members",
+                "B": "Friends",
+                "C": "Caregivers and the community",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "TIM-104",
+            "question": "A pregnant woman who receives emotional and financial support from her husband may find it easier to:",
+            "options": {
+                "A": "Avoid antenatal care",
+                "B": "Attend antenatal appointments and maintain good nutrition",
+                "C": "Ignore pregnancy-related stress",
+                "D": "Avoid all health education"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-105",
+            "question": "A woman experiencing neglect, violence or social isolation may face:",
+            "options": {
+                "A": "Fewer challenges during pregnancy",
+                "B": "Difficulties during pregnancy and after childbirth",
+                "C": "Guaranteed healthy pregnancy outcomes",
+                "D": "Complete emotional stability"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-106",
+            "question": "Which of the following is a major concept of Social Relations Theory?",
+            "options": {
+                "A": "Family relationships",
+                "B": "Object permanence",
+                "C": "Self-care deficit",
+                "D": "Conservation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-107",
+            "question": "The family plays an important role in providing:",
+            "options": {
+                "A": "Care, support and protection",
+                "B": "Only financial independence",
+                "C": "Only reproductive education",
+                "D": "Isolation from society"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-108",
+            "question": "Social support includes which of the following?",
+            "options": {
+                "A": "Emotional support",
+                "B": "Physical support",
+                "C": "Financial and informational support",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "TIM-109",
+            "question": "Effective communication helps individuals to:",
+            "options": {
+                "A": "Avoid making decisions",
+                "B": "Understand one another and make appropriate decisions",
+                "C": "Eliminate the need for relationships",
+                "D": "Become socially isolated"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-110",
+            "question": "Culture, traditions, beliefs and community practices are examples of the:",
+            "options": {
+                "A": "Social environment",
+                "B": "Physiological-physical mode",
+                "C": "Self-care deficit",
+                "D": "Cognitive stage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-111",
+            "question": "Social interaction refers to the way people:",
+            "options": {
+                "A": "Develop attitudes and behaviours through interactions with others",
+                "B": "Perform only physical activities",
+                "C": "Avoid relationships",
+                "D": "Develop without communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-112",
+            "question": "Encouraging husbands and family members to support pregnant women is an application of:",
+            "options": {
+                "A": "Social Relations Theory",
+                "B": "Piaget's Cognitive Theory",
+                "C": "Freud's Psychosexual Theory",
+                "D": "Orem's Self-Care Theory"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-113",
+            "question": "Promoting positive mother-child relationships and bonding is an application of the theory in:",
+            "options": {
+                "A": "Maternal and child health",
+                "B": "Financial management",
+                "C": "Surgical diagnosis",
+                "D": "Laboratory medicine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-114",
+            "question": "Encouraging family involvement in newborn care demonstrates the importance of:",
+            "options": {
+                "A": "Social support",
+                "B": "Isolation",
+                "C": "Self-care deficit",
+                "D": "Object permanence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-115",
+            "question": "Educating communities about maternal and child health reflects the importance of:",
+            "options": {
+                "A": "Social interaction and community relationships",
+                "B": "Individual isolation",
+                "C": "Physical adaptation only",
+                "D": "Cognitive development only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-116",
+            "question": "A nurse identifies a mother experiencing domestic violence, neglect or social isolation. The appropriate response includes:",
+            "options": {
+                "A": "Ignoring the situation",
+                "B": "Identifying her needs and referring her for appropriate support",
+                "C": "Blaming her for the situation",
+                "D": "Preventing her from accessing healthcare"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-117",
+            "question": "Encouraging participation in breastfeeding support groups is an application of:",
+            "options": {
+                "A": "Social Relations Theory",
+                "B": "Freud's Psychosexual Theory",
+                "C": "Piaget's Cognitive Theory",
+                "D": "Orem's Self-Care Theory"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-118",
+            "question": "A pregnant teenager is afraid to attend antenatal clinic because her family does not support her pregnancy. The nurse should:",
+            "options": {
+                "A": "Dismiss her concerns",
+                "B": "Provide counselling and identify safe sources of support",
+                "C": "Advise her to avoid antenatal care",
+                "D": "Blame her family without assessing her needs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-119",
+            "question": "Which of the following best describes the central message of Social Relations Theory?",
+            "options": {
+                "A": "Relationships and support influence maternal and child health",
+                "B": "Individuals develop independently of society",
+                "C": "Physical adaptation is the only determinant of health",
+                "D": "Childhood pleasure determines all relationships"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-120",
+            "question": "Social Relations Theory is useful in maternal and child health because it encourages nurses to:",
+            "options": {
+                "A": "Focus only on the pregnant woman and exclude her family",
+                "B": "Recognise the influence of family, relationships and community on health",
+                "C": "Ignore social and cultural factors",
+                "D": "Avoid involving community resources"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-121",
+            "question": "Sigmund Freud's Psychosexual Developmental Theory was proposed by:",
+            "options": {
+                "A": "Erik Erikson",
+                "B": "Sigmund Freud",
+                "C": "Jean Piaget",
+                "D": "Ludwig von Bertalanffy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-122",
+            "question": "Freud's theory explains that early childhood experiences and personality development are influenced by:",
+            "options": {
+                "A": "Unconscious desires and psychosexual stages",
+                "B": "Social support alone",
+                "C": "Physical adaptation only",
+                "D": "Self-care activities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-123",
+            "question": "According to Freud, personality develops through how many psychosexual stages?",
+            "options": {
+                "A": "Three",
+                "B": "Four",
+                "C": "Five",
+                "D": "Eight"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-124",
+            "question": "Each stage of Freud's theory focuses on pleasure or gratification associated with:",
+            "options": {
+                "A": "A particular part of the body",
+                "B": "Family income",
+                "C": "Academic achievement",
+                "D": "Social status"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-125",
+            "question": "Freud believed that experiences during psychosexual stages could influence an individual's:",
+            "options": {
+                "A": "Personality and behaviour later in life",
+                "B": "Blood group",
+                "C": "Physical height only",
+                "D": "Intelligence alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-126",
+            "question": "The first stage of Freud's psychosexual theory is the:",
+            "options": {
+                "A": "Anal stage",
+                "B": "Oral stage",
+                "C": "Phallic stage",
+                "D": "Latency stage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-127",
+            "question": "The oral stage occurs between:",
+            "options": {
+                "A": "Birth and 1 year",
+                "B": "1–3 years",
+                "C": "3–6 years",
+                "D": "6 years to puberty"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-128",
+            "question": "During the oral stage, the main source of pleasure for the baby is the:",
+            "options": {
+                "A": "Mouth",
+                "B": "Anus",
+                "C": "Genitals",
+                "D": "Skin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-129",
+            "question": "Which of the following activities provides satisfaction during the oral stage?",
+            "options": {
+                "A": "Sucking",
+                "B": "Toilet training",
+                "C": "School activities",
+                "D": "Mature relationships"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-130",
+            "question": "Feeding and biting are examples of behaviours associated with the:",
+            "options": {
+                "A": "Anal stage",
+                "B": "Oral stage",
+                "C": "Phallic stage",
+                "D": "Genital stage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-131",
+            "question": "Encouraging breastfeeding and proper feeding practices is an application of Freud's theory during the:",
+            "options": {
+                "A": "Oral stage",
+                "B": "Anal stage",
+                "C": "Latency stage",
+                "D": "Genital stage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-132",
+            "question": "The anal stage occurs between:",
+            "options": {
+                "A": "Birth and 1 year",
+                "B": "1–3 years",
+                "C": "3–6 years",
+                "D": "6 years to puberty"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-133",
+            "question": "During the anal stage, pleasure is associated with:",
+            "options": {
+                "A": "Sucking and feeding",
+                "B": "Bowel and bladder control",
+                "C": "Academic achievement",
+                "D": "Mature sexual relationships"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-134",
+            "question": "Children in the anal stage begin learning:",
+            "options": {
+                "A": "Toilet training and control of elimination",
+                "B": "Abstract reasoning",
+                "C": "Breastfeeding",
+                "D": "Social retirement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-135",
+            "question": "According to the notes, parents should approach toilet training by:",
+            "options": {
+                "A": "Punishing children for accidents",
+                "B": "Encouraging patience and avoiding punishment or humiliation",
+                "C": "Forcing children before they are ready",
+                "D": "Ignoring the child's readiness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-136",
+            "question": "The phallic stage occurs between:",
+            "options": {
+                "A": "Birth and 1 year",
+                "B": "1–3 years",
+                "C": "3–6 years",
+                "D": "6 years to puberty"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-137",
+            "question": "During the phallic stage, children become more aware of their:",
+            "options": {
+                "A": "Bodies and gender differences",
+                "B": "Academic abilities only",
+                "C": "Financial responsibilities",
+                "D": "Mature romantic relationships"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-138",
+            "question": "The latency stage occurs from approximately:",
+            "options": {
+                "A": "Birth to 1 year",
+                "B": "1–3 years",
+                "C": "3–6 years",
+                "D": "6 years to puberty"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "TIM-139",
+            "question": "During the latency stage, sexual impulses are relatively dormant, while children focus on:",
+            "options": {
+                "A": "Learning, friendships and social activities",
+                "B": "Breastfeeding",
+                "C": "Toilet training",
+                "D": "Mature sexual relationships"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-140",
+            "question": "The genital stage begins at:",
+            "options": {
+                "A": "Birth",
+                "B": "3 years",
+                "C": "6 years",
+                "D": "Puberty onwards"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "TIM-141",
+            "question": "A pregnant woman does not understand why she needs iron and folic acid supplements. The nurse explains their importance and teaches her how to take them correctly. Which theory best supports this intervention?",
+            "options": {
+                "A": "Erikson's Theory",
+                "B": "Orem's Self-Care Theory",
+                "C": "Freud's Theory",
+                "D": "Piaget's Theory"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-142",
+            "question": "A mother who has undergone caesarean section is unable to bathe or care for herself immediately after surgery. The nurse provides most of her personal care. Which of Orem's nursing systems is being applied?",
+            "options": {
+                "A": "Supportive-educative",
+                "B": "Partly compensatory",
+                "C": "Wholly compensatory",
+                "D": "Interdependence"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-143",
+            "question": "A postpartum mother can perform some activities independently but requires assistance with bathing and wound care. The nurse and mother work together to provide care. Which nursing system is demonstrated?",
+            "options": {
+                "A": "Wholly compensatory",
+                "B": "Partly compensatory",
+                "C": "Supportive-educative",
+                "D": "Role function"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-144",
+            "question": "A first-time mother does not know how to breastfeed. The nurse demonstrates correct positioning and attachment, then supervises her practice until she can breastfeed independently. Which nursing system is being applied?",
+            "options": {
+                "A": "Wholly compensatory",
+                "B": "Partly compensatory",
+                "C": "Supportive-educative",
+                "D": "Self-concept"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-145",
+            "question": "A newborn cries whenever hungry, and the mother responds promptly by breastfeeding and comforting the baby. According to Erikson, this consistent care promotes:",
+            "options": {
+                "A": "Mistrust",
+                "B": "Trust",
+                "C": "Shame and doubt",
+                "D": "Inferiority"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-146",
+            "question": "A 2-year-old child wants to feed himself but repeatedly spills food. His mother patiently guides him rather than scolding him. Which Erikson stage is being supported?",
+            "options": {
+                "A": "Trust vs Mistrust",
+                "B": "Autonomy vs Shame and Doubt",
+                "C": "Initiative vs Guilt",
+                "D": "Industry vs Inferiority"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-147",
+            "question": "A 4-year-old child asks many questions about how babies are born. Instead of discouraging the child, the mother gives a simple explanation. Which Erikson stage does this illustrate?",
+            "options": {
+                "A": "Initiative vs Guilt",
+                "B": "Identity vs Role Confusion",
+                "C": "Industry vs Inferiority",
+                "D": "Integrity vs Despair"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-148",
+            "question": "A 9-year-old child struggles with reading and begins feeling less capable than classmates. The nurse works with the parents and teachers to provide support. Which Erikson stage is relevant?",
+            "options": {
+                "A": "Autonomy vs Shame and Doubt",
+                "B": "Initiative vs Guilt",
+                "C": "Industry vs Inferiority",
+                "D": "Intimacy vs Isolation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-149",
+            "question": "A 16-year-old girl experiences pressure from friends to engage in unprotected sexual activities. The nurse provides reproductive health education and encourages informed decisions based on her values. Which Erikson stage is most relevant?",
+            "options": {
+                "A": "Trust vs Mistrust",
+                "B": "Identity vs Role Confusion",
+                "C": "Generativity vs Stagnation",
+                "D": "Integrity vs Despair"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-150",
+            "question": "A nurse gives an injection to a 4-year-old child and uses a doll to demonstrate what will happen rather than giving a complicated explanation. Which Piaget stage is the child in?",
+            "options": {
+                "A": "Sensorimotor",
+                "B": "Preoperational",
+                "C": "Concrete operational",
+                "D": "Formal operational"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-151",
+            "question": "A 1-year-old baby searches for a toy after the nurse hides it under a cloth. Which cognitive ability is the baby demonstrating?",
+            "options": {
+                "A": "Conservation",
+                "B": "Object permanence",
+                "C": "Abstract reasoning",
+                "D": "Classification"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-152",
+            "question": "A nurse explains immunization to an 8-year-old child using simple examples and discusses how vaccines prevent diseases. Which Piaget stage is most relevant?",
+            "options": {
+                "A": "Sensorimotor",
+                "B": "Preoperational",
+                "C": "Concrete operational",
+                "D": "Formal operational"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-153",
+            "question": "A nurse discusses pregnancy prevention and sexually transmitted infections with a 15-year-old, encouraging the adolescent to consider possible consequences of risky behaviour. Which Piaget stage supports this kind of reasoning?",
+            "options": {
+                "A": "Sensorimotor",
+                "B": "Preoperational",
+                "C": "Concrete operational",
+                "D": "Formal operational"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "TIM-154",
+            "question": "A first-time pregnant woman is anxious about her changing body, labour and motherhood. The nurse provides counselling and reassurance. Which mode of Roy's Adaptation Theory is being addressed?",
+            "options": {
+                "A": "Physiological-physical",
+                "B": "Self-concept",
+                "C": "Role function",
+                "D": "Interdependence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-155",
+            "question": "A pregnant woman is monitored for blood pressure, weight, nutrition and haemoglobin level to ensure healthy adaptation to pregnancy. Which Roy adaptation mode is involved?",
+            "options": {
+                "A": "Self-concept",
+                "B": "Role function",
+                "C": "Physiological-physical",
+                "D": "Interdependence"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-156",
+            "question": "A nurse teaches a first-time mother about newborn care, breastfeeding and parenting responsibilities to help her adjust to motherhood. Which Roy adaptation mode is being addressed?",
+            "options": {
+                "A": "Physiological-physical",
+                "B": "Self-concept",
+                "C": "Role function",
+                "D": "Interdependence"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TIM-157",
+            "question": "A pregnant woman develops anaemia. The nurse assesses not only her diet but also her family income, food availability, health knowledge and access to antenatal services. Which theory best explains this approach?",
+            "options": {
+                "A": "Freud's Theory",
+                "B": "General Systems Theory",
+                "C": "Piaget's Theory",
+                "D": "Erikson's Theory"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-158",
+            "question": "A pregnant teenager is afraid to attend antenatal clinic because her family does not support her pregnancy. The nurse provides counselling and connects her with appropriate support services. Which theory is most applicable?",
+            "options": {
+                "A": "Social Relations Theory",
+                "B": "Piaget's Theory",
+                "C": "Freud's Theory",
+                "D": "Orem's Theory"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TIM-159",
+            "question": "A 2-year-old child is learning toilet training but sometimes wets the bed. The nurse advises the parents to be patient and avoid punishment or humiliation. Which Freud stage is relevant?",
+            "options": {
+                "A": "Oral stage",
+                "B": "Anal stage",
+                "C": "Phallic stage",
+                "D": "Latency stage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TIM-160",
+            "question": "A 4-year-old child becomes curious about body parts and asks questions about differences between boys and girls. The nurse provides age-appropriate body awareness and safety education. Which Freud stage is most relevant?",
+            "options": {
+                "A": "Oral stage",
+                "B": "Anal stage",
+                "C": "Phallic stage",
+                "D": "Genital stage"
+            },
+            "answer": "C"
+        }
+    ]
+}

@@ -1,0 +1,1659 @@
+{
+    "course": "pediatrics-i",
+    "topic": "Family",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "FAMI-001",
+            "question": "What is a family?",
+            "options": {
+                "A": "A group of unrelated strangers",
+                "B": "A group of people connected by relationships, responsibilities or emotional bonds",
+                "C": "A group of people working together",
+                "D": "A group of people attending the same school"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-002",
+            "question": "Which of the following is NOT a recognized basis for family relationships?",
+            "options": {
+                "A": "Blood relationship",
+                "B": "Marriage",
+                "C": "Adoption",
+                "D": "Workplace membership"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-003",
+            "question": "The family is regarded as the basic unit of which of the following?",
+            "options": {
+                "A": "Society",
+                "B": "Hospital",
+                "C": "Government",
+                "D": "School"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-004",
+            "question": "Family as a social unit means that the family:",
+            "options": {
+                "A": "Exists only for reproduction",
+                "B": "Is responsible only for finances",
+                "C": "Provides the first environment for social interaction",
+                "D": "Has no influence on behaviour"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-005",
+            "question": "What does it mean when a family is described as a dynamic system?",
+            "options": {
+                "A": "It never changes",
+                "B": "It changes as members and circumstances change",
+                "C": "It has no established relationships",
+                "D": "It exists without responsibilities"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-006",
+            "question": "Family as a cultural context refers to:",
+            "options": {
+                "A": "The family's financial status",
+                "B": "The family's physical location",
+                "C": "The family's number of children",
+                "D": "The beliefs, values and traditions influencing family life"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-007",
+            "question": "An adopted child becomes part of a family through:",
+            "options": {
+                "A": "Biological inheritance",
+                "B": "Legal adoption",
+                "C": "Employment",
+                "D": "Friendship alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-008",
+            "question": "The primary importance of family in maternal and child health is that it:",
+            "options": {
+                "A": "Replaces healthcare workers",
+                "B": "Provides only financial assistance",
+                "C": "Influences health, caregiving and healthcare decisions",
+                "D": "Determines every medical treatment"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-009",
+            "question": "Which family function involves providing food, clothing and shelter?",
+            "options": {
+                "A": "Economic function",
+                "B": "Recreational function",
+                "C": "Identity function",
+                "D": "Educational function"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-010",
+            "question": "Teaching children acceptable behaviour and social values is known as:",
+            "options": {
+                "A": "Reproductive function",
+                "B": "Protective function",
+                "C": "Economic function",
+                "D": "Socialization function"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-011",
+            "question": "Which function of the family involves providing love and affection?",
+            "options": {
+                "A": "Economic",
+                "B": "Emotional support",
+                "C": "Reproductive",
+                "D": "Recreational"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-012",
+            "question": "The family provides protection by:",
+            "options": {
+                "A": "Preventing children from attending school",
+                "B": "Restricting all social interaction",
+                "C": "Protecting members from abuse and danger",
+                "D": "Avoiding healthcare services"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-013",
+            "question": "Which family function involves transmitting cultural values to children?",
+            "options": {
+                "A": "Educational and socialization function",
+                "B": "Economic function",
+                "C": "Recreational function",
+                "D": "Biological function"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-014",
+            "question": "Providing money for antenatal investigations demonstrates which family function?",
+            "options": {
+                "A": "Identity",
+                "B": "Recreational",
+                "C": "Socialization",
+                "D": "Economic"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-015",
+            "question": "Which of the following is an example of the healthcare function of a family?",
+            "options": {
+                "A": "Organizing a family party",
+                "B": "Taking a child for immunization",
+                "C": "Buying entertainment equipment",
+                "D": "Choosing family clothing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-016",
+            "question": "The recreational function of a family involves:",
+            "options": {
+                "A": "Providing medication",
+                "B": "Making medical decisions",
+                "C": "Sharing leisure and enjoyable activities",
+                "D": "Providing accommodation only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-017",
+            "question": "A healthy family is best described as a family that:",
+            "options": {
+                "A": "Never experiences disagreements",
+                "B": "Has substantial wealth",
+                "C": "Has no children",
+                "D": "Communicates effectively and supports its members"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-018",
+            "question": "Which characteristic promotes confidence among family members?",
+            "options": {
+                "A": "Trust",
+                "B": "Competition",
+                "C": "Secrecy",
+                "D": "Intimidation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-019",
+            "question": "Shared responsibility in a family means:",
+            "options": {
+                "A": "One member performs every duty",
+                "B": "Responsibilities are appropriately distributed",
+                "C": "Children make all decisions",
+                "D": "Members avoid helping one another"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-020",
+            "question": "Respect for privacy means:",
+            "options": {
+                "A": "Preventing communication",
+                "B": "Sharing everyone's information publicly",
+                "C": "Recognizing individual boundaries and personal space",
+                "D": "Avoiding family relationships"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-021",
+            "question": "A family that seeks professional assistance when problems arise demonstrates:",
+            "options": {
+                "A": "Weakness",
+                "B": "Dependency",
+                "C": "Poor family functioning",
+                "D": "Willingness to seek help"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-022",
+            "question": "Which of the following is NOT a characteristic of a healthy family?",
+            "options": {
+                "A": "Mutual respect",
+                "B": "Constant intimidation",
+                "C": "Effective communication",
+                "D": "Emotional support"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-023",
+            "question": "The family provides children with their earliest environment for:",
+            "options": {
+                "A": "Socialization",
+                "B": "Professional employment",
+                "C": "Political leadership",
+                "D": "Financial independence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-024",
+            "question": "Family structure refers to:",
+            "options": {
+                "A": "The family's income alone",
+                "B": "The family's cultural background only",
+                "C": "The composition and arrangement of family members",
+                "D": "The family's religious beliefs only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-025",
+            "question": "Which question is most directly concerned with family structure?",
+            "options": {
+                "A": "What does the family eat?",
+                "B": "What is the family's income?",
+                "C": "What are the family's beliefs?",
+                "D": "Who makes up the family?"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-026",
+            "question": "Which of the following is an example of a nuclear family?",
+            "options": {
+                "A": "Parents living with their children",
+                "B": "Grandparents, parents and grandchildren living together",
+                "C": "An adolescent caring for siblings",
+                "D": "A group of unrelated neighbours"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-027",
+            "question": "A nuclear family primarily consists of:",
+            "options": {
+                "A": "Grandparents and grandchildren",
+                "B": "Two parents and their children",
+                "C": "Uncles, aunts and cousins only",
+                "D": "Children without caregivers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-028",
+            "question": "Which is an advantage of a nuclear family?",
+            "options": {
+                "A": "Unlimited childcare support",
+                "B": "Several generations sharing expenses",
+                "C": "Greater privacy",
+                "D": "Absence of parental responsibilities"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-029",
+            "question": "One possible disadvantage of a nuclear family is:",
+            "options": {
+                "A": "Too many relatives making decisions",
+                "B": "Excessive household assistance",
+                "C": "Too many generations living together",
+                "D": "Limited additional childcare support"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-030",
+            "question": "An extended family usually includes:",
+            "options": {
+                "A": "Parents, children and other relatives",
+                "B": "Only a married couple",
+                "C": "Only siblings",
+                "D": "Unrelated workers"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-031",
+            "question": "Which of the following is an example of an extended family?",
+            "options": {
+                "A": "A mother and her infant only",
+                "B": "Parents, children, grandparents and an uncle",
+                "C": "A couple without children",
+                "D": "Two unrelated friends"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-032",
+            "question": "Which is an advantage of an extended family?",
+            "options": {
+                "A": "No disagreements",
+                "B": "Complete privacy for everyone",
+                "C": "Shared childcare responsibilities",
+                "D": "Absence of family obligations"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-033",
+            "question": "Conflicting opinions between generations are a possible disadvantage of:",
+            "options": {
+                "A": "Nuclear family",
+                "B": "Childless family",
+                "C": "Single-parent family",
+                "D": "Extended family"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-034",
+            "question": "A single-parent family consists of:",
+            "options": {
+                "A": "One parent with primary responsibility for raising children",
+                "B": "Two parents and grandparents",
+                "C": "Several unrelated adults",
+                "D": "Children without any caregiver"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-035",
+            "question": "Which circumstance may result in a single-parent family?",
+            "options": {
+                "A": "Family reunion",
+                "B": "Divorce or separation",
+                "C": "Adoption by two parents",
+                "D": "Relocation of the entire family"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-036",
+            "question": "Which is a common challenge for a single parent?",
+            "options": {
+                "A": "Excessive assistance from another parent",
+                "B": "Absence of childcare responsibilities",
+                "C": "Balancing employment and childcare",
+                "D": "Having too many household decision-makers"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-037",
+            "question": "A child-headed family refers to a household in which:",
+            "options": {
+                "A": "Parents control all decisions",
+                "B": "Grandparents raise every child",
+                "C": "An adult relative provides all care",
+                "D": "A child or adolescent takes primary responsibility for younger siblings"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-038",
+            "question": "Which circumstance may lead to a child-headed family?",
+            "options": {
+                "A": "Death of parents",
+                "B": "Marriage of parents",
+                "C": "Family celebration",
+                "D": "Birth of another child"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-039",
+            "question": "Which child is most likely to head a child-headed household?",
+            "options": {
+                "A": "A newborn",
+                "B": "A 15-year-old caring for younger siblings",
+                "C": "A 2-year-old",
+                "D": "A child attending nursery school"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-040",
+            "question": "Which is a possible health challenge in a child-headed family?",
+            "options": {
+                "A": "Excessive parental supervision",
+                "B": "Overprotection",
+                "C": "Malnutrition and inadequate healthcare",
+                "D": "Too many healthcare professionals"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-041",
+            "question": "A blended family is formed when:",
+            "options": {
+                "A": "A couple has their first biological child",
+                "B": "Grandparents move into a home",
+                "C": "Children live with their teachers",
+                "D": "Partners bring children from previous relationships into a new family"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-042",
+            "question": "Which is a possible challenge in a blended family?",
+            "options": {
+                "A": "Adjustment difficulties between step-siblings",
+                "B": "Absence of family relationships",
+                "C": "Lack of any parental figures",
+                "D": "Inability to form relationships"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-043",
+            "question": "Which family type is formed when a couple legally takes a child who is not biologically theirs?",
+            "options": {
+                "A": "Child-headed family",
+                "B": "Adoptive family",
+                "C": "Single-parent family",
+                "D": "Extended family"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-044",
+            "question": "A foster family is one that:",
+            "options": {
+                "A": "Has no children",
+                "B": "Consists only of grandparents",
+                "C": "Provides temporary care for a child",
+                "D": "Has only biological children"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-045",
+            "question": "A family primarily headed by grandparents is known as:",
+            "options": {
+                "A": "Nuclear family",
+                "B": "Blended family",
+                "C": "Child-headed family",
+                "D": "Grandparent-led family"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-046",
+            "question": "Which factor can influence family structure?",
+            "options": {
+                "A": "Culture",
+                "B": "Marital patterns",
+                "C": "Economic circumstances",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-047",
+            "question": "Migration can influence family structure by:",
+            "options": {
+                "A": "Preventing all family relationships",
+                "B": "Separating members or changing household arrangements",
+                "C": "Eliminating family responsibilities",
+                "D": "Making every family nuclear"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-048",
+            "question": "Re-marriage involving partners with children from previous relationships may result in:",
+            "options": {
+                "A": "A child-headed family",
+                "B": "A foster family",
+                "C": "A blended family",
+                "D": "A childless family"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-049",
+            "question": "The influence of family structure on health is determined partly by:",
+            "options": {
+                "A": "Family name",
+                "B": "Number of family photographs",
+                "C": "Type of house alone",
+                "D": "Available support and resources"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-050",
+            "question": "Which family arrangement may provide several people to assist with childcare?",
+            "options": {
+                "A": "Extended family",
+                "B": "Childless family",
+                "C": "Single-person household",
+                "D": "Isolated household"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-051",
+            "question": "The most important responsibility of parents towards children is to:",
+            "options": {
+                "A": "Provide expensive toys",
+                "B": "Provide care, protection and basic needs",
+                "C": "Make every decision without listening",
+                "D": "Prevent children from socializing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-052",
+            "question": "Family roles refer to:",
+            "options": {
+                "A": "The number of family members",
+                "B": "The arrangement of the household",
+                "C": "Expected behaviours and duties of family members",
+                "D": "The family's geographical location"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-053",
+            "question": "Which statement best distinguishes family structure from family roles?",
+            "options": {
+                "A": "Both mean the same thing",
+                "B": "Structure concerns finances, while roles concern culture",
+                "C": "Structure concerns traditions, while roles concern age",
+                "D": "Structure describes who makes up the family; roles describe what members do"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-054",
+            "question": "Which is an example of an economic family responsibility?",
+            "options": {
+                "A": "Providing money for healthcare",
+                "B": "Teaching a child to greet people",
+                "C": "Offering emotional reassurance",
+                "D": "Organizing a family game"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-055",
+            "question": "Which family responsibility directly promotes child protection?",
+            "options": {
+                "A": "Providing entertainment",
+                "B": "Preventing abuse and neglect",
+                "C": "Teaching mathematics only",
+                "D": "Buying fashionable clothes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-056",
+            "question": "Which family role supports reproductive health?",
+            "options": {
+                "A": "Recreational role",
+                "B": "Educational role only",
+                "C": "Supporting pregnancy and reproductive decisions",
+                "D": "Identity role only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-057",
+            "question": "Family members can support maternal health by:",
+            "options": {
+                "A": "Discouraging antenatal care",
+                "B": "Preventing hospital attendance",
+                "C": "Restricting nutritious food",
+                "D": "Encouraging antenatal appointments"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-058",
+            "question": "Providing a pregnant woman with balanced meals demonstrates:",
+            "options": {
+                "A": "Nutritional and practical family support",
+                "B": "Recreational support only",
+                "C": "Identity formation",
+                "D": "Social isolation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-059",
+            "question": "Accompanying a pregnant woman to antenatal care is an example of:",
+            "options": {
+                "A": "Economic pressure",
+                "B": "Social and emotional support",
+                "C": "Family conflict",
+                "D": "Cultural restriction"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-060",
+            "question": "Which of the following is an important form of birth preparedness?",
+            "options": {
+                "A": "Waiting until an emergency occurs",
+                "B": "Avoiding hospital contact",
+                "C": "Arranging transport and identifying a delivery facility",
+                "D": "Depending entirely on neighbours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-061",
+            "question": "During pregnancy, family members should encourage the woman to:",
+            "options": {
+                "A": "Ignore unusual symptoms",
+                "B": "Avoid antenatal appointments",
+                "C": "Stop all physical activity",
+                "D": "Seek medical attention for danger signs"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-062",
+            "question": "Which of the following is a maternal danger sign requiring urgent assessment?",
+            "options": {
+                "A": "Severe vaginal bleeding",
+                "B": "Mild hunger",
+                "C": "Normal fetal movement",
+                "D": "Occasional tiredness after activity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-063",
+            "question": "A pregnant woman with severe headache and blurred vision may be experiencing:",
+            "options": {
+                "A": "Normal pregnancy discomfort",
+                "B": "A possible hypertensive complication",
+                "C": "Normal labour",
+                "D": "Ordinary hunger"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-064",
+            "question": "During childbirth, family support may include:",
+            "options": {
+                "A": "Delaying hospital attendance",
+                "B": "Hiding complications",
+                "C": "Arranging transportation to the maternity facility",
+                "D": "Preventing the mother from receiving care"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-065",
+            "question": "Which is an appropriate family responsibility during the postnatal period?",
+            "options": {
+                "A": "Discouraging breastfeeding",
+                "B": "Preventing maternal rest",
+                "C": "Ignoring newborn needs",
+                "D": "Supporting maternal recovery and newborn care"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-066",
+            "question": "The family can support breastfeeding by:",
+            "options": {
+                "A": "Encouraging and assisting the mother",
+                "B": "Introducing unnecessary formula without assessment",
+                "C": "Separating the mother and baby without reason",
+                "D": "Discouraging breastfeeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-067",
+            "question": "Which of the following is a sign of possible postpartum depression?",
+            "options": {
+                "A": "Normal appetite",
+                "B": "Persistent sadness and loss of interest",
+                "C": "Increased milk production",
+                "D": "Normal uterine involution"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-068",
+            "question": "A family can support child development by:",
+            "options": {
+                "A": "Preventing play",
+                "B": "Ignoring developmental milestones",
+                "C": "Providing stimulation and learning opportunities",
+                "D": "Avoiding communication with the child"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-069",
+            "question": "Monitoring a child's weight and growth is part of:",
+            "options": {
+                "A": "Financial planning",
+                "B": "Recreational activity",
+                "C": "Family identity",
+                "D": "Healthcare responsibility"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-070",
+            "question": "Which family activity supports the social development of a child?",
+            "options": {
+                "A": "Teaching sharing and respectful interaction",
+                "B": "Preventing communication",
+                "C": "Isolating the child",
+                "D": "Avoiding play with others"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-071",
+            "question": "Teaching a child proper handwashing is an example of:",
+            "options": {
+                "A": "Economic support",
+                "B": "Health education",
+                "C": "Reproductive support",
+                "D": "Recreational support"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-072",
+            "question": "Which family responsibility helps prevent childhood illness?",
+            "options": {
+                "A": "Avoiding immunization",
+                "B": "Withholding nutritious food",
+                "C": "Ensuring appropriate immunization",
+                "D": "Preventing medical assessment"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-073",
+            "question": "Which type of family support involves providing comfort and reassurance?",
+            "options": {
+                "A": "Financial",
+                "B": "Physical",
+                "C": "Informational",
+                "D": "Emotional"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-074",
+            "question": "Providing transportation money for antenatal care represents:",
+            "options": {
+                "A": "Financial support",
+                "B": "Emotional support",
+                "C": "Recreational support",
+                "D": "Educational support"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-075",
+            "question": "Helping a mother with household chores after delivery is:",
+            "options": {
+                "A": "Informational support",
+                "B": "Physical support",
+                "C": "Cultural support",
+                "D": "Recreational support"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-076",
+            "question": "Teaching a mother how to recognize newborn danger signs is:",
+            "options": {
+                "A": "Economic support",
+                "B": "Emotional support",
+                "C": "Informational support",
+                "D": "Recreational support"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-077",
+            "question": "A family member accompanying a mother to a clinic provides:",
+            "options": {
+                "A": "Only financial support",
+                "B": "Only reproductive support",
+                "C": "Only protective support",
+                "D": "Social support"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-078",
+            "question": "The primary purpose of family support during child-rearing is to:",
+            "options": {
+                "A": "Promote the child's overall development and well-being",
+                "B": "Replace every healthcare professional",
+                "C": "Prevent independence",
+                "D": "Eliminate all childhood challenges"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-079",
+            "question": "Which family responsibility is most directly related to protection from sexual abuse?",
+            "options": {
+                "A": "Recreational function",
+                "B": "Safeguarding and supervision",
+                "C": "Economic function",
+                "D": "Identity function"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-080",
+            "question": "A family that encourages children to express their feelings promotes:",
+            "options": {
+                "A": "Emotional suppression",
+                "B": "Social isolation",
+                "C": "Emotional development",
+                "D": "Dependence on strangers"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-081",
+            "question": "Duvall's family life cycle describes:",
+            "options": {
+                "A": "Hospital management",
+                "B": "Childhood diseases",
+                "C": "Family financial planning",
+                "D": "Stages of family development"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-082",
+            "question": "The first stage of Duvall's family life cycle is:",
+            "options": {
+                "A": "Beginning family",
+                "B": "Childbearing family",
+                "C": "Family with preschool children",
+                "D": "Family with adolescents"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-083",
+            "question": "A newly married couple without children belongs to which stage of Duvall's family life cycle?",
+            "options": {
+                "A": "Aging family",
+                "B": "Beginning family",
+                "C": "Launching family",
+                "D": "Middle-aged family"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-084",
+            "question": "The childbearing family stage involves:",
+            "options": {
+                "A": "A family with elderly parents only",
+                "B": "A family whose children have left home",
+                "C": "A family with its first child",
+                "D": "A family without children"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-085",
+            "question": "Which stage involves children approximately 2½–6 years?",
+            "options": {
+                "A": "Aging family",
+                "B": "Launching family",
+                "C": "Beginning family",
+                "D": "Family with preschool children"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-086",
+            "question": "A family with children of school age belongs to:",
+            "options": {
+                "A": "Stage four",
+                "B": "Stage one",
+                "C": "Stage two",
+                "D": "Stage eight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-087",
+            "question": "Which stage involves a family with teenagers?",
+            "options": {
+                "A": "Beginning family",
+                "B": "Family with adolescents",
+                "C": "Childbearing family",
+                "D": "Aging family"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-088",
+            "question": "The launching family stage occurs when:",
+            "options": {
+                "A": "The first child is born",
+                "B": "Children begin preschool",
+                "C": "Young adults begin leaving home",
+                "D": "Parents first get married"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-089",
+            "question": "Which stage involves retirement and adjustment to aging?",
+            "options": {
+                "A": "Beginning family",
+                "B": "Childbearing family",
+                "C": "Family with teenagers",
+                "D": "Aging family"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-090",
+            "question": "Why is the family life cycle important in MCH?",
+            "options": {
+                "A": "Family needs change at different developmental stages",
+                "B": "All families have identical health needs",
+                "C": "Family responsibilities never change",
+                "D": "It determines a child's blood group"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-091",
+            "question": "A family with teenagers may particularly need:",
+            "options": {
+                "A": "Newborn cord care",
+                "B": "Adolescent reproductive health education",
+                "C": "Antenatal booking",
+                "D": "Neonatal resuscitation training"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-092",
+            "question": "Which family stage is most closely associated with antenatal and newborn care?",
+            "options": {
+                "A": "Aging family",
+                "B": "Launching family",
+                "C": "Childbearing family",
+                "D": "Family with school-age children"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-093",
+            "question": "Which of the following demonstrates family decision-making?",
+            "options": {
+                "A": "A stranger selecting the child's treatment",
+                "B": "A neighbour deciding the mother's diet",
+                "C": "A teacher choosing the delivery facility",
+                "D": "Family members discussing available healthcare options"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-094",
+            "question": "A family that supports the mother emotionally during labour is performing its:",
+            "options": {
+                "A": "Emotional support role",
+                "B": "Recreational role",
+                "C": "Identity role",
+                "D": "Educational role only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-095",
+            "question": "Family members should participate in healthcare decisions:",
+            "options": {
+                "A": "Even when the patient refuses all involvement",
+                "B": "With appropriate respect for the patient's preferences and rights",
+                "C": "Without informing the patient",
+                "D": "Only when the family is wealthy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-096",
+            "question": "Which of the following is an example of poor family functioning?",
+            "options": {
+                "A": "Shared responsibility",
+                "B": "Open communication",
+                "C": "Constant intimidation and fear",
+                "D": "Mutual respect"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-097",
+            "question": "Family conflict may arise from:",
+            "options": {
+                "A": "Identical opinions",
+                "B": "Adequate communication alone",
+                "C": "Shared understanding",
+                "D": "Differences in beliefs and expectations"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-098",
+            "question": "Which of the following is a possible effect of inadequate family support during pregnancy?",
+            "options": {
+                "A": "Increased stress and difficulty accessing care",
+                "B": "Guaranteed normal delivery",
+                "C": "Complete prevention of complications",
+                "D": "Increased maternal immunity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-099",
+            "question": "Family participation in child healthcare can improve:",
+            "options": {
+                "A": "Childhood isolation",
+                "B": "Continuity of care",
+                "C": "Family conflict in every situation",
+                "D": "Dependence on untrained individuals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-100",
+            "question": "Which factor is most likely to influence a family's ability to afford healthcare?",
+            "options": {
+                "A": "Family name",
+                "B": "Number of relatives",
+                "C": "Economic circumstances",
+                "D": "Family traditions alone"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-101",
+            "question": "Which family arrangement may require additional safeguarding assessment?",
+            "options": {
+                "A": "Supportive nuclear family",
+                "B": "Stable extended family",
+                "C": "Adoptive family",
+                "D": "Child-headed family"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-102",
+            "question": "A nurse assessing family structure should identify:",
+            "options": {
+                "A": "Household members and caregiving relationships",
+                "B": "Only the family's religion",
+                "C": "Only the family's income",
+                "D": "Only the parents' occupations"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-103",
+            "question": "Which statement about single-parent families is correct?",
+            "options": {
+                "A": "They always provide inadequate care",
+                "B": "They can provide healthy environments when adequate support is available",
+                "C": "They cannot support child development",
+                "D": "They cannot access healthcare"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-104",
+            "question": "Which is an important consideration when caring for blended families?",
+            "options": {
+                "A": "Assuming all step-siblings are hostile",
+                "B": "Ignoring family relationships",
+                "C": "Assessing adjustment and family relationships",
+                "D": "Treating stepparents as unrelated strangers in every situation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-105",
+            "question": "A family that distributes childcare and household duties fairly demonstrates:",
+            "options": {
+                "A": "Neglect",
+                "B": "Intimidation",
+                "C": "Social isolation",
+                "D": "Shared responsibility"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-106",
+            "question": "Which is an example of the identity function of a family?",
+            "options": {
+                "A": "Giving a child a sense of belonging",
+                "B": "Paying for medication",
+                "C": "Providing transportation",
+                "D": "Organizing household chores"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-107",
+            "question": "Which family function involves continuation of life through reproduction?",
+            "options": {
+                "A": "Recreational",
+                "B": "Biological and reproductive",
+                "C": "Economic",
+                "D": "Protective"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-108",
+            "question": "Which action demonstrates the protective function of the family?",
+            "options": {
+                "A": "Teaching a child to dance",
+                "B": "Buying toys",
+                "C": "Preventing exposure to violence",
+                "D": "Organizing a birthday party"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-109",
+            "question": "What should a nurse do when family members have different cultural beliefs about pregnancy?",
+            "options": {
+                "A": "Ridicule their beliefs",
+                "B": "Ignore the family",
+                "C": "Automatically accept all practices",
+                "D": "Respectfully assess beliefs and provide safe health education"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-110",
+            "question": "The nurse's role when supporting a child-headed family includes:",
+            "options": {
+                "A": "Assessing safety and facilitating social support",
+                "B": "Making the child responsible for all clinical care",
+                "C": "Ignoring the household",
+                "D": "Blaming the child"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-111",
+            "question": "Family-centred assessment of a mother should include:",
+            "options": {
+                "A": "Only her age",
+                "B": "Her support system and family circumstances",
+                "C": "Only her blood group",
+                "D": "Only her occupation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-112",
+            "question": "Which factor is particularly important in assessing family support?",
+            "options": {
+                "A": "Number of television sets",
+                "B": "Family surname",
+                "C": "Availability of reliable caregivers",
+                "D": "Size of the family photographs"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-113",
+            "question": "A family that recognizes when a child needs medical attention demonstrates:",
+            "options": {
+                "A": "Poor parenting",
+                "B": "Family disorganization",
+                "C": "Recreational responsibility",
+                "D": "Healthcare-seeking responsibility"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-114",
+            "question": "Which is the best description of family empowerment?",
+            "options": {
+                "A": "Helping family members develop knowledge and confidence to participate in care",
+                "B": "Preventing family involvement",
+                "C": "Making families dependent on nurses",
+                "D": "Giving families responsibility for all hospital duties"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-115",
+            "question": "Which activity is most closely related to child socialization?",
+            "options": {
+                "A": "Paying hospital bills",
+                "B": "Teaching appropriate behaviour",
+                "C": "Purchasing medication",
+                "D": "Arranging transportation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-116",
+            "question": "The family can support a newborn's emotional development through:",
+            "options": {
+                "A": "Social isolation",
+                "B": "Frequent frightening interactions",
+                "C": "Warmth, affection and responsive care",
+                "D": "Preventing caregiver contact"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-117",
+            "question": "Which is a possible consequence of migration on family structure?",
+            "options": {
+                "A": "Every family becomes extended",
+                "B": "All relatives move together",
+                "C": "Family relationships disappear completely",
+                "D": "Separation of caregivers and children"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-118",
+            "question": "The main reason to assess family structure in MCH is to:",
+            "options": {
+                "A": "Understand caregiving arrangements and potential support needs",
+                "B": "Determine the family's social status",
+                "C": "Judge the family's lifestyle",
+                "D": "Decide which family type is superior"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-119",
+            "question": "Which statement about family roles is correct?",
+            "options": {
+                "A": "Roles are identical in every family",
+                "B": "Roles may change with family circumstances",
+                "C": "Children must perform adult responsibilities",
+                "D": "Roles cannot be shared"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-120",
+            "question": "The overall goal of family involvement in MCH is to:",
+            "options": {
+                "A": "Replace professional healthcare",
+                "B": "Remove maternal autonomy",
+                "C": "Promote maternal and child health and well-being",
+                "D": "Transfer every responsibility to relatives"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-121",
+            "question": "A family has sufficient financial resources but members constantly insult and intimidate one another. Which conclusion is most appropriate?",
+            "options": {
+                "A": "It is automatically a healthy family",
+                "B": "Financial stability is the only measure of family health",
+                "C": "It has no family problems",
+                "D": "Financial stability alone does not establish healthy family functioning"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-122",
+            "question": "Which factor should receive the greatest attention when determining whether a particular family structure is beneficial to a child's health?",
+            "options": {
+                "A": "The family surname",
+                "B": "The quality of caregiving, protection and available support",
+                "C": "The number of family photographs",
+                "D": "The family's social popularity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-123",
+            "question": "A mother lives in an extended family where several relatives provide childcare, but they frequently disagree about her baby's feeding. What is the best nursing approach?",
+            "options": {
+                "A": "Encourage one relative to dominate",
+                "B": "Exclude the mother from decisions",
+                "C": "Provide evidence-based education and support the mother's informed choices",
+                "D": "Accept every feeding practice"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-124",
+            "question": "Why should a nurse assess both family structure and family roles?",
+            "options": {
+                "A": "To understand who provides care and how responsibilities are distributed",
+                "B": "To determine who is wealthiest",
+                "C": "To identify the most influential relative only",
+                "D": "To decide which family member should be blamed"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-125",
+            "question": "A family has experienced the death of its main breadwinner. Which area should the nurse assess first when evaluating its effect on child health?",
+            "options": {
+                "A": "Recreational preferences",
+                "B": "Family surname",
+                "C": "Number of visitors",
+                "D": "Changes in financial resources and caregiving arrangements"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-126",
+            "question": "A child-headed household receives financial assistance but lacks a safe adult caregiver. Which conclusion is most appropriate?",
+            "options": {
+                "A": "Financial support solves every problem",
+                "B": "Financial assistance alone may not address the children's safeguarding and caregiving needs",
+                "C": "The children no longer need supervision",
+                "D": "The nurse should ignore family circumstances"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-127",
+            "question": "Which situation best demonstrates the relationship between family socialization and child development?",
+            "options": {
+                "A": "A parent purchases expensive clothing",
+                "B": "A family owns a large house",
+                "C": "Parents teach a child communication, cooperation and respect",
+                "D": "A family employs a driver"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-128",
+            "question": "A pregnant woman has adequate financial resources but experiences constant emotional abuse at home. Which aspect of family functioning is most clearly compromised?",
+            "options": {
+                "A": "Emotional support and protection",
+                "B": "Economic function",
+                "C": "Recreational function",
+                "D": "Identity formation only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-129",
+            "question": "Why is it inappropriate to assume that every single-parent family has poor maternal and child health outcomes?",
+            "options": {
+                "A": "Single parents never experience difficulties",
+                "B": "Single parents do not need assistance",
+                "C": "Single parents always have extended family support",
+                "D": "Outcomes also depend on resources, caregiving quality and social support"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-130",
+            "question": "A family is moving from the childbearing stage to the preschool stage. Which change should the nurse anticipate?",
+            "options": {
+                "A": "No change in family responsibilities",
+                "B": "Increasing attention to child development, safety and early learning",
+                "C": "The family no longer requires healthcare",
+                "D": "Parents no longer need health education"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-131",
+            "question": "A mother wants to breastfeed but her relatives insist on giving water to her 2-month-old baby. What is the most appropriate interpretation?",
+            "options": {
+                "A": "Family support is always beneficial",
+                "B": "Cultural beliefs should never be discussed",
+                "C": "Family influence can either promote or undermine appropriate child health practices",
+                "D": "The mother should be excluded from counselling"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-132",
+            "question": "Which intervention is most likely to strengthen a family's ability to support a pregnant woman?",
+            "options": {
+                "A": "Assessing support needs and encouraging appropriate shared responsibilities",
+                "B": "Assigning all duties to the woman",
+                "C": "Preventing relatives from receiving health education",
+                "D": "Ignoring financial and emotional circumstances"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-133",
+            "question": "A family provides excellent material care but does not allow children to express feelings. Which characteristic is lacking?",
+            "options": {
+                "A": "Economic stability",
+                "B": "Recreational activity",
+                "C": "Biological function",
+                "D": "Open communication and emotional support"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-134",
+            "question": "Why should nurses avoid judging a family solely by its structure?",
+            "options": {
+                "A": "Family structure has no relevance to health",
+                "B": "Different structures can provide effective care when relationships, support and resources are adequate",
+                "C": "Only nuclear families can raise healthy children",
+                "D": "Extended families always create conflict"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-135",
+            "question": "A family repeatedly misses antenatal appointments because no one can care for the woman's other children. What is the best nursing interpretation?",
+            "options": {
+                "A": "The woman is necessarily irresponsible",
+                "B": "The family does not value pregnancy",
+                "C": "A practical caregiving barrier is affecting access to healthcare",
+                "D": "Antenatal care is unnecessary"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-136",
+            "question": "A pregnant woman lives with her husband, three children and her husband's parents. What type of family does this describe?",
+            "options": {
+                "A": "Nuclear",
+                "B": "Extended",
+                "C": "Single-parent",
+                "D": "Child-headed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-137",
+            "question": "A 14-year-old girl is responsible for feeding and caring for her two younger siblings because both parents have died. Which family structure is present?",
+            "options": {
+                "A": "Blended",
+                "B": "Nuclear",
+                "C": "Child-headed",
+                "D": "Childless"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-138",
+            "question": "A woman has one child and independently provides the child's daily care following separation from her partner. Which family type is this?",
+            "options": {
+                "A": "Single-parent",
+                "B": "Extended",
+                "C": "Blended",
+                "D": "Nuclear"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-139",
+            "question": "A man marries a woman who has two children from a previous marriage. He also has a child from an earlier relationship. Their household forms a:",
+            "options": {
+                "A": "Child-headed family",
+                "B": "Foster family",
+                "C": "Single-parent family",
+                "D": "Blended family"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-140",
+            "question": "During a home visit, a nurse discovers that a pregnant woman receives no assistance with food, transportation or household activities. Which need should the nurse identify?",
+            "options": {
+                "A": "Recreational need only",
+                "B": "Financial and practical support",
+                "C": "Family identity",
+                "D": "Increased family size"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-141",
+            "question": "A grandmother discourages a pregnant woman from attending hospital because she believes childbirth should always occur at home. What should the nurse do?",
+            "options": {
+                "A": "Insult the grandmother",
+                "B": "Ignore the woman's concerns",
+                "C": "Respectfully educate the family about skilled birth attendance and possible complications",
+                "D": "Agree with the practice"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-142",
+            "question": "A mother notices that her 10-month-old child is not gaining weight and has missed several immunization appointments. Which family responsibility requires attention?",
+            "options": {
+                "A": "Healthcare-seeking and child growth monitoring",
+                "B": "Recreational activities",
+                "C": "Family identity",
+                "D": "Marriage preparation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-143",
+            "question": "A pregnant woman develops convulsions at home. Which family action is most appropriate?",
+            "options": {
+                "A": "Give her food immediately",
+                "B": "Wait for the next antenatal appointment",
+                "C": "Ask neighbours to observe her",
+                "D": "Seek emergency medical assistance immediately"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-144",
+            "question": "Following delivery, a mother is exhausted because she performs all household activities while caring for her newborn. What should the nurse encourage?",
+            "options": {
+                "A": "Avoid all family involvement",
+                "B": "Appropriate sharing of household and newborn-care responsibilities",
+                "C": "Stop breastfeeding",
+                "D": "Prevent the mother from resting"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-145",
+            "question": "A child refuses to communicate with relatives because they frequently ridicule the child's opinions. Which characteristic of a healthy family is lacking?",
+            "options": {
+                "A": "Economic support",
+                "B": "Recreational activity",
+                "C": "Mutual respect and effective communication",
+                "D": "Reproductive function"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-146",
+            "question": "A 4-year-old child in an extended family develops fever. The grandmother wants to use only a traditional remedy, while the mother wants hospital care. What should the nurse prioritize?",
+            "options": {
+                "A": "Assess the child and provide appropriate care while addressing the family's concerns",
+                "B": "Allow the grandmother to make every decision",
+                "C": "Delay treatment until relatives agree",
+                "D": "Ignore the mother"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FAMI-147",
+            "question": "A single mother cannot attend her child's clinic appointment because she has no one to care for her other children. What is the most appropriate nursing intervention?",
+            "options": {
+                "A": "Blame her for missing the appointment",
+                "B": "Discharge the child from follow-up",
+                "C": "Tell her to stop working",
+                "D": "Explore childcare and community support options"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FAMI-148",
+            "question": "A pregnant woman reports severe headache and blurred vision. Her family believes she should sleep and wait until morning. What should the nurse advise?",
+            "options": {
+                "A": "Rest at home for several days",
+                "B": "Obtain urgent medical assessment",
+                "C": "Take an unprescribed medication",
+                "D": "Ignore the symptoms"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FAMI-149",
+            "question": "A 15-year-old caring for younger siblings reports that the youngest child has persistent diarrhoea and reduced urine output. What should the nurse do?",
+            "options": {
+                "A": "Tell the older child to manage it alone",
+                "B": "Give general advice and end the visit",
+                "C": "Arrange urgent assessment of the sick child and assess the household's safeguarding needs",
+                "D": "Blame the older sibling"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FAMI-150",
+            "question": "A family with a newborn asks how they can contribute to the baby's healthy development. Which advice is most appropriate?",
+            "options": {
+                "A": "Provide responsive care, adequate nutrition, immunization and developmental stimulation",
+                "B": "Avoid holding the baby",
+                "C": "Delay all healthcare visits",
+                "D": "Leave the newborn without supervision"
+            },
+            "answer": "A"
+        }
+    ]
+}

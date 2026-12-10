@@ -1,0 +1,2649 @@
+{
+    "course": "mch-i",
+    "topic": "Puerperium",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "PUER-001",
+            "question": "The puerperium begins immediately after the birth of the:",
+            "options": {
+                "A": "Baby's head",
+                "B": "Placenta and membranes",
+                "C": "First breastfeed",
+                "D": "Umbilical cord"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-002",
+            "question": "The puerperium generally continues for approximately:",
+            "options": {
+                "A": "2 weeks",
+                "B": "4 weeks",
+                "C": "6 weeks",
+                "D": "12 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PUER-003",
+            "question": "The puerperium is also commonly referred to as the:",
+            "options": {
+                "A": "First trimester",
+                "B": "Fourth trimester",
+                "C": "Second stage of labour",
+                "D": "Fertile period"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-004",
+            "question": "In many cultures, how many days are traditionally set aside for maternal recovery after childbirth?",
+            "options": {
+                "A": "7 days",
+                "B": "14 days",
+                "C": "21 days",
+                "D": "40 days"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PUER-005",
+            "question": "The main purpose of the puerperium is to allow the woman's body to:",
+            "options": {
+                "A": "Begin another pregnancy immediately",
+                "B": "Recover and readjust after pregnancy and birth",
+                "C": "Stop all hormonal activity",
+                "D": "Permanently stop menstruation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-006",
+            "question": "By approximately which week after birth is a woman generally expected to have recovered sufficiently from pregnancy and parturition?",
+            "options": {
+                "A": "Second week",
+                "B": "Fourth week",
+                "C": "Sixth week",
+                "D": "Twelfth week"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PUER-007",
+            "question": "The term used to describe the rapid reduction in uterine size and return towards the non-pregnant state is:",
+            "options": {
+                "A": "Effacement",
+                "B": "Involution",
+                "C": "Dilatation",
+                "D": "Implantation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-008",
+            "question": "Uterine involution continues until the uterus is no longer palpable above the:",
+            "options": {
+                "A": "Umbilicus",
+                "B": "Xiphisternum",
+                "C": "Symphysis pubis",
+                "D": "Iliac crest"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PUER-009",
+            "question": "Immediately after the placenta is expelled, the uterus contracts to approximately the size of a:",
+            "options": {
+                "A": "Small orange",
+                "B": "Large grapefruit",
+                "C": "Fist-sized apple",
+                "D": "Watermelon"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-010",
+            "question": "Immediately after birth, the uterine fundus is usually located:",
+            "options": {
+                "A": "At the xiphisternum",
+                "B": "Approximately halfway between the symphysis pubis and umbilicus",
+                "C": "Below the symphysis pubis",
+                "D": "At the level of the knees"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-011",
+            "question": "About 6–12 hours after birth, the uterine fundus is normally found at the level of the:",
+            "options": {
+                "A": "Umbilicus",
+                "B": "Xiphisternum",
+                "C": "Symphysis pubis",
+                "D": "Iliac crest"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-012",
+            "question": "After the first 6–12 hours, the fundus normally descends by approximately how much each day?",
+            "options": {
+                "A": "0.2 cm",
+                "B": "1 cm",
+                "C": "3 cm",
+                "D": "5 cm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-013",
+            "question": "According to the notes, the fundus normally descends into the pelvis by approximately the:",
+            "options": {
+                "A": "Third day",
+                "B": "Fifth day",
+                "C": "Tenth day",
+                "D": "Twenty-first day"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PUER-014",
+            "question": "Which of the following is a normal finding during uterine involution?",
+            "options": {
+                "A": "The fundus rises progressively each day",
+                "B": "The uterus gradually decreases in size",
+                "C": "The uterus remains above the umbilicus for six weeks",
+                "D": "The uterus becomes increasingly soft"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-015",
+            "question": "The firm contraction of the uterus after delivery helps to:",
+            "options": {
+                "A": "Increase placental blood flow",
+                "B": "Compress blood vessels at the placental site",
+                "C": "Prevent milk production",
+                "D": "Increase cervical dilatation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-016",
+            "question": "The blood vessels at the placental site are compressed mainly through:",
+            "options": {
+                "A": "Uterine contraction",
+                "B": "Cervical relaxation",
+                "C": "Vaginal expansion",
+                "D": "Bladder distension"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-017",
+            "question": "A uterus that is soft and spongy rather than firm and well contracted is described as:",
+            "options": {
+                "A": "Involuted",
+                "B": "Boggy",
+                "C": "Retracted",
+                "D": "Effaced"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-018",
+            "question": "A boggy uterus accompanied by excessive vaginal bleeding may indicate:",
+            "options": {
+                "A": "Uterine atony",
+                "B": "Normal involution",
+                "C": "Cervical healing",
+                "D": "Breast engorgement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-019",
+            "question": "Uterine atony can lead to:",
+            "options": {
+                "A": "Postpartum haemorrhage",
+                "B": "Postpartum amenorrhoea",
+                "C": "Urinary incontinence",
+                "D": "Breast abscess"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-020",
+            "question": "If the fundus is higher than expected and deviated to the right, the nurse should suspect:",
+            "options": {
+                "A": "A full bladder",
+                "B": "A completely involuted uterus",
+                "C": "Normal cervical closure",
+                "D": "Empty bowel"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-021",
+            "question": "A distended bladder can interfere with uterine contraction because it:",
+            "options": {
+                "A": "Pushes the uterus upward and usually to the right",
+                "B": "Pulls the uterus downward",
+                "C": "Increases the production of progesterone",
+                "D": "Causes the cervix to close rapidly"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-022",
+            "question": "When a full bladder is suspected in a postpartum woman, the appropriate initial action is to:",
+            "options": {
+                "A": "Encourage immediate walking without assessment",
+                "B": "Empty the bladder and reassess the uterus",
+                "C": "Massage the breasts",
+                "D": "Restrict oral fluids"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-023",
+            "question": "If a postpartum woman is unable to pass urine despite a full bladder, the notes indicate that she may require:",
+            "options": {
+                "A": "Nasogastric intubation",
+                "B": "Bladder catheterisation",
+                "C": "Oxygen therapy",
+                "D": "Uterine evacuation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-024",
+            "question": "Breastfeeding hastens uterine involution through the release of:",
+            "options": {
+                "A": "Oestrogen",
+                "B": "Progesterone",
+                "C": "Oxytocin",
+                "D": "Human chorionic gonadotrophin"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PUER-025",
+            "question": "During breastfeeding, oxytocin is released from the:",
+            "options": {
+                "A": "Anterior pituitary",
+                "B": "Posterior pituitary",
+                "C": "Thyroid gland",
+                "D": "Adrenal cortex"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-026",
+            "question": "The pain associated with involutionary uterine contractions is called:",
+            "options": {
+                "A": "Afterpains",
+                "B": "Dysmenorrhoea",
+                "C": "Neuralgia",
+                "D": "Episiotomy pain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-027",
+            "question": "Afterpains usually last for approximately:",
+            "options": {
+                "A": "2–3 hours",
+                "B": "2–3 days",
+                "C": "2–3 weeks",
+                "D": "6 weeks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-028",
+            "question": "Afterpains are commonly associated with:",
+            "options": {
+                "A": "Primigravidity only",
+                "B": "Multiparity and breastfeeding",
+                "C": "Caesarean birth only",
+                "D": "Non-lactation only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-029",
+            "question": "The release of oxytocin during the let-down response contributes to afterpains by causing:",
+            "options": {
+                "A": "Uterine contraction",
+                "B": "Cervical dilatation",
+                "C": "Reduced uterine tone",
+                "D": "Bladder relaxation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-030",
+            "question": "Which of the following is a factor that may retard uterine involution?",
+            "options": {
+                "A": "Early breastfeeding",
+                "B": "Prolonged labour",
+                "C": "Regular bladder emptying",
+                "D": "Effective uterine contraction"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-031",
+            "question": "Prolonged labour may retard involution because the uterine muscles become:",
+            "options": {
+                "A": "Permanently enlarged",
+                "B": "Relaxed after prolonged contraction",
+                "C": "More vascular and stronger",
+                "D": "Completely paralysed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-032",
+            "question": "Anaesthesia may retard uterine involution because it can cause:",
+            "options": {
+                "A": "Increased uterine tone",
+                "B": "Muscle relaxation",
+                "C": "Increased cervical mucus",
+                "D": "Increased milk production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-033",
+            "question": "Difficult birth may delay uterine involution because:",
+            "options": {
+                "A": "The uterus may be manipulated excessively",
+                "B": "The placenta always heals immediately",
+                "C": "The bladder becomes smaller",
+                "D": "The uterus stops receiving blood"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-034",
+            "question": "Grand multiparity may retard uterine involution because repeated pregnancies cause:",
+            "options": {
+                "A": "Reduced uterine stretching",
+                "B": "Repeated uterine distension and diminished muscle tone",
+                "C": "Permanent cervical closure",
+                "D": "Increased pelvic floor strength"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-035",
+            "question": "A full bladder retards uterine involution mainly by:",
+            "options": {
+                "A": "Improving uterine contraction",
+                "B": "Pushing the uterus upward and interfering with contraction",
+                "C": "Increasing oxytocin release",
+                "D": "Reducing vaginal discharge"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-036",
+            "question": "Even small amounts of retained placental tissue may retard involution because they:",
+            "options": {
+                "A": "Interfere with the uterus remaining firmly contracted",
+                "B": "Increase uterine muscle strength",
+                "C": "Accelerate placental-site healing",
+                "D": "Prevent all postpartum bleeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-037",
+            "question": "Infection may retard uterine involution because inflammation interferes with the uterus's ability to:",
+            "options": {
+                "A": "Produce colostrum",
+                "B": "Contract effectively",
+                "C": "Close the vagina",
+                "D": "Produce red blood cells"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-038",
+            "question": "Which of the following may cause overdistension of the uterus and slower involution?",
+            "options": {
+                "A": "Multiple gestation",
+                "B": "Early ambulation",
+                "C": "Breastfeeding",
+                "D": "Regular urination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-039",
+            "question": "Excessive stretching of the uterus during pregnancy may occur with:",
+            "options": {
+                "A": "Hydramnios",
+                "B": "Mild nausea",
+                "C": "Vaginal dryness",
+                "D": "Low maternal pulse rate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-040",
+            "question": "Subinvolution refers to:",
+            "options": {
+                "A": "Faster-than-normal uterine reduction",
+                "B": "Slowing or delay in the descent and reduction of the uterus",
+                "C": "Complete closure of the cervix",
+                "D": "Normal onset of menstruation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-041",
+            "question": "The discharge through which the uterus removes debris remaining after birth is called:",
+            "options": {
+                "A": "Amniotic fluid",
+                "B": "Lochia",
+                "C": "Colostrum",
+                "D": "Meconium"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-042",
+            "question": "Lochia is classified mainly according to its:",
+            "options": {
+                "A": "Smell alone",
+                "B": "Appearance and contents",
+                "C": "Temperature",
+                "D": "Volume of breast milk"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-043",
+            "question": "Lochia rubra is usually:",
+            "options": {
+                "A": "Creamy white",
+                "B": "Pinkish",
+                "C": "Dark red",
+                "D": "Greenish"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PUER-044",
+            "question": "Lochia rubra commonly occurs during the first:",
+            "options": {
+                "A": "2–3 days after birth",
+                "B": "7–10 days after birth",
+                "C": "2–3 weeks after birth",
+                "D": "5–6 weeks after birth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-045",
+            "question": "Which of the following may be found in lochia rubra?",
+            "options": {
+                "A": "Erythrocytes and shreds of decidua",
+                "B": "Only breast milk",
+                "C": "Only cervical mucus",
+                "D": "Only leukocytes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-046",
+            "question": "Small clots in lochia during the first few days after birth may occur because of:",
+            "options": {
+                "A": "Pooling of blood in the upper vagina",
+                "B": "Complete uterine involution",
+                "C": "Increased milk production",
+                "D": "Cervical closure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-047",
+            "question": "A few small clots in lochia during the early postpartum days are generally:",
+            "options": {
+                "A": "Always evidence of sepsis",
+                "B": "Common, particularly in the first few days",
+                "C": "Proof of retained urine",
+                "D": "A sign that menstruation has returned"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-048",
+            "question": "Which type of clot in lochia should be investigated without delay?",
+            "options": {
+                "A": "A very small clot",
+                "B": "A clot no larger than a nickel",
+                "C": "A large, plum-sized clot",
+                "D": "Any microscopic clot"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PUER-049",
+            "question": "Lochia serosa is typically:",
+            "options": {
+                "A": "Bright red",
+                "B": "Pinkish",
+                "C": "Green",
+                "D": "Black"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-050",
+            "question": "Lochia serosa usually flows from approximately:",
+            "options": {
+                "A": "Day 1 to day 2",
+                "B": "Day 3 to day 10",
+                "C": "Day 14 to day 21",
+                "D": "Week 5 to week 6"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-051",
+            "question": "Immediately after childbirth, the cervix is usually described as:",
+            "options": {
+                "A": "Firm and closed",
+                "B": "Spongy, flabby and formless",
+                "C": "Hard and rigid",
+                "D": "Completely healed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-052",
+            "question": "Following birth, the external os of the cervix is often:",
+            "options": {
+                "A": "Perfectly round and smooth",
+                "B": "Markedly irregular",
+                "C": "Completely closed",
+                "D": "Unchanged from pregnancy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-053",
+            "question": "The external os of the cervix usually admits how many fingers for a few days after birth?",
+            "options": {
+                "A": "One finger",
+                "B": "Two fingers",
+                "C": "Three fingers",
+                "D": "Four fingers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-054",
+            "question": "By the end of the first week after birth, the cervical os usually admits only:",
+            "options": {
+                "A": "Two fingers",
+                "B": "One finger",
+                "C": "A fist",
+                "D": "Three fingers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-055",
+            "question": "Following the first childbirth, the shape of the external cervical os changes permanently from a round opening to a:",
+            "options": {
+                "A": "Circular opening",
+                "B": "Transverse slit",
+                "C": "Vertical slit",
+                "D": "Completely sealed opening"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-056",
+            "question": "The characteristic slit-like or fish-mouth appearance of the external os is associated with a:",
+            "options": {
+                "A": "Nulliparous woman",
+                "B": "Multiparous woman",
+                "C": "Woman who has never menstruated",
+                "D": "Woman in early pregnancy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-057",
+            "question": "Following birth, the vagina may appear:",
+            "options": {
+                "A": "Dry and pale only",
+                "B": "Oedematous and bruised",
+                "C": "Completely healed and unchanged",
+                "D": "Narrower than before pregnancy immediately"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-058",
+            "question": "Small superficial lacerations may be observed in the vagina after childbirth because of:",
+            "options": {
+                "A": "Breast engorgement",
+                "B": "Trauma during delivery",
+                "C": "Hormonal suppression",
+                "D": "Reduced blood volume"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-059",
+            "question": "The vaginal rugae that were obliterated during pregnancy and childbirth gradually:",
+            "options": {
+                "A": "Disappear permanently in every woman",
+                "B": "Return",
+                "C": "Become cervical mucus",
+                "D": "Turn into scar tissue"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-060",
+            "question": "Bruising of the vagina following birth is mainly caused by:",
+            "options": {
+                "A": "Pelvic congestion and trauma",
+                "B": "Reduced progesterone alone",
+                "C": "Increased milk production",
+                "D": "Bladder distension"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-061",
+            "question": "The torn hymen heals irregularly, leaving small tags known as:",
+            "options": {
+                "A": "Operculum",
+                "B": "Carunculae myrtiformes",
+                "C": "Decidua basalis",
+                "D": "Montgomery tubercles"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-062",
+            "question": "The size of the vagina decreases and the rugae return within approximately:",
+            "options": {
+                "A": "1–2 days",
+                "B": "3–4 weeks",
+                "C": "3–4 months",
+                "D": "1 year"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-063",
+            "question": "Compared with a nulliparous woman, the labia majora and labia minora of a woman who has given birth are generally more:",
+            "options": {
+                "A": "Rigid",
+                "B": "Flaccid",
+                "C": "Vascularly inactive",
+                "D": "Enlarged permanently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-064",
+            "question": "Vaginal tone and contractility may be improved through:",
+            "options": {
+                "A": "Restriction of movement",
+                "B": "Perineal tightening exercises",
+                "C": "Avoidance of all exercise",
+                "D": "Prolonged bed rest"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-065",
+            "question": "Perineal tightening exercises that may improve vaginal tone are commonly called:",
+            "options": {
+                "A": "Breathing exercises",
+                "B": "Kegel exercises",
+                "C": "Passive range-of-motion exercises",
+                "D": "Abdominal thrusts"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-066",
+            "question": "During the early postpartum period, the perineal tissues may appear:",
+            "options": {
+                "A": "Dry and hardened",
+                "B": "Oedematous and bruised",
+                "C": "Completely healed",
+                "D": "Pale and insensitive"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-067",
+            "question": "If an episiotomy or perineal laceration is present, the wound edges should be:",
+            "options": {
+                "A": "Kept widely separated",
+                "B": "Drawn together",
+                "C": "Exposed to contamination",
+                "D": "Reopened daily"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-068",
+            "question": "Ecchymosis around a perineal wound may:",
+            "options": {
+                "A": "Delay healing",
+                "B": "Prevent all bleeding",
+                "C": "Guarantee wound closure",
+                "D": "Indicate normal lactation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-069",
+            "question": "Initial healing of an episiotomy or perineal laceration usually occurs within:",
+            "options": {
+                "A": "2–3 days",
+                "B": "2–3 weeks",
+                "C": "6–8 weeks",
+                "D": "6 months"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-070",
+            "question": "Complete healing of an episiotomy or laceration may take up to:",
+            "options": {
+                "A": "1 week",
+                "B": "2 weeks",
+                "C": "4–6 months",
+                "D": "2 years"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PUER-071",
+            "question": "In the early postpartum period, the breasts initially feel soft and secrete:",
+            "options": {
+                "A": "Mature milk",
+                "B": "Colostrum",
+                "C": "Lochia",
+                "D": "Amniotic fluid"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-072",
+            "question": "Colostrum is commonly described as a:",
+            "options": {
+                "A": "Thick, dark-red fluid",
+                "B": "Thin, yellow fluid",
+                "C": "Clear, watery fluid",
+                "D": "Greenish discharge"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-073",
+            "question": "The breasts usually begin to feel full, firm and warm as milk production increases around the:",
+            "options": {
+                "A": "First postpartum day",
+                "B": "Third postpartum day",
+                "C": "Tenth postpartum day",
+                "D": "Sixth postpartum week"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-074",
+            "question": "Breast fullness and engorgement may make the breasts feel:",
+            "options": {
+                "A": "Soft and empty",
+                "B": "Tender, hard and tense",
+                "C": "Cold and completely painless",
+                "D": "Smaller and flaccid"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-075",
+            "question": "A low-grade temperature below 38.3°C may occur during breast filling, usually between:",
+            "options": {
+                "A": "Days 1 and 2",
+                "B": "Days 2 and 5",
+                "C": "Days 7 and 10",
+                "D": "Weeks 2 and 3"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-076",
+            "question": "According to the notes, a low-grade temperature associated with breast filling should not last longer than:",
+            "options": {
+                "A": "6 hours",
+                "B": "12 hours",
+                "C": "24 hours",
+                "D": "72 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PUER-077",
+            "question": "The return of ovulation and menstruation after childbirth varies according to:",
+            "options": {
+                "A": "The baby's birth weight alone",
+                "B": "Individual factors and breastfeeding",
+                "C": "The mother's blood group",
+                "D": "The method of delivery alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-078",
+            "question": "Ovulation is directly associated with a rise in the serum level of:",
+            "options": {
+                "A": "Progesterone",
+                "B": "Prolactin",
+                "C": "Oxytocin",
+                "D": "Human chorionic gonadotrophin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-079",
+            "question": "In approximately 70% of non-lactating mothers, menstruation generally returns as soon as:",
+            "options": {
+                "A": "2 weeks",
+                "B": "7 weeks",
+                "C": "6 months",
+                "D": "1 year"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-080",
+            "question": "In all non-lactating mothers, menstruation generally returns by approximately:",
+            "options": {
+                "A": "4 weeks",
+                "B": "8 weeks",
+                "C": "12 weeks",
+                "D": "6 months"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PUER-081",
+            "question": "In approximately 70% of breastfeeding mothers, menstruation may be delayed for as long as:",
+            "options": {
+                "A": "3 months",
+                "B": "6 months",
+                "C": "1 year",
+                "D": "3 years"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PUER-082",
+            "question": "In breastfeeding mothers, the return of ovulation and menstruation is usually:",
+            "options": {
+                "A": "Immediate",
+                "B": "Prolonged",
+                "C": "Unrelated to breastfeeding",
+                "D": "Permanently suppressed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-083",
+            "question": "Suckling by the infant affects the production of:",
+            "options": {
+                "A": "Gonadotrophin-releasing hormone",
+                "B": "Thyroxine only",
+                "C": "Adrenaline",
+                "D": "Human placental lactogen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-084",
+            "question": "The alteration in gonadotrophin-releasing hormone production associated with suckling is thought to cause:",
+            "options": {
+                "A": "Menorrhagia",
+                "B": "Amenorrhoea",
+                "C": "Dysmenorrhoea",
+                "D": "Early menopause"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-085",
+            "question": "Following pregnancy, the uterine ligaments require time to:",
+            "options": {
+                "A": "Become permanently rigid",
+                "B": "Recover their length",
+                "C": "Produce milk",
+                "D": "Close the cervix"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-086",
+            "question": "After childbirth, the abdominal wall may initially appear:",
+            "options": {
+                "A": "Tight and rigid",
+                "B": "Loose and flabby",
+                "C": "Permanently contracted",
+                "D": "Completely unchanged"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-087",
+            "question": "The abdominal wall may respond to exercise and improve within approximately:",
+            "options": {
+                "A": "1–2 weeks",
+                "B": "2–3 months",
+                "C": "6–8 months",
+                "D": "2 years"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-088",
+            "question": "Which woman may have difficulty regaining good abdominal muscle tone after childbirth?",
+            "options": {
+                "A": "A woman with good muscle tone before pregnancy",
+                "B": "A grand multipara with an overdistended abdomen",
+                "C": "A woman who breastfeeds",
+                "D": "A woman who delivers at term"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-089",
+            "question": "Diastasis recti refers to:",
+            "options": {
+                "A": "Separation of the abdominal muscles",
+                "B": "Infection of the uterine lining",
+                "C": "Separation of the placenta",
+                "D": "Inflammation of the bladder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-090",
+            "question": "Diastasis recti may occur during pregnancy, especially in women with:",
+            "options": {
+                "A": "Strong abdominal muscles",
+                "B": "Poor abdominal muscle tone",
+                "C": "Low blood pressure",
+                "D": "Increased vaginal acidity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-091",
+            "question": "According to the notes, diastasis recti responds well to:",
+            "options": {
+                "A": "Complete bed rest",
+                "B": "Exercise",
+                "C": "Fluid restriction",
+                "D": "Avoidance of movement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-092",
+            "question": "The stretched abdominal wall and ligaments are examples of tissues that undergo:",
+            "options": {
+                "A": "Postpartum recovery",
+                "B": "Permanent degeneration",
+                "C": "Immediate calcification",
+                "D": "Complete loss of elasticity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-093",
+            "question": "Following birth, the bowels may tend to be sluggish because of the lingering effects of:",
+            "options": {
+                "A": "Oestrogen",
+                "B": "Progesterone",
+                "C": "Oxytocin",
+                "D": "Prolactin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-094",
+            "question": "Reduced bowel activity after childbirth may also be associated with:",
+            "options": {
+                "A": "Increased abdominal muscle tone",
+                "B": "Decreased abdominal muscle tone",
+                "C": "Increased intestinal peristalsis",
+                "D": "Increased gastric emptying in every woman"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-095",
+            "question": "Which of the following is commonly experienced by a mother after childbirth?",
+            "options": {
+                "A": "Reduced thirst",
+                "B": "Increased hunger and thirst",
+                "C": "Permanent loss of appetite",
+                "D": "Complete inability to digest food"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-096",
+            "question": "Drinking adequate fluids after childbirth helps replace fluids lost during labour through:",
+            "options": {
+                "A": "Urination and perspiration",
+                "B": "Menstruation only",
+                "C": "Breast milk alone",
+                "D": "Vomiting only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-097",
+            "question": "After a caesarean birth, bowel tone may take a few days to recover, especially when:",
+            "options": {
+                "A": "Local anaesthesia was used",
+                "B": "General anaesthesia was used",
+                "C": "The mother breastfeeds",
+                "D": "The mother drinks water"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-098",
+            "question": "Following childbirth, the bladder may have increased capacity, reduced sensitivity to filling and:",
+            "options": {
+                "A": "Increased sensation of fullness",
+                "B": "A decreased sensation of bladder filling",
+                "C": "Complete absence of urine production",
+                "D": "Permanent loss of bladder capacity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-099",
+            "question": "A postpartum woman may be at risk of bladder overdistension because she may have:",
+            "options": {
+                "A": "Increased sensitivity to bladder pressure",
+                "B": "Reduced sensation of bladder filling",
+                "C": "Increased uterine contraction",
+                "D": "Increased vaginal rugae"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-100",
+            "question": "Urinary output commonly increases during the first 12–24 hours after childbirth because of:",
+            "options": {
+                "A": "Puerperal diuresis",
+                "B": "Reduced kidney filtration",
+                "C": "Increased progesterone",
+                "D": "Cervical effacement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-101",
+            "question": "The two major categories of physiological changes that occur during the puerperium are:",
+            "options": {
+                "A": "Primary and secondary changes",
+                "B": "Retrogressive and progressive changes",
+                "C": "Acute and chronic changes",
+                "D": "Maternal and fetal changes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-102",
+            "question": "Retrogressive changes during the puerperium refer to changes involving:",
+            "options": {
+                "A": "Development of new breast tissue only",
+                "B": "Return of body systems towards their pre-pregnancy state",
+                "C": "Growth of the placenta",
+                "D": "Continued enlargement of the uterus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-103",
+            "question": "Progressive changes during the puerperium are mainly associated with:",
+            "options": {
+                "A": "Lactation and the return of menstrual flow",
+                "B": "Complete cessation of hormone production",
+                "C": "Permanent enlargement of the uterus",
+                "D": "Loss of breast tissue"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-104",
+            "question": "Following placental separation, which hormone decreases significantly?",
+            "options": {
+                "A": "Human chorionic gonadotrophin",
+                "B": "Oxytocin",
+                "C": "Prolactin",
+                "D": "Insulin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-105",
+            "question": "Which group of hormones decreases after placental separation?",
+            "options": {
+                "A": "Oestrogen, progesterone, hCG and human placental lactogen",
+                "B": "Oxytocin, prolactin and insulin",
+                "C": "FSH, LH and oxytocin",
+                "D": "Thyroxine, insulin and adrenaline"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-106",
+            "question": "The fall in placental hormones after delivery has a major influence on the secretion of:",
+            "options": {
+                "A": "Prolactin",
+                "B": "Thyroxine",
+                "C": "Adrenaline",
+                "D": "Cortisol"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-107",
+            "question": "Prolactin is secreted by the:",
+            "options": {
+                "A": "Posterior pituitary gland",
+                "B": "Anterior pituitary gland",
+                "C": "Thyroid gland",
+                "D": "Adrenal medulla"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-108",
+            "question": "The placenta site may take up to how long to heal completely?",
+            "options": {
+                "A": "1 week",
+                "B": "2 weeks",
+                "C": "4 weeks",
+                "D": "6 weeks"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PUER-109",
+            "question": "The placental site heals mainly through:",
+            "options": {
+                "A": "Formation of a permanent fibrous scar",
+                "B": "Exfoliation and growth of endometrial tissue",
+                "C": "Calcification of the uterus",
+                "D": "Closure of the fallopian tubes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-110",
+            "question": "Exfoliation of the placental site is important because it prevents:",
+            "options": {
+                "A": "Formation of a fibrous scar that could limit future implantation",
+                "B": "Production of breast milk",
+                "C": "Return of ovulation",
+                "D": "Cervical dilatation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-111",
+            "question": "Within approximately 48–72 hours after birth, the decidua differentiates into:",
+            "options": {
+                "A": "Two layers",
+                "B": "Three layers",
+                "C": "Four layers",
+                "D": "Five layers"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-112",
+            "question": "The outermost layer of the decidua after childbirth becomes:",
+            "options": {
+                "A": "Vascularised muscle",
+                "B": "Necrotic and sloughed off in the lochia",
+                "C": "Permanent uterine tissue",
+                "D": "Placental tissue"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-113",
+            "question": "The vital signs of a postpartum woman are monitored mainly to assess:",
+            "options": {
+                "A": "Only breast milk production",
+                "B": "Maternal recovery and possible complications",
+                "C": "The baby's gestational age",
+                "D": "The return of fertility alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-114",
+            "question": "A postpartum woman may experience a temporary increase in pulse rate due to:",
+            "options": {
+                "A": "Blood loss or physiological adjustment",
+                "B": "Increased progesterone production",
+                "C": "Cervical closure",
+                "D": "Increased uterine size"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-115",
+            "question": "A persistently elevated pulse rate in a postpartum woman should raise suspicion of:",
+            "options": {
+                "A": "Postpartum haemorrhage or infection",
+                "B": "Normal uterine involution only",
+                "C": "Return of menstruation",
+                "D": "Breast milk let-down"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-116",
+            "question": "Which vital sign is particularly important to monitor for possible postpartum infection?",
+            "options": {
+                "A": "Temperature",
+                "B": "Height",
+                "C": "Visual acuity",
+                "D": "Body mass index"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-117",
+            "question": "A postpartum woman who develops a fever with uterine tenderness should be assessed for:",
+            "options": {
+                "A": "Uterine infection",
+                "B": "Normal lactation",
+                "C": "Diastasis recti",
+                "D": "Normal lochia alba"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-118",
+            "question": "Following childbirth, the blood volume gradually returns towards normal partly through:",
+            "options": {
+                "A": "Continued placental circulation",
+                "B": "Diuresis and diaphoresis",
+                "C": "Increased fluid retention",
+                "D": "Reduced urine production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-119",
+            "question": "The increased urine production that helps remove excess fluid after childbirth is called:",
+            "options": {
+                "A": "Polyhydramnios",
+                "B": "Puerperal diuresis",
+                "C": "Dysuria",
+                "D": "Oliguria"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-120",
+            "question": "Haematocrit may gradually rise during the puerperium because:",
+            "options": {
+                "A": "Excess plasma fluid is excreted",
+                "B": "Red blood cells are completely destroyed",
+                "C": "Blood volume continuously increases",
+                "D": "The placenta continues to circulate blood"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-121",
+            "question": "Following delivery, the blood that previously circulated through the placenta is:",
+            "options": {
+                "A": "Lost entirely from the maternal circulation",
+                "B": "Returned to the maternal circulation",
+                "C": "Converted into breast milk",
+                "D": "Stored in the uterus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-122",
+            "question": "The return of placental blood to the maternal circulation initially causes:",
+            "options": {
+                "A": "A temporary increase in maternal circulating blood volume",
+                "B": "Complete cessation of cardiac activity",
+                "C": "A permanent decrease in cardiac output",
+                "D": "Reduced venous return"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-123",
+            "question": "During the puerperium, cardiac workload gradually:",
+            "options": {
+                "A": "Increases indefinitely",
+                "B": "Decreases towards pre-pregnancy levels",
+                "C": "Remains at pregnancy levels permanently",
+                "D": "Stops completely"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-124",
+            "question": "Increased urine production during the puerperium helps the body to eliminate:",
+            "options": {
+                "A": "Excess fluid accumulated during pregnancy",
+                "B": "Red blood cells",
+                "C": "Placental tissue",
+                "D": "Cervical mucus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-125",
+            "question": "A postpartum woman who experiences chest pain, breathlessness and tachycardia requires assessment because these may indicate:",
+            "options": {
+                "A": "Venous thromboembolism or another serious cardiovascular problem",
+                "B": "Normal breast engorgement",
+                "C": "Normal cervical closure",
+                "D": "Physiological weight loss only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-126",
+            "question": "During the puerperium, the woman remains relatively hypercoagulable, meaning that her blood has an increased tendency to:",
+            "options": {
+                "A": "Clot",
+                "B": "Become diluted",
+                "C": "Stop circulating",
+                "D": "Lose all platelets"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-127",
+            "question": "Which of the following increases the risk of venous thromboembolism during the postpartum period?",
+            "options": {
+                "A": "Early ambulation",
+                "B": "Immobility",
+                "C": "Adequate hydration",
+                "D": "Regular movement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-128",
+            "question": "Which combination contains recognised risk factors for postpartum venous thromboembolism?",
+            "options": {
+                "A": "Immobility, obesity, infection and dehydration",
+                "B": "Breastfeeding, adequate rest and hydration",
+                "C": "Early ambulation and balanced diet",
+                "D": "Normal lochia and uterine involution"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-129",
+            "question": "Early ambulation is encouraged after childbirth mainly to:",
+            "options": {
+                "A": "Prevent venous stasis and blood clot formation",
+                "B": "Increase uterine bleeding",
+                "C": "Delay bowel activity",
+                "D": "Prevent breast milk production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-130",
+            "question": "A postpartum woman who remains in bed for prolonged periods is at increased risk of:",
+            "options": {
+                "A": "Deep vein thrombosis",
+                "B": "Cervical effacement",
+                "C": "Lochia alba",
+                "D": "Increased milk production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-131",
+            "question": "Weight loss after childbirth occurs partly because of the:",
+            "options": {
+                "A": "Delivery of the baby, placenta and amniotic fluid",
+                "B": "Increase in placental hormones",
+                "C": "Enlargement of the uterus",
+                "D": "Increased blood volume"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-132",
+            "question": "Additional postpartum weight loss occurs through:",
+            "options": {
+                "A": "Diuresis and lochia flow",
+                "B": "Increased fluid retention",
+                "C": "Reduced urine production",
+                "D": "Increased appetite alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-133",
+            "question": "The rapid loss of excess fluid after delivery contributes to:",
+            "options": {
+                "A": "Postpartum weight reduction",
+                "B": "Increased uterine size",
+                "C": "Permanent hypertension",
+                "D": "Reduced kidney function"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-134",
+            "question": "Postpartum chills may occur shortly after delivery and are commonly associated with:",
+            "options": {
+                "A": "Physiological changes following childbirth",
+                "B": "Permanent infection in every woman",
+                "C": "Breast abscess",
+                "D": "Uterine rupture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-135",
+            "question": "Postpartum chills should be distinguished from chills associated with:",
+            "options": {
+                "A": "Fever and infection",
+                "B": "Normal hunger",
+                "C": "Breastfeeding",
+                "D": "Mild fatigue"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-136",
+            "question": "Postpartum diaphoresis refers to:",
+            "options": {
+                "A": "Excessive sweating after childbirth",
+                "B": "Painful urination",
+                "C": "Heavy vaginal bleeding",
+                "D": "Breast inflammation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-137",
+            "question": "Postpartum diaphoresis helps the woman eliminate:",
+            "options": {
+                "A": "Excess fluid accumulated during pregnancy",
+                "B": "Placental hormones through the skin only",
+                "C": "Red blood cells",
+                "D": "Cervical mucus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-138",
+            "question": "A woman may experience excessive sweating during the puerperium particularly:",
+            "options": {
+                "A": "At night",
+                "B": "Only during labour",
+                "C": "Only during menstruation",
+                "D": "Only while breastfeeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-139",
+            "question": "The gradual return of the skin's pregnancy-related pigmentation towards normal is an example of:",
+            "options": {
+                "A": "Retrogressive change",
+                "B": "Progressive change",
+                "C": "Pathological change",
+                "D": "Congenital change"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-140",
+            "question": "Which of the following is an example of a retrogressive skin change?",
+            "options": {
+                "A": "Gradual fading of chloasma",
+                "B": "Development of new breast tissue",
+                "C": "Increased breast milk production",
+                "D": "Return of menstrual flow"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-141",
+            "question": "Linea nigra refers to:",
+            "options": {
+                "A": "Pigmentation on the abdomen",
+                "B": "Stretch marks on the breast",
+                "C": "Redness of the cervix",
+                "D": "Swelling of the vulva"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-142",
+            "question": "Chloasma is commonly described as:",
+            "options": {
+                "A": "Pigmentation on the face and neck",
+                "B": "Swelling of the lower limbs",
+                "C": "Bruising of the vagina",
+                "D": "A red discharge after birth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-143",
+            "question": "Striae gravidarum refers to:",
+            "options": {
+                "A": "Stretch marks",
+                "B": "Varicose veins",
+                "C": "Breast engorgement",
+                "D": "Uterine contractions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-144",
+            "question": "The gradual return of abdominal muscle tone during the puerperium is an example of:",
+            "options": {
+                "A": "Retrogressive change",
+                "B": "Progressive change",
+                "C": "Pathological change",
+                "D": "Placental change"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-145",
+            "question": "The return of varicosities towards their pre-pregnancy appearance is an example of:",
+            "options": {
+                "A": "Retrogressive change",
+                "B": "Progressive change",
+                "C": "Cervical change",
+                "D": "Endocrine failure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-146",
+            "question": "The gradual return of ovulation following the fall in pregnancy hormones is associated with increased production of:",
+            "options": {
+                "A": "Follicle-stimulating hormone",
+                "B": "Human placental lactogen",
+                "C": "Human chorionic gonadotrophin",
+                "D": "Progesterone from the placenta"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-147",
+            "question": "The return of the menstrual cycle after childbirth is an example of:",
+            "options": {
+                "A": "Progressive change",
+                "B": "Retrogressive change",
+                "C": "Placental separation",
+                "D": "Uterine atony"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-148",
+            "question": "The increase in breast tissue and milk formation during the puerperium is an example of:",
+            "options": {
+                "A": "Progressive change",
+                "B": "Retrogressive change",
+                "C": "Cervical involution",
+                "D": "Haematological change"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-149",
+            "question": "The accumulation of fluid in breast tissue in preparation for breastfeeding is associated with:",
+            "options": {
+                "A": "Progressive postpartum changes",
+                "B": "Complete uterine involution",
+                "C": "Return of the cervix to its original shape",
+                "D": "Loss of all pregnancy hormones"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-150",
+            "question": "Which statement best distinguishes retrogressive from progressive changes during the puerperium?",
+            "options": {
+                "A": "Retrogressive changes restore the body towards its pre-pregnancy state, while progressive changes support lactation and reproductive recovery",
+                "B": "Both involve only uterine contraction",
+                "C": "Progressive changes occur only during labour",
+                "D": "Retrogressive changes involve only psychological adjustment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-151",
+            "question": "The postpartum period is a time of transition for:",
+            "options": {
+                "A": "The mother alone",
+                "B": "The newborn alone",
+                "C": "The mother and her family",
+                "D": "The healthcare workers alone"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PUER-152",
+            "question": "During the postpartum period, each family member must adjust to:",
+            "options": {
+                "A": "The cessation of all family responsibilities",
+                "B": "The arrival of the newborn",
+                "C": "The mother's return to work",
+                "D": "The end of breastfeeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-153",
+            "question": "Which of the following is a common psychological experience during the postpartum period?",
+            "options": {
+                "A": "Happiness and relief",
+                "B": "Permanent emotional detachment",
+                "C": "Complete absence of anxiety",
+                "D": "Loss of all maternal interest"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-154",
+            "question": "The first phase of the postpartum period is called:",
+            "options": {
+                "A": "Taking hold",
+                "B": "Letting go",
+                "C": "Taking in",
+                "D": "Mutual regulation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PUER-155",
+            "question": "The taking-in phase generally occurs during:",
+            "options": {
+                "A": "The first 1–2 days after delivery",
+                "B": "Days 2–7 after delivery",
+                "C": "After 2 weeks",
+                "D": "After 3 months"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-156",
+            "question": "During the taking-in phase, the mother commonly assumes a:",
+            "options": {
+                "A": "Highly independent role",
+                "B": "Passive role and dependence on others for care",
+                "C": "Completely detached role",
+                "D": "Teaching role towards other mothers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-157",
+            "question": "Which activity is characteristic of the taking-in phase?",
+            "options": {
+                "A": "Assuming full responsibility for newborn care immediately",
+                "B": "Verbalising the labour and birth experience",
+                "C": "Returning to employment",
+                "D": "Rejecting all assistance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-158",
+            "question": "A mother who repeatedly talks about her labour and delivery is likely demonstrating behaviour associated with:",
+            "options": {
+                "A": "Taking-in phase",
+                "B": "Letting-go phase",
+                "C": "Mutual regulation phase",
+                "D": "Postpartum depression"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-159",
+            "question": "The taking-hold phase generally occurs between:",
+            "options": {
+                "A": "The first 12 hours",
+                "B": "2–7 days after delivery",
+                "C": "2–4 weeks after delivery",
+                "D": "3–10 months after delivery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-160",
+            "question": "A major characteristic of the taking-hold phase is:",
+            "options": {
+                "A": "Increased independence in self-care",
+                "B": "Complete dependence on others",
+                "C": "Rejection of the newborn",
+                "D": "Loss of interest in infant care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-161",
+            "question": "During the taking-hold phase, the mother commonly shows:",
+            "options": {
+                "A": "Strong interest in caring for the newborn",
+                "B": "No interest in learning newborn care",
+                "C": "Complete confidence without assistance",
+                "D": "A desire to avoid the infant"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-162",
+            "question": "A mother who is eager to care for her newborn but doubts her ability to do so is most likely in the:",
+            "options": {
+                "A": "Taking-in phase",
+                "B": "Taking-hold phase",
+                "C": "Letting-go phase",
+                "D": "Menstrual phase"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-163",
+            "question": "The letting-go phase generally occurs at approximately:",
+            "options": {
+                "A": "1 day after delivery",
+                "B": "3 days after delivery",
+                "C": "7 days after delivery",
+                "D": "6 weeks after delivery"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PUER-164",
+            "question": "The letting-go phase involves:",
+            "options": {
+                "A": "Refusal to accept the newborn",
+                "B": "Adaptation to parenthood and acceptance of the new role",
+                "C": "Dependence on others for all care",
+                "D": "Repeated recollection of labour only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-165",
+            "question": "During the letting-go phase, the mother begins to recognise the newborn as:",
+            "options": {
+                "A": "An extension of herself",
+                "B": "A separate individual",
+                "C": "A temporary responsibility",
+                "D": "A replacement for family members"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-166",
+            "question": "Which of the following is a task of the letting-go phase?",
+            "options": {
+                "A": "Assuming responsibility for the newborn",
+                "B": "Avoiding interaction with the newborn",
+                "C": "Remaining completely dependent",
+                "D": "Recalling labour without accepting the baby"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-167",
+            "question": "Maternal role attainment refers to the process by which a woman:",
+            "options": {
+                "A": "Learns mothering behaviours and becomes comfortable with her maternal identity",
+                "B": "Returns to menstruation",
+                "C": "Completes uterine involution",
+                "D": "Stops needing family support"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-168",
+            "question": "Maternal role attainment was proposed by:",
+            "options": {
+                "A": "Dorothea Orem",
+                "B": "Ramona Mercer",
+                "C": "Erik Erikson",
+                "D": "Jean Piaget"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-169",
+            "question": "According to the notes, maternal role attainment usually occurs within:",
+            "options": {
+                "A": "1–2 weeks",
+                "B": "3–10 months after birth",
+                "C": "2–3 years",
+                "D": "5 years"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-170",
+            "question": "Ramona Mercer proposed replacing the term maternal role attainment with:",
+            "options": {
+                "A": "Maternal adaptation",
+                "B": "Becoming a mother",
+                "C": "Maternal attachment disorder",
+                "D": "Family adjustment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-171",
+            "question": "The term becoming a mother emphasises:",
+            "options": {
+                "A": "A fixed role that never changes",
+                "B": "The dynamic transformation and evolution of a woman's identity",
+                "C": "Only the physical changes after delivery",
+                "D": "The end of maternal responsibilities"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-172",
+            "question": "Postpartum blues are also known as:",
+            "options": {
+                "A": "Menopause blues",
+                "B": "Maternity blues or baby blues",
+                "C": "Postpartum psychosis",
+                "D": "Antenatal depression"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-173",
+            "question": "Postpartum blues are described in the notes as a transient period of depression occurring during:",
+            "options": {
+                "A": "The first few days of the puerperium",
+                "B": "The first trimester",
+                "C": "The second stage of labour",
+                "D": "The first year of pregnancy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-174",
+            "question": "Which of the following is a manifestation of postpartum blues?",
+            "options": {
+                "A": "Mood swings and weepiness",
+                "B": "Persistent hallucinations",
+                "C": "Severe disorientation",
+                "D": "Loss of consciousness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-175",
+            "question": "Which of the following may also occur with postpartum blues?",
+            "options": {
+                "A": "Anger and difficulty sleeping",
+                "B": "Permanent memory loss",
+                "C": "Paralysis",
+                "D": "Severe respiratory distress"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-176",
+            "question": "Postpartum blues may be associated with:",
+            "options": {
+                "A": "Changing hormone levels and psychological adjustment",
+                "B": "Placental implantation",
+                "C": "Increased fetal movement",
+                "D": "Cervical dilatation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-177",
+            "question": "Which additional factor may contribute to postpartum blues?",
+            "options": {
+                "A": "Fatigue and discomfort",
+                "B": "Increased bone density",
+                "C": "Reduced uterine size",
+                "D": "Return of ovulation alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-178",
+            "question": "Postpartum blues usually resolve naturally within:",
+            "options": {
+                "A": "1–2 days",
+                "B": "3–5 days",
+                "C": "10–14 days",
+                "D": "6–8 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PUER-179",
+            "question": "If symptoms of postpartum blues persist or worsen, the woman should be evaluated for:",
+            "options": {
+                "A": "Postpartum depression",
+                "B": "Normal uterine involution",
+                "C": "Breast engorgement",
+                "D": "Return of menstruation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-180",
+            "question": "The Postpartum Depression Screening Scale (PDSS) is used to:",
+            "options": {
+                "A": "Assess postpartum depression risk or symptoms",
+                "B": "Measure uterine fundal height",
+                "C": "Assess blood loss",
+                "D": "Determine breast milk volume"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-181",
+            "question": "A mother on the first day after delivery repeatedly discusses her labour and prefers others to assist with her care. Which interpretation is most appropriate?",
+            "options": {
+                "A": "She is necessarily experiencing depression",
+                "B": "She is displaying expected taking-in behaviour",
+                "C": "She has rejected her maternal role",
+                "D": "She is in the letting-go phase"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-182",
+            "question": "A mother is eager to bathe and feed her newborn but repeatedly says she is afraid of making mistakes. What is the best nursing response?",
+            "options": {
+                "A": "Discourage her from caring for the baby",
+                "B": "Provide guidance, reassurance and supervised practice",
+                "C": "Take over all newborn care permanently",
+                "D": "Tell her that fear is unacceptable"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-183",
+            "question": "A mother continues to experience weepiness and mood swings beyond 14 days, and the symptoms are worsening. What should the nurse do?",
+            "options": {
+                "A": "Reassure her that all symptoms are normal",
+                "B": "Arrange further assessment for postpartum depression",
+                "C": "Ignore the symptoms until six months",
+                "D": "Advise her to stop breastfeeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-184",
+            "question": "A mother reports feeling hopeless and having thoughts of harming herself. What is the priority nursing action?",
+            "options": {
+                "A": "Leave her alone to rest",
+                "B": "Treat this as an urgent safety concern and obtain immediate professional help",
+                "C": "Reassure her that it is ordinary baby blues",
+                "D": "Advise her to wait until her postnatal visit"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-185",
+            "question": "A woman has difficulty bonding with her newborn and has little family support. Which factor from the notes may influence maternal-infant attachment?",
+            "options": {
+                "A": "Her home environment and previous nurturing experiences",
+                "B": "The baby's sex alone",
+                "C": "Her blood group",
+                "D": "The time of placental separation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-186",
+            "question": "A newborn smiles, grasps the mother's finger and nurses eagerly. These behaviours are important because they:",
+            "options": {
+                "A": "Make the infant more attractive to caregivers and encourage interaction",
+                "B": "Prevent all postpartum disorders",
+                "C": "Indicate that the infant has reached adulthood",
+                "D": "Replace the need for maternal care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-187",
+            "question": "During maternal-infant interaction, the mother and infant gradually learn to balance each other's needs. This describes:",
+            "options": {
+                "A": "Mutual regulation",
+                "B": "Uterine involution",
+                "C": "Maternal role rejection",
+                "D": "Postpartum blues"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-188",
+            "question": "A postpartum woman has a wound with increasing pain, redness, warmth and pus discharge. What should the nurse suspect?",
+            "options": {
+                "A": "Normal wound healing",
+                "B": "Wound abscess",
+                "C": "Uterine involution",
+                "D": "Postpartum diuresis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-189",
+            "question": "A postpartum woman has a firm uterus but continuous vaginal trickling of blood. Which possible cause should be considered?",
+            "options": {
+                "A": "Vaginal or cervical laceration",
+                "B": "Uterine atony only",
+                "C": "Normal lochia alba",
+                "D": "Breast engorgement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-190",
+            "question": "A postpartum woman has a soft, poorly contracted uterus and heavy bleeding. What is the priority concern?",
+            "options": {
+                "A": "Uterine atony and postpartum haemorrhage",
+                "B": "Normal placental-site healing",
+                "C": "Postpartum blues",
+                "D": "Urinary retention"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-191",
+            "question": "A woman delivered yesterday. She is tired, depends on nurses for assistance and repeatedly talks about her birth experience. Which phase is she demonstrating?",
+            "options": {
+                "A": "Taking-in",
+                "B": "Taking-hold",
+                "C": "Letting-go",
+                "D": "Reciprocity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-192",
+            "question": "On the fourth day after delivery, a mother wants to care for her baby but is worried that she cannot perform the tasks correctly. What phase is she most likely experiencing?",
+            "options": {
+                "A": "Taking-in",
+                "B": "Taking-hold",
+                "C": "Letting-go",
+                "D": "Mutual regulation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-193",
+            "question": "Seven days after delivery, a mother accepts the reality of her newborn, assumes responsibility and begins adapting to parenthood. Which phase is this?",
+            "options": {
+                "A": "Taking-in",
+                "B": "Taking-hold",
+                "C": "Letting-go",
+                "D": "Acquaintance"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PUER-194",
+            "question": "A mother cries occasionally, becomes irritable and has difficulty sleeping during the first few days after birth. She remains able to care for her baby. Which condition is most consistent with these findings?",
+            "options": {
+                "A": "Postpartum blues",
+                "B": "Wound abscess",
+                "C": "Uterine atony",
+                "D": "Postpartum haemorrhage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-195",
+            "question": "A mother has persistent sadness, withdrawal, loss of interest and feelings of hopelessness after childbirth. What should the nurse do?",
+            "options": {
+                "A": "Dismiss the symptoms as normal fatigue",
+                "B": "Assess her emotional wellbeing and arrange clinical evaluation",
+                "C": "Prevent her from seeing the baby",
+                "D": "Wait until menstruation returns"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-196",
+            "question": "A woman says she does not feel comfortable with her new maternal role. Which nursing action is most appropriate?",
+            "options": {
+                "A": "Criticise her for not bonding immediately",
+                "B": "Offer emotional support and encourage gradual mother-infant interaction",
+                "C": "Separate her permanently from the newborn",
+                "D": "Avoid discussing her feelings"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-197",
+            "question": "A mother is learning to recognise her newborn's hunger and comfort cues. Which attachment process is she developing?",
+            "options": {
+                "A": "Maternal-infant acquaintance",
+                "B": "Uterine involution",
+                "C": "Lochia serosa",
+                "D": "Postpartum diuresis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-198",
+            "question": "A mother and newborn begin responding rhythmically to each other's cues, and both appear to enjoy the interaction. Which process has developed?",
+            "options": {
+                "A": "Reciprocity",
+                "B": "Subinvolution",
+                "C": "Postpartum blues",
+                "D": "Cervical involution"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-199",
+            "question": "A woman develops fever, malaise, wound separation and pus discharge from her caesarean incision. Which complication should be suspected?",
+            "options": {
+                "A": "Wound abscess",
+                "B": "Normal wound healing",
+                "C": "Physiological diaphoresis",
+                "D": "Lochia alba"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-200",
+            "question": "A postpartum woman has a suspected wound infection with systemic symptoms. Which action is most appropriate?",
+            "options": {
+                "A": "Continue routine care without reporting",
+                "B": "Assess her, monitor vital signs and promptly escalate possible systemic infection",
+                "C": "Stop all wound observation",
+                "D": "Encourage her to remove the wound dressing herself"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-201",
+            "question": "The main focus of immediate physical postpartum care is to:",
+            "options": {
+                "A": "Promote rapid discharge without assessment",
+                "B": "Detect complications early while supporting maternal recovery and bonding",
+                "C": "Prevent all visitors from seeing the mother",
+                "D": "Focus only on breastfeeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-202",
+            "question": "Which of the following should be assessed during the initial postpartum assessment?",
+            "options": {
+                "A": "Airway and breathing when clinically indicated",
+                "B": "Hair growth",
+                "C": "Visual acuity only",
+                "D": "Dental alignment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-203",
+            "question": "During the initial postpartum assessment, the nurse should assess the mother's:",
+            "options": {
+                "A": "Level of consciousness",
+                "B": "Shoe size",
+                "C": "Hair texture",
+                "D": "Height only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-204",
+            "question": "Immediately after delivery, the nurse assesses the lengthening of the umbilical cord because it indicates:",
+            "options": {
+                "A": "Uterine infection",
+                "B": "Placental separation",
+                "C": "Bladder distension",
+                "D": "Cervical healing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-205",
+            "question": "Examination of the placenta and membranes after delivery is important to check for:",
+            "options": {
+                "A": "Completeness",
+                "B": "Colour of the newborn's skin",
+                "C": "Maternal blood group",
+                "D": "Breast milk production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-206",
+            "question": "The perineum and genital tract should be inspected after delivery mainly to identify:",
+            "options": {
+                "A": "Tears or trauma",
+                "B": "Breast engorgement",
+                "C": "Abdominal muscle separation",
+                "D": "Urinary frequency"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-207",
+            "question": "During assessment of uterine involution, the nurse should palpate the:",
+            "options": {
+                "A": "Thyroid gland",
+                "B": "Uterus and fundus",
+                "C": "Liver",
+                "D": "Spleen"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-208",
+            "question": "A soft or poorly contracted uterus associated with heavy bleeding should be regarded as:",
+            "options": {
+                "A": "A normal postpartum finding",
+                "B": "A serious emergency",
+                "C": "A sign of normal lactation",
+                "D": "A normal stage of cervical closure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-209",
+            "question": "The REEDA scale may be used when monitoring a postpartum perineal wound for:",
+            "options": {
+                "A": "Redness, oedema, ecchymosis, discharge and approximation",
+                "B": "Respiration, exercise, energy, diet and appetite",
+                "C": "Renal function, endocrine activity and digestion",
+                "D": "Reflexes, eyesight, hearing and speech"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-210",
+            "question": "Which instruction is appropriate for perineal hygiene after childbirth?",
+            "options": {
+                "A": "Wipe from back to front",
+                "B": "Wipe from front to back",
+                "C": "Avoid changing sanitary pads",
+                "D": "Clean the wound only once a week"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-211",
+            "question": "Changing sanitary pads frequently after childbirth helps to:",
+            "options": {
+                "A": "Maintain cleanliness and reduce contamination",
+                "B": "Increase lochia production",
+                "C": "Prevent uterine involution",
+                "D": "Stop lactation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-212",
+            "question": "A postpartum woman who has undergone caesarean section should have her incision monitored for:",
+            "options": {
+                "A": "Infection and wound separation",
+                "B": "Cervical effacement",
+                "C": "Vaginal rugae",
+                "D": "Breast milk colour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-213",
+            "question": "Keeping a caesarean wound dressing clean and dry is part of:",
+            "options": {
+                "A": "Wound maintenance",
+                "B": "Breast care",
+                "C": "Bladder training",
+                "D": "Psychological assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-214",
+            "question": "Deep-breathing exercises after caesarean section are encouraged to help prevent:",
+            "options": {
+                "A": "Respiratory complications such as atelectasis",
+                "B": "Uterine atony",
+                "C": "Breast abscess",
+                "D": "Cervical laceration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-215",
+            "question": "Early ambulation after caesarean section helps promote circulation, prevent blood clots and:",
+            "options": {
+                "A": "Restore bowel motility",
+                "B": "Stop urine production",
+                "C": "Delay wound healing",
+                "D": "Increase vaginal bleeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-216",
+            "question": "Following childbirth, the mother is generally expected to void within approximately:",
+            "options": {
+                "A": "1–2 hours",
+                "B": "6–8 hours",
+                "C": "24–48 hours",
+                "D": "72 hours"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-217",
+            "question": "If a postpartum woman has not passed urine within the expected period, the nurse should assess for:",
+            "options": {
+                "A": "Urinary retention",
+                "B": "Lochia alba",
+                "C": "Breast engorgement",
+                "D": "Diastasis recti"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-218",
+            "question": "Which dietary advice is appropriate during postpartum recovery?",
+            "options": {
+                "A": "Avoid protein and fluids",
+                "B": "Take adequate fluids and a balanced, iron-rich diet",
+                "C": "Eat only carbohydrates",
+                "D": "Stop prescribed supplements"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-219",
+            "question": "Adequate nutrition and hydration are particularly important during breastfeeding because:",
+            "options": {
+                "A": "Breastfeeding increases nutritional and fluid requirements",
+                "B": "They prevent all postpartum bleeding",
+                "C": "They stop uterine involution",
+                "D": "They prevent menstruation permanently"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-220",
+            "question": "Which of the following is an appropriate non-pharmacological measure for postpartum pain management?",
+            "options": {
+                "A": "Warm or cold compresses, as appropriate",
+                "B": "Complete fluid restriction",
+                "C": "Avoiding all rest",
+                "D": "Applying pressure to an infected wound"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-221",
+            "question": "Immediate psychological postpartum care is an essential component of:",
+            "options": {
+                "A": "Maternity nursing",
+                "B": "Surgical instrument sterilisation only",
+                "C": "Antenatal diagnosis only",
+                "D": "Neonatal resuscitation only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-222",
+            "question": "An important responsibility of the nurse during immediate psychological care is to:",
+            "options": {
+                "A": "Allow the mother to express fears, concerns and birth experiences",
+                "B": "Prevent the mother from discussing labour",
+                "C": "Dismiss all emotional concerns",
+                "D": "Avoid contact with the family"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-223",
+            "question": "Which of the following promotes mother-infant bonding?",
+            "options": {
+                "A": "Skin-to-skin contact and eye contact",
+                "B": "Preventing the mother from holding the baby",
+                "C": "Delaying all interaction",
+                "D": "Restricting breastfeeding without indication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-224",
+            "question": "Involving family members in postpartum care should be done:",
+            "options": {
+                "A": "Without considering the mother's wishes",
+                "B": "With the mother's consent",
+                "C": "Only after six months",
+                "D": "Only when the mother is unconscious"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-225",
+            "question": "Which finding should alert the nurse to a possible postpartum psychological disorder?",
+            "options": {
+                "A": "Persistent sadness and hopelessness",
+                "B": "Temporary tiredness after labour alone",
+                "C": "Brief excitement about the newborn",
+                "D": "Normal appetite"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-226",
+            "question": "Excessive anxiety and withdrawal in a postpartum woman should prompt the nurse to:",
+            "options": {
+                "A": "Assess her emotional wellbeing and seek clinical support",
+                "B": "Ignore the symptoms",
+                "C": "Tell her that all mothers feel exactly the same",
+                "D": "Stop all family contact"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-227",
+            "question": "Thoughts of self-harm or harming the baby in a postpartum woman require:",
+            "options": {
+                "A": "Routine review at the next appointment",
+                "B": "Immediate safety assessment and urgent professional intervention",
+                "C": "Reassurance alone",
+                "D": "No action unless fever develops"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-228",
+            "question": "Which condition is specifically listed in the notes as a serious postpartum psychological disorder?",
+            "options": {
+                "A": "Puerperal psychosis",
+                "B": "Postpartum diuresis",
+                "C": "Uterine subinvolution",
+                "D": "Lochia serosa"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-229",
+            "question": "The nursing process recommended for managing a postpartum disorder is:",
+            "options": {
+                "A": "ADPIE",
+                "B": "SOAP only",
+                "C": "CPR",
+                "D": "RICE"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-230",
+            "question": "In ADPIE, the letter A represents:",
+            "options": {
+                "A": "Assessment",
+                "B": "Action",
+                "C": "Admission",
+                "D": "Administration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-231",
+            "question": "In the management of postpartum disorders, the nurse should promptly escalate care when:",
+            "options": {
+                "A": "Warning signs or serious symptoms are identified",
+                "B": "The mother asks for water",
+                "C": "The mother wants to hold her baby",
+                "D": "Normal lochia is observed"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-232",
+            "question": "Which of the following is a warning sign that may indicate postpartum depression rather than transient postpartum blues?",
+            "options": {
+                "A": "Persistent sadness and loss of interest",
+                "B": "Brief mood swings during the first few days",
+                "C": "Mild tiredness after delivery",
+                "D": "Temporary emotional sensitivity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-233",
+            "question": "Severe anxiety in the postpartum period should be:",
+            "options": {
+                "A": "Ignored as a normal part of motherhood",
+                "B": "Assessed and referred for appropriate clinical evaluation",
+                "C": "Managed by preventing all interaction with the baby",
+                "D": "Treated only with reassurance from relatives"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PUER-234",
+            "question": "Which statement best describes the nurse's role when a postpartum woman expresses negative feelings about motherhood?",
+            "options": {
+                "A": "Listen supportively and allow her to express her feelings",
+                "B": "Criticise her for being ungrateful",
+                "C": "Tell her not to discuss such feelings",
+                "D": "Assume that she does not love her baby"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-235",
+            "question": "A postpartum woman has increasing wound pain, localised swelling, redness, warmth and pus discharge. These findings are most consistent with:",
+            "options": {
+                "A": "Wound abscess",
+                "B": "Normal wound healing",
+                "C": "Postpartum blues",
+                "D": "Physiological diuresis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-236",
+            "question": "Which of the following is a risk factor for postpartum wound abscess?",
+            "options": {
+                "A": "Poor wound hygiene",
+                "B": "Adequate nutrition",
+                "C": "Proper hand hygiene",
+                "D": "Appropriate wound care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-237",
+            "question": "Which condition may increase a woman's risk of developing a postpartum wound abscess?",
+            "options": {
+                "A": "Diabetes",
+                "B": "Normal uterine involution",
+                "C": "Adequate hydration",
+                "D": "Early breastfeeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-238",
+            "question": "A woman with a suspected postpartum wound abscess may require a wound specimen for:",
+            "options": {
+                "A": "Culture, when ordered",
+                "B": "Blood grouping only",
+                "C": "Pregnancy testing",
+                "D": "Cervical screening only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-239",
+            "question": "Which intervention may be required for a postpartum wound abscess when indicated?",
+            "options": {
+                "A": "Incision and drainage",
+                "B": "Routine cervical dilatation",
+                "C": "Immediate removal of the uterus",
+                "D": "Restriction of all fluids"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PUER-240",
+            "question": "A postpartum woman has wound infection symptoms, fever and malaise. Which nursing action is most appropriate?",
+            "options": {
+                "A": "Provide wound care, monitor vital signs, administer prescribed treatment and escalate suspected systemic infection",
+                "B": "Discharge her without further assessment",
+                "C": "Stop monitoring her temperature",
+                "D": "Advise her to ignore the wound discharge"
+            },
+            "answer": "A"
+        }
+    ]
+}

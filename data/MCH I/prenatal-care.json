@@ -1,0 +1,1989 @@
+{
+    "course": "mch-i",
+    "topic": "Prenatal Care",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "PC-001",
+            "question": "Prenatal care is defined as the care given to a pregnant woman from the time conception is confirmed until the:",
+            "options": {
+                "A": "End of the first trimester",
+                "B": "Beginning of labour",
+                "C": "Delivery of the placenta",
+                "D": "End of puerperium"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-002",
+            "question": "Prenatal care is also referred to as:",
+            "options": {
+                "A": "Postnatal care",
+                "B": "Intrapartum care",
+                "C": "Antenatal care",
+                "D": "Neonatal care"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-003",
+            "question": "The primary aim of prenatal care is to:",
+            "options": {
+                "A": "Ensure that every woman delivers by caesarean section",
+                "B": "Monitor pregnancy progress and support maternal health and normal fetal development",
+                "C": "Prevent all physiological changes of pregnancy",
+                "D": "Reduce the duration of pregnancy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-004",
+            "question": "Which of the following is a strategy of prenatal care?",
+            "options": {
+                "A": "Discouraging communication with the expectant mother",
+                "B": "Providing a holistic approach to care",
+                "C": "Avoiding discussion about childbirth",
+                "D": "Limiting health education to complicated pregnancies"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-005",
+            "question": "Developing a partnership with the expectant mother helps to:",
+            "options": {
+                "A": "Promote cooperation and participation in care",
+                "B": "Eliminate the need for antenatal visits",
+                "C": "Prevent all pregnancy discomforts",
+                "D": "Replace professional assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-006",
+            "question": "Which prenatal care strategy involves recognising complications and arranging appropriate care?",
+            "options": {
+                "A": "Health promotion only",
+                "B": "Advocacy",
+                "C": "Recognition and referral through a multidisciplinary approach",
+                "D": "Infant feeding education only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-007",
+            "question": "Assisting a woman to make informed choices about pregnancy and birth is part of:",
+            "options": {
+                "A": "Prenatal care strategies",
+                "B": "Neonatal resuscitation",
+                "C": "Postoperative care",
+                "D": "Newborn screening"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-008",
+            "question": "Which of the following is an objective of prenatal care?",
+            "options": {
+                "A": "Preventing women from asking questions",
+                "B": "Preparing the woman for successful birth and childcare",
+                "C": "Avoiding family participation",
+                "D": "Reducing all antenatal investigations"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-009",
+            "question": "The two main types of antenatal visits identified in the document are:",
+            "options": {
+                "A": "Emergency and routine visits",
+                "B": "Initial and subsequent visits",
+                "C": "Maternal and fetal visits",
+                "D": "Medical and surgical visits"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-010",
+            "question": "The initial antenatal visit is commonly known as the:",
+            "options": {
+                "A": "Discharge visit",
+                "B": "Booking visit",
+                "C": "Follow-up visit",
+                "D": "Postpartum visit"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-011",
+            "question": "The booking visit primarily involves:",
+            "options": {
+                "A": "Immediate preparation for delivery",
+                "B": "Initial assessment of the pregnant woman",
+                "C": "Assessment of the newborn",
+                "D": "Management of the third stage of labour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-012",
+            "question": "Which of the following is an objective of the initial antenatal assessment?",
+            "options": {
+                "A": "Confirming pregnancy and assessing fetal growth",
+                "B": "Determining the newborn's Apgar score",
+                "C": "Assessing breastfeeding attachment",
+                "D": "Measuring postpartum blood loss"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-013",
+            "question": "Baseline information obtained during the initial visit includes:",
+            "options": {
+                "A": "Blood pressure, urinalysis and PCV",
+                "B": "Apgar score, birth weight and sex",
+                "C": "Cervical dilatation and fetal station",
+                "D": "Neonatal temperature and respiratory rate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-014",
+            "question": "Identifying risk factors during the booking visit is important because it helps the healthcare provider to:",
+            "options": {
+                "A": "Determine the baby's sex",
+                "B": "Recognise women who may require additional care",
+                "C": "Avoid subsequent antenatal visits",
+                "D": "Guarantee normal delivery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-015",
+            "question": "Establishing rapport with the client and family during the initial visit helps to:",
+            "options": {
+                "A": "Build a trusting relationship",
+                "B": "Prevent the need for history taking",
+                "C": "Eliminate the need for investigations",
+                "D": "Replace physical examination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-016",
+            "question": "How many models of antenatal care are identified in the document?",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Five"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-017",
+            "question": "Which of the following is NOT one of the three models of antenatal care listed?",
+            "options": {
+                "A": "Routine ANC",
+                "B": "Focused ANC",
+                "C": "New WHO model of ANC",
+                "D": "Postoperative ANC"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PC-018",
+            "question": "The traditional routine antenatal care model places emphasis on:",
+            "options": {
+                "A": "Frequent visits",
+                "B": "Only emergency visits",
+                "C": "Ultrasound examinations alone",
+                "D": "Delivery preparation without assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-019",
+            "question": "Under traditional routine ANC, how frequently should a pregnant woman attend before 28 weeks?",
+            "options": {
+                "A": "Weekly",
+                "B": "Every two weeks",
+                "C": "Every four weeks",
+                "D": "Every six weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-020",
+            "question": "Under traditional routine ANC, visits between 28 and 36 weeks are scheduled:",
+            "options": {
+                "A": "Every four weeks",
+                "B": "Every two weeks",
+                "C": "Weekly",
+                "D": "Every eight weeks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-021",
+            "question": "From 36 weeks until birth, the traditional routine ANC model recommends:",
+            "options": {
+                "A": "Monthly visits",
+                "B": "Fortnightly visits",
+                "C": "Weekly visits",
+                "D": "No further visits"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-022",
+            "question": "Focused antenatal care is best described as:",
+            "options": {
+                "A": "Care based mainly on the number of visits",
+                "B": "Evidence-based, goal-oriented and client-centred care",
+                "C": "Care provided only when complications develop",
+                "D": "Care restricted to hospital admission"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-023",
+            "question": "Focused ANC emphasises quality rather than:",
+            "options": {
+                "A": "Communication",
+                "B": "Continuity",
+                "C": "Quantity of visits",
+                "D": "Health education"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-024",
+            "question": "Focused ANC focuses on screening to:",
+            "options": {
+                "A": "Predict every possible pregnancy complication",
+                "B": "Detect existing problems and treat problems that may complicate pregnancy",
+                "C": "Eliminate all physiological changes",
+                "D": "Determine the exact date of delivery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-025",
+            "question": "According to the Nigerian National Policy Guidelines presented in the document, the minimum recommended number of focused antenatal visits is:",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Eight"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-026",
+            "question": "According to the Nigerian National Policy Guidelines, the first focused ANC visit should occur:",
+            "options": {
+                "A": "Before 16 weeks",
+                "B": "At 20–24 weeks",
+                "C": "At 28–32 weeks",
+                "D": "At 36 weeks or later"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-027",
+            "question": "The second visit in the Nigerian four-visit schedule is recommended at:",
+            "options": {
+                "A": "12–16 weeks",
+                "B": "20–24 weeks",
+                "C": "28–32 weeks",
+                "D": "36–40 weeks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-028",
+            "question": "The third visit in the Nigerian four-visit schedule should occur at:",
+            "options": {
+                "A": "16–20 weeks",
+                "B": "20–24 weeks",
+                "C": "28–32 weeks",
+                "D": "36–40 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-029",
+            "question": "The fourth visit in the Nigerian four-visit schedule is recommended at:",
+            "options": {
+                "A": "24 weeks",
+                "B": "28 weeks",
+                "C": "32 weeks",
+                "D": "36 weeks or later"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PC-030",
+            "question": "One important feature of focused ANC is that:",
+            "options": {
+                "A": "Every visit must contain exactly the same activities",
+                "B": "Each visit is targeted towards specific tasks",
+                "C": "Unscheduled visits are discouraged",
+                "D": "Only women with complications are assessed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-031",
+            "question": "[Critical thinking] A pregnant woman attending focused ANC develops vaginal bleeding between her scheduled appointments. What is the most appropriate recommendation?",
+            "options": {
+                "A": "Wait until her next scheduled appointment",
+                "B": "Attend the health facility for assessment immediately",
+                "C": "Ignore the bleeding if there is no pain",
+                "D": "Wait until the fourth visit"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-032",
+            "question": "[Critical thinking] A healthcare provider discovers a complication during an antenatal assessment. Which principle of focused ANC supports appropriate action?",
+            "options": {
+                "A": "Avoiding additional visits",
+                "B": "Treating detected problems and arranging referral when necessary",
+                "C": "Waiting until labour begins",
+                "D": "Discontinuing routine assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-033",
+            "question": "Which of the following is one of the five components of focused ANC?",
+            "options": {
+                "A": "Avoidance of health education",
+                "B": "Health promotion, education and counselling",
+                "C": "Routine hospital admission",
+                "D": "Surgical delivery preparation only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-034",
+            "question": "Prevention of complications of pregnancy and childbirth is a component of:",
+            "options": {
+                "A": "Focused ANC",
+                "B": "Neonatal intensive care",
+                "C": "Postoperative management",
+                "D": "Family planning only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-035",
+            "question": "Early detection and treatment of existing complications and problems is intended to:",
+            "options": {
+                "A": "Reduce the need for maternal assessment",
+                "B": "Identify and manage problems before they worsen",
+                "C": "Prevent the woman from attending subsequent visits",
+                "D": "Replace birth preparedness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-036",
+            "question": "Which component of focused ANC emphasises the involvement of qualified healthcare personnel?",
+            "options": {
+                "A": "Care from skilled attendant and continuity of care",
+                "B": "Avoidance of referral",
+                "C": "Independent home treatment",
+                "D": "Emergency delivery only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-037",
+            "question": "Birth planning, preparedness and complication readiness are important because they:",
+            "options": {
+                "A": "Prepare the woman and family for birth and possible emergencies",
+                "B": "Guarantee that complications will never occur",
+                "C": "Remove the need for skilled birth attendance",
+                "D": "Eliminate the need for transport arrangements"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-038",
+            "question": "According to the timing of visits for focused ANC presented in the document, the first visit should occur:",
+            "options": {
+                "A": "By 12 weeks or when the woman first thinks she is pregnant",
+                "B": "At 20 weeks",
+                "C": "At 28 weeks",
+                "D": "At 36 weeks"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-039",
+            "question": "The second focused ANC visit in the timing schedule presented in the document is recommended at:",
+            "options": {
+                "A": "12–16 weeks",
+                "B": "24–28 weeks or at least once in the second trimester",
+                "C": "32–36 weeks",
+                "D": "38–40 weeks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-040",
+            "question": "[Scenario] A pregnant woman attends her first antenatal appointment at 10 weeks of gestation. Which visit is she attending?",
+            "options": {
+                "A": "Second visit",
+                "B": "Third visit",
+                "C": "Fourth visit",
+                "D": "Initial visit"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PC-041",
+            "question": "The main goal of the initial antenatal visit is to establish:",
+            "options": {
+                "A": "A delivery date only",
+                "B": "Baseline assessment and care",
+                "C": "The fetal sex",
+                "D": "The method of delivery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-042",
+            "question": "Which of the following should be done first to promote effective communication during the initial visit?",
+            "options": {
+                "A": "Establish a friendly atmosphere",
+                "B": "Perform a vaginal examination",
+                "C": "Request all laboratory tests",
+                "D": "Measure fundal height"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-043",
+            "question": "Completing the client's registration and antenatal card is important for:",
+            "options": {
+                "A": "Recording and maintaining the client's antenatal information",
+                "B": "Determining the fetal presentation",
+                "C": "Replacing the client's health history",
+                "D": "Avoiding subsequent documentation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-044",
+            "question": "Which of the following is included in the initial antenatal visit tasks?",
+            "options": {
+                "A": "Newborn Apgar scoring",
+                "B": "Comprehensive history taking",
+                "C": "Assessment of uterine involution",
+                "D": "Neonatal screening"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-045",
+            "question": "A head-to-toe physical examination during the initial visit is also described as:",
+            "options": {
+                "A": "Caudo-cranial examination",
+                "B": "Cephalo-caudal examination",
+                "C": "Pelvic-only examination",
+                "D": "Abdominal-only examination"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-046",
+            "question": "Which of the following is specifically included in the initial visit tasks in the document?",
+            "options": {
+                "A": "Provide iron and folate according to guidelines",
+                "B": "Give the third dose of tetanus toxoid",
+                "C": "Perform routine delivery",
+                "D": "Initiate neonatal resuscitation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-047",
+            "question": "The first dose of tetanus toxoid (TT) is given as part of the:",
+            "options": {
+                "A": "Initial antenatal visit",
+                "B": "Third antenatal visit only",
+                "C": "Fourth antenatal visit only",
+                "D": "Postnatal visit"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-048",
+            "question": "Providing an insecticide-treated net during antenatal care is primarily intended to help prevent:",
+            "options": {
+                "A": "Tuberculosis",
+                "B": "Malaria",
+                "C": "Syphilis",
+                "D": "Rubella"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-049",
+            "question": "Which activity should be initiated during the initial visit to prepare the woman for possible emergencies?",
+            "options": {
+                "A": "Discussion of birth and emergency planning",
+                "B": "Discussion of newborn immunisation only",
+                "C": "Preparation for discharge",
+                "D": "Planning for contraception only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-050",
+            "question": "Giving the woman an appointment for the second visit is part of:",
+            "options": {
+                "A": "Initial antenatal care",
+                "B": "Labour management",
+                "C": "Postnatal care",
+                "D": "Neonatal care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-051",
+            "question": "[Scenario] A nurse completes a pregnant woman's registration but does not obtain her medical or family history. Which important initial-visit task has been omitted?",
+            "options": {
+                "A": "Comprehensive history taking",
+                "B": "Fetal auscultation only",
+                "C": "Breastfeeding assessment",
+                "D": "Newborn examination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-052",
+            "question": "[Critical thinking] Why should the nurse identify at-risk clients during the initial antenatal visit?",
+            "options": {
+                "A": "To ensure that all women are admitted",
+                "B": "To identify women who may need closer monitoring or additional care",
+                "C": "To avoid performing laboratory investigations",
+                "D": "To determine the baby's sex"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-053",
+            "question": "Biographic data obtained during history taking may include information used to:",
+            "options": {
+                "A": "Identify and document the client",
+                "B": "Determine cervical effacement",
+                "C": "Measure fetal station",
+                "D": "Assess the placenta after delivery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-054",
+            "question": "During health history taking, the nurse should identify problems such as:",
+            "options": {
+                "A": "Urinary tract infection, systemic disorders and allergies",
+                "B": "Fetal station and cervical dilatation only",
+                "C": "Newborn jaundice and birth weight",
+                "D": "Breast engorgement after delivery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-055",
+            "question": "Family history is particularly useful in identifying:",
+            "options": {
+                "A": "Genetic conditions and familial disorders",
+                "B": "The exact date of conception",
+                "C": "The current fetal presentation",
+                "D": "The mother's blood pressure only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-056",
+            "question": "Menarche refers to:",
+            "options": {
+                "A": "The cessation of menstruation",
+                "B": "The first menstrual period",
+                "C": "The last menstrual period",
+                "D": "Bleeding during pregnancy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-057",
+            "question": "The menstrual cycle length identified as typical in the document is:",
+            "options": {
+                "A": "14 days",
+                "B": "21 days",
+                "C": "28 days",
+                "D": "35 days"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-058",
+            "question": "The usual duration of menstrual flow stated in the document is:",
+            "options": {
+                "A": "1–2 days",
+                "B": "3–5 days",
+                "C": "6–8 days",
+                "D": "9–10 days"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-059",
+            "question": "The approximate amount of menstrual blood loss stated in the document is:",
+            "options": {
+                "A": "5–15 mL",
+                "B": "15–20 mL",
+                "C": "25–60 mL",
+                "D": "80–100 mL"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-060",
+            "question": "Dysfunctional uterine bleeding is relevant to which aspect of the client's history?",
+            "options": {
+                "A": "Menstrual history",
+                "B": "Family history",
+                "C": "Neonatal history",
+                "D": "Immunisation history"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-061",
+            "question": "Premenstrual spotting should be documented when obtaining the woman's:",
+            "options": {
+                "A": "Menstrual history",
+                "B": "Surgical history only",
+                "C": "Family history only",
+                "D": "Breastfeeding history"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-062",
+            "question": "Gravidity refers to the:",
+            "options": {
+                "A": "Number of babies delivered alive",
+                "B": "Number of pregnancies, including the current pregnancy",
+                "C": "Number of living children only",
+                "D": "Number of miscarriages only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-063",
+            "question": "A woman pregnant for the first time is described as a:",
+            "options": {
+                "A": "Multigravida",
+                "B": "Nulligravida",
+                "C": "Primigravida",
+                "D": "Multipara"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-064",
+            "question": "A woman who has never been pregnant is described as:",
+            "options": {
+                "A": "Nulligravida",
+                "B": "Primigravida",
+                "C": "Multigravida",
+                "D": "Grandmultipara"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-065",
+            "question": "According to the document, a woman who has been pregnant more than twice is described as a:",
+            "options": {
+                "A": "Primigravida",
+                "B": "Nulligravida",
+                "C": "Multigravida",
+                "D": "Nullipara"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-066",
+            "question": "Para refers to the number of pregnancies that have:",
+            "options": {
+                "A": "Occurred, including the current pregnancy",
+                "B": "Ended in the birth of an infant or infants, alive or dead",
+                "C": "Resulted only in living children",
+                "D": "Ended only after 40 weeks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-067",
+            "question": "A woman who has carried a pregnancy to the point of viability is described in the document as a:",
+            "options": {
+                "A": "Primipara",
+                "B": "Nulligravida",
+                "C": "Nullipara",
+                "D": "Primigravida"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-068",
+            "question": "Multipara refers to a woman who has given birth:",
+            "options": {
+                "A": "Once only",
+                "B": "Two or more times, excluding abortions",
+                "C": "Five or more times only",
+                "D": "Before reaching viability"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-069",
+            "question": "Grandmultipara refers to a woman who has given birth:",
+            "options": {
+                "A": "Once",
+                "B": "Twice",
+                "C": "Three times",
+                "D": "Five times or more"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PC-070",
+            "question": "Nullipara describes a woman who has:",
+            "options": {
+                "A": "Never been pregnant",
+                "B": "Never carried a pregnancy to the age of viability",
+                "C": "Had five or more births",
+                "D": "Had two or more abortions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-071",
+            "question": "[Scenario] A woman is pregnant for the third time. Her previous two pregnancies ended in miscarriage before viability. What is her gravidity?",
+            "options": {
+                "A": "G1",
+                "B": "G2",
+                "C": "G3",
+                "D": "G0"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-072",
+            "question": "[Scenario] A woman has had three pregnancies, all ending in births after reaching viability. She is currently not pregnant. Which term best describes her parity?",
+            "options": {
+                "A": "Nullipara",
+                "B": "Primipara",
+                "C": "Multipara",
+                "D": "Nulligravida"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-073",
+            "question": "In the GTPAL system, the letter G represents:",
+            "options": {
+                "A": "Gestation",
+                "B": "Gravidity",
+                "C": "Growth",
+                "D": "Gestational age"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-074",
+            "question": "In the GTPAL system, the letter T represents:",
+            "options": {
+                "A": "Total pregnancies",
+                "B": "Term births",
+                "C": "Twin pregnancies",
+                "D": "Terminations"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-075",
+            "question": "In the GTPAL system, P represents:",
+            "options": {
+                "A": "Preterm births",
+                "B": "Parity only",
+                "C": "Pregnancy complications",
+                "D": "Previous abortions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-076",
+            "question": "In the GTPAL system, A represents:",
+            "options": {
+                "A": "Antenatal visits",
+                "B": "Abortion or pregnancy loss as defined by the system",
+                "C": "Age at delivery",
+                "D": "Abnormal presentation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-077",
+            "question": "In the GTPAL system, L represents:",
+            "options": {
+                "A": "Labour duration",
+                "B": "Living children",
+                "C": "Last menstrual period",
+                "D": "Lactation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-078",
+            "question": "GPAL is an obstetric notation representing:",
+            "options": {
+                "A": "Gravidity, parity, abortion and living children",
+                "B": "Gestation, pregnancy, age and labour",
+                "C": "Gravidity, term birth, antenatal visits and labour",
+                "D": "Growth, parity, abortion and labour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-079",
+            "question": "Which of the following should be documented when taking the history of previous pregnancies and deliveries?",
+            "options": {
+                "A": "Weeks of gestation and place of delivery",
+                "B": "Only the sex of the infant",
+                "C": "Only the mother's current weight",
+                "D": "Only the date of the next appointment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-080",
+            "question": "The length of a previous labour is relevant because it provides information about:",
+            "options": {
+                "A": "The woman's previous labour and delivery experience",
+                "B": "The current fetal sex",
+                "C": "The mother's blood group",
+                "D": "The number of antenatal visits required by every woman"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-081",
+            "question": "Which of the following is a type of previous delivery that should be recorded?",
+            "options": {
+                "A": "Normal or instrumental delivery",
+                "B": "Exclusive or mixed feeding",
+                "C": "Spontaneous or artificial urination",
+                "D": "Early or late menarche"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-082",
+            "question": "RhoGAM administration is relevant when reviewing a woman's previous:",
+            "options": {
+                "A": "Obstetric history",
+                "B": "Dietary history",
+                "C": "Family size",
+                "D": "Menstrual pain history"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-083",
+            "question": "Previous obstetric or medical problems should be reviewed in relation to:",
+            "options": {
+                "A": "Pregnancy, labour and puerperium",
+                "B": "Childhood only",
+                "C": "The neonatal period only",
+                "D": "Menstruation only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-084",
+            "question": "Which information about the previous infant should be documented?",
+            "options": {
+                "A": "Apgar score, sex, weight and abnormalities",
+                "B": "Only the infant's name",
+                "C": "Only the date of immunisation",
+                "D": "Only the feeding schedule"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-085",
+            "question": "The last menstrual period (LMP) is used as a relative guide to pregnancy dating when the woman has:",
+            "options": {
+                "A": "Regular menstrual flow",
+                "B": "No menstrual history",
+                "C": "Severe vaginal bleeding",
+                "D": "Irregular cycles only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-086",
+            "question": "Naegele's rule suggests that the duration of pregnancy is approximately:",
+            "options": {
+                "A": "180 days",
+                "B": "220 days",
+                "C": "280 days",
+                "D": "365 days"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-087",
+            "question": "According to the document, the estimated date of delivery is calculated by:",
+            "options": {
+                "A": "Subtracting 7 days and adding 9 months to the first day of the LMP",
+                "B": "Adding 7 days and adding 9 months to the first day of the LMP",
+                "C": "Adding 14 days and subtracting 3 months",
+                "D": "Adding 28 days and 10 months"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-088",
+            "question": "When taking the present pregnancy history, the nurse should also note:",
+            "options": {
+                "A": "Minor disorders of pregnancy",
+                "B": "Only the woman's childhood illnesses",
+                "C": "Only the previous infant's Apgar score",
+                "D": "The newborn's feeding pattern"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-089",
+            "question": "[Scenario] A woman reports that her last menstrual period began on 10 January. Using the rule in the document, the nurse should estimate the EDD by:",
+            "options": {
+                "A": "Subtracting 7 days and adding 9 months",
+                "B": "Adding 7 days and adding 9 months",
+                "C": "Adding 14 days and adding 6 months",
+                "D": "Adding 28 days and subtracting 3 months"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-090",
+            "question": "[Critical thinking] Why should the nurse establish whether the woman's menstrual cycles are regular before relying on the LMP?",
+            "options": {
+                "A": "Regularity affects how reliable the LMP is as a guide to pregnancy dating",
+                "B": "It determines the fetal presentation",
+                "C": "It establishes the infant's birth weight",
+                "D": "It determines the mother's Rh factor"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-091",
+            "question": "ABO blood grouping is performed during antenatal care to establish the woman's:",
+            "options": {
+                "A": "Blood group",
+                "B": "Pelvic diameter",
+                "C": "Fetal position",
+                "D": "Cervical consistency"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-092",
+            "question": "Genotype testing is included among the:",
+            "options": {
+                "A": "Antenatal laboratory investigations",
+                "B": "Leopold's manoeuvres",
+                "C": "Abdominal inspection procedures",
+                "D": "Breast care procedures"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-093",
+            "question": "Special attention is given to pregnant women who are:",
+            "options": {
+                "A": "Rh-negative",
+                "B": "Rh-positive only",
+                "C": "Blood group O only",
+                "D": "Genotype AA only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-094",
+            "question": "The haemoglobin level stated in the document is approximately:",
+            "options": {
+                "A": "7.0–8.0 g/dL",
+                "B": "9.0–10.0 g/dL",
+                "C": "11.1–12 g/dL",
+                "D": "14–16 g/dL"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-095",
+            "question": "The haematocrit level stated in the document is:",
+            "options": {
+                "A": "15–20%",
+                "B": "25–30%",
+                "C": "33–39%",
+                "D": "45–50%"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-096",
+            "question": "The platelet count range stated in the document is:",
+            "options": {
+                "A": "50–100 × 10⁹/L",
+                "B": "100–120 × 10⁹/L",
+                "C": "150–400 × 10⁹/L",
+                "D": "450–600 × 10⁹/L"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-097",
+            "question": "The fibrinogen level stated in the document is:",
+            "options": {
+                "A": "1.0–2.0 g/L",
+                "B": "2.0–3.0 g/L",
+                "C": "3.63–4.23 g/L",
+                "D": "5.5–6.5 g/L"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-098",
+            "question": "VDRL testing is carried out to help rule out:",
+            "options": {
+                "A": "Syphilis",
+                "B": "Malaria",
+                "C": "Tuberculosis",
+                "D": "Rubella"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-099",
+            "question": "HIV status is assessed as part of:",
+            "options": {
+                "A": "Antenatal laboratory investigations",
+                "B": "Leopold's manoeuvres",
+                "C": "Pelvic outlet assessment",
+                "D": "Breast inspection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-100",
+            "question": "Rubella testing during pregnancy is used to assess the woman's:",
+            "options": {
+                "A": "Rubella immune status",
+                "B": "Blood glucose level",
+                "C": "Cervical effacement",
+                "D": "Renal function only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-101",
+            "question": "The Mantoux test is associated with screening for:",
+            "options": {
+                "A": "Tuberculosis infection",
+                "B": "Syphilis",
+                "C": "HIV",
+                "D": "Rubella"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-102",
+            "question": "Which of the following is included in routine urinalysis as described in the document?",
+            "options": {
+                "A": "Amount, odour, colour and specific gravity",
+                "B": "Fetal station and lie",
+                "C": "Cervical dilatation and effacement",
+                "D": "Apgar score and birth weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-103",
+            "question": "Which substances are specifically mentioned for testing in urine during antenatal assessment?",
+            "options": {
+                "A": "Albumin, sugar and acetone",
+                "B": "Calcium, iron and iodine",
+                "C": "Haemoglobin and platelets",
+                "D": "Sodium, potassium and chloride only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-104",
+            "question": "[Scenario] A pregnant woman has an abnormal urine test result for albumin. What should the nurse do?",
+            "options": {
+                "A": "Ignore it because albumin is always normal",
+                "B": "Consider the result and investigate possible reasons for the abnormality",
+                "C": "Stop all antenatal investigations",
+                "D": "Wait until after delivery to document it"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-105",
+            "question": "[Critical thinking] Why is Rh factor particularly important in antenatal care?",
+            "options": {
+                "A": "Rh-negative mothers may require special attention to prevent Rh incompatibility complications",
+                "B": "It determines the duration of labour",
+                "C": "It identifies the fetal presentation",
+                "D": "It measures the mother's nutritional status"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-106",
+            "question": "A head-to-toe physical examination proceeds in which direction?",
+            "options": {
+                "A": "Caudo-cranial",
+                "B": "Cephalo-caudal",
+                "C": "Lateral-medial",
+                "D": "Distal-proximal only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-107",
+            "question": "According to the document, a maternal height of more than 160 cm is indicative of:",
+            "options": {
+                "A": "Adequate pelvis",
+                "B": "Multiple pregnancy",
+                "C": "Fetal macrosomia",
+                "D": "Placenta praevia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-108",
+            "question": "Maternal weight should be assessed:",
+            "options": {
+                "A": "At booking and subsequent visits",
+                "B": "Only during labour",
+                "C": "Only after delivery",
+                "D": "Only when oedema occurs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-109",
+            "question": "The total expected weight gain for a singleton pregnancy stated in the document is:",
+            "options": {
+                "A": "3.0–5.0 kg",
+                "B": "6.0–8.0 kg",
+                "C": "11.5–16 kg",
+                "D": "20–25 kg"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-110",
+            "question": "The average total weight gain during pregnancy stated in the document is approximately:",
+            "options": {
+                "A": "7.5 kg",
+                "B": "9 kg",
+                "C": "12.5 kg",
+                "D": "18 kg"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-111",
+            "question": "According to the document, approximately how much weight is gained during the last 20 weeks of pregnancy?",
+            "options": {
+                "A": "3 kg",
+                "B": "5 kg",
+                "C": "9 kg",
+                "D": "12 kg"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-112",
+            "question": "Which component contributes approximately 3.2 kg to pregnancy weight gain?",
+            "options": {
+                "A": "Placenta",
+                "B": "Fetus",
+                "C": "Amniotic fluid",
+                "D": "Uterus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-113",
+            "question": "The placenta contributes approximately how much to pregnancy weight gain?",
+            "options": {
+                "A": "0.4 kg",
+                "B": "0.6 kg",
+                "C": "1.5 kg",
+                "D": "2.6 kg"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-114",
+            "question": "The approximate weight contribution of amniotic fluid is:",
+            "options": {
+                "A": "0.4 kg",
+                "B": "0.6 kg",
+                "C": "0.8 kg",
+                "D": "2.5 kg"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-115",
+            "question": "The uterus contributes approximately how much to pregnancy weight gain?",
+            "options": {
+                "A": "0.4 kg",
+                "B": "0.9 kg",
+                "C": "1.5 kg",
+                "D": "3.2 kg"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-116",
+            "question": "The approximate weight contribution of the breasts during pregnancy is:",
+            "options": {
+                "A": "0.4 kg",
+                "B": "0.8 kg",
+                "C": "1.5 kg",
+                "D": "2.5 kg"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-117",
+            "question": "The approximate contribution of increased blood volume to pregnancy weight gain is:",
+            "options": {
+                "A": "0.4 kg",
+                "B": "0.8 kg",
+                "C": "1.5 kg",
+                "D": "3.2 kg"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-118",
+            "question": "Water contributes approximately how much to pregnancy weight gain?",
+            "options": {
+                "A": "0.6 kg",
+                "B": "1.5 kg",
+                "C": "2.6 kg",
+                "D": "3.2 kg"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-119",
+            "question": "Adipose tissue contributes approximately how much to pregnancy weight gain?",
+            "options": {
+                "A": "0.4 kg",
+                "B": "0.9 kg",
+                "C": "1.5 kg",
+                "D": "2.5 kg"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PC-120",
+            "question": "[Critical thinking] Why is maternal weight monitored at booking and subsequent antenatal visits?",
+            "options": {
+                "A": "To observe changes in maternal weight during pregnancy",
+                "B": "To determine fetal sex",
+                "C": "To replace abdominal examination",
+                "D": "To establish the exact date of conception"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-121",
+            "question": "Which of the following is assessed during the gastrointestinal system review?",
+            "options": {
+                "A": "Appetite, nausea, vomiting and heartburn",
+                "B": "Cervical consistency and effacement",
+                "C": "Fetal lie and presentation",
+                "D": "Breast nipple shape only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-122",
+            "question": "Bloating, flatulence and bowel pattern are assessed during the review of the:",
+            "options": {
+                "A": "Gastrointestinal system",
+                "B": "Genitourinary system",
+                "C": "Muscular system",
+                "D": "Lymphatic system"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-123",
+            "question": "Food preferences and allergies are included in the assessment of the:",
+            "options": {
+                "A": "Gastrointestinal system",
+                "B": "Cardiovascular system only",
+                "C": "Reproductive system only",
+                "D": "Nervous system only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-124",
+            "question": "Which of the following systems is included in the systemic review in the document?",
+            "options": {
+                "A": "Genitourinary system",
+                "B": "Integumentary system only",
+                "C": "Endocrine system only",
+                "D": "Auditory system"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-125",
+            "question": "The three approaches to abdominal examination are:",
+            "options": {
+                "A": "Inspection, palpation and auscultation",
+                "B": "Percussion, biopsy and aspiration",
+                "C": "Inspection, percussion and digital examination",
+                "D": "Palpation, scanning and radiography"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-126",
+            "question": "Which of the following is assessed during abdominal inspection?",
+            "options": {
+                "A": "Size, contour and shape",
+                "B": "Cervical effacement",
+                "C": "Pelvic inlet diameter",
+                "D": "Urine specific gravity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-127",
+            "question": "Scars and skin changes are observed during:",
+            "options": {
+                "A": "Abdominal inspection",
+                "B": "Vaginal digital examination",
+                "C": "Pelvic outlet measurement",
+                "D": "Fetal heart auscultation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-128",
+            "question": "Fetal movement and uterine muscle tone may be observed during:",
+            "options": {
+                "A": "Abdominal inspection",
+                "B": "Urinalysis",
+                "C": "Blood grouping",
+                "D": "Breast examination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-129",
+            "question": "Fundal height may be estimated using:",
+            "options": {
+                "A": "Tape measure, finger breaths and calipers",
+                "B": "Thermometer and sphygmomanometer",
+                "C": "Stethoscope and weighing scale",
+                "D": "Speculum and vaginal swab"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-130",
+            "question": "Leopold's four manoeuvres are used to determine fetal:",
+            "options": {
+                "A": "Lie, presentation, position and engagement",
+                "B": "Heart rate, weight, sex and age",
+                "C": "Placental weight and maturity",
+                "D": "Cervical consistency and effacement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-131",
+            "question": "Pawlik's grip is used for the final determination of fetal:",
+            "options": {
+                "A": "Lie and presentation",
+                "B": "Heart rate and rhythm",
+                "C": "Placental location",
+                "D": "Amniotic fluid volume"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-132",
+            "question": "The first Leopold's manoeuvre is known as:",
+            "options": {
+                "A": "Lateral palpation",
+                "B": "Fundal palpation",
+                "C": "Pawlik's grip",
+                "D": "Pelvic palpation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-133",
+            "question": "The second Leopold's manoeuvre is known as:",
+            "options": {
+                "A": "Fundal palpation",
+                "B": "Lateral palpation",
+                "C": "Pelvic palpation",
+                "D": "Pawlik's grip"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-134",
+            "question": "The third Leopold's manoeuvre is known as:",
+            "options": {
+                "A": "Fundal palpation",
+                "B": "Lateral palpation",
+                "C": "Pawlik's grip",
+                "D": "Pelvic palpation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-135",
+            "question": "The fourth Leopold's manoeuvre is known as:",
+            "options": {
+                "A": "Pelvic palpation",
+                "B": "Fundal palpation",
+                "C": "Lateral palpation",
+                "D": "Pawlik's grip"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-136",
+            "question": "Which of the following instruments may be used for fetal heart auscultation?",
+            "options": {
+                "A": "Pinnard's fetal stethoscope",
+                "B": "Otoscope",
+                "C": "Laryngoscope",
+                "D": "Ophthalmoscope"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-137",
+            "question": "Which electronic device is used to assess fetal heart activity during abdominal examination?",
+            "options": {
+                "A": "Ultrasonic Doppler device",
+                "B": "Glucometer",
+                "C": "Pulse oximeter",
+                "D": "Electrocardiograph used for the mother only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-138",
+            "question": "After abdominal examination, the nurse should:",
+            "options": {
+                "A": "Record and report findings",
+                "B": "Discard all findings",
+                "C": "Wait until delivery to document",
+                "D": "Record only abnormal findings"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-139",
+            "question": "According to the document, vaginal examination may be performed at booking, at 36 weeks and beyond, and when:",
+            "options": {
+                "A": "Abnormalities are present",
+                "B": "The woman has no complaints",
+                "C": "The woman requests nutritional advice",
+                "D": "The fetal sex is unknown"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-140",
+            "question": "One purpose of vaginal examination at booking is to confirm the:",
+            "options": {
+                "A": "Position of the uterus",
+                "B": "Newborn's Apgar score",
+                "C": "Placental weight",
+                "D": "Maternal blood group"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-141",
+            "question": "Vaginal examination may help detect pelvic abnormalities such as:",
+            "options": {
+                "A": "Growths and inflammation",
+                "B": "Anaemia and thrombocytopenia",
+                "C": "Malaria and HIV",
+                "D": "Hyperglycaemia and hypoglycaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-142",
+            "question": "Which of the following soft tissue abnormalities may be detected during vaginal examination?",
+            "options": {
+                "A": "Vulval or cervical warts and polyps",
+                "B": "Anaemia and oedema",
+                "C": "Fetal growth restriction",
+                "D": "Hypertension"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-143",
+            "question": "The two approaches to vaginal examination described in the document are:",
+            "options": {
+                "A": "Inspection and digital examination",
+                "B": "Palpation and auscultation",
+                "C": "Percussion and inspection",
+                "D": "Ultrasound and radiography"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-144",
+            "question": "During inspection of the vulva, the nurse should observe:",
+            "options": {
+                "A": "Hair distribution, discharges and labial colour",
+                "B": "Fetal heart rate and rhythm",
+                "C": "Fundal height and fetal lie",
+                "D": "Maternal haemoglobin and haematocrit"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-145",
+            "question": "Before a digital vaginal examination, the nurse should ensure that the woman has:",
+            "options": {
+                "A": "An empty bladder and privacy",
+                "B": "A full bladder",
+                "C": "Recently eaten a heavy meal",
+                "D": "Walked for at least 30 minutes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-146",
+            "question": "Which fingers are identified in the document as the examining fingers for digital vaginal examination?",
+            "options": {
+                "A": "Thumb and index finger",
+                "B": "Index and middle fingers of the right hand",
+                "C": "Middle and ring fingers",
+                "D": "Ring and little fingers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-147",
+            "question": "During digital vaginal examination, the nurse attempts to reach the:",
+            "options": {
+                "A": "Cervix",
+                "B": "Fundus of the uterus through the abdomen",
+                "C": "Placenta",
+                "D": "Fetal head through the abdominal wall"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-148",
+            "question": "Which of the following should be noted during digital vaginal examination?",
+            "options": {
+                "A": "Moisture, temperature, uterine size and state of the adnexa",
+                "B": "Maternal height and weight only",
+                "C": "Fetal heart rate only",
+                "D": "Maternal appetite and bowel pattern"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-149",
+            "question": "[Scenario] During abdominal palpation, a nurse wants to identify the fetal part occupying the uterine fundus. Which manoeuvre should be used?",
+            "options": {
+                "A": "First Leopold's manoeuvre",
+                "B": "Second Leopold's manoeuvre",
+                "C": "Third Leopold's manoeuvre",
+                "D": "Fourth Leopold's manoeuvre"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-150",
+            "question": "[Scenario] A nurse palpates the sides of the pregnant woman's abdomen to identify the fetal back and small parts. Which manoeuvre is being performed?",
+            "options": {
+                "A": "First Leopold's manoeuvre",
+                "B": "Second Leopold's manoeuvre",
+                "C": "Third Leopold's manoeuvre",
+                "D": "Fourth Leopold's manoeuvre"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-151",
+            "question": "[Scenario] During examination, the nurse uses Pawlik's grip to assess the presenting part above the pelvic inlet. Which manoeuvre is this?",
+            "options": {
+                "A": "First",
+                "B": "Second",
+                "C": "Third",
+                "D": "Fourth"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-152",
+            "question": "[Critical thinking] Why should findings from abdominal and vaginal examinations be recorded and reported?",
+            "options": {
+                "A": "To support continuity of care and appropriate clinical decisions",
+                "B": "To avoid discussing findings with the woman",
+                "C": "To replace laboratory investigations",
+                "D": "To prevent the need for follow-up visits"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-153",
+            "question": "The stated goal of the second focused ANC visit is to provide the second TT dose and:",
+            "options": {
+                "A": "First intermittent preventive treatment (IPT)",
+                "B": "Third dose of TT",
+                "C": "Delivery preparation only",
+                "D": "Postnatal assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-154",
+            "question": "At the second visit, the nurse checks haemoglobin or haematocrit, vital signs, weight and:",
+            "options": {
+                "A": "Urinalysis",
+                "B": "Newborn reflexes",
+                "C": "Cervical dilatation in every woman",
+                "D": "Placental maturity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-155",
+            "question": "Which of the following is assessed at the second visit to evaluate fetal well-being and growth?",
+            "options": {
+                "A": "Abdominal palpation and auscultation",
+                "B": "Newborn Apgar scoring",
+                "C": "Maternal breast expression",
+                "D": "Cervical biopsy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-156",
+            "question": "At the second visit, the nurse should assess for pedal and generalised:",
+            "options": {
+                "A": "Oedema",
+                "B": "Cyanosis",
+                "C": "Jaundice",
+                "D": "Dehydration only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-157",
+            "question": "The second visit includes assessment to exclude signs of:",
+            "options": {
+                "A": "Pregnancy-induced hypertension (PIH)",
+                "B": "Neonatal sepsis",
+                "C": "Postpartum haemorrhage",
+                "D": "Ectopic pregnancy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-158",
+            "question": "The second visit also includes assessment to exclude:",
+            "options": {
+                "A": "Multiple pregnancy and abnormal presentation",
+                "B": "Breast cancer and cervical cancer",
+                "C": "Neonatal jaundice and hypothermia",
+                "D": "Postpartum depression"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-159",
+            "question": "The second dose of TT is given approximately how long after the first dose according to the document?",
+            "options": {
+                "A": "One week",
+                "B": "Two weeks",
+                "C": "One month",
+                "D": "Six months"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-160",
+            "question": "[Scenario] A woman attends her second focused ANC visit at 22 weeks. Her initial laboratory results show anaemia. Which action is appropriate according to the visit tasks?",
+            "options": {
+                "A": "Ignore the result until the fourth visit",
+                "B": "Take action to correct the anaemia and provide the planned second TT dose and first IPT",
+                "C": "Repeat only her height measurement",
+                "D": "Discontinue iron supplementation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-161",
+            "question": "The main objectives of the third focused ANC visit (28–32 weeks) include detecting anaemia, assessing fetal growth and providing the:",
+            "options": {
+                "A": "First IPT",
+                "B": "Second IPT",
+                "C": "Third TT dose",
+                "D": "First TT dose"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-162",
+            "question": "At the third antenatal visit, which medication is given as a second single dose in areas where hookworm is endemic?",
+            "options": {
+                "A": "Iron 30 mg",
+                "B": "Folic acid 400 µg",
+                "C": "Albendazole 500 mg",
+                "D": "Vitamin C 85 mg"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-163",
+            "question": "Which of the following is specifically assessed during the fourth antenatal visit at 36 weeks or later?",
+            "options": {
+                "A": "Neonatal reflexes",
+                "B": "Fetal engagement",
+                "C": "Maternal menarche",
+                "D": "Previous infant's Apgar score"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-164",
+            "question": "One important objective of the fourth focused ANC visit is to:",
+            "options": {
+                "A": "Educate the woman about labour and review her birth plan",
+                "B": "Begin the first antenatal registration",
+                "C": "Confirm the woman's genotype",
+                "D": "Perform newborn immunisation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-165",
+            "question": "During the fourth visit, assessment of cervical consistency and effacement forms part of:",
+            "options": {
+                "A": "Nutritional assessment",
+                "B": "Pelvic examination",
+                "C": "Breast examination",
+                "D": "Urinalysis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-166",
+            "question": "Which of the following is assessed during the fourth-visit pelvic examination?",
+            "options": {
+                "A": "Membranes and liquor",
+                "B": "Maternal appetite",
+                "C": "Breast size",
+                "D": "Menstrual cycle length"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-167",
+            "question": "The approximate subpubic angle considered during pelvic assessment in the document is:",
+            "options": {
+                "A": "30°",
+                "B": "45°",
+                "C": "60°",
+                "D": "90°"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PC-168",
+            "question": "According to the document, the interischial diameter of the pelvic outlet is approximately:",
+            "options": {
+                "A": "8 cm",
+                "B": "9 cm",
+                "C": "10.5 cm",
+                "D": "13 cm"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-169",
+            "question": "The intertuberous diameter of the pelvic outlet is approximately:",
+            "options": {
+                "A": "7 cm",
+                "B": "9 cm",
+                "C": "11 cm",
+                "D": "13 cm"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-170",
+            "question": "[Scenario] A woman at 37 weeks attends her fourth ANC visit. Which combination of assessments is most appropriate?",
+            "options": {
+                "A": "Fetal growth, engagement, presentation and birth preparedness",
+                "B": "Menarche, menstrual flow and family history only",
+                "C": "Newborn reflexes and breastfeeding assessment",
+                "D": "Infant weight and Apgar score"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-171",
+            "question": "The new WHO antenatal care model increased the recommended number of contacts from four to:",
+            "options": {
+                "A": "Five",
+                "B": "Six",
+                "C": "Seven",
+                "D": "Eight"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PC-172",
+            "question": "According to the WHO model described in the document, the first antenatal contact should occur:",
+            "options": {
+                "A": "At 20 weeks",
+                "B": "Within the first 12 weeks",
+                "C": "At 28 weeks",
+                "D": "At 36 weeks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-173",
+            "question": "Which sequence correctly represents the subsequent contact weeks in the WHO model described in the document?",
+            "options": {
+                "A": "16, 20, 24, 28, 32, 36, 40",
+                "B": "20, 26, 30, 34, 36, 38, 40",
+                "C": "24, 28, 32, 36, 38, 40, 42",
+                "D": "18, 22, 26, 30, 34, 38, 40"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PC-174",
+            "question": "The WHO guideline uses the term \"contact\" rather than simply \"visit\" because it implies:",
+            "options": {
+                "A": "An active connection between the pregnant woman and healthcare provider",
+                "B": "A compulsory hospital admission",
+                "C": "A laboratory investigation only",
+                "D": "A physical examination without communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-175",
+            "question": "According to the document, eight or more antenatal contacts may reduce perinatal deaths by up to:",
+            "options": {
+                "A": "2 per 1,000 births",
+                "B": "4 per 1,000 births",
+                "C": "8 per 1,000 births",
+                "D": "15 per 1,000 births"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-176",
+            "question": "Which of the following is included in prenatal education?",
+            "options": {
+                "A": "Nutrition, hygiene, rest and prevention of infection",
+                "B": "Avoiding all physical activity",
+                "C": "Stopping all prescribed supplements",
+                "D": "Avoiding antenatal appointments"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-177",
+            "question": "The amount of protein recommended during pregnancy in the document is approximately:",
+            "options": {
+                "A": "30 g daily",
+                "B": "40 g daily",
+                "C": "60 g daily",
+                "D": "100 g daily"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PC-178",
+            "question": "Folic acid supplementation of 400 µg daily is important because it helps prevent:",
+            "options": {
+                "A": "Neural tube defects and megaloblastic anaemia",
+                "B": "Malaria and tuberculosis",
+                "C": "Hypertension and oedema",
+                "D": "Placenta praevia and abruptio placentae"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-179",
+            "question": "[Scenario] A pregnant woman asks why she should avoid rubbing her nipples vigorously during antenatal breast care. Which explanation is correct according to the document?",
+            "options": {
+                "A": "Rubbing removes the protective layer over the nipple",
+                "B": "Rubbing prevents milk production permanently",
+                "C": "Rubbing causes the breasts to stop growing",
+                "D": "Rubbing prevents colostrum formation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PC-180",
+            "question": "[Critical thinking] A pregnant woman has a history of preterm delivery and asks about nipple stimulation to prepare for breastfeeding. What should the nurse do according to the document?",
+            "options": {
+                "A": "Encourage vigorous nipple stimulation daily",
+                "B": "Advise her to use medicated nipple cream",
+                "C": "Avoid nipple rolling and oral stimulation because they are contraindicated in this history",
+                "D": "Recommend rubbing the nipples with a rough cloth"
+            },
+            "answer": "C"
+        }
+    ]
+}

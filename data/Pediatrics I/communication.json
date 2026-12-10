@@ -1,0 +1,1659 @@
+{
+    "course": "pediatrics-i",
+    "topic": "Communication",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "COMM-001",
+            "question": "Communication is best defined as:",
+            "options": {
+                "A": "Giving instructions without feedback",
+                "B": "Exchanging information, ideas, feelings and attitudes between people",
+                "C": "Speaking without listening",
+                "D": "Writing medical reports only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-002",
+            "question": "What is therapeutic communication?",
+            "options": {
+                "A": "Ordinary social conversation",
+                "B": "Communication intended to entertain patients",
+                "C": "A purposeful interpersonal process used to promote well-being",
+                "D": "Communication used only during emergencies"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-003",
+            "question": "The primary purpose of therapeutic communication is to:",
+            "options": {
+                "A": "Promote the patient's physical, psychological and emotional well-being",
+                "B": "Establish the nurse's authority",
+                "C": "Prevent patients from expressing emotions",
+                "D": "Reduce family participation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-004",
+            "question": "Which of the following is NOT a purpose of therapeutic communication?",
+            "options": {
+                "A": "Building trust",
+                "B": "Reducing anxiety",
+                "C": "Encouraging expression of feelings",
+                "D": "Increasing patient confusion"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-005",
+            "question": "Which element of communication initiates the message?",
+            "options": {
+                "A": "Receiver",
+                "B": "Sender",
+                "C": "Feedback",
+                "D": "Channel"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-006",
+            "question": "The information being communicated is known as the:",
+            "options": {
+                "A": "Channel",
+                "B": "Context",
+                "C": "Message",
+                "D": "Receiver"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-007",
+            "question": "Encoding refers to:",
+            "options": {
+                "A": "Converting ideas into words, signs or symbols",
+                "B": "Receiving a message",
+                "C": "Interpreting a message",
+                "D": "Providing feedback"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-008",
+            "question": "Which communication element refers to the medium through which a message is transmitted?",
+            "options": {
+                "A": "Sender",
+                "B": "Message",
+                "C": "Receiver",
+                "D": "Channel"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-009",
+            "question": "The receiver in communication is the person who:",
+            "options": {
+                "A": "Initiates every conversation",
+                "B": "Receives the message",
+                "C": "Creates the communication barrier",
+                "D": "Determines the channel"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-010",
+            "question": "Decoding refers to:",
+            "options": {
+                "A": "Writing the message",
+                "B": "Sending the message",
+                "C": "Interpreting and understanding the message",
+                "D": "Choosing the communication channel"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-011",
+            "question": "Feedback is:",
+            "options": {
+                "A": "The receiver's response to a message",
+                "B": "The sender's original idea",
+                "C": "The environment surrounding communication",
+                "D": "A communication barrier"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-012",
+            "question": "Which element refers to the environment or situation in which communication occurs?",
+            "options": {
+                "A": "Encoding",
+                "B": "Channel",
+                "C": "Feedback",
+                "D": "Context"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-013",
+            "question": "Noise in communication refers to:",
+            "options": {
+                "A": "Only loud sounds",
+                "B": "Anything that interferes with effective communication",
+                "C": "Only television sounds",
+                "D": "A person's normal speech"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-014",
+            "question": "Which of the following demonstrates effective communication?",
+            "options": {
+                "A": "Speaking without listening",
+                "B": "Using complicated medical terms",
+                "C": "Ensuring the receiver understands the information",
+                "D": "Avoiding feedback"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-015",
+            "question": "Therapeutic communication should be:",
+            "options": {
+                "A": "Purposeful and patient-focused",
+                "B": "Judgmental and controlling",
+                "C": "Based on the nurse's personal interests",
+                "D": "Limited to written information"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-016",
+            "question": "Which of the following is an example of non-therapeutic communication?",
+            "options": {
+                "A": "Active listening",
+                "B": "Empathy",
+                "C": "Clarification",
+                "D": "False reassurance"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-017",
+            "question": "Which of the following is a major principle of therapeutic communication?",
+            "options": {
+                "A": "Blaming",
+                "B": "Respect",
+                "C": "Intimidation",
+                "D": "Competition"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-018",
+            "question": "Confidentiality in therapeutic communication means:",
+            "options": {
+                "A": "Sharing information with everyone",
+                "B": "Discussing patients in public",
+                "C": "Protecting private patient information",
+                "D": "Avoiding documentation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-019",
+            "question": "A non-judgmental attitude means:",
+            "options": {
+                "A": "Avoiding criticism and blame",
+                "B": "Agreeing with every action",
+                "C": "Refusing to correct misinformation",
+                "D": "Ignoring unsafe behaviour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-020",
+            "question": "Professional boundaries help nurses to:",
+            "options": {
+                "A": "Become family members",
+                "B": "Share all personal information",
+                "C": "Depend emotionally on patients",
+                "D": "Maintain an appropriate professional relationship"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-021",
+            "question": "Which principle requires a nurse to provide accurate information?",
+            "options": {
+                "A": "Sympathy",
+                "B": "Honesty",
+                "C": "Competition",
+                "D": "Avoidance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-022",
+            "question": "Acceptance in therapeutic communication involves:",
+            "options": {
+                "A": "Agreeing with every behaviour",
+                "B": "Ignoring patient concerns",
+                "C": "Allowing patients to express feelings without unnecessary rejection or criticism",
+                "D": "Avoiding difficult conversations"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-023",
+            "question": "Individualized communication means:",
+            "options": {
+                "A": "Adapting communication to the person's needs and circumstances",
+                "B": "Giving identical explanations to everyone",
+                "C": "Speaking only to adults",
+                "D": "Avoiding cultural considerations"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-024",
+            "question": "Which of the following is a therapeutic communication technique?",
+            "options": {
+                "A": "Threatening",
+                "B": "Giving false reassurance",
+                "C": "Changing the subject",
+                "D": "Asking open-ended questions"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-025",
+            "question": "An open-ended question is designed to:",
+            "options": {
+                "A": "Obtain only a yes or no response",
+                "B": "Encourage the person to explain their thoughts and feelings",
+                "C": "End the conversation quickly",
+                "D": "Prevent emotional expression"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-026",
+            "question": "Which of the following is an example of an open-ended question?",
+            "options": {
+                "A": "\"Are you pregnant?\"",
+                "B": "\"Did you attend clinic?\"",
+                "C": "\"Can you tell me how you have been feeling since delivery?\"",
+                "D": "\"Is the baby sleeping?\""
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-027",
+            "question": "Closed-ended questions are particularly useful when:",
+            "options": {
+                "A": "Specific factual information is required",
+                "B": "Encouraging lengthy emotional expression only",
+                "C": "Exploring complex feelings in detail",
+                "D": "Providing emotional reassurance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-028",
+            "question": "Clarification is used when the nurse wants to:",
+            "options": {
+                "A": "Change the subject",
+                "B": "Give advice",
+                "C": "End the conversation",
+                "D": "Ensure that a message has been correctly understood"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-029",
+            "question": "Restating involves:",
+            "options": {
+                "A": "Ignoring the person's words",
+                "B": "Repeating the main idea in a similar way to confirm understanding",
+                "C": "Giving unrelated advice",
+                "D": "Criticizing the speaker"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-030",
+            "question": "Reflecting involves:",
+            "options": {
+                "A": "Asking for money",
+                "B": "Changing the subject",
+                "C": "Directing attention to the person's feelings or ideas",
+                "D": "Providing false information"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-031",
+            "question": "Which technique encourages the patient to continue speaking?",
+            "options": {
+                "A": "General leads such as \"Please continue\"",
+                "B": "Threatening",
+                "C": "Changing the subject",
+                "D": "Excessive questioning"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-032",
+            "question": "Summarizing involves:",
+            "options": {
+                "A": "Introducing an unrelated topic",
+                "B": "Repeating every word exactly",
+                "C": "Giving personal opinions",
+                "D": "Reviewing the main points discussed"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-033",
+            "question": "Therapeutic silence is used to:",
+            "options": {
+                "A": "Punish the patient",
+                "B": "Allow time for thought and emotional expression",
+                "C": "Prevent communication",
+                "D": "Show disapproval"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-034",
+            "question": "Giving recognition involves:",
+            "options": {
+                "A": "Judging the patient's actions",
+                "B": "Comparing patients",
+                "C": "Acknowledging the patient's effort or presence",
+                "D": "Giving false reassurance"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-035",
+            "question": "Which is an example of offering self?",
+            "options": {
+                "A": "\"I can stay with you while we discuss your concerns.\"",
+                "B": "\"You should solve this yourself.\"",
+                "C": "\"I have no time for you.\"",
+                "D": "\"Stop worrying.\""
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-036",
+            "question": "Focusing involves:",
+            "options": {
+                "A": "Discussing every topic at once",
+                "B": "Ignoring the main concern",
+                "C": "Changing the subject",
+                "D": "Directing attention to an important issue"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-037",
+            "question": "Exploring involves:",
+            "options": {
+                "A": "Avoiding sensitive issues",
+                "B": "Encouraging further discussion about a particular concern",
+                "C": "Giving orders",
+                "D": "Ending communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-038",
+            "question": "Which of the following is a non-therapeutic communication technique?",
+            "options": {
+                "A": "Clarification",
+                "B": "Active listening",
+                "C": "Giving unsolicited advice",
+                "D": "Reflecting"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-039",
+            "question": "Why should nurses avoid excessive advice-giving?",
+            "options": {
+                "A": "It may reduce the patient's independence and decision-making",
+                "B": "It always improves understanding",
+                "C": "It encourages autonomy",
+                "D": "It promotes active listening"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-040",
+            "question": "False reassurance involves:",
+            "options": {
+                "A": "Acknowledging uncertainty",
+                "B": "Giving accurate information",
+                "C": "Listening to concerns",
+                "D": "Making unsupported promises that everything will be fine"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-041",
+            "question": "Which response demonstrates non-therapeutic communication?",
+            "options": {
+                "A": "\"Tell me more about your concern.\"",
+                "B": "\"There is nothing to worry about; everything will definitely be fine.\"",
+                "C": "\"I understand that you are frightened.\"",
+                "D": "\"What concerns you most?\""
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-042",
+            "question": "Changing the subject abruptly may:",
+            "options": {
+                "A": "Promote emotional expression",
+                "B": "Improve trust",
+                "C": "Prevent the patient from expressing important concerns",
+                "D": "Encourage active listening"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-043",
+            "question": "Which of the following is a judgmental response?",
+            "options": {
+                "A": "\"You should have known better.\"",
+                "B": "\"Can you explain what happened?\"",
+                "C": "\"I would like to understand your concern.\"",
+                "D": "\"Tell me how you feel.\""
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-044",
+            "question": "Arguing with a patient during communication is generally inappropriate because it:",
+            "options": {
+                "A": "Improves cooperation",
+                "B": "Encourages emotional expression",
+                "C": "Promotes trust",
+                "D": "Creates defensiveness and damages rapport"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-045",
+            "question": "Therapeutic communication with infants relies heavily on:",
+            "options": {
+                "A": "Complex verbal explanations",
+                "B": "Observation of crying, gestures and body movements",
+                "C": "Written instructions",
+                "D": "Detailed questioning"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-046",
+            "question": "Which is an appropriate communication technique with an infant?",
+            "options": {
+                "A": "Using complicated language",
+                "B": "Asking open-ended questions",
+                "C": "Speaking gently and observing non-verbal cues",
+                "D": "Expecting a verbal response"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-047",
+            "question": "Toddlers generally benefit from communication using:",
+            "options": {
+                "A": "Simple words and short sentences",
+                "B": "Complicated medical terminology",
+                "C": "Long lectures",
+                "D": "Abstract explanations"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-048",
+            "question": "Which technique is useful when communicating with toddlers?",
+            "options": {
+                "A": "Threatening the child",
+                "B": "Ignoring the child",
+                "C": "Giving several complicated instructions",
+                "D": "Offering simple choices"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-049",
+            "question": "Play is useful when communicating with toddlers because it:",
+            "options": {
+                "A": "Prevents interaction",
+                "B": "Helps them understand and cooperate with care",
+                "C": "Makes procedures more painful",
+                "D": "Replaces clinical assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-050",
+            "question": "Preschool children benefit from:",
+            "options": {
+                "A": "Complicated explanations",
+                "B": "Being prevented from asking questions",
+                "C": "Simple explanations and play-based demonstrations",
+                "D": "Being deceived about procedures"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-051",
+            "question": "Which communication method is useful with preschool children?",
+            "options": {
+                "A": "Using dolls and play to demonstrate procedures",
+                "B": "Giving lengthy medical lectures",
+                "C": "Ignoring their questions",
+                "D": "Threatening punishment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-052",
+            "question": "School-age children should be encouraged to:",
+            "options": {
+                "A": "Remain silent",
+                "B": "Avoid all decisions",
+                "C": "Depend entirely on parents for explanations",
+                "D": "Ask questions and participate appropriately in their care"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-053",
+            "question": "Which approach is appropriate when communicating with school-age children?",
+            "options": {
+                "A": "Using frightening language",
+                "B": "Explaining procedures honestly and clearly",
+                "C": "Avoiding all discussions",
+                "D": "Pretending procedures will not hurt when they may cause discomfort"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-054",
+            "question": "Adolescents generally require communication that promotes:",
+            "options": {
+                "A": "Complete dependence",
+                "B": "Exclusion from decisions",
+                "C": "Privacy, respect and increasing independence",
+                "D": "Infantilization"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-055",
+            "question": "When communicating with adolescents, the nurse should:",
+            "options": {
+                "A": "Speak directly to the adolescent and respect privacy within appropriate limits",
+                "B": "Speak only to the parents",
+                "C": "Ignore their concerns",
+                "D": "Treat them like infants"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-056",
+            "question": "Confidentiality when communicating with adolescents is:",
+            "options": {
+                "A": "Absolute in every circumstance",
+                "B": "Not necessary",
+                "C": "Only important for adults",
+                "D": "Important but subject to safeguarding and legal exceptions"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-057",
+            "question": "Which is an example of age-appropriate communication?",
+            "options": {
+                "A": "Giving a toddler a detailed medical lecture",
+                "B": "Using a doll to explain a procedure to a preschool child",
+                "C": "Using infant language with an adolescent",
+                "D": "Ignoring the developmental level"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-058",
+            "question": "Which of the following is verbal communication?",
+            "options": {
+                "A": "Eye contact",
+                "B": "Body posture",
+                "C": "Spoken explanation",
+                "D": "Facial expression"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-059",
+            "question": "Which of the following is non-verbal communication?",
+            "options": {
+                "A": "Facial expression",
+                "B": "Spoken instructions",
+                "C": "Written notes",
+                "D": "Telephone conversation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-060",
+            "question": "Body posture can communicate:",
+            "options": {
+                "A": "Only physical strength",
+                "B": "Only age",
+                "C": "Only occupation",
+                "D": "Feelings and attitudes"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-061",
+            "question": "A nurse who folds their arms and avoids interaction may unintentionally communicate:",
+            "options": {
+                "A": "Interest",
+                "B": "Disinterest or defensiveness",
+                "C": "Reassurance",
+                "D": "Acceptance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-062",
+            "question": "Eye contact should be:",
+            "options": {
+                "A": "Forced in every culture",
+                "B": "Avoided in all situations",
+                "C": "Appropriate and sensitive to individual and cultural preferences",
+                "D": "Maintained without interruption"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-063",
+            "question": "Which of the following is an example of therapeutic touch?",
+            "options": {
+                "A": "Appropriate comforting touch with consent and sensitivity",
+                "B": "Touching a patient without permission",
+                "C": "Touching to intimidate",
+                "D": "Unnecessary physical contact"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-064",
+            "question": "The tone of a nurse's voice can influence:",
+            "options": {
+                "A": "Only the length of the conversation",
+                "B": "The patient's age",
+                "C": "The hospital's visiting hours",
+                "D": "How the message is perceived"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-065",
+            "question": "Why is silence important in therapeutic communication?",
+            "options": {
+                "A": "It prevents all interaction",
+                "B": "It allows the patient time to process and respond",
+                "C": "It demonstrates rejection",
+                "D": "It replaces every verbal response"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-066",
+            "question": "Which is the most appropriate way to build trust with a family?",
+            "options": {
+                "A": "Make unrealistic promises",
+                "B": "Avoid answering questions",
+                "C": "Be honest, respectful and consistent",
+                "D": "Disclose confidential information"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-067",
+            "question": "Introducing oneself to a family helps to:",
+            "options": {
+                "A": "Establish rapport and clarify one's professional role",
+                "B": "Create confusion",
+                "C": "Avoid responsibility",
+                "D": "End communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-068",
+            "question": "Explaining a procedure before performing it helps to:",
+            "options": {
+                "A": "Increase fear",
+                "B": "Reduce family participation",
+                "C": "Prevent informed understanding",
+                "D": "Reduce anxiety and promote cooperation"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-069",
+            "question": "A nurse demonstrates competence by:",
+            "options": {
+                "A": "Pretending to know everything",
+                "B": "Providing safe, appropriate care and seeking help when necessary",
+                "C": "Hiding mistakes",
+                "D": "Giving unsupported information"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-070",
+            "question": "Trust may be damaged when a nurse:",
+            "options": {
+                "A": "Listens carefully",
+                "B": "Respects privacy",
+                "C": "Gives contradictory or dishonest information",
+                "D": "Explains procedures"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-071",
+            "question": "Which is an important part of counselling?",
+            "options": {
+                "A": "Supporting informed decision-making",
+                "B": "Forcing the client's decision",
+                "C": "Giving orders",
+                "D": "Preventing questions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-072",
+            "question": "Counselling is best described as:",
+            "options": {
+                "A": "Giving commands to patients",
+                "B": "Providing medication only",
+                "C": "Making every decision for the family",
+                "D": "A helping process that supports understanding and informed decisions"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-073",
+            "question": "The first step in the counselling process is generally to:",
+            "options": {
+                "A": "Provide a solution immediately",
+                "B": "Establish rapport",
+                "C": "End the discussion",
+                "D": "Give medication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-074",
+            "question": "Which activity is part of assessing a client's problem during counselling?",
+            "options": {
+                "A": "Giving unrelated advice",
+                "B": "Avoiding questions",
+                "C": "Exploring the client's concerns and circumstances",
+                "D": "Making assumptions"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-075",
+            "question": "Which of the following is an objective of counselling mothers?",
+            "options": {
+                "A": "Helping them understand health issues and make informed decisions",
+                "B": "Making them dependent on nurses",
+                "C": "Preventing independent decisions",
+                "D": "Eliminating family involvement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-076",
+            "question": "Which of the following is a principle of counselling?",
+            "options": {
+                "A": "Judgment",
+                "B": "Coercion",
+                "C": "Discrimination",
+                "D": "Confidentiality"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-077",
+            "question": "A client-centred approach to counselling means:",
+            "options": {
+                "A": "The nurse controls every decision",
+                "B": "The client's needs and concerns guide the process",
+                "C": "The family decides without the client",
+                "D": "Counselling is conducted without listening"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-078",
+            "question": "Which counselling behaviour is inappropriate?",
+            "options": {
+                "A": "Listening empathetically",
+                "B": "Providing accurate information",
+                "C": "Pressuring the mother to accept the nurse's personal beliefs",
+                "D": "Encouraging questions"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-079",
+            "question": "Why should counselling be individualized?",
+            "options": {
+                "A": "Different people have different needs and circumstances",
+                "B": "Everyone has identical beliefs",
+                "C": "It eliminates professional responsibility",
+                "D": "It prevents assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-080",
+            "question": "Which of the following is an example of appropriate counselling about breastfeeding?",
+            "options": {
+                "A": "Threatening the mother",
+                "B": "Ignoring her difficulties",
+                "C": "Forcing her to breastfeed without assessment",
+                "D": "Exploring her concerns and offering evidence-based guidance"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-081",
+            "question": "Which is an appropriate response when a mother expresses fear about childbirth?",
+            "options": {
+                "A": "\"Stop being afraid.\"",
+                "B": "\"Can you tell me what worries you most about delivery?\"",
+                "C": "\"Nothing bad can ever happen.\"",
+                "D": "\"You are overreacting.\""
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-082",
+            "question": "Counselling about family planning should:",
+            "options": {
+                "A": "Force a particular method",
+                "B": "Ignore the client's preferences",
+                "C": "Provide balanced information and support voluntary informed choice",
+                "D": "Prevent questions about side effects"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-083",
+            "question": "Health counselling should consider:",
+            "options": {
+                "A": "The person's beliefs, knowledge and circumstances",
+                "B": "Only the nurse's personal opinions",
+                "C": "Only the family's income",
+                "D": "Only the hospital's rules"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-084",
+            "question": "Which action demonstrates appropriate counselling closure?",
+            "options": {
+                "A": "Ending abruptly",
+                "B": "Ignoring the action plan",
+                "C": "Refusing follow-up",
+                "D": "Summarizing decisions and arranging appropriate follow-up"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-085",
+            "question": "Which communication technique helps determine whether a patient has understood instructions?",
+            "options": {
+                "A": "Changing the topic",
+                "B": "Teach-back",
+                "C": "Giving false reassurance",
+                "D": "Criticizing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-086",
+            "question": "Which of the following is a communication barrier?",
+            "options": {
+                "A": "Appropriate language support",
+                "B": "Empathy",
+                "C": "Language differences without interpretation support",
+                "D": "Active listening"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-087",
+            "question": "Which factor can influence a person's ability to communicate?",
+            "options": {
+                "A": "Age and developmental level",
+                "B": "The nurse's clothing brand",
+                "C": "The number of hospital buildings",
+                "D": "The colour of the patient's shoes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-088",
+            "question": "Pain may affect communication by:",
+            "options": {
+                "A": "Improving concentration in every case",
+                "B": "Eliminating anxiety",
+                "C": "Increasing understanding",
+                "D": "Reducing concentration and willingness to participate"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-089",
+            "question": "Which environmental condition supports therapeutic communication?",
+            "options": {
+                "A": "A noisy crowded environment",
+                "B": "A quiet and private setting when appropriate",
+                "C": "Constant interruptions",
+                "D": "Lack of seating"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-090",
+            "question": "Which of the following is a common purpose of therapeutic communication in MCH?",
+            "options": {
+                "A": "Avoiding health education",
+                "B": "Preventing maternal participation",
+                "C": "Supporting mothers and caregivers",
+                "D": "Replacing antenatal assessment"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-091",
+            "question": "When a mother cries during counselling, the nurse should:",
+            "options": {
+                "A": "Allow her to express her feelings and offer support",
+                "B": "Tell her to stop crying",
+                "C": "Immediately change the subject",
+                "D": "Ignore her"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-092",
+            "question": "Which statement demonstrates empathy?",
+            "options": {
+                "A": "\"You are making things difficult.\"",
+                "B": "\"You should not feel that way.\"",
+                "C": "\"Other mothers have worse problems.\"",
+                "D": "\"I can see that this is very difficult for you.\""
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-093",
+            "question": "Sympathy differs from empathy because sympathy primarily involves:",
+            "options": {
+                "A": "Understanding another person's perspective in depth",
+                "B": "Feeling concern or sorrow for another person's suffering",
+                "C": "Providing clinical treatment",
+                "D": "Asking open-ended questions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-094",
+            "question": "Which communication technique involves asking the patient to explain something more clearly?",
+            "options": {
+                "A": "Giving advice",
+                "B": "False reassurance",
+                "C": "Clarification",
+                "D": "Disapproval"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-095",
+            "question": "The nurse should avoid interrupting a patient because interruption may:",
+            "options": {
+                "A": "Discourage complete expression of concerns",
+                "B": "Improve every conversation",
+                "C": "Promote trust automatically",
+                "D": "Improve emotional safety"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-096",
+            "question": "Which response is most therapeutic when a mother says she feels overwhelmed?",
+            "options": {
+                "A": "\"You should be grateful.\"",
+                "B": "\"Other mothers manage better.\"",
+                "C": "\"That is not a serious problem.\"",
+                "D": "\"Would you like to tell me what has been most difficult?\""
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-097",
+            "question": "Which is an appropriate nursing response to a family that is angry about a delay?",
+            "options": {
+                "A": "Shout at the family",
+                "B": "Listen calmly and explain the situation accurately",
+                "C": "Threaten to stop care",
+                "D": "Ignore the complaint"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-098",
+            "question": "The main purpose of building rapport is to:",
+            "options": {
+                "A": "Establish a positive professional relationship",
+                "B": "Make the patient dependent",
+                "C": "Obtain personal information for entertainment",
+                "D": "Avoid clinical assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-099",
+            "question": "A therapeutic relationship should remain:",
+            "options": {
+                "A": "Informal and unrestricted",
+                "B": "Based on personal friendship",
+                "C": "Focused on the nurse's needs",
+                "D": "Professional and patient-focused"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-100",
+            "question": "Which of the following is a benefit of therapeutic communication?",
+            "options": {
+                "A": "Increased anxiety",
+                "B": "Reduced patient trust",
+                "C": "Improved cooperation and understanding",
+                "D": "Reduced family participation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-101",
+            "question": "A nurse who listens carefully and asks relevant questions demonstrates:",
+            "options": {
+                "A": "Therapeutic communication",
+                "B": "Non-therapeutic communication",
+                "C": "Judgmental communication",
+                "D": "Avoidance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-102",
+            "question": "Which statement best describes feedback in communication?",
+            "options": {
+                "A": "The physical environment",
+                "B": "The message sender",
+                "C": "The receiver's response to the message",
+                "D": "The language used"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-103",
+            "question": "Which of the following can interfere with a mother's understanding of health education?",
+            "options": {
+                "A": "Clear language",
+                "B": "Appropriate teaching aids",
+                "C": "Adequate time",
+                "D": "Excessive medical terminology"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-104",
+            "question": "Which approach is most appropriate when a patient does not understand a message?",
+            "options": {
+                "A": "Blame the patient",
+                "B": "Rephrase the explanation and check understanding",
+                "C": "Repeat the same words angrily",
+                "D": "End the discussion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-105",
+            "question": "Which technique involves directing the discussion towards an important issue?",
+            "options": {
+                "A": "Focusing",
+                "B": "False reassurance",
+                "C": "Judging",
+                "D": "Changing the subject"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-106",
+            "question": "Which of the following is an example of giving recognition?",
+            "options": {
+                "A": "\"You are not trying hard enough.\"",
+                "B": "\"Why are you always worried?\"",
+                "C": "\"I noticed you have been making an effort to attend your appointments.\"",
+                "D": "\"Your problem is unimportant.\""
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-107",
+            "question": "Which of the following is a therapeutic use of questions?",
+            "options": {
+                "A": "Asking many unrelated questions",
+                "B": "Asking questions to embarrass a patient",
+                "C": "Asking questions to blame a parent",
+                "D": "Asking relevant questions to understand a concern"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-108",
+            "question": "Which of the following should be avoided during counselling?",
+            "options": {
+                "A": "Confidentiality",
+                "B": "Coercion",
+                "C": "Empathy",
+                "D": "Respect"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-109",
+            "question": "What is the importance of explaining procedures to children?",
+            "options": {
+                "A": "It can reduce fear and promote cooperation",
+                "B": "It increases confusion",
+                "C": "It prevents parental involvement",
+                "D": "It eliminates the need for consent"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-110",
+            "question": "Which method is most useful for communicating with a frightened preschool child?",
+            "options": {
+                "A": "Giving a lengthy lecture",
+                "B": "Ignoring the child's fear",
+                "C": "Using a simple explanation and play demonstration",
+                "D": "Threatening the child"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-111",
+            "question": "A nurse who tells a mother, \"I know exactly how you feel,\" without understanding her experience may be demonstrating:",
+            "options": {
+                "A": "Active listening",
+                "B": "Appropriate clarification",
+                "C": "Summarizing",
+                "D": "An assumption rather than genuine empathy"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-112",
+            "question": "Which communication method is most appropriate for a family with limited literacy?",
+            "options": {
+                "A": "Complex written instructions",
+                "B": "Simple language, pictures and demonstrations",
+                "C": "Long medical lectures",
+                "D": "Unexplained abbreviations"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-113",
+            "question": "Which is an example of a therapeutic response to uncertainty?",
+            "options": {
+                "A": "\"I don't know the answer yet, but I will find out for you.\"",
+                "B": "\"Just accept what I say.\"",
+                "C": "\"You should not ask questions.\"",
+                "D": "\"Everything is guaranteed to be fine.\""
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-114",
+            "question": "The main reason for protecting confidentiality is to:",
+            "options": {
+                "A": "Prevent all teamwork",
+                "B": "Avoid documenting care",
+                "C": "Maintain privacy and professional trust",
+                "D": "Stop patients from speaking"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-115",
+            "question": "Which communication behaviour shows acceptance?",
+            "options": {
+                "A": "Ridiculing a patient",
+                "B": "Criticizing personal beliefs",
+                "C": "Refusing to listen",
+                "D": "Allowing the person to express feelings respectfully"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-116",
+            "question": "What should a nurse do when a mother becomes silent after receiving difficult information?",
+            "options": {
+                "A": "Force her to answer immediately",
+                "B": "Allow time and gently offer support",
+                "C": "Leave without explanation",
+                "D": "Assume she has understood everything"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-117",
+            "question": "Which of the following best demonstrates therapeutic listening?",
+            "options": {
+                "A": "Paying attention to both verbal and non-verbal messages",
+                "B": "Listening only for medical terms",
+                "C": "Preparing a response without hearing the patient",
+                "D": "Interrupting to give advice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-118",
+            "question": "Which of the following is a major purpose of counselling follow-up?",
+            "options": {
+                "A": "To punish the client",
+                "B": "To repeat every question",
+                "C": "To assess progress and provide further support",
+                "D": "To prevent independent decision-making"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-119",
+            "question": "Which is an important feature of effective communication with families?",
+            "options": {
+                "A": "Professional dominance",
+                "B": "Avoidance of emotional issues",
+                "C": "Giving orders without feedback",
+                "D": "Mutual understanding and respect"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-120",
+            "question": "The overall goal of therapeutic communication is to:",
+            "options": {
+                "A": "Make patients dependent on nurses",
+                "B": "Establish a helpful professional relationship that supports well-being",
+                "C": "Prevent expression of feelings",
+                "D": "Replace clinical assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-121",
+            "question": "A nurse tells a mother, \"Your baby will definitely recover,\" despite uncertainty about the prognosis. Which communication error has occurred?",
+            "options": {
+                "A": "Giving false reassurance",
+                "B": "Active listening",
+                "C": "Clarification",
+                "D": "Summarizing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-122",
+            "question": "A mother explains that she is frightened about her baby's diagnosis. The nurse immediately gives advice without asking further questions. What important therapeutic skill has been neglected?",
+            "options": {
+                "A": "Documentation",
+                "B": "Medication administration",
+                "C": "Exploration and active listening",
+                "D": "Clinical examination"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-123",
+            "question": "A patient answers every question with \"yes\" but appears confused. What should the nurse do to establish genuine understanding?",
+            "options": {
+                "A": "Assume the patient understands",
+                "B": "Stop asking questions",
+                "C": "Give more complicated information",
+                "D": "Use clarification and teach-back"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-124",
+            "question": "A nurse tells a crying mother, \"Other mothers have worse problems than you.\" Why is this inappropriate?",
+            "options": {
+                "A": "It provides accurate information",
+                "B": "It minimizes the mother's feelings and may discourage expression",
+                "C": "It encourages empathy",
+                "D": "It promotes trust"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-125",
+            "question": "A mother does not maintain eye contact during counselling because of her cultural beliefs. What is the best nursing response?",
+            "options": {
+                "A": "Respect her communication preferences and continue listening attentively",
+                "B": "Assume she is dishonest",
+                "C": "Force her to maintain eye contact",
+                "D": "End the counselling session"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-126",
+            "question": "A nurse notices that a mother says she understands breastfeeding instructions but repeatedly makes errors during demonstration. What should the nurse conclude?",
+            "options": {
+                "A": "The mother is deliberately refusing care",
+                "B": "The mother does not need further education",
+                "C": "Understanding has not yet been adequately demonstrated, so teaching should be reinforced",
+                "D": "Breastfeeding education is unnecessary"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-127",
+            "question": "A teenager refuses to discuss a sensitive reproductive health concern while the parent is present. Which response is most appropriate?",
+            "options": {
+                "A": "Force the teenager to speak",
+                "B": "Tell the parent everything immediately",
+                "C": "Stop offering healthcare",
+                "D": "Offer an appropriate private discussion and explain confidentiality limits"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-128",
+            "question": "A mother is silent after being informed of a serious newborn diagnosis. What is the most therapeutic response?",
+            "options": {
+                "A": "Interpret silence as agreement",
+                "B": "Allow time for processing and gently offer support",
+                "C": "Immediately change the topic",
+                "D": "Force her to ask questions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-129",
+            "question": "A nurse believes that a mother's decision is unwise and says, \"You are being irresponsible.\" Which principle has been violated?",
+            "options": {
+                "A": "Non-judgmental communication",
+                "B": "Clarification",
+                "C": "Summarizing",
+                "D": "Feedback"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-130",
+            "question": "During counselling, a mother explains that she cannot follow the recommended feeding plan because of financial difficulties. What should the nurse do?",
+            "options": {
+                "A": "Repeat the instructions more loudly",
+                "B": "Blame the mother",
+                "C": "Explore the difficulty and discuss realistic, safe alternatives",
+                "D": "End counselling"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-131",
+            "question": "A nurse spends the entire counselling session talking and gives the mother no opportunity to respond. What is the major weakness?",
+            "options": {
+                "A": "Excessive confidentiality",
+                "B": "Appropriate use of silence",
+                "C": "Active listening",
+                "D": "Lack of two-way communication and feedback"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-132",
+            "question": "A family member becomes angry because the nurse refuses to disclose confidential information about a competent adult patient. What should guide the nurse?",
+            "options": {
+                "A": "The family member's authority",
+                "B": "The patient's privacy, preferences and applicable legal duties",
+                "C": "The nurse's personal relationship with the family",
+                "D": "The number of relatives present"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-133",
+            "question": "A child says a procedure will make them disappear forever because they misunderstand the nurse's explanation. What should the nurse do?",
+            "options": {
+                "A": "Correct the misconception using simple, age-appropriate language",
+                "B": "Laugh at the child",
+                "C": "Ignore the concern",
+                "D": "Threaten the child"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-134",
+            "question": "A nurse is uncertain about the answer to a mother's medication question. Which response best maintains trust?",
+            "options": {
+                "A": "Invent an answer",
+                "B": "Change the subject",
+                "C": "Admit the uncertainty and obtain accurate information",
+                "D": "Tell the mother not to ask questions"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-135",
+            "question": "A nurse notices that a mother's words indicate she is fine, but her facial expression and crying suggest distress. What is the best interpretation?",
+            "options": {
+                "A": "Verbal communication is always more accurate",
+                "B": "Non-verbal communication should be ignored",
+                "C": "The mother is necessarily lying",
+                "D": "Verbal and non-verbal messages may differ and require further exploration"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-136",
+            "question": "A mother brings her 6-month-old baby to the clinic and says, \"I am afraid my baby is not developing properly.\" Which response is most therapeutic?",
+            "options": {
+                "A": "\"All babies develop at the same rate.\"",
+                "B": "\"Can you tell me what changes you have noticed?\"",
+                "C": "\"You should not worry.\"",
+                "D": "\"Your baby is probably fine.\""
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-137",
+            "question": "A 3-year-old child cries whenever the nurse approaches with a stethoscope. What should the nurse do?",
+            "options": {
+                "A": "Force the examination immediately",
+                "B": "Scold the child",
+                "C": "Introduce the equipment through play and explain simply",
+                "D": "Ignore the child's fear"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-138",
+            "question": "A mother is crying because her newborn has been admitted to the neonatal unit. Which response demonstrates empathy?",
+            "options": {
+                "A": "\"I can see how frightening this must be. Would you like to talk about what worries you?\"",
+                "B": "\"You should stop crying.\"",
+                "C": "\"Your baby will definitely survive.\"",
+                "D": "\"There are other babies who are worse.\""
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-139",
+            "question": "During counselling, a mother says, \"I do not think my breast milk is enough for my 2-month-old baby.\" What should the nurse do first?",
+            "options": {
+                "A": "Tell her she is wrong",
+                "B": "Force her to continue breastfeeding",
+                "C": "Change the subject",
+                "D": "Explore why she believes her milk is insufficient and assess the feeding situation"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-140",
+            "question": "A nurse is explaining immunization to a mother who has limited formal education. Which approach is best?",
+            "options": {
+                "A": "Use complicated medical terminology",
+                "B": "Use simple words, illustrations and opportunities for questions",
+                "C": "Give her a lengthy scientific article",
+                "D": "Ask her to sign a form without explanation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-141",
+            "question": "A school-age child asks whether an injection will hurt. What should the nurse say?",
+            "options": {
+                "A": "\"No injection ever hurts.\"",
+                "B": "\"Stop asking questions.\"",
+                "C": "Give an honest, age-appropriate explanation and describe how discomfort will be minimized",
+                "D": "\"You are too young to understand.\""
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-142",
+            "question": "An adolescent asks the nurse to discuss a reproductive health concern privately. What should the nurse do?",
+            "options": {
+                "A": "Provide an appropriate private conversation and explain the limits of confidentiality",
+                "B": "Refuse because adolescents cannot have private discussions",
+                "C": "Tell all family members immediately",
+                "D": "Ignore the adolescent"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-143",
+            "question": "A mother tells the nurse that she feels overwhelmed by caring for twins. Which response best encourages further communication?",
+            "options": {
+                "A": "\"You should be grateful.\"",
+                "B": "\"You are not the first person to have twins.\"",
+                "C": "\"Just manage it.\"",
+                "D": "\"Which part of caring for the twins has been most difficult for you?\""
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-144",
+            "question": "During a home visit, a mother appears withdrawn and avoids speaking about her emotional health. What should the nurse do?",
+            "options": {
+                "A": "Force her to answer every question",
+                "B": "Establish rapport, ensure privacy and gently explore her concerns",
+                "C": "Assume she has no problems",
+                "D": "End the visit immediately"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-145",
+            "question": "A mother receives discharge instructions but cannot explain how to administer her child's prescribed medicine. What should the nurse do?",
+            "options": {
+                "A": "Blame her for not listening",
+                "B": "Assume another relative will manage it",
+                "C": "Re-explain and demonstrate the procedure, then use teach-back",
+                "D": "Discharge her without further instruction"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-146",
+            "question": "A pregnant woman tells the nurse that her husband is angry because she wants to attend antenatal care. What is the most appropriate response?",
+            "options": {
+                "A": "Listen without judgment, assess her safety and explore appropriate support",
+                "B": "Tell her to obey her husband",
+                "C": "Insult her husband",
+                "D": "Ignore the concern"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-147",
+            "question": "A father is shouting at the nurse because he believes the hospital is neglecting his sick child. What is the best initial communication response?",
+            "options": {
+                "A": "Shout louder",
+                "B": "Threaten him",
+                "C": "Refuse to listen",
+                "D": "Remain calm, acknowledge his concern and clarify the situation"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-148",
+            "question": "A nurse is communicating with a mother who speaks a different language. What should the nurse do?",
+            "options": {
+                "A": "Pretend to understand",
+                "B": "Arrange appropriate interpreter support",
+                "C": "Ask unrelated patients to translate sensitive information",
+                "D": "Avoid providing education"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-149",
+            "question": "A mother becomes silent and starts crying after being told that her baby has a serious congenital condition. What should the nurse do?",
+            "options": {
+                "A": "Continue giving lengthy explanations without pausing",
+                "B": "Tell her to control herself",
+                "C": "Allow time, acknowledge her distress and offer appropriate emotional support",
+                "D": "Leave without checking on her"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-150",
+            "question": "A nurse is counselling a mother about exclusive breastfeeding. At the end of the session, which action best confirms effective counselling?",
+            "options": {
+                "A": "Ask the mother to explain the key points in her own words and discuss any remaining concerns",
+                "B": "Assume she understands because she nodded",
+                "C": "End the session immediately",
+                "D": "Tell her not to ask further questions"
+            },
+            "answer": "A"
+        }
+    ]
+}

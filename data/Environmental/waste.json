@@ -1,0 +1,2429 @@
+{
+    "course": "environmental",
+    "topic": "Waste",
+    "testSettings": {
+        "questionCount": 30
+    },
+    "questions": [
+        {
+            "id": "WAST-001",
+            "question": "Waste management refers to the different approaches and procedures designed to:",
+            "options": {
+                "A": "Increase waste generation",
+                "B": "Identify, control and handle waste from generation to final disposal",
+                "C": "Dispose of only industrial waste",
+                "D": "Convert all waste into liquid materials"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-002",
+            "question": "Proper waste management helps to protect human health through:",
+            "options": {
+                "A": "Waste prevention, reuse and recycling",
+                "B": "Increased burning of refuse",
+                "C": "Uncontrolled dumping",
+                "D": "Mixing all categories of waste"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-003",
+            "question": "Which of the following represents the 3Rs of waste management?",
+            "options": {
+                "A": "Remove, Reduce and Return",
+                "B": "Reduce, Reuse and Recycle",
+                "C": "Reuse, Recover and Remove",
+                "D": "Recycle, Replace and Repair"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-004",
+            "question": "Which of the 3Rs is the most preferred option in terms of environmental sustainability?",
+            "options": {
+                "A": "Recycling",
+                "B": "Reuse",
+                "C": "Waste reduction",
+                "D": "Incineration"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WAST-005",
+            "question": "Why is waste reduction considered the most preferred option?",
+            "options": {
+                "A": "It requires more energy",
+                "B": "It prevents waste from being generated in the first place",
+                "C": "It requires more transportation",
+                "D": "It produces more industrial waste"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-006",
+            "question": "Reuse involves:",
+            "options": {
+                "A": "Processing waste into completely new products",
+                "B": "Using waste materials again for their original or another purpose",
+                "C": "Burning all discarded materials",
+                "D": "Disposing of waste in landfills"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-007",
+            "question": "Which of the following represents an example of reuse?",
+            "options": {
+                "A": "Turning discarded glass into new glass products",
+                "B": "Using an empty glass jar again for storage",
+                "C": "Burning an empty plastic bottle",
+                "D": "Burying discarded paper"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-008",
+            "question": "Recycling involves:",
+            "options": {
+                "A": "Preventing materials from being purchased",
+                "B": "Processing waste materials into new products",
+                "C": "Using waste without any processing",
+                "D": "Dumping waste in open spaces"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-009",
+            "question": "Why is recycling the least preferred of the three Rs in the notes?",
+            "options": {
+                "A": "It always causes disease",
+                "B": "It requires additional energy and resources",
+                "C": "It prevents resource recovery",
+                "D": "It cannot produce new materials"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-010",
+            "question": "Which statement about the 3Rs is correct?",
+            "options": {
+                "A": "Recycling is always more sustainable than reduction",
+                "B": "Waste reduction is preferred because it avoids generating waste",
+                "C": "Reuse always requires more resources than disposal",
+                "D": "Recycling does not require energy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-011",
+            "question": "Waste can be defined as solid, liquid or contained gaseous material that is discarded through:",
+            "options": {
+                "A": "Disposal, recycling, burning or incineration",
+                "B": "Only natural decomposition",
+                "C": "Only agricultural production",
+                "D": "Only water treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-012",
+            "question": "Based on physical properties, waste can be classified into:",
+            "options": {
+                "A": "Hazardous and non-hazardous",
+                "B": "Biodegradable and non-biodegradable",
+                "C": "Solid and liquid",
+                "D": "Domestic and industrial"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WAST-013",
+            "question": "Which of the following is an example of solid waste?",
+            "options": {
+                "A": "Domestic garbage",
+                "B": "Polluted water",
+                "C": "Liquid oil",
+                "D": "Industrial wastewater"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-014",
+            "question": "Which of the following is an example of liquid waste?",
+            "options": {
+                "A": "Scrap metal",
+                "B": "Discarded furniture",
+                "C": "Oils and polluted water",
+                "D": "Dry leaves"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WAST-015",
+            "question": "Biodegradable waste is waste that:",
+            "options": {
+                "A": "Cannot be broken down naturally",
+                "B": "Can be broken down naturally by microorganisms",
+                "C": "Always contains toxic substances",
+                "D": "Must be incinerated"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-016",
+            "question": "Non-biodegradable waste refers to materials that:",
+            "options": {
+                "A": "Decompose rapidly through microorganisms",
+                "B": "Cannot easily be broken down naturally",
+                "C": "Are always liquid",
+                "D": "Are produced only by hospitals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-017",
+            "question": "Which of the following is an example of hazardous waste?",
+            "options": {
+                "A": "Ordinary food remains",
+                "B": "Dangerous chemical substances",
+                "C": "Dry leaves",
+                "D": "Clean paper scraps"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-018",
+            "question": "Non-hazardous waste is generally considered:",
+            "options": {
+                "A": "Relatively safe under normal conditions",
+                "B": "Highly radioactive",
+                "C": "Always infectious",
+                "D": "Chemically reactive"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-019",
+            "question": "Which classification of waste is based on its effects on human health and the environment?",
+            "options": {
+                "A": "Solid and liquid",
+                "B": "Biodegradable and non-biodegradable",
+                "C": "Hazardous and non-hazardous",
+                "D": "Domestic and commercial"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WAST-020",
+            "question": "Solid waste refers to discarded, useless or unwanted materials arising from:",
+            "options": {
+                "A": "Human activities",
+                "B": "Only volcanic activities",
+                "C": "Only rainfall",
+                "D": "Only natural water cycles"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-021",
+            "question": "Which of the following is an example of solid waste?",
+            "options": {
+                "A": "Water vapour",
+                "B": "Domestic garbage",
+                "C": "Clean drinking water",
+                "D": "Atmospheric oxygen"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-022",
+            "question": "Which of the following may be included in solid waste from waste treatment plants?",
+            "options": {
+                "A": "Sludge",
+                "B": "Fresh drinking water",
+                "C": "Pure oxygen",
+                "D": "Sunlight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-023",
+            "question": "Which of the following is a characteristic of solid waste in simple terms?",
+            "options": {
+                "A": "It is tangible and non-free-flowing",
+                "B": "It is always gaseous",
+                "C": "It flows freely like water",
+                "D": "It exists only as vapour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-024",
+            "question": "Which of the following is an example of domestic solid waste?",
+            "options": {
+                "A": "Food waste",
+                "B": "Industrial chemical emissions",
+                "C": "Clean groundwater",
+                "D": "Atmospheric gases"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-025",
+            "question": "Discarded vehicles, scrap metals and construction debris are examples of:",
+            "options": {
+                "A": "Solid waste",
+                "B": "Pure liquid waste",
+                "C": "Biological vectors",
+                "D": "Atmospheric pollutants only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-026",
+            "question": "Solid waste can be categorized into:",
+            "options": {
+                "A": "Refuse, garbage, rubbish, ash and other materials",
+                "B": "Only hazardous and infectious waste",
+                "C": "Only liquid and gaseous waste",
+                "D": "Only industrial and hospital waste"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-027",
+            "question": "Refuse refers to the combustible and putrescible components of solid waste generated mainly from:",
+            "options": {
+                "A": "Domestic activities",
+                "B": "Mining activities only",
+                "C": "Industrial laboratories only",
+                "D": "Road construction only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-028",
+            "question": "Refuse consists of:",
+            "options": {
+                "A": "Ash and dust",
+                "B": "Garbage and rubbish",
+                "C": "Metals and glass only",
+                "D": "Sewage and sludge only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-029",
+            "question": "Which of the following is an example of refuse?",
+            "options": {
+                "A": "Food remains and paper scraps",
+                "B": "Scrap metals only",
+                "C": "Broken glass only",
+                "D": "Used vehicle tyres only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-030",
+            "question": "Garbage consists mainly of:",
+            "options": {
+                "A": "Decomposable food waste",
+                "B": "Non-decomposable glass",
+                "C": "Scrap metals",
+                "D": "Construction debris"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-031",
+            "question": "Garbage is described as highly putrescible because it:",
+            "options": {
+                "A": "Cannot decompose",
+                "B": "Can readily decompose",
+                "C": "Is always toxic",
+                "D": "Is always radioactive"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-032",
+            "question": "Which of the following is a possible benefit of properly decomposed garbage?",
+            "options": {
+                "A": "It can produce humus and enrich soil",
+                "B": "It increases the amount of plastic waste",
+                "C": "It contaminates every water source",
+                "D": "It prevents soil fertility"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-033",
+            "question": "Some decomposable garbage may be used as:",
+            "options": {
+                "A": "Animal feed",
+                "B": "Electronic components",
+                "C": "Construction cement",
+                "D": "Insecticides only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-034",
+            "question": "Accumulated garbage may attract:",
+            "options": {
+                "A": "Flies, insects, rats and other vermin",
+                "B": "Only domestic birds",
+                "C": "Only earthworms",
+                "D": "Only harmless plants"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-035",
+            "question": "Fermentation of accumulated garbage may produce:",
+            "options": {
+                "A": "Unpleasant odours",
+                "B": "Pure oxygen",
+                "C": "Sterile water",
+                "D": "Fresh air"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-036",
+            "question": "Rubbish refers to the dry component of refuse that is:",
+            "options": {
+                "A": "Easily decomposable",
+                "B": "Not easily decomposable or putrescible",
+                "C": "Always infectious",
+                "D": "Always liquid"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-037",
+            "question": "Which of the following is an example of rubbish?",
+            "options": {
+                "A": "Food remains",
+                "B": "Scrap metals and glass",
+                "C": "Fresh leaves",
+                "D": "Kitchen leftovers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-038",
+            "question": "Ash refers to the remains produced from:",
+            "options": {
+                "A": "The combustion of materials",
+                "B": "The fermentation of food",
+                "C": "The filtration of water",
+                "D": "The decomposition of sewage only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-039",
+            "question": "Which of the following may be classified under ash and other waste materials?",
+            "options": {
+                "A": "Cinders, charcoal and dust",
+                "B": "Fresh meat and vegetables",
+                "C": "Liquid oils only",
+                "D": "Human blood only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-040",
+            "question": "Some dust may contain minerals and trace elements that are useful in:",
+            "options": {
+                "A": "Agriculture",
+                "B": "Radioactive production",
+                "C": "Pharmaceutical injection",
+                "D": "Water contamination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-041",
+            "question": "Domestic waste originates mainly from:",
+            "options": {
+                "A": "Household activities",
+                "B": "Mining industries only",
+                "C": "Hospital laboratories only",
+                "D": "Road construction only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-042",
+            "question": "Which of the following is a source of domestic waste?",
+            "options": {
+                "A": "Food preparation and packaging materials",
+                "B": "Industrial chemical processing only",
+                "C": "Mining operations only",
+                "D": "Laboratory cultures only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-043",
+            "question": "Most domestic waste is described as:",
+            "options": {
+                "A": "Biodegradable, combustible or putrescible",
+                "B": "Radioactive and explosive",
+                "C": "Completely non-degradable",
+                "D": "Always infectious"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-044",
+            "question": "Agricultural waste is generated from:",
+            "options": {
+                "A": "Farming activities and processing of agricultural products",
+                "B": "Hospital diagnosis",
+                "C": "Commercial banking",
+                "D": "Domestic sewage treatment only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-045",
+            "question": "Which of the following may be classified as agricultural waste?",
+            "options": {
+                "A": "Discarded farming equipment and machinery",
+                "B": "Used syringes",
+                "C": "Hospital laboratory cultures",
+                "D": "Office stationery only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-046",
+            "question": "Industrial waste results mainly from:",
+            "options": {
+                "A": "Manufacturing and industrial processes",
+                "B": "Household cooking only",
+                "C": "Human excretion only",
+                "D": "School activities only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-047",
+            "question": "Which of the following is an example of industrial waste?",
+            "options": {
+                "A": "Rejected packaging materials and discarded machinery",
+                "B": "Fresh vegetables",
+                "C": "Human hair",
+                "D": "Domestic food leftovers only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-048",
+            "question": "Why may some industrial waste be classified as hazardous?",
+            "options": {
+                "A": "It may contain dangerous substances depending on the industry",
+                "B": "All industrial materials are biodegradable",
+                "C": "It is always harmless",
+                "D": "It contains only food materials"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-049",
+            "question": "Hospitals and research institutions generate waste through:",
+            "options": {
+                "A": "Diagnosis, treatment, immunisation and laboratory activities",
+                "B": "Agricultural production only",
+                "C": "Road construction",
+                "D": "Commercial trading only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-050",
+            "question": "Which of the following is an example of waste from clinical activities?",
+            "options": {
+                "A": "Contaminated needles and syringes",
+                "B": "Scrap furniture from homes",
+                "C": "Dry leaves",
+                "D": "Empty food cartons only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-051",
+            "question": "Why does waste from clinical activities require careful handling?",
+            "options": {
+                "A": "It may pose health hazards",
+                "B": "It is always biodegradable",
+                "C": "It cannot contain infectious materials",
+                "D": "It is always suitable for animal feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-052",
+            "question": "Commercial waste is generated mainly from:",
+            "options": {
+                "A": "Trading activities, markets, shops and businesses",
+                "B": "Agricultural harvesting only",
+                "C": "Hospital surgeries only",
+                "D": "Mining activities only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-053",
+            "question": "Commercial waste consists mainly of:",
+            "options": {
+                "A": "Packaging materials, food waste and rejected goods",
+                "B": "Radioactive substances only",
+                "C": "Human excreta only",
+                "D": "Industrial sludge only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-054",
+            "question": "Which of the following is a basis for classifying solid waste?",
+            "options": {
+                "A": "Origin",
+                "B": "Colour alone",
+                "C": "Temperature alone",
+                "D": "Smell alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-055",
+            "question": "Based on contents, solid waste may be classified into:",
+            "options": {
+                "A": "Organic materials, glass, metals, plastics and paper",
+                "B": "Only infectious and radioactive waste",
+                "C": "Only domestic and hospital waste",
+                "D": "Only gases and liquids"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-056",
+            "question": "Based on hazard potential, solid waste may be classified as:",
+            "options": {
+                "A": "Toxic, non-toxic, flammable, radioactive and infectious",
+                "B": "Domestic, agricultural and commercial only",
+                "C": "Solid, liquid and gaseous only",
+                "D": "Garbage, refuse and rubbish only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-057",
+            "question": "Municipal solid waste (MSW) refers to waste generated from:",
+            "options": {
+                "A": "Homes, workplaces, schools, businesses and community activities",
+                "B": "Hospitals only",
+                "C": "Factories only",
+                "D": "Farms only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-058",
+            "question": "Which of the following is included in municipal solid waste?",
+            "options": {
+                "A": "Newspapers and yard waste",
+                "B": "Only radioactive waste",
+                "C": "Only laboratory cultures",
+                "D": "Only industrial chemicals"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-059",
+            "question": "What contributes to the increasing amount and composition of municipal solid waste?",
+            "options": {
+                "A": "Urbanisation and changes in lifestyle and food habits",
+                "B": "Improved waste reduction only",
+                "C": "Decreased population",
+                "D": "Reduced commercial activities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-060",
+            "question": "Hazardous waste consists of materials that may be:",
+            "options": {
+                "A": "Toxic, corrosive, inflammable, explosive or chemically reactive",
+                "B": "Only biodegradable",
+                "C": "Only non-toxic",
+                "D": "Only organic"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-061",
+            "question": "Which of the following is an example of household hazardous waste?",
+            "options": {
+                "A": "Old batteries",
+                "B": "Dry leaves",
+                "C": "Food remains",
+                "D": "Clean cardboard"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-062",
+            "question": "Which of the following is another example of household hazardous waste?",
+            "options": {
+                "A": "Old medicines and medicine bottles",
+                "B": "Fresh vegetables",
+                "C": "Paper scraps",
+                "D": "Clean clothes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-063",
+            "question": "Exposure to hazardous chemicals such as mercury and cyanide may cause:",
+            "options": {
+                "A": "Serious health problems or death",
+                "B": "Improved immunity",
+                "C": "Increased nutritional status",
+                "D": "Better respiratory function"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-064",
+            "question": "Hospital waste is generated during the diagnosis, treatment or immunisation of:",
+            "options": {
+                "A": "Humans and animals",
+                "B": "Crops only",
+                "C": "Industrial machinery",
+                "D": "Domestic furniture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-065",
+            "question": "Which of the following is classified as hospital waste?",
+            "options": {
+                "A": "Sharps",
+                "B": "Dry leaves",
+                "C": "Scrap metals from construction",
+                "D": "Clean paper cartons"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-066",
+            "question": "Which of the following may be included in hospital waste?",
+            "options": {
+                "A": "Soiled waste and anatomical waste",
+                "B": "Only domestic food packaging",
+                "C": "Only agricultural machinery",
+                "D": "Only street dust"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-067",
+            "question": "Disposable syringes and contaminated swabs are examples of:",
+            "options": {
+                "A": "Hospital waste",
+                "B": "Commercial waste",
+                "C": "Agricultural waste",
+                "D": "Natural street waste"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-068",
+            "question": "Which of the following is included in hospital waste?",
+            "options": {
+                "A": "Body fluids and human excreta",
+                "B": "Clean rainwater",
+                "C": "Dry leaves",
+                "D": "Uncontaminated building materials"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-069",
+            "question": "Hospital waste can pose serious threats to human health when it is:",
+            "options": {
+                "A": "Improperly handled",
+                "B": "Properly segregated",
+                "C": "Safely treated",
+                "D": "Correctly labelled"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-070",
+            "question": "Which chemicals may make some hospital waste hazardous?",
+            "options": {
+                "A": "Formaldehyde, phenols and mercury",
+                "B": "Oxygen, nitrogen and hydrogen",
+                "C": "Calcium and sodium only",
+                "D": "Glucose and water"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-071",
+            "question": "Street waste is classified into how many major types in the notes?",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Five"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-072",
+            "question": "Natural street waste includes:",
+            "options": {
+                "A": "Dust, fallen leaves, flowers, sand and rocks",
+                "B": "Oil from vehicle engines only",
+                "C": "Household litter only",
+                "D": "Discarded hospital syringes only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-073",
+            "question": "Road traffic waste is deposited mainly by:",
+            "options": {
+                "A": "Vehicles",
+                "B": "Domestic animals only",
+                "C": "Agricultural workers only",
+                "D": "Hospital patients"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-074",
+            "question": "Which of the following is an example of road traffic waste?",
+            "options": {
+                "A": "Oil and rubber from vehicles",
+                "B": "Food leftovers from kitchens",
+                "C": "Discarded medicine bottles",
+                "D": "Human excreta"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-075",
+            "question": "Accidental spillage from uncovered vehicles contributes to:",
+            "options": {
+                "A": "Street waste",
+                "B": "Agricultural waste",
+                "C": "Hospital waste",
+                "D": "Electronic waste only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-076",
+            "question": "Behavioural street waste is generated through:",
+            "options": {
+                "A": "Littering and improper disposal of household and commercial waste",
+                "B": "Natural rainfall",
+                "C": "Vehicle emissions only",
+                "D": "Soil erosion only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-077",
+            "question": "Street waste can be controlled through:",
+            "options": {
+                "A": "Efficient refuse collection and provision of litter bins",
+                "B": "Uncontrolled dumping",
+                "C": "Burning refuse on roads",
+                "D": "Leaving waste uncovered"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-078",
+            "question": "Solid waste management refers to the collection, transportation, processing, treatment, disposal and:",
+            "options": {
+                "A": "Monitoring of solid waste materials",
+                "B": "Production of new diseases",
+                "C": "Distribution of untreated sewage",
+                "D": "Burning of all waste"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-079",
+            "question": "One major aim of solid waste management is to:",
+            "options": {
+                "A": "Reduce harmful effects of waste on human health and the environment",
+                "B": "Increase the amount of waste generated",
+                "C": "Encourage indiscriminate dumping",
+                "D": "Eliminate all recycling activities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-080",
+            "question": "Which of the following is an objective of solid waste management?",
+            "options": {
+                "A": "Protecting human health and improving quality of life",
+                "B": "Increasing environmental pollution",
+                "C": "Promoting open defecation",
+                "D": "Increasing hazardous waste exposure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-081",
+            "question": "Converting biodegradable waste into energy helps to improve:",
+            "options": {
+                "A": "Community energy security",
+                "B": "Vector breeding",
+                "C": "Soil contamination",
+                "D": "Industrial pollution"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-082",
+            "question": "Environmentally friendly waste management technologies may generate:",
+            "options": {
+                "A": "Employment opportunities",
+                "B": "Only environmental hazards",
+                "C": "Increased disease transmission",
+                "D": "Uncontrolled pollution"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-083",
+            "question": "The waste hierarchy principle arranges waste management options according to their:",
+            "options": {
+                "A": "Environmental preference",
+                "B": "Colour",
+                "C": "Weight only",
+                "D": "Market location"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-084",
+            "question": "Which of the following is a principle of solid waste management?",
+            "options": {
+                "A": "Best Available Technology principle",
+                "B": "Maximum Waste Generation principle",
+                "C": "Open Dumping principle",
+                "D": "Uncontrolled Burning principle"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-085",
+            "question": "The Best Available Technology (BAT) principle recommends selecting technologies based on:",
+            "options": {
+                "A": "Technological, environmental and economic considerations",
+                "B": "Colour and appearance only",
+                "C": "Political preference only",
+                "D": "Distance from hospitals only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-086",
+            "question": "According to the BAT principle, priority should be given to technologies that are:",
+            "options": {
+                "A": "Environmentally friendly and cost-effective",
+                "B": "Expensive and highly polluting",
+                "C": "Difficult to maintain",
+                "D": "Waste-intensive"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-087",
+            "question": "The proximity principle recommends that waste should be treated and disposed of:",
+            "options": {
+                "A": "As close as possible to where it is generated or collected",
+                "B": "Only in another country",
+                "C": "Only in distant urban centres",
+                "D": "Wherever land is cheapest"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-088",
+            "question": "Which of the following is a benefit of the proximity principle?",
+            "options": {
+                "A": "Reduced transportation costs",
+                "B": "Increased littering during transportation",
+                "C": "Reduced supervision",
+                "D": "Increased waste transfer distances"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-089",
+            "question": "The self-sufficiency principle states that:",
+            "options": {
+                "A": "Every community or country is responsible for managing its own waste",
+                "B": "All waste must be exported",
+                "C": "Only private companies can manage waste",
+                "D": "Waste should be left untreated"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-090",
+            "question": "Under the self-sufficiency principle, waste should preferably be managed:",
+            "options": {
+                "A": "Within the community or country",
+                "B": "Only in foreign countries",
+                "C": "In uncontrolled open dumps",
+                "D": "In residential water sources"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-091",
+            "question": "The Polluter Pays Principle (PPP) states that:",
+            "options": {
+                "A": "Government must pay for all waste generated",
+                "B": "Those responsible for generating waste should bear the cost of managing and disposing of it",
+                "C": "Waste producers should not pay any fees",
+                "D": "All waste should be managed without funding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-092",
+            "question": "Under the Polluter Pays Principle, the cost should be based on:",
+            "options": {
+                "A": "The quantity and nature of waste generated",
+                "B": "The age of the waste producer",
+                "C": "The population of another country",
+                "D": "The number of hospitals nearby"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-093",
+            "question": "Which principle encourages private investment in waste management facilities by placing costs on waste generators?",
+            "options": {
+                "A": "Self-sufficiency principle",
+                "B": "Polluter Pays Principle",
+                "C": "Proximity principle",
+                "D": "BAT principle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-094",
+            "question": "Extended Producer Responsibility (EPR) requires manufacturers to accept responsibility for:",
+            "options": {
+                "A": "Waste generated by their products",
+                "B": "Only waste produced by hospitals",
+                "C": "Only household sewage",
+                "D": "Waste generated by other countries"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-095",
+            "question": "Which action demonstrates Extended Producer Responsibility?",
+            "options": {
+                "A": "Designing products that are durable, repairable and easier to recycle",
+                "B": "Increasing unnecessary packaging",
+                "C": "Refusing to take responsibility for discarded products",
+                "D": "Encouraging uncontrolled disposal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-096",
+            "question": "Integrated Solid Waste Management (IWM) combines:",
+            "options": {
+                "A": "Energy-efficient and least-polluting waste management methods",
+                "B": "Only incineration",
+                "C": "Only landfilling",
+                "D": "Only open dumping"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-097",
+            "question": "One aim of Integrated Solid Waste Management is to:",
+            "options": {
+                "A": "Retain useful materials and energy contained in waste",
+                "B": "Increase waste pollution",
+                "C": "Prevent resource recovery",
+                "D": "Increase the amount sent to landfills"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-098",
+            "question": "Integrated Solid Waste Management seeks to prevent the release of waste materials and energy into the environment as:",
+            "options": {
+                "A": "Pollutants",
+                "B": "Nutrients only",
+                "C": "Drinking water",
+                "D": "Harmless gases only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-099",
+            "question": "Which of the following represents the correct waste management hierarchy from most preferred to least preferred?",
+            "options": {
+                "A": "Final disposal, energy recovery, recycling, reuse",
+                "B": "Waste reduction, reuse, recycling, composting, energy recovery and final disposal",
+                "C": "Incineration, dumping, recycling, reduction",
+                "D": "Landfilling, reduction, reuse, recycling"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-100",
+            "question": "Which option should generally be considered the last option in waste management?",
+            "options": {
+                "A": "Reuse",
+                "B": "Recycling",
+                "C": "Landfilling",
+                "D": "Waste reduction"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WAST-101",
+            "question": "Which of the following represents the three important stages of waste management discussed under Integrated Solid Waste Management?",
+            "options": {
+                "A": "Generation, collection and storage",
+                "B": "Burning, dumping and burying",
+                "C": "Treatment, recycling and importation",
+                "D": "Production, marketing and transportation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-102",
+            "question": "Waste generation should be minimized through substitution of raw materials by:",
+            "options": {
+                "A": "More hazardous materials",
+                "B": "Safer alternatives that produce less waste",
+                "C": "More expensive materials only",
+                "D": "Non-biodegradable materials"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-103",
+            "question": "Replacing toxic cleaning chemicals with environmentally friendly products is an example of:",
+            "options": {
+                "A": "Substitution of raw materials",
+                "B": "Waste incineration",
+                "C": "Final disposal",
+                "D": "Waste transportation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-104",
+            "question": "Waste segregation involves:",
+            "options": {
+                "A": "Mixing all types of waste together",
+                "B": "Separating hazardous and non-hazardous waste",
+                "C": "Burning all waste",
+                "D": "Transporting waste without labelling"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-105",
+            "question": "What happens when hazardous and non-hazardous waste are mixed?",
+            "options": {
+                "A": "The quantity of hazardous waste requiring special treatment increases",
+                "B": "All hazardous materials become harmless",
+                "C": "Waste becomes biodegradable",
+                "D": "The need for waste management disappears"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-106",
+            "question": "Efficient manufacturing processes help reduce waste by:",
+            "options": {
+                "A": "Increasing material wastage",
+                "B": "Improving production designs and operating methods",
+                "C": "Increasing the use of unnecessary materials",
+                "D": "Reducing production output deliberately"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-107",
+            "question": "Using better fabric-cutting designs to minimize leftover materials is an example of:",
+            "options": {
+                "A": "Efficient manufacturing processes",
+                "B": "Open dumping",
+                "C": "Chemical treatment",
+                "D": "Final disposal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-108",
+            "question": "Good housekeeping and inventory control help prevent waste caused by:",
+            "options": {
+                "A": "Expired, damaged, contaminated or excess materials",
+                "B": "Proper procurement",
+                "C": "Effective storage",
+                "D": "Reuse of containers"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-109",
+            "question": "Proper procurement measures involve:",
+            "options": {
+                "A": "Over-ordering materials",
+                "B": "Avoiding unnecessary purchases and encouraging return and reuse",
+                "C": "Discarding unused packaging",
+                "D": "Increasing material wastage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-110",
+            "question": "Waste collection within a facility is carried out at how many levels?",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Five"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-111",
+            "question": "Level 1 waste collection is known as:",
+            "options": {
+                "A": "Zone collection",
+                "B": "Facility collection",
+                "C": "Station collection",
+                "D": "Municipal collection"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WAST-112",
+            "question": "Station collection involves collecting waste from:",
+            "options": {
+                "A": "Individual offices, rooms, workstations or production lines",
+                "B": "Entire communities",
+                "C": "Different cities",
+                "D": "Final disposal sites"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-113",
+            "question": "Level 2 waste collection is referred to as:",
+            "options": {
+                "A": "Station collection",
+                "B": "Zone collection",
+                "C": "Facility collection",
+                "D": "Final collection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-114",
+            "question": "Zone collection involves collecting waste from:",
+            "options": {
+                "A": "Floors, apartments or designated zones",
+                "B": "Individual household members only",
+                "C": "Different countries",
+                "D": "Landfills only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-115",
+            "question": "Level 3 waste collection is known as:",
+            "options": {
+                "A": "Station collection",
+                "B": "Zone collection",
+                "C": "Facility collection and storage",
+                "D": "Household collection"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WAST-116",
+            "question": "Facility collection and storage involves:",
+            "options": {
+                "A": "Collection and storage within the entire building or facility",
+                "B": "Collection from one workstation only",
+                "C": "Collection from one household only",
+                "D": "Transportation to another country"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-117",
+            "question": "The main purpose of proper waste storage is to prevent:",
+            "options": {
+                "A": "Mixing, contamination, leakage and environmental pollution",
+                "B": "Recycling and reuse",
+                "C": "Waste reduction",
+                "D": "Proper collection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-118",
+            "question": "Waste should be stored in closed containers away from:",
+            "options": {
+                "A": "Direct sunlight, wind and rain",
+                "B": "Designated storage areas",
+                "C": "Proper ventilation",
+                "D": "Appropriate containment systems"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-119",
+            "question": "Why should incompatible wastes be stored separately?",
+            "options": {
+                "A": "To prevent dangerous interactions and contamination",
+                "B": "To increase the quantity of waste",
+                "C": "To make transportation difficult",
+                "D": "To encourage leakage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-120",
+            "question": "Secondary containment systems should be made of materials that are:",
+            "options": {
+                "A": "Suitable for the waste being stored",
+                "B": "Easily dissolved by the waste",
+                "C": "Always combustible",
+                "D": "Unable to contain liquids"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-121",
+            "question": "According to the notes, secondary containment should be provided for liquid waste stored in quantities exceeding:",
+            "options": {
+                "A": "50 litres",
+                "B": "100 litres",
+                "C": "220 litres",
+                "D": "500 litres"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WAST-122",
+            "question": "Adequate ventilation is particularly necessary where which type of waste is stored?",
+            "options": {
+                "A": "Ordinary paper waste",
+                "B": "Volatile hazardous waste",
+                "C": "Dry leaves",
+                "D": "Clean cardboard"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-123",
+            "question": "Employees handling hazardous waste should receive:",
+            "options": {
+                "A": "No special instruction",
+                "B": "Appropriate training",
+                "C": "Only financial incentives",
+                "D": "Training in agricultural production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-124",
+            "question": "Why should underground storage tanks and underground piping be avoided for hazardous waste?",
+            "options": {
+                "A": "They increase the risk of contamination",
+                "B": "They increase recycling",
+                "C": "They reduce the need for monitoring",
+                "D": "They prevent all chemical reactions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-125",
+            "question": "Waste transportation involves moving waste from collection and storage areas to:",
+            "options": {
+                "A": "Treatment or disposal facilities",
+                "B": "Residential kitchens",
+                "C": "Agricultural farms only",
+                "D": "Drinking water sources"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-126",
+            "question": "An important objective of safe waste transportation is to minimize:",
+            "options": {
+                "A": "Spills, leakage and accidental releases",
+                "B": "Waste segregation",
+                "C": "Waste monitoring",
+                "D": "Resource recovery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-127",
+            "question": "Waste containers transported off-site should be:",
+            "options": {
+                "A": "Properly secured and labelled",
+                "B": "Left open during transportation",
+                "C": "Mixed without identification",
+                "D": "Transported without documentation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-128",
+            "question": "Which document should accompany off-site hazardous waste containers?",
+            "options": {
+                "A": "Shipping documents or manifests",
+                "B": "Birth certificates",
+                "C": "Hospital appointment cards",
+                "D": "Food purchase receipts"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-129",
+            "question": "Municipal waste handling generally involves how many levels in the notes?",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Six"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WAST-130",
+            "question": "Which of the following is the correct sequence of municipal waste handling levels?",
+            "options": {
+                "A": "Treatment, collection, disposal, distribution",
+                "B": "Collection centre, distribution centre, treatment and disposal",
+                "C": "Disposal, recycling, collection and storage",
+                "D": "Distribution, burning, storage and collection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-131",
+            "question": "Waste treatment involves processing waste to:",
+            "options": {
+                "A": "Increase its harmful effects",
+                "B": "Reduce harmful effects and recover useful materials",
+                "C": "Increase its volume",
+                "D": "Prevent final disposal completely"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-132",
+            "question": "Which of the following is a form of waste treatment?",
+            "options": {
+                "A": "Composting organic waste",
+                "B": "Indiscriminate dumping",
+                "C": "Open defecation",
+                "D": "Uncontrolled littering"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-133",
+            "question": "Which of the following may be used in waste treatment?",
+            "options": {
+                "A": "Biological, chemical or physical processes",
+                "B": "Only mechanical destruction",
+                "C": "Only open burning",
+                "D": "Only landfilling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-134",
+            "question": "Final disposal refers to:",
+            "options": {
+                "A": "The placement or destruction of waste that cannot be further reused, recycled or recovered",
+                "B": "The temporary storage of all waste",
+                "C": "The collection of waste from households",
+                "D": "The segregation of hazardous materials"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-135",
+            "question": "Why should landfilling be considered the last option?",
+            "options": {
+                "A": "Useful materials and energy should first be recovered",
+                "B": "It always increases recycling",
+                "C": "It prevents the collection of waste",
+                "D": "It eliminates the need for waste treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-136",
+            "question": "Waste management monitoring involves:",
+            "options": {
+                "A": "Regularly observing and evaluating waste management activities",
+                "B": "Increasing waste generation",
+                "C": "Avoiding inspections",
+                "D": "Discarding all waste records"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-137",
+            "question": "Regular inspection of waste storage areas should identify:",
+            "options": {
+                "A": "Leaks, accidental releases and improper labelling",
+                "B": "Only the colour of containers",
+                "C": "The age of employees",
+                "D": "The number of hospital patients"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-138",
+            "question": "Waste segregation audits are conducted to assess:",
+            "options": {
+                "A": "Waste separation and collection practices",
+                "B": "The number of vehicles in a community",
+                "C": "The amount of rainfall",
+                "D": "The number of healthcare workers"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-139",
+            "question": "Waste generation tracking involves recording:",
+            "options": {
+                "A": "Types and quantities of waste generated by different departments",
+                "B": "Only the names of waste collectors",
+                "C": "Only the cost of vehicles",
+                "D": "Only the location of hospitals"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-140",
+            "question": "Waste characterization involves:",
+            "options": {
+                "A": "Identifying and documenting characteristics of new waste streams",
+                "B": "Burning all collected waste",
+                "C": "Mixing all waste categories",
+                "D": "Transporting waste without records"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-141",
+            "question": "In Nigeria, recommended household waste storage containers should be made of:",
+            "options": {
+                "A": "Paper or cardboard",
+                "B": "Galvanized metal or plastic",
+                "C": "Cloth or wood",
+                "D": "Glass only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-142",
+            "question": "The recommended approximate capacity of household refuse bins in the notes is:",
+            "options": {
+                "A": "5 kg",
+                "B": "10 kg",
+                "C": "20 kg",
+                "D": "50 kg"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WAST-143",
+            "question": "Recommended refuse bins should have:",
+            "options": {
+                "A": "One handle and no cover",
+                "B": "Two handles and a properly fitted cover",
+                "C": "No handles or cover",
+                "D": "Four open sides"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-144",
+            "question": "Why should refuse bins be kept away from domestic animals?",
+            "options": {
+                "A": "To prevent spillage",
+                "B": "To encourage decomposition",
+                "C": "To increase waste generation",
+                "D": "To promote animal feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-145",
+            "question": "Galvanized metal refuse bins should be kept in dry areas to prevent:",
+            "options": {
+                "A": "Corrosion",
+                "B": "Decomposition",
+                "C": "Recycling",
+                "D": "Fermentation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-146",
+            "question": "According to the notes, communal waste depots should be provided within approximately what walking distance from residences?",
+            "options": {
+                "A": "50–100 metres",
+                "B": "100–150 metres",
+                "C": "200–250 metres",
+                "D": "500–1,000 metres"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WAST-147",
+            "question": "Which of the following is a method of waste collection recommended for Nigerian communities?",
+            "options": {
+                "A": "House-to-house collection",
+                "B": "Open dumping",
+                "C": "Uncontrolled roadside burning",
+                "D": "Direct discharge into rivers"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-148",
+            "question": "Which of the following is another method of waste collection?",
+            "options": {
+                "A": "Kerosene collection",
+                "B": "Kerbside collection",
+                "C": "Air collection",
+                "D": "Underground burning"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-149",
+            "question": "Non-motorised vehicles powered by humans or animals may be used when:",
+            "options": {
+                "A": "Road access is poor or motor vehicles cannot easily reach the area",
+                "B": "All roads are motorways",
+                "C": "Waste is radioactive",
+                "D": "Waste has already been incinerated"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-150",
+            "question": "Transfer stations are particularly necessary when:",
+            "options": {
+                "A": "Disposal sites are far from waste generation points",
+                "B": "Waste is produced in very small quantities only",
+                "C": "No transportation is required",
+                "D": "Waste has been completely destroyed"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-151",
+            "question": "Which of the following is a recommended waste transportation guideline?",
+            "options": {
+                "A": "Leave vehicles uncovered",
+                "B": "Cover transport vehicles to prevent the spread of waste",
+                "C": "Transport waste without planning routes",
+                "D": "Use vehicles that do not meet government standards"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-152",
+            "question": "Which of the following is a recommended waste management method in Nigeria?",
+            "options": {
+                "A": "Biological decomposition",
+                "B": "Indiscriminate dumping",
+                "C": "Open defecation",
+                "D": "Uncontrolled roadside burning"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-153",
+            "question": "In rural and sparsely populated areas, which excreta disposal method is recommended in the notes?",
+            "options": {
+                "A": "Central sewage system",
+                "B": "Ventilated Improved Pit (VIP) latrines",
+                "C": "Open defecation",
+                "D": "Direct discharge into rivers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-154",
+            "question": "Modern cities with central sewage systems should preferably use:",
+            "options": {
+                "A": "VIP latrines only",
+                "B": "Connections to central sewage systems",
+                "C": "Open drains",
+                "D": "Unlined pits"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-155",
+            "question": "E-waste refers to discarded or non-functional:",
+            "options": {
+                "A": "Agricultural products",
+                "B": "Electrical and electronic equipment",
+                "C": "Food products",
+                "D": "Construction materials only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-156",
+            "question": "Which of the following is an example of e-waste?",
+            "options": {
+                "A": "Discarded mobile phones and computers",
+                "B": "Fresh food remains",
+                "C": "Dry leaves",
+                "D": "Human excreta"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-157",
+            "question": "Which hazardous substance found in some electronic devices may cause kidney and liver accumulation and irreversible neural damage?",
+            "options": {
+                "A": "Mercury",
+                "B": "Cadmium",
+                "C": "Barium",
+                "D": "PVC"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-158",
+            "question": "The Basel Convention primarily aims to control:",
+            "options": {
+                "A": "The international trade of ordinary food products",
+                "B": "Transboundary movements and disposal of hazardous waste",
+                "C": "The production of agricultural crops",
+                "D": "The distribution of hospital medicines"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-159",
+            "question": "Which Nigerian agency was established in July 2007 under the Federal Ministry of Environment to enforce environmental laws and monitor e-waste management?",
+            "options": {
+                "A": "NAFDAC",
+                "B": "NESREA",
+                "C": "NCDC",
+                "D": "NEMA"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-160",
+            "question": "Which of the following is a major challenge of e-waste management in Nigeria?",
+            "options": {
+                "A": "Excessive availability of formal recycling facilities",
+                "B": "Poor public awareness and inadequate recycling infrastructure",
+                "C": "Complete absence of electronic devices",
+                "D": "Too much implementation of EPR"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-161",
+            "question": "Mercury found in e-waste is commonly associated with which of the following?",
+            "options": {
+                "A": "Fluorescent tubes, switches, thermostats and monitors",
+                "B": "Computer motherboards only",
+                "C": "Plastic casings only",
+                "D": "Lead-acid batteries only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-162",
+            "question": "Which of the following is a major health effect of mercury exposure from e-waste?",
+            "options": {
+                "A": "Muscle weakness and bone fractures",
+                "B": "Respiratory and skin disorders, brain damage and bioaccumulation in fish",
+                "C": "Kidney and liver accumulation only",
+                "D": "Damage to the heart and spleen"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-163",
+            "question": "Beryllium is commonly found in which electronic component?",
+            "options": {
+                "A": "Computer motherboards",
+                "B": "Fluorescent tubes",
+                "C": "Plastic casings",
+                "D": "Lead-acid batteries"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-164",
+            "question": "Exposure to beryllium from electronic waste may cause:",
+            "options": {
+                "A": "Lung cancer, chronic beryllium disease and skin disorders",
+                "B": "Liver and spleen enlargement only",
+                "C": "Reproductive problems only",
+                "D": "Kidney failure and bone weakness only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-165",
+            "question": "Lead is commonly found in which of the following e-waste materials?",
+            "options": {
+                "A": "Lead-acid batteries, CRT monitors and solder",
+                "B": "Fluorescent tubes and switches only",
+                "C": "Plastic casings only",
+                "D": "Computer fans only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-166",
+            "question": "Which of the following is a major health effect of lead exposure?",
+            "options": {
+                "A": "Toxic effects on the nervous system and other body systems",
+                "B": "Muscle weakness and spleen damage only",
+                "C": "Skin irritation without other effects",
+                "D": "Increased respiratory function"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-167",
+            "question": "Brominated flame retardants are commonly found in:",
+            "options": {
+                "A": "Plastic casings and circuit boards",
+                "B": "Lead-acid batteries only",
+                "C": "Fluorescent tubes only",
+                "D": "Glass panels only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-168",
+            "question": "What is the major health effect associated with brominated flame retardants in the notes?",
+            "options": {
+                "A": "Disruption of endocrine system functions",
+                "B": "Kidney and liver accumulation",
+                "C": "Muscle weakness",
+                "D": "Chronic lung disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-169",
+            "question": "Cadmium is commonly found in:",
+            "options": {
+                "A": "Electronic components and corrosion-resistant materials",
+                "B": "Computer motherboards only",
+                "C": "Fluorescent tubes only",
+                "D": "Plastic cables only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-170",
+            "question": "Which of the following health effects is associated with cadmium exposure?",
+            "options": {
+                "A": "Kidney and liver accumulation and irreversible neural damage",
+                "B": "Damage to the heart and spleen only",
+                "C": "Respiratory and skin disorders only",
+                "D": "Endocrine disruption only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-171",
+            "question": "PVC plastics are commonly used in:",
+            "options": {
+                "A": "Electrical cables and computer casings",
+                "B": "Fluorescent tubes only",
+                "C": "CRT front panels only",
+                "D": "Lead-acid batteries only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-172",
+            "question": "Burning PVC-containing electronic waste releases which harmful substance?",
+            "options": {
+                "A": "Dioxins",
+                "B": "Oxygen",
+                "C": "Nitrogen",
+                "D": "Calcium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-173",
+            "question": "Exposure to dioxins released from burning PVC may cause:",
+            "options": {
+                "A": "Reproductive, developmental and immune system problems",
+                "B": "Improved reproductive health",
+                "C": "Increased kidney function",
+                "D": "Stronger immune responses"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-174",
+            "question": "Barium is commonly found in which component of electronic waste?",
+            "options": {
+                "A": "Front panels of CRT monitors",
+                "B": "Computer motherboards",
+                "C": "Electrical cables",
+                "D": "Plastic circuit-board casings"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-175",
+            "question": "Which of the following is associated with barium exposure?",
+            "options": {
+                "A": "Muscle weakness and damage to the heart, liver and spleen",
+                "B": "Chronic beryllium disease",
+                "C": "Irreversible neural damage only",
+                "D": "Endocrine disruption only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-176",
+            "question": "A worker dismantling old computer motherboards develops respiratory problems and skin disorders after prolonged exposure. Which substance is most strongly associated with these effects in the notes?",
+            "options": {
+                "A": "Beryllium",
+                "B": "Barium",
+                "C": "PVC",
+                "D": "Lead"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-177",
+            "question": "A worker burns discarded electrical cables to recover copper. Which harmful substance may be released from the burning PVC insulation?",
+            "options": {
+                "A": "Dioxins",
+                "B": "Cadmium",
+                "C": "Beryllium",
+                "D": "Barium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-178",
+            "question": "A child living near an informal e-waste recycling site is exposed to discarded CRT monitors and contaminated dust. Which combination of substances may be particularly concerning because of their effects on the nervous system and other organs?",
+            "options": {
+                "A": "Lead and mercury",
+                "B": "Oxygen and nitrogen",
+                "C": "Calcium and sodium",
+                "D": "Glucose and water"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-179",
+            "question": "An electronic waste recycler develops muscle weakness after exposure to broken CRT monitor panels. Which substance should be considered based on the lecture notes?",
+            "options": {
+                "A": "Barium",
+                "B": "Beryllium",
+                "C": "Brominated flame retardants",
+                "D": "PVC"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-180",
+            "question": "Which statement correctly matches an e-waste substance with its associated health effect?",
+            "options": {
+                "A": "Cadmium – kidney and liver accumulation; Beryllium – lung cancer and chronic beryllium disease",
+                "B": "Barium – endocrine disruption; PVC – kidney accumulation",
+                "C": "Mercury – muscle weakness only; Lead – skin disorders only",
+                "D": "Brominated flame retardants – irreversible neural damage; Beryllium – spleen damage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-181",
+            "question": "Which of the following best describes refuse?",
+            "options": {
+                "A": "Only liquid waste from industries",
+                "B": "Combustible and putrescible components of solid waste from domestic activities",
+                "C": "Only non-biodegradable materials",
+                "D": "Waste produced exclusively by hospitals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-182",
+            "question": "Refuse consists mainly of which two components?",
+            "options": {
+                "A": "Ash and sludge",
+                "B": "Garbage and rubbish",
+                "C": "Metals and plastics",
+                "D": "Chemicals and sewage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-183",
+            "question": "Which characteristic best distinguishes garbage from rubbish?",
+            "options": {
+                "A": "Garbage is mainly decomposable food waste, while rubbish is generally dry and less decomposable",
+                "B": "Garbage is always hazardous, while rubbish is always safe",
+                "C": "Garbage is liquid, while rubbish is gaseous",
+                "D": "Garbage comes only from industries"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-184",
+            "question": "Which of the following is an example of rubbish?",
+            "options": {
+                "A": "Leftover cooked food",
+                "B": "Fruit peels",
+                "C": "Scrap metal and broken glass",
+                "D": "Fresh vegetable remains"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WAST-185",
+            "question": "Garbage can be useful in agriculture because it can decompose to produce _____.",
+            "options": {
+                "A": "Plastic materials",
+                "B": "Humus",
+                "C": "Heavy metals",
+                "D": "Synthetic chemicals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-186",
+            "question": "What is a major problem associated with the accumulation of garbage?",
+            "options": {
+                "A": "It prevents microbial growth",
+                "B": "It attracts flies, insects, rats and other vermin",
+                "C": "It eliminates unpleasant odours",
+                "D": "It prevents fermentation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-187",
+            "question": "Ash in solid waste refers to the remains produced from _____.",
+            "options": {
+                "A": "The decomposition of food alone",
+                "B": "The combustion of materials such as wood and other fuels",
+                "C": "The treatment of sewage",
+                "D": "The recycling of plastics"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-188",
+            "question": "Which of the following is an example of domestic solid waste?",
+            "options": {
+                "A": "Rejected industrial machinery",
+                "B": "Laboratory cultures",
+                "C": "Leftover food and discarded household furniture",
+                "D": "Mining tailings"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WAST-189",
+            "question": "Agricultural waste is mainly generated from _____.",
+            "options": {
+                "A": "Hospital diagnosis and treatment",
+                "B": "Farming and processing of agricultural products",
+                "C": "Road construction alone",
+                "D": "Commercial banking activities"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-190",
+            "question": "Which of the following may be found in industrial waste?",
+            "options": {
+                "A": "Only food remains",
+                "B": "Rejected packaging, discarded machinery and substandard products",
+                "C": "Only fallen leaves",
+                "D": "Only human excreta"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-191",
+            "question": "Waste from hospitals and research institutions may include all the following EXCEPT _____.",
+            "options": {
+                "A": "Contaminated needles",
+                "B": "Vaccine vials",
+                "C": "Laboratory cultures",
+                "D": "Ordinary uncontaminated agricultural husks"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WAST-192",
+            "question": "Which of the following is a major characteristic of commercial waste?",
+            "options": {
+                "A": "It is generated mainly from trading activities, markets and shops",
+                "B": "It is produced only by farms",
+                "C": "It consists exclusively of radioactive materials",
+                "D": "It is generated only during medical procedures"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-193",
+            "question": "Solid waste can be classified according to its origin, contents and _____.",
+            "options": {
+                "A": "Colour alone",
+                "B": "Hazard potential",
+                "C": "Market value alone",
+                "D": "Temperature alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-194",
+            "question": "Municipal solid waste includes waste generated from _____.",
+            "options": {
+                "A": "Homes, workplaces, schools, businesses and community activities",
+                "B": "Only chemical industries",
+                "C": "Only hospitals",
+                "D": "Only agricultural plantations"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-195",
+            "question": "Which factor contributes to the increasing amount and changing composition of municipal solid waste?",
+            "options": {
+                "A": "Reduced urbanisation",
+                "B": "Urbanisation and changes in lifestyle and food habits",
+                "C": "Complete elimination of commercial activities",
+                "D": "Reduced population movement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-196",
+            "question": "Which of the following is an example of household hazardous waste?",
+            "options": {
+                "A": "Fresh leaves",
+                "B": "Old batteries and medicines",
+                "C": "Clean drinking water",
+                "D": "Uncontaminated paper"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-197",
+            "question": "Hazardous waste may possess which of the following characteristics?",
+            "options": {
+                "A": "Toxicity, corrosiveness, inflammability and chemical reactivity",
+                "B": "Sweetness and nutritional value",
+                "C": "Only biodegradability",
+                "D": "Only water solubility"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-198",
+            "question": "Hospital waste is generated during all the following activities EXCEPT _____.",
+            "options": {
+                "A": "Diagnosis",
+                "B": "Treatment",
+                "C": "Immunisation",
+                "D": "Ordinary household cooking"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WAST-199",
+            "question": "Which of the following is considered a form of street waste resulting from natural phenomena?",
+            "options": {
+                "A": "Discarded syringes",
+                "B": "Fallen leaves, dust and sand",
+                "C": "Used industrial solvents",
+                "D": "Expired hospital medicines"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-200",
+            "question": "Oil, rubber and particulate matter from diesel emissions are classified under which type of street waste?",
+            "options": {
+                "A": "Natural waste",
+                "B": "Road traffic waste",
+                "C": "Behavioural waste",
+                "D": "Domestic waste"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-201",
+            "question": "When members of the public throw household and commercial waste onto streets, the resulting waste is classified as _____.",
+            "options": {
+                "A": "Behavioural waste",
+                "B": "Natural waste",
+                "C": "Agricultural waste",
+                "D": "Road traffic waste"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-202",
+            "question": "Which principle states that waste should be treated and disposed of as close as possible to where it is generated?",
+            "options": {
+                "A": "Self-sufficiency principle",
+                "B": "Proximity principle",
+                "C": "Polluter Pays Principle",
+                "D": "Extended Producer Responsibility"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-203",
+            "question": "The Best Available Technology (BAT) principle requires waste disposal facilities to select technology based on _____.",
+            "options": {
+                "A": "Political preference alone",
+                "B": "Technological, environmental and economic considerations",
+                "C": "The cheapest available equipment only",
+                "D": "The size of the waste alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-204",
+            "question": "A factory produces large quantities of waste but expects taxpayers to pay the entire disposal cost. Which principle does this violate?",
+            "options": {
+                "A": "Proximity principle",
+                "B": "Polluter Pays Principle",
+                "C": "Self-sufficiency principle",
+                "D": "Waste hierarchy principle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-205",
+            "question": "A manufacturer designs products that are durable, repairable and easier to recycle. Which principle does this demonstrate?",
+            "options": {
+                "A": "Extended Producer Responsibility",
+                "B": "Self-sufficiency",
+                "C": "Proximity",
+                "D": "Final disposal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-206",
+            "question": "Which principle emphasizes that each community or country should take responsibility for managing its own waste?",
+            "options": {
+                "A": "Polluter Pays Principle",
+                "B": "Self-sufficiency principle",
+                "C": "BAT principle",
+                "D": "Proximity principle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-207",
+            "question": "Which of the following represents the correct order of the waste-management hierarchy in the notes?",
+            "options": {
+                "A": "Disposal, recycling, reuse, reduction",
+                "B": "Reduction, reuse, recycling, composting, energy recovery, final disposal",
+                "C": "Incineration, disposal, reduction, reuse",
+                "D": "Recycling, disposal, reduction, composting"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-208",
+            "question": "Why is landfilling generally considered the last option in the waste-management hierarchy?",
+            "options": {
+                "A": "It always produces valuable materials",
+                "B": "Other methods can recover useful materials and energy and reduce the quantity requiring disposal",
+                "C": "It prevents all forms of pollution",
+                "D": "It requires no land"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-209",
+            "question": "Integrated Solid Waste Management aims to retain as much useful material and energy in waste as possible while _____.",
+            "options": {
+                "A": "Increasing the release of pollutants",
+                "B": "Preventing waste materials and energy from entering the environment as pollutants",
+                "C": "Eliminating all waste collection activities",
+                "D": "Encouraging indiscriminate dumping"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-210",
+            "question": "Which of the following is an example of waste prevention through substitution of raw materials?",
+            "options": {
+                "A": "Replacing toxic cleaning chemicals with safer alternatives",
+                "B": "Mixing hazardous and non-hazardous waste",
+                "C": "Burning all waste in the open",
+                "D": "Increasing the use of disposable products"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-211",
+            "question": "Why is waste segregation important during waste generation?",
+            "options": {
+                "A": "It increases the volume of hazardous waste",
+                "B": "It prevents hazardous and non-hazardous waste from contaminating one another",
+                "C": "It eliminates the need for collection",
+                "D": "It makes all waste biodegradable"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-212",
+            "question": "A manufacturing company improves its fabric-cutting designs to reduce leftover materials. Which waste-prevention measure is being applied?",
+            "options": {
+                "A": "Efficient manufacturing processes",
+                "B": "Final disposal",
+                "C": "Open dumping",
+                "D": "Waste transportation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-213",
+            "question": "Which of the following best describes good housekeeping and inventory control in waste prevention?",
+            "options": {
+                "A": "Allowing materials to expire before use",
+                "B": "Managing materials to prevent waste from expired, damaged, excess or outdated items",
+                "C": "Purchasing more materials than required",
+                "D": "Mixing all materials together"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-214",
+            "question": "Collection from individual offices, rooms, workstations or production lines is known as _____.",
+            "options": {
+                "A": "Level 1: Station collection",
+                "B": "Level 2: Zone collection",
+                "C": "Level 3: Facility collection",
+                "D": "Municipal disposal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WAST-215",
+            "question": "Collection of waste from floors, apartments or designated areas within a facility is called _____.",
+            "options": {
+                "A": "Station collection",
+                "B": "Zone collection",
+                "C": "Final disposal",
+                "D": "Transfer collection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-216",
+            "question": "Collection and storage of waste within the entire building or facility is referred to as _____.",
+            "options": {
+                "A": "Level 1 collection",
+                "B": "Level 2 collection",
+                "C": "Level 3 facility collection and storage",
+                "D": "Household collection"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WAST-217",
+            "question": "Which of the following is a recommended practice when storing hazardous waste?",
+            "options": {
+                "A": "Store all incompatible wastes together",
+                "B": "Use closed containers and separate incompatible wastes",
+                "C": "Leave containers uncovered in the rain",
+                "D": "Store hazardous waste in unprotected underground tanks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-218",
+            "question": "According to the notes, secondary containment should be provided for liquid waste stored in quantities exceeding _____.",
+            "options": {
+                "A": "50 litres",
+                "B": "100 litres",
+                "C": "150 litres",
+                "D": "220 litres"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WAST-219",
+            "question": "Which of the following should accompany waste containers transported off-site?",
+            "options": {
+                "A": "Food labels only",
+                "B": "Labels showing contents and hazards, together with shipping documents or manifests",
+                "C": "Personal letters from workers",
+                "D": "Unrelated production records"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WAST-220",
+            "question": "What is the main purpose of waste-management monitoring?",
+            "options": {
+                "A": "To increase waste generation",
+                "B": "To regularly evaluate whether waste is properly handled and disposed of",
+                "C": "To eliminate the need for waste records",
+                "D": "To replace waste collection"
+            },
+            "answer": "B"
+        }
+    ]
+}

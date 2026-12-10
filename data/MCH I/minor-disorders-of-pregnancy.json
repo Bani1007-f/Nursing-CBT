@@ -1,0 +1,1549 @@
+{
+    "course": "mch-i",
+    "topic": "Minor disorders of Pregnancy",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "MDOP-001",
+            "question": "Minor disorders of pregnancy are often consequences of which changes?",
+            "options": {
+                "A": "Physiological, anatomical, hormonal and postural changes",
+                "B": "Infectious and genetic changes only",
+                "C": "Cardiovascular changes only",
+                "D": "Congenital abnormalities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-002",
+            "question": "Minor disorders of pregnancy are categorized according to which periods?",
+            "options": {
+                "A": "Two stages of labour",
+                "B": "Three trimesters of pregnancy",
+                "C": "Four stages of childbirth",
+                "D": "Postnatal periods"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-003",
+            "question": "Which of the following is a first-trimester disorder?",
+            "options": {
+                "A": "Varicose veins",
+                "B": "Heartburn",
+                "C": "Nausea and vomiting",
+                "D": "Haemorrhoids"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-004",
+            "question": "Nausea and vomiting occur in approximately what percentage of pregnant women?",
+            "options": {
+                "A": "10–20%",
+                "B": "30–40%",
+                "C": "50–60%",
+                "D": "70–85%"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-005",
+            "question": "Nausea and vomiting of pregnancy usually begin at approximately:",
+            "options": {
+                "A": "4–6 weeks",
+                "B": "10–12 weeks",
+                "C": "16–20 weeks",
+                "D": "24–28 weeks"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-006",
+            "question": "Nausea and vomiting of pregnancy commonly subside around:",
+            "options": {
+                "A": "6–8 weeks",
+                "B": "12–14 weeks",
+                "C": "20–24 weeks",
+                "D": "30–32 weeks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-007",
+            "question": "Which hormone is considered a major causative factor in nausea and vomiting during pregnancy?",
+            "options": {
+                "A": "Progesterone",
+                "B": "Oestrogen",
+                "C": "Human chorionic gonadotrophin",
+                "D": "Oxytocin"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-008",
+            "question": "Which of the following is NOT listed as a possible cause of nausea and vomiting in pregnancy?",
+            "options": {
+                "A": "Increased HCG",
+                "B": "Changes in carbohydrate metabolism",
+                "C": "Emotional factors",
+                "D": "Reduced progesterone production"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-009",
+            "question": "What should be the first approach to managing ordinary nausea and vomiting in pregnancy?",
+            "options": {
+                "A": "Self-care and dietary measures",
+                "B": "Immediate surgery",
+                "C": "Routine hospital admission",
+                "D": "Strong purgatives"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-010",
+            "question": "A pregnant woman experiencing morning sickness should be advised to:",
+            "options": {
+                "A": "Rise suddenly from bed",
+                "B": "Get out of bed slowly",
+                "C": "Avoid all food in the morning",
+                "D": "Drink large quantities of fluid immediately"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-011",
+            "question": "Which food is recommended in the morning for a pregnant woman experiencing nausea?",
+            "options": {
+                "A": "Oily and highly seasoned food",
+                "B": "Heavy fried meals",
+                "C": "Dry biscuits or crackers",
+                "D": "Spicy meat"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-012",
+            "question": "Which of the following should a pregnant woman experiencing nausea avoid?",
+            "options": {
+                "A": "Identifying factors that aggravate vomiting",
+                "B": "Eating small amounts at a time",
+                "C": "Taking slow sips of drinks",
+                "D": "Sudden changes in position"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-013",
+            "question": "Why is salt added to food recommended during episodes of vomiting?",
+            "options": {
+                "A": "To replace lost chloride",
+                "B": "To increase blood glucose",
+                "C": "To reduce progesterone",
+                "D": "To stimulate uterine contractions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-014",
+            "question": "Which of the following drinks may help relieve nausea?",
+            "options": {
+                "A": "Concentrated alcohol",
+                "B": "Peppermint-based or carbonated drinks",
+                "C": "Very oily drinks",
+                "D": "Strong coffee"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-015",
+            "question": "A pregnant woman who experiences morning nausea should preferably brush her teeth:",
+            "options": {
+                "A": "Immediately after waking",
+                "B": "Before going to bed only, without rinsing",
+                "C": "Later in the day after rinsing her mouth",
+                "D": "Only once a week"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-016",
+            "question": "Which medication is listed in the notes for managing nausea and vomiting?",
+            "options": {
+                "A": "Oxytocin 10 IU daily",
+                "B": "Ergometrine 0.5 mg daily",
+                "C": "Methotrexate 50 mg daily",
+                "D": "Avomine 25 mg daily"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-017",
+            "question": "Which vitamin may be administered to manage nausea and vomiting in pregnancy?",
+            "options": {
+                "A": "Vitamin B6",
+                "B": "Vitamin K",
+                "C": "Vitamin D",
+                "D": "Vitamin E"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-018",
+            "question": "Severe nausea and vomiting during pregnancy may develop into:",
+            "options": {
+                "A": "Ectopic pregnancy",
+                "B": "Hyperemesis gravidarum",
+                "C": "Placenta praevia",
+                "D": "Cervical incompetence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-019",
+            "question": "A pregnant woman with severe vomiting and dehydration should be managed:",
+            "options": {
+                "A": "At home without assessment",
+                "B": "By restricting all food and fluids",
+                "C": "In the hospital",
+                "D": "By taking strong purgatives"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-020",
+            "question": "Urinary frequency commonly occurs during which periods of pregnancy?",
+            "options": {
+                "A": "First trimester only",
+                "B": "Second trimester only",
+                "C": "Second and third trimesters",
+                "D": "First and third trimesters"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-021",
+            "question": "What causes urinary frequency during the first trimester?",
+            "options": {
+                "A": "The growing uterus presses on the bladder while situated in the pelvis",
+                "B": "The fetal head enters the pelvis",
+                "C": "The kidneys stop functioning",
+                "D": "The bladder becomes infected in every pregnancy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-022",
+            "question": "What contributes to urinary frequency during the third trimester?",
+            "options": {
+                "A": "Reduced maternal blood volume",
+                "B": "Descent of the baby and pressure on the bladder",
+                "C": "Reduced uterine size",
+                "D": "Increased bladder capacity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-023",
+            "question": "Urinary frequency during the second trimester should be investigated because:",
+            "options": {
+                "A": "It is always caused by labour",
+                "B": "The uterus is still in the pelvis",
+                "C": "The uterus is at the level of the umbilicus",
+                "D": "The baby has usually descended"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-024",
+            "question": "Which condition should be distinguished from normal urinary frequency in pregnancy?",
+            "options": {
+                "A": "Breast tenderness",
+                "B": "Fatigue",
+                "C": "Heartburn",
+                "D": "Urinary tract infection"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-025",
+            "question": "What advice should be given to a pregnant woman experiencing urinary frequency?",
+            "options": {
+                "A": "Do not reduce overall fluid intake",
+                "B": "Stop drinking water completely",
+                "C": "Avoid drinking throughout the day",
+                "D": "Take diuretics without prescription"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-026",
+            "question": "To reduce nocturia, a pregnant woman may be advised to:",
+            "options": {
+                "A": "Increase fluid intake immediately before sleeping",
+                "B": "Minimize fluid intake in the evening",
+                "C": "Avoid drinking during the day",
+                "D": "Take sleeping tablets"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-027",
+            "question": "Breast tenderness during pregnancy is commonly experienced as:",
+            "options": {
+                "A": "Severe abdominal cramps",
+                "B": "Lower back pain",
+                "C": "Tingling sensation in the breasts",
+                "D": "Painful urination"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-028",
+            "question": "Breast sensitivity during pregnancy is often more noticeable around the:",
+            "options": {
+                "A": "Axilla",
+                "B": "Abdomen",
+                "C": "Upper back",
+                "D": "Nipple"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-029",
+            "question": "Breast tenderness during pregnancy is mainly associated with increased levels of:",
+            "options": {
+                "A": "Oestrogen and progesterone",
+                "B": "Insulin and glucagon",
+                "C": "Oxytocin and prolactin only",
+                "D": "Adrenaline and cortisol"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-030",
+            "question": "Which nursing intervention is appropriate for breast tenderness?",
+            "options": {
+                "A": "Tight breast binding",
+                "B": "Encouraging a well-fitting supportive bra",
+                "C": "Avoiding all breast hygiene",
+                "D": "Applying strong pressure to the breasts"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-031",
+            "question": "Fatigue is particularly common during which period of pregnancy?",
+            "options": {
+                "A": "Late third trimester only",
+                "B": "During labour",
+                "C": "Early pregnancy",
+                "D": "After delivery only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-032",
+            "question": "Fatigue is classified as which type of sign of pregnancy in the notes?",
+            "options": {
+                "A": "Positive sign",
+                "B": "Probable sign",
+                "C": "Diagnostic sign",
+                "D": "Presumptive sign"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-033",
+            "question": "Which hormone has a sleep-inducing effect that contributes to fatigue during pregnancy?",
+            "options": {
+                "A": "Progesterone",
+                "B": "Oxytocin",
+                "C": "Insulin",
+                "D": "Prolactin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-034",
+            "question": "Which of the following can contribute to fatigue during pregnancy?",
+            "options": {
+                "A": "Improved night sleep",
+                "B": "Poor night rest due to frequent nocturnal micturition",
+                "C": "Increased physical strength",
+                "D": "Reduced metabolic demands"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-035",
+            "question": "Electrolyte imbalance contributing to fatigue may result from:",
+            "options": {
+                "A": "Increased appetite",
+                "B": "Breast enlargement",
+                "C": "Vomiting and dehydration",
+                "D": "Increased fetal movement"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-036",
+            "question": "Fatigue associated with early pregnancy typically resolves:",
+            "options": {
+                "A": "During the first week",
+                "B": "During labour",
+                "C": "Immediately after conception",
+                "D": "After the end of the first trimester"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-037",
+            "question": "Which intervention helps manage fatigue during pregnancy?",
+            "options": {
+                "A": "Planning a nap or rest period during the day",
+                "B": "Increasing strenuous activities",
+                "C": "Avoiding all daytime rest",
+                "D": "Reducing food intake"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-038",
+            "question": "Why should a pregnant woman be encouraged to eat small portions frequently?",
+            "options": {
+                "A": "To increase nausea",
+                "B": "To improve food tolerance and nutrition",
+                "C": "To cause constipation",
+                "D": "To increase gastric reflux"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-039",
+            "question": "Increased nasal stuffiness during pregnancy is primarily caused by:",
+            "options": {
+                "A": "Reduced progesterone",
+                "B": "Decreased blood supply to the nose",
+                "C": "Elevated oestrogen causing oedema of the nasal mucosa",
+                "D": "Reduced mucus production"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-040",
+            "question": "Which complication may accompany increased nasal stuffiness during pregnancy?",
+            "options": {
+                "A": "Haematuria",
+                "B": "Vaginal bleeding",
+                "C": "Haematemesis",
+                "D": "Epistaxis"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-041",
+            "question": "Which of the following is recommended for managing nasal stuffiness during pregnancy?",
+            "options": {
+                "A": "Cool-air vaporizers",
+                "B": "Strong systemic antibiotics routinely",
+                "C": "Fluid restriction",
+                "D": "Complete bed rest"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-042",
+            "question": "Which preparation may be used to relieve nasal congestion during pregnancy?",
+            "options": {
+                "A": "Concentrated antiseptic",
+                "B": "Normal saline",
+                "C": "Ergometrine",
+                "D": "Oxytocin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-043",
+            "question": "Which of the following is an example of a nasal decongestant mentioned in the notes?",
+            "options": {
+                "A": "Misoprostol",
+                "B": "Methotrexate",
+                "C": "Menthol nasal inhaler",
+                "D": "Magnesium sulphate"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-044",
+            "question": "Increased vaginal discharge during pregnancy is considered normal provided it is NOT:",
+            "options": {
+                "A": "Thick",
+                "B": "Profuse",
+                "C": "Acidic",
+                "D": "Foul-smelling, itchy or purulent"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-045",
+            "question": "Increased vaginal discharge during pregnancy is associated with:",
+            "options": {
+                "A": "Hyperplasia of the vaginal mucosa",
+                "B": "Reduced vaginal blood flow",
+                "C": "Destruction of the endocervical glands",
+                "D": "Reduced oestrogen production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-046",
+            "question": "Which glands contribute to increased vaginal discharge during pregnancy?",
+            "options": {
+                "A": "Bartholin glands only",
+                "B": "Endocervical glands",
+                "C": "Adrenal glands",
+                "D": "Thyroid glands"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-047",
+            "question": "Normal vaginal discharge consists of secretions from the cervix and vagina, old vaginal cells and:",
+            "options": {
+                "A": "Blood clots",
+                "B": "Amniotic fluid",
+                "C": "Normal bacterial flora",
+                "D": "Urine"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-048",
+            "question": "Which hygiene practice is recommended for a pregnant woman with increased vaginal discharge?",
+            "options": {
+                "A": "Wiping from back to front",
+                "B": "Wearing tight synthetic underwear",
+                "C": "Regular vaginal douching",
+                "D": "Wiping from front to back"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-049",
+            "question": "Which type of underwear is recommended during pregnancy?",
+            "options": {
+                "A": "Cotton underwear",
+                "B": "Tight nylon underwear",
+                "C": "Wet synthetic underwear",
+                "D": "Plastic underwear"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-050",
+            "question": "Why should vaginal douching be avoided during pregnancy?",
+            "options": {
+                "A": "It increases breast tenderness",
+                "B": "It interferes with the normal balance of vaginal flora",
+                "C": "It causes fetal movements",
+                "D": "It prevents normal cervical growth"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-051",
+            "question": "Ptyalism is another term for:",
+            "options": {
+                "A": "Reduced salivation",
+                "B": "Difficulty swallowing",
+                "C": "Excessive salivation",
+                "D": "Vomiting blood"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-052",
+            "question": "The saliva produced in ptyalism is often described as:",
+            "options": {
+                "A": "Sweet",
+                "B": "Odourless",
+                "C": "Watery only",
+                "D": "Bitter"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-053",
+            "question": "Ptyalism usually begins at approximately which gestational week?",
+            "options": {
+                "A": "8th week",
+                "B": "16th week",
+                "C": "24th week",
+                "D": "36th week"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-054",
+            "question": "Ptyalism commonly subsides after approximately:",
+            "options": {
+                "A": "6–7 weeks",
+                "B": "12–13 weeks",
+                "C": "20–24 weeks",
+                "D": "30–32 weeks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-055",
+            "question": "Which of the following is a possible cause of ptyalism?",
+            "options": {
+                "A": "Bacterial infection in every case",
+                "B": "Increased fetal movement",
+                "C": "Hormonal changes of pregnancy",
+                "D": "Reduced uterine blood supply"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-056",
+            "question": "Which intervention may help a pregnant woman experiencing ptyalism?",
+            "options": {
+                "A": "Restricting all oral fluids",
+                "B": "Immediate surgical intervention",
+                "C": "Taking strong purgatives",
+                "D": "Explanation, attentive listening and mouth washes"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-057",
+            "question": "Heartburn during pregnancy is also known as:",
+            "options": {
+                "A": "Pyrosis",
+                "B": "Ptyalism",
+                "C": "Dysmenorrhoea",
+                "D": "Dysuria"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-058",
+            "question": "Heartburn is described as a burning discomfort felt along the oesophagus or in the:",
+            "options": {
+                "A": "Pelvis",
+                "B": "Chest",
+                "C": "Lower limbs",
+                "D": "Bladder"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-059",
+            "question": "Heartburn is often more troublesome around which gestational period?",
+            "options": {
+                "A": "4–6 weeks",
+                "B": "12–14 weeks",
+                "C": "30–40 weeks",
+                "D": "8–10 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-060",
+            "question": "One major cause of heartburn during pregnancy is:",
+            "options": {
+                "A": "Increased intestinal motility",
+                "B": "Increased gastric emptying",
+                "C": "Increased lower oesophageal sphincter tone",
+                "D": "Upward displacement of the stomach by the growing uterus"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-061",
+            "question": "Relaxation of which structure contributes to heartburn during pregnancy?",
+            "options": {
+                "A": "Cardiac sphincter of the stomach",
+                "B": "Pyloric sphincter only",
+                "C": "Anal sphincter",
+                "D": "Urethral sphincter"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-062",
+            "question": "Which hormone contributes to relaxation of the cardiac sphincter during pregnancy?",
+            "options": {
+                "A": "Oxytocin",
+                "B": "Progesterone",
+                "C": "Insulin",
+                "D": "Prolactin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-063",
+            "question": "Reduced gastrointestinal motility during pregnancy contributes to:",
+            "options": {
+                "A": "Reduced breast tenderness",
+                "B": "Reduced vaginal discharge",
+                "C": "Heartburn",
+                "D": "Increased hearing ability"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-064",
+            "question": "Which dietary measure is recommended for managing heartburn?",
+            "options": {
+                "A": "High-fat meals",
+                "B": "Large meals at bedtime",
+                "C": "Increased coffee consumption",
+                "D": "Low-fat diet"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-065",
+            "question": "A pregnant woman experiencing heartburn should be advised to:",
+            "options": {
+                "A": "Eat small meals at a time",
+                "B": "Eat one large meal daily",
+                "C": "Lie down immediately after meals",
+                "D": "Increase intake of highly seasoned foods"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-066",
+            "question": "Which sleeping adjustment may help relieve heartburn?",
+            "options": {
+                "A": "Sleeping without a pillow",
+                "B": "Sleeping with an extra pillow",
+                "C": "Sleeping flat immediately after meals",
+                "D": "Sleeping face down"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-067",
+            "question": "Which of the following should a pregnant woman with heartburn avoid?",
+            "options": {
+                "A": "Drinking water",
+                "B": "Maintaining good posture",
+                "C": "Going to bed immediately after meals",
+                "D": "Eating small meals"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-068",
+            "question": "Which of the following may provide relief from heartburn?",
+            "options": {
+                "A": "Strong purgatives",
+                "B": "Ergometrine",
+                "C": "Methotrexate",
+                "D": "Milk or water"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-069",
+            "question": "Which medication group may be administered under supervision for heartburn?",
+            "options": {
+                "A": "Antacids",
+                "B": "Oxytocics",
+                "C": "Anticoagulants",
+                "D": "Antimalarials"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-070",
+            "question": "Which of the following is an example of an antacid listed in the notes?",
+            "options": {
+                "A": "Misoprostol",
+                "B": "Gelsil tablet",
+                "C": "Avomine",
+                "D": "RhoGAM"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-071",
+            "question": "Oedema refers to:",
+            "options": {
+                "A": "Excessive loss of blood",
+                "B": "Reduced tissue fluid",
+                "C": "Excessive accumulation of fluid in body tissues",
+                "D": "Abnormal uterine contractions"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-072",
+            "question": "Slight swelling during pregnancy is commonly considered normal because of:",
+            "options": {
+                "A": "Severe blood loss",
+                "B": "Reduced blood circulation in all organs",
+                "C": "Infection of the lower limbs",
+                "D": "Slight water retention"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-073",
+            "question": "Pregnancy-related ankle oedema commonly affects the:",
+            "options": {
+                "A": "Ankles and feet",
+                "B": "Face only",
+                "C": "Hands only",
+                "D": "Chest and abdomen only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-074",
+            "question": "Which structure may be compressed by the growing uterus, contributing to ankle oedema?",
+            "options": {
+                "A": "Aorta only",
+                "B": "Pelvic veins and vena cava",
+                "C": "Pulmonary artery",
+                "D": "Carotid artery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-075",
+            "question": "Compression of the pelvic veins and vena cava causes:",
+            "options": {
+                "A": "Increased venous return from the legs",
+                "B": "Increased arterial pressure in the lungs",
+                "C": "Slowing of venous return from the lower limbs",
+                "D": "Increased kidney filtration only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-076",
+            "question": "Which activity may contribute to ankle oedema during pregnancy?",
+            "options": {
+                "A": "Frequent walking",
+                "B": "Elevating the legs",
+                "C": "Regular movement",
+                "D": "Prolonged sitting or standing"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-077",
+            "question": "Which intervention is recommended for managing ankle oedema?",
+            "options": {
+                "A": "Elevating the legs",
+                "B": "Prolonged standing",
+                "C": "Wearing tight clothing",
+                "D": "Increasing salty foods"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-078",
+            "question": "Which movement is recommended when sitting for prolonged periods during pregnancy?",
+            "options": {
+                "A": "Keeping the feet motionless",
+                "B": "Frequent dorsiflexion of the feet",
+                "C": "Crossing the legs continuously",
+                "D": "Avoiding all leg movements"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-079",
+            "question": "Which of the following should a pregnant woman with ankle oedema avoid?",
+            "options": {
+                "A": "Elevating the legs",
+                "B": "Gentle movement",
+                "C": "Tight clothing",
+                "D": "Adequate rest"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-080",
+            "question": "Which of the following is associated with ankle oedema during pregnancy?",
+            "options": {
+                "A": "Reduced uterine size",
+                "B": "Decreased blood volume only",
+                "C": "Increased gastrointestinal motility",
+                "D": "Varicose veins"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-081",
+            "question": "Varicose veins develop as a result of:",
+            "options": {
+                "A": "Weakening of vein walls or faulty functioning of valves",
+                "B": "Increased arterial oxygenation",
+                "C": "Increased lymphatic drainage",
+                "D": "Reduced blood volume"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-082",
+            "question": "Which of the following is a common site of varicose veins during pregnancy?",
+            "options": {
+                "A": "Lungs",
+                "B": "Legs, thighs, vulva and perineum",
+                "C": "Brain",
+                "D": "Kidneys"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-083",
+            "question": "Which hormone contributes to sluggish circulation in the veins during pregnancy?",
+            "options": {
+                "A": "Insulin",
+                "B": "Oxytocin",
+                "C": "Progesterone",
+                "D": "Thyroxine"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-084",
+            "question": "Which of the following predisposes a pregnant woman to varicose veins?",
+            "options": {
+                "A": "Regular leg elevation",
+                "B": "Frequent walking",
+                "C": "Avoidance of prolonged standing",
+                "D": "Prolonged standing"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-085",
+            "question": "Multiple pregnancy may increase the risk of:",
+            "options": {
+                "A": "Varicose veins",
+                "B": "Ptyalism only",
+                "C": "Nasal congestion only",
+                "D": "Breast tenderness only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-086",
+            "question": "Which measure is appropriate for managing varicose veins?",
+            "options": {
+                "A": "Prolonged standing",
+                "B": "Elevation of the legs when resting",
+                "C": "Tight clothing around the legs",
+                "D": "Avoiding all walking"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-087",
+            "question": "Crepe bandaging or supportive hose may be used to manage:",
+            "options": {
+                "A": "Heartburn",
+                "B": "Constipation",
+                "C": "Varicose veins",
+                "D": "Ptyalism"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-088",
+            "question": "A pregnant woman with vulval varicosities should be advised to:",
+            "options": {
+                "A": "Avoid all hygiene",
+                "B": "Apply strong pressure to the veins",
+                "C": "Ignore any injury",
+                "D": "Use cotton panty or sanitary pad support"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-089",
+            "question": "Why should women with vulval varicosities deliver in a standard hospital?",
+            "options": {
+                "A": "To reduce the risk of postpartum haemorrhage from ruptured vessels",
+                "B": "To prevent normal labour",
+                "C": "To avoid all vaginal examinations permanently",
+                "D": "To prevent fetal movements"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-090",
+            "question": "Haemorrhoids are varicosities of the veins around the:",
+            "options": {
+                "A": "Bladder and urethra",
+                "B": "Lower end of the rectum and anus",
+                "C": "Uterine fundus",
+                "D": "Cervical canal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-091",
+            "question": "Which of the following contributes to haemorrhoids during pregnancy?",
+            "options": {
+                "A": "Increased gastric motility",
+                "B": "Reduced uterine pressure",
+                "C": "Pressure from the gravid uterus",
+                "D": "Increased vaginal discharge"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-092",
+            "question": "Constipation may aggravate:",
+            "options": {
+                "A": "Breast tenderness",
+                "B": "Nasal stuffiness",
+                "C": "Ptyalism",
+                "D": "Haemorrhoids"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-093",
+            "question": "Which of the following is a symptom of haemorrhoids?",
+            "options": {
+                "A": "Itching, pain and bleeding",
+                "B": "Excessive salivation",
+                "C": "Nasal congestion",
+                "D": "Breast tingling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-094",
+            "question": "Which intervention helps prevent haemorrhoids from worsening?",
+            "options": {
+                "A": "Avoiding all bowel movements",
+                "B": "Preventing constipation",
+                "C": "Taking strong purgatives",
+                "D": "Reducing dietary fibre"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-095",
+            "question": "Which preparation is listed for relieving discomfort from haemorrhoids?",
+            "options": {
+                "A": "Oxytocin injection",
+                "B": "Methotrexate",
+                "C": "Xylocaine cream or gel",
+                "D": "Insulin"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-096",
+            "question": "Which measure may help soothe the pain associated with haemorrhoids?",
+            "options": {
+                "A": "Hot spicy food",
+                "B": "Prolonged standing",
+                "C": "Tight abdominal binding",
+                "D": "Cold compress"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-097",
+            "question": "A woman with severe haemorrhoids and bleeding should be:",
+            "options": {
+                "A": "Referred to the doctor",
+                "B": "Advised to ignore the bleeding",
+                "C": "Told to stop eating fibre",
+                "D": "Given strong purgatives without assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-098",
+            "question": "Severe haemorrhoids may occasionally require:",
+            "options": {
+                "A": "Antenatal massage only",
+                "B": "Surgical intervention",
+                "C": "Fluid restriction",
+                "D": "Nasal inhalers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-099",
+            "question": "Constipation during pregnancy is partly caused by:",
+            "options": {
+                "A": "Increased intestinal contractions",
+                "B": "Increased gastric acid production",
+                "C": "Progesterone-induced relaxation of intestinal smooth muscles",
+                "D": "Increased fetal oxygenation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-100",
+            "question": "Which of the following can contribute to constipation during pregnancy?",
+            "options": {
+                "A": "Increased physical activity",
+                "B": "Increased water intake",
+                "C": "High-fibre diet",
+                "D": "Oral iron supplements"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-101",
+            "question": "Which dietary measure is recommended for constipation during pregnancy?",
+            "options": {
+                "A": "High-fibre diet",
+                "B": "Low-fibre diet",
+                "C": "Complete avoidance of fruits",
+                "D": "Increased oily foods"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-102",
+            "question": "Which of the following is recommended for a pregnant woman with constipation?",
+            "options": {
+                "A": "Restricting all fluids",
+                "B": "Drinking plenty of fluids",
+                "C": "Avoiding vegetables",
+                "D": "Taking strong purgatives routinely"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-103",
+            "question": "Which of the following helps establish regular bowel movement?",
+            "options": {
+                "A": "Avoiding breakfast",
+                "B": "Remaining in bed all day",
+                "C": "Drinking warm water in the morning",
+                "D": "Avoiding fruits"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-104",
+            "question": "Strong purgatives should be avoided during pregnancy because they may:",
+            "options": {
+                "A": "Improve fetal growth excessively",
+                "B": "Increase breast tenderness",
+                "C": "Cause nasal congestion",
+                "D": "Stimulate uterine contractions"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-105",
+            "question": "Leg cramps are particularly common during:",
+            "options": {
+                "A": "Late pregnancy",
+                "B": "Early childhood",
+                "C": "The first week after conception only",
+                "D": "The postnatal period only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-106",
+            "question": "Leg cramps commonly affect which muscle during pregnancy?",
+            "options": {
+                "A": "Deltoid",
+                "B": "Gastrocnemius",
+                "C": "Biceps",
+                "D": "Trapezius"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-107",
+            "question": "Which of the following is a possible predisposing factor for leg cramps?",
+            "options": {
+                "A": "Excessive dietary fibre",
+                "B": "Increased uterine relaxation",
+                "C": "Low calcium content in the blood",
+                "D": "Increased vaginal discharge"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-108",
+            "question": "An imbalance in which minerals may contribute to leg cramps?",
+            "options": {
+                "A": "Sodium and iron",
+                "B": "Iron and zinc",
+                "C": "Potassium and iodine",
+                "D": "Calcium and phosphorus"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-109",
+            "question": "Prolonged sitting may contribute to leg cramps because it causes:",
+            "options": {
+                "A": "Poor circulation to the lower limbs",
+                "B": "Increased uterine size",
+                "C": "Increased gastric motility",
+                "D": "Improved venous return"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-110",
+            "question": "Which dietary components are recommended for a pregnant woman experiencing leg cramps?",
+            "options": {
+                "A": "Foods low in calcium",
+                "B": "Foods rich in calcium, phosphorus and vitamin B",
+                "C": "Foods without minerals",
+                "D": "Highly seasoned foods"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-111",
+            "question": "What should a pregnant woman do when experiencing a leg cramp?",
+            "options": {
+                "A": "Keep the leg bent",
+                "B": "Apply tight bandaging immediately",
+                "C": "Straighten the leg and flex the toes towards the shin",
+                "D": "Remain completely motionless"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-112",
+            "question": "Which additional measure may relieve leg cramps?",
+            "options": {
+                "A": "Restricting movement permanently",
+                "B": "Avoiding all walking",
+                "C": "Applying ice directly for prolonged periods",
+                "D": "Gently massaging the calf"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-113",
+            "question": "Backache during pregnancy is commonly experienced in the:",
+            "options": {
+                "A": "Lower back",
+                "B": "Neck only",
+                "C": "Upper chest",
+                "D": "Wrist"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-114",
+            "question": "Backache during later pregnancy may occur around the:",
+            "options": {
+                "A": "Cervical spine",
+                "B": "Sacroiliac joints",
+                "C": "Shoulder joints",
+                "D": "Elbow joints"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-115",
+            "question": "Which postural change contributes to backache during pregnancy?",
+            "options": {
+                "A": "Reduction in lumbar curvature",
+                "B": "Flattening of the thoracic cavity",
+                "C": "Exaggeration of the lumbosacral curve",
+                "D": "Reduction in abdominal size"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-116",
+            "question": "Which of the following may contribute to backache during pregnancy?",
+            "options": {
+                "A": "Wearing comfortable shoes",
+                "B": "Maintaining good posture",
+                "C": "Regular gentle exercise",
+                "D": "Wearing high-heeled shoes"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-117",
+            "question": "Progesterone contributes to pregnancy-related backache by causing relaxation of the:",
+            "options": {
+                "A": "Sacroiliac joints",
+                "B": "Shoulder joints",
+                "C": "Wrist joints",
+                "D": "Elbow joints"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-118",
+            "question": "Backache during pregnancy may sometimes be associated with:",
+            "options": {
+                "A": "Normal breast enlargement",
+                "B": "Pyelonephritis or early labour",
+                "C": "Increased salivation",
+                "D": "Nasal congestion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-119",
+            "question": "Which posture is recommended when picking up objects during pregnancy?",
+            "options": {
+                "A": "Bend forward from the waist",
+                "B": "Twist the trunk suddenly",
+                "C": "Squat rather than bend over",
+                "D": "Stand on tiptoe"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-120",
+            "question": "Which of the following may help relieve pregnancy-related backache?",
+            "options": {
+                "A": "Wearing high heels",
+                "B": "Prolonged standing",
+                "C": "Avoiding all exercise",
+                "D": "Rest, good posture and mild exercise"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-121",
+            "question": "A pregnant woman experiences frequent urination at 10 weeks of gestation. What is the most likely explanation?",
+            "options": {
+                "A": "The growing uterus is pressing on the bladder in the pelvis",
+                "B": "The fetal head has descended",
+                "C": "The uterus has reached the umbilicus",
+                "D": "The bladder has become permanently damaged"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-122",
+            "question": "A pregnant woman in her second trimester complains of urinary frequency. What should the midwife consider?",
+            "options": {
+                "A": "It is always a normal pregnancy symptom",
+                "B": "Further investigation is necessary",
+                "C": "She should immediately stop drinking water",
+                "D": "She should take diuretics"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-123",
+            "question": "A pregnant woman with morning sickness avoids eating throughout the day. Which complication is she at risk of developing if vomiting persists?",
+            "options": {
+                "A": "Varicose veins",
+                "B": "Haemorrhoids",
+                "C": "Dehydration and electrolyte imbalance",
+                "D": "Increased breast tenderness"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-124",
+            "question": "A woman experiences fatigue due to frequent nocturnal urination. Which advice would best address this contributing factor?",
+            "options": {
+                "A": "Stop drinking water throughout the day",
+                "B": "Increase evening fluid intake",
+                "C": "Avoid all physical activity",
+                "D": "Minimize fluid intake in the evening while maintaining daytime hydration"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-125",
+            "question": "A pregnant woman complains of heartburn after eating large meals and immediately lying down. Which two factors should the nurse address first?",
+            "options": {
+                "A": "Meal size and timing of lying down",
+                "B": "Breast support and vaginal hygiene",
+                "C": "Leg elevation and calcium intake",
+                "D": "Nasal congestion and fluid intake"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-126",
+            "question": "A pregnant woman has swollen ankles after standing for several hours. Which explanation best accounts for this finding?",
+            "options": {
+                "A": "Increased arterial blood flow to the brain",
+                "B": "Reduced venous return from the lower limbs",
+                "C": "Increased intestinal motility",
+                "D": "Reduced hormonal activity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-127",
+            "question": "A pregnant woman with constipation wants to take a strong purgative. What is the best nursing response?",
+            "options": {
+                "A": "Encourage its immediate use",
+                "B": "Advise her to stop eating",
+                "C": "Explain that strong purgatives may stimulate uterine contractions",
+                "D": "Recommend avoiding fluids"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-128",
+            "question": "A pregnant woman has varicose veins around the vulva. Why is careful delivery planning important?",
+            "options": {
+                "A": "Vulval veins prevent cervical dilatation",
+                "B": "They always cause obstructed labour",
+                "C": "They cause fetal malformations",
+                "D": "Injury to the veins may result in postpartum haemorrhage"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-129",
+            "question": "A pregnant woman complains of painful calf cramps. Which intervention addresses both the immediate discomfort and a possible contributing factor?",
+            "options": {
+                "A": "Stretch the leg, flex the toes towards the shin and assess dietary mineral intake",
+                "B": "Keep the leg bent and avoid movement",
+                "C": "Restrict calcium-containing foods",
+                "D": "Apply tight clothing around the calf"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-130",
+            "question": "A pregnant woman experiences lower back pain that worsens when bending forward. Which advice is most appropriate?",
+            "options": {
+                "A": "Wear high-heeled shoes",
+                "B": "Maintain good posture and squat when picking up objects",
+                "C": "Avoid all exercise",
+                "D": "Remain in bed throughout pregnancy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-131",
+            "question": "A primigravida at 7 weeks complains of morning nausea. She vomits occasionally but is otherwise stable. Which advice should the midwife give?",
+            "options": {
+                "A": "Eat large oily meals before rising",
+                "B": "Avoid food until afternoon",
+                "C": "Keep dry crackers by the bedside and rise slowly",
+                "D": "Take strong purgatives"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-132",
+            "question": "A pregnant woman at 10 weeks presents with persistent vomiting, dehydration and inability to tolerate food. Which condition should be suspected?",
+            "options": {
+                "A": "Heartburn",
+                "B": "Ptyalism",
+                "C": "Normal urinary frequency",
+                "D": "Hyperemesis gravidarum"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-133",
+            "question": "A woman at 9 weeks complains of frequent urination. She is worried that something is wrong with her pregnancy. What is the most appropriate response?",
+            "options": {
+                "A": "Explain that it is commonly caused by pressure from the growing uterus on the bladder, while educating her about UTI symptoms",
+                "B": "Tell her that she has kidney failure",
+                "C": "Advise her to stop drinking water",
+                "D": "Prescribe antibiotics immediately"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-134",
+            "question": "A pregnant woman complains of breast tingling and increased nipple sensitivity. Which intervention should the nurse recommend?",
+            "options": {
+                "A": "Tight breast binding",
+                "B": "Wearing a well-fitting supportive bra",
+                "C": "Avoiding breast hygiene",
+                "D": "Applying strong pressure to the nipples"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-135",
+            "question": "A pregnant woman at 34 weeks complains of burning pain in her chest, especially after meals. Which disorder is most likely responsible?",
+            "options": {
+                "A": "Ptyalism",
+                "B": "Varicose veins",
+                "C": "Heartburn (pyrosis)",
+                "D": "Haemorrhoids"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-136",
+            "question": "A pregnant woman complains of swollen ankles after prolonged standing at work. Which instruction is most appropriate?",
+            "options": {
+                "A": "Wear tighter shoes",
+                "B": "Increase salty food intake",
+                "C": "Avoid moving the legs",
+                "D": "Elevate the legs and avoid prolonged standing"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MDOP-137",
+            "question": "A pregnant woman has visible dilated veins on her legs and vulva. Which additional measure should the nurse recommend?",
+            "options": {
+                "A": "Supportive hose and elevation of the legs",
+                "B": "Prolonged standing",
+                "C": "Tight clothing around the affected areas",
+                "D": "Avoiding all walking"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MDOP-138",
+            "question": "A pregnant woman reports painful defecation, itching and bleeding around the anus. What is the most likely condition?",
+            "options": {
+                "A": "Constipation alone",
+                "B": "Haemorrhoids",
+                "C": "Heartburn",
+                "D": "Leg cramps"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MDOP-139",
+            "question": "A woman at 32 weeks experiences sudden painful spasms in her calf muscles at night. What should the nurse instruct her to do?",
+            "options": {
+                "A": "Keep her toes pointed downwards",
+                "B": "Avoid stretching the leg",
+                "C": "Straighten the leg and flex the toes towards the shin",
+                "D": "Remain standing without moving"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MDOP-140",
+            "question": "A pregnant woman at 30 weeks reports difficulty sleeping because of fetal movements, frequent urination and anxiety about labour. Which intervention is most appropriate?",
+            "options": {
+                "A": "Encourage caffeine before bedtime",
+                "B": "Advise her to avoid all daytime rest",
+                "C": "Recommend sleeping tablets without assessment",
+                "D": "Encourage relaxation exercises, a warm bath and comfortable pillows"
+            },
+            "answer": "D"
+        }
+    ]
+}

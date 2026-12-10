@@ -1,0 +1,1659 @@
+{
+    "course": "pediatrics-i",
+    "topic": "Family Centred Care",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "FCC-001",
+            "question": "What is family-centred care?",
+            "options": {
+                "A": "Care provided only by family members",
+                "B": "An approach that involves patients, families and healthcare professionals in partnership",
+                "C": "Care provided without patient participation",
+                "D": "Care provided exclusively by doctors"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-002",
+            "question": "The main focus of family-centred care is to:",
+            "options": {
+                "A": "Exclude family members",
+                "B": "Transfer nursing duties to relatives",
+                "C": "Recognize the family as a partner in care",
+                "D": "Allow relatives to control every treatment decision"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-003",
+            "question": "Which of the following is a major principle of family-centred care?",
+            "options": {
+                "A": "Collaboration",
+                "B": "Isolation",
+                "C": "Intimidation",
+                "D": "Competition"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-004",
+            "question": "Collaboration in family-centred care means:",
+            "options": {
+                "A": "Nurses work independently of patients",
+                "B": "Families make all clinical decisions",
+                "C": "Patients are excluded from discussions",
+                "D": "Healthcare professionals and families work together"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-005",
+            "question": "Participation in family-centred care means:",
+            "options": {
+                "A": "Family members are forced to perform nursing procedures",
+                "B": "Families are encouraged to participate at appropriate levels",
+                "C": "Families are prevented from asking questions",
+                "D": "Only doctors participate in care"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-006",
+            "question": "Dignity and respect involve:",
+            "options": {
+                "A": "Ignoring cultural differences",
+                "B": "Making decisions without explanation",
+                "C": "Recognizing individual values, beliefs and preferences",
+                "D": "Treating all patients identically regardless of their needs"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-007",
+            "question": "Information sharing promotes:",
+            "options": {
+                "A": "Empowerment and informed decision-making",
+                "B": "Dependency and confusion",
+                "C": "Secrecy",
+                "D": "Family exclusion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-008",
+            "question": "Which principle requires healthcare workers to provide timely and understandable information?",
+            "options": {
+                "A": "Competition",
+                "B": "Isolation",
+                "C": "Punishment",
+                "D": "Information sharing"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-009",
+            "question": "Family-centred care is particularly important in MCH because:",
+            "options": {
+                "A": "Children never require family support",
+                "B": "Mothers and children often depend on family support and caregiving",
+                "C": "Families replace healthcare workers",
+                "D": "Family participation is always compulsory"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-010",
+            "question": "Which is an important benefit of family-centred care?",
+            "options": {
+                "A": "Increased family conflict",
+                "B": "Reduced patient participation",
+                "C": "Improved continuity of care",
+                "D": "Elimination of professional responsibilities"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-011",
+            "question": "Family-centred care can reduce a patient's anxiety by:",
+            "options": {
+                "A": "Encouraging appropriate support from trusted family members",
+                "B": "Preventing all family contact",
+                "C": "Hiding information",
+                "D": "Ignoring emotional needs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-012",
+            "question": "Which is an example of family empowerment?",
+            "options": {
+                "A": "Preventing parents from asking questions",
+                "B": "Making parents dependent on nurses",
+                "C": "Excluding parents from discharge planning",
+                "D": "Teaching parents how to care for their child at home"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-013",
+            "question": "Continuity of care means:",
+            "options": {
+                "A": "Treatment ends when the patient leaves the hospital",
+                "B": "Appropriate care continues across healthcare settings and after discharge",
+                "C": "Families take over all clinical responsibilities",
+                "D": "Patients must remain hospitalized permanently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-014",
+            "question": "Family-centred care supports child development by:",
+            "options": {
+                "A": "Restricting parent-child contact",
+                "B": "Preventing play",
+                "C": "Encouraging appropriate parental involvement and attachment",
+                "D": "Avoiding communication with children"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-015",
+            "question": "Which of the following is an element of family-centred care?",
+            "options": {
+                "A": "Holistic care",
+                "B": "Punishment",
+                "C": "Social isolation",
+                "D": "Professional dominance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-016",
+            "question": "Holistic care considers:",
+            "options": {
+                "A": "Physical health only",
+                "B": "Financial status only",
+                "C": "Family traditions only",
+                "D": "Physical, psychological, social and emotional needs"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-017",
+            "question": "Family-professional partnership involves:",
+            "options": {
+                "A": "Healthcare workers making every decision alone",
+                "B": "Mutual cooperation between families and healthcare professionals",
+                "C": "Families replacing nurses",
+                "D": "Restricting communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-018",
+            "question": "Recognizing family diversity means:",
+            "options": {
+                "A": "Accepting only nuclear families",
+                "B": "Assuming all families have identical needs",
+                "C": "Respecting different family arrangements and backgrounds",
+                "D": "Excluding culturally different families"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-019",
+            "question": "Family-family support involves:",
+            "options": {
+                "A": "Connecting families with others who have similar experiences",
+                "B": "Preventing families from interacting",
+                "C": "Encouraging competition between families",
+                "D": "Replacing professional counselling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-020",
+            "question": "The concept of family as a constant refers to:",
+            "options": {
+                "A": "Families never experience change",
+                "B": "Families must always remain in hospital",
+                "C": "Families cannot change caregivers",
+                "D": "Family relationships can provide continuity despite changes in healthcare staff"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-021",
+            "question": "Which is an example of family-family support?",
+            "options": {
+                "A": "A nurse refusing to discuss experiences",
+                "B": "A parent support group for families of premature babies",
+                "C": "Preventing parents from meeting",
+                "D": "Separating all parents from one another"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-022",
+            "question": "Which of the following is an enabler of family-centred care?",
+            "options": {
+                "A": "Restrictive hospital policies",
+                "B": "Poor communication",
+                "C": "Effective communication",
+                "D": "Inadequate staffing"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-023",
+            "question": "An enabler of family-centred care is best described as:",
+            "options": {
+                "A": "Something that makes family participation easier",
+                "B": "A factor that prevents communication",
+                "C": "A reason to exclude parents",
+                "D": "A form of family conflict"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-024",
+            "question": "Adequate staffing promotes family-centred care by:",
+            "options": {
+                "A": "Increasing patient isolation",
+                "B": "Preventing family participation",
+                "C": "Eliminating health education",
+                "D": "Allowing healthcare workers adequate time to involve families"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-025",
+            "question": "Staff training is important because it:",
+            "options": {
+                "A": "Encourages professional arrogance",
+                "B": "Improves healthcare workers' skills in family-centred practice",
+                "C": "Prevents communication",
+                "D": "Replaces clinical knowledge"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-026",
+            "question": "Flexible hospital policies can promote family-centred care by:",
+            "options": {
+                "A": "Preventing parental visits",
+                "B": "Restricting all participation",
+                "C": "Allowing appropriate family involvement",
+                "D": "Eliminating patient privacy"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-027",
+            "question": "Supportive leadership promotes family-centred care by:",
+            "options": {
+                "A": "Encouraging policies and practices that support family involvement",
+                "B": "Discouraging staff training",
+                "C": "Restricting communication",
+                "D": "Preventing collaboration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-028",
+            "question": "Which of the following is a barrier to family-centred care?",
+            "options": {
+                "A": "Staff training",
+                "B": "Effective communication",
+                "C": "Adequate resources",
+                "D": "Poor communication"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-029",
+            "question": "Cultural differences become a barrier when:",
+            "options": {
+                "A": "Healthcare workers respectfully explore beliefs",
+                "B": "Misunderstandings prevent effective cooperation",
+                "C": "Nurses provide culturally appropriate education",
+                "D": "Families are listened to"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-030",
+            "question": "Resource limitations may include:",
+            "options": {
+                "A": "Too many educational materials",
+                "B": "Excessive communication",
+                "C": "Shortage of staff, beds and equipment",
+                "D": "Adequate clinical supplies"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-031",
+            "question": "Restrictive visiting hours may interfere with:",
+            "options": {
+                "A": "Appropriate family participation",
+                "B": "Medication calculation",
+                "C": "Laboratory testing",
+                "D": "Professional registration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-032",
+            "question": "Role ambiguity occurs when:",
+            "options": {
+                "A": "All responsibilities are clear",
+                "B": "Families understand their roles",
+                "C": "Nurses have clear duties",
+                "D": "Family members and healthcare workers are uncertain about their responsibilities"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-033",
+            "question": "Which nursing action promotes family-centred care?",
+            "options": {
+                "A": "Ignoring family concerns",
+                "B": "Involving parents in appropriate aspects of child care",
+                "C": "Withholding health information",
+                "D": "Making all decisions without explanation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-034",
+            "question": "A nurse acting as an advocate should:",
+            "options": {
+                "A": "Force families to accept personal opinions",
+                "B": "Ignore patient rights",
+                "C": "Support the patient's and family's legitimate needs and rights",
+                "D": "Prevent informed decision-making"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-035",
+            "question": "Which role involves teaching families about disease prevention?",
+            "options": {
+                "A": "Educator",
+                "B": "Pharmacist",
+                "C": "Administrator",
+                "D": "Receptionist"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-036",
+            "question": "The nurse acts as a care coordinator by:",
+            "options": {
+                "A": "Avoiding referrals",
+                "B": "Providing no follow-up",
+                "C": "Excluding social services",
+                "D": "Connecting families with appropriate healthcare and community services"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-037",
+            "question": "Family-centred discharge planning should involve:",
+            "options": {
+                "A": "Sending the patient home without explanation",
+                "B": "Preparing the family to continue appropriate care",
+                "C": "Giving instructions only to hospital staff",
+                "D": "Avoiding follow-up appointments"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-038",
+            "question": "Which of the following is NOT a principle of family-centred care?",
+            "options": {
+                "A": "Collaboration",
+                "B": "Respect",
+                "C": "Family intimidation",
+                "D": "Information sharing"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-039",
+            "question": "Patient autonomy means:",
+            "options": {
+                "A": "The patient's right to make informed decisions",
+                "B": "The nurse's right to control every decision",
+                "C": "The family's right to override the patient",
+                "D": "The doctor's right to withhold all information"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-040",
+            "question": "Family involvement should be guided by:",
+            "options": {
+                "A": "The family's financial status",
+                "B": "The nurse's personal preference",
+                "C": "The number of relatives present",
+                "D": "Patient preferences, consent, safety and applicable law"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-041",
+            "question": "Which action best demonstrates respect for cultural diversity?",
+            "options": {
+                "A": "Ridiculing traditional beliefs",
+                "B": "Listening to beliefs while explaining safe healthcare practices",
+                "C": "Rejecting every family tradition",
+                "D": "Preventing family questions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-042",
+            "question": "Family-centred care promotes better outcomes through:",
+            "options": {
+                "A": "Restricting information",
+                "B": "Increasing isolation",
+                "C": "Cooperation, education and continuity of care",
+                "D": "Eliminating clinical assessments"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-043",
+            "question": "Which is an appropriate way of involving parents in a child's hospital care?",
+            "options": {
+                "A": "Teaching them how to comfort and feed the child when appropriate",
+                "B": "Asking them to prescribe medication",
+                "C": "Allowing them to perform invasive procedures without training",
+                "D": "Giving them unrestricted access to confidential records"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-044",
+            "question": "Which of the following describes individualized care?",
+            "options": {
+                "A": "Giving every patient identical instructions",
+                "B": "Ignoring cultural background",
+                "C": "Focusing only on diagnosis",
+                "D": "Adapting care to the person's needs and circumstances"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-045",
+            "question": "The nurse should assess family needs to:",
+            "options": {
+                "A": "Identify people to blame",
+                "B": "Plan appropriate and individualized care",
+                "C": "Prevent family participation",
+                "D": "Determine which relative has the most authority"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-046",
+            "question": "Family-centred care should be based on:",
+            "options": {
+                "A": "Professional superiority",
+                "B": "Family pressure",
+                "C": "Mutual respect and partnership",
+                "D": "Unquestioning obedience"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-047",
+            "question": "Which is an example of poor family-centred practice?",
+            "options": {
+                "A": "Explaining a child's condition to the parents",
+                "B": "Listening to family concerns",
+                "C": "Encouraging questions",
+                "D": "Excluding parents from appropriate discussions without justification"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-048",
+            "question": "Which concept allows family members to develop confidence in providing appropriate home care?",
+            "options": {
+                "A": "Empowerment",
+                "B": "Punishment",
+                "C": "Isolation",
+                "D": "Dependence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-049",
+            "question": "Which communication practice improves family participation?",
+            "options": {
+                "A": "Using complicated medical terms",
+                "B": "Giving clear and understandable explanations",
+                "C": "Avoiding questions",
+                "D": "Speaking only to the family head"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-050",
+            "question": "Which of the following is a major goal of family-centred care?",
+            "options": {
+                "A": "Making healthcare workers less accountable",
+                "B": "Eliminating professional boundaries",
+                "C": "Improving the patient's and family's experience of care",
+                "D": "Preventing patient independence"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-051",
+            "question": "Family-centred communication involves:",
+            "options": {
+                "A": "Exchanging information respectfully with patients and families",
+                "B": "Speaking only to doctors",
+                "C": "Preventing family questions",
+                "D": "Avoiding shared understanding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-052",
+            "question": "What is active listening?",
+            "options": {
+                "A": "Hearing words without paying attention",
+                "B": "Waiting to interrupt",
+                "C": "Giving advice before listening",
+                "D": "Giving full attention and responding to understand the speaker"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-053",
+            "question": "Which of the following demonstrates active listening?",
+            "options": {
+                "A": "Looking at a phone during a conversation",
+                "B": "Allowing the mother to finish explaining her concerns",
+                "C": "Changing the subject repeatedly",
+                "D": "Ignoring non-verbal expressions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-054",
+            "question": "Paraphrasing involves:",
+            "options": {
+                "A": "Repeating a person's words in a mocking way",
+                "B": "Changing the subject",
+                "C": "Restating their message in one's own words",
+                "D": "Giving unrelated advice"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-055",
+            "question": "Reflecting feelings means:",
+            "options": {
+                "A": "Acknowledging the emotions expressed by another person",
+                "B": "Ignoring emotions",
+                "C": "Telling the person not to cry",
+                "D": "Changing the topic"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-056",
+            "question": "Summarizing during communication helps to:",
+            "options": {
+                "A": "Increase confusion",
+                "B": "Prevent questions",
+                "C": "Avoid feedback",
+                "D": "Review the important points discussed"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-057",
+            "question": "Empathy is the ability to:",
+            "options": {
+                "A": "Feel superior to another person",
+                "B": "Understand and acknowledge another person's feelings",
+                "C": "Judge another person's behaviour",
+                "D": "Avoid emotional discussions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-058",
+            "question": "Respect in family-centred communication involves:",
+            "options": {
+                "A": "Speaking harshly",
+                "B": "Ignoring personal beliefs",
+                "C": "Treating individuals with dignity",
+                "D": "Allowing discrimination"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-059",
+            "question": "Which technique involves asking a person to explain further?",
+            "options": {
+                "A": "Clarification",
+                "B": "False reassurance",
+                "C": "Changing the topic",
+                "D": "Giving orders"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-060",
+            "question": "Which of the following is an open-ended question?",
+            "options": {
+                "A": "\"Are you married?\"",
+                "B": "\"Did you attend the clinic?\"",
+                "C": "\"Is the baby feeding?\"",
+                "D": "\"Can you tell me what worries you about your pregnancy?\""
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-061",
+            "question": "The main purpose of health education is to:",
+            "options": {
+                "A": "Force individuals to follow instructions",
+                "B": "Provide knowledge that supports healthy decisions and behaviours",
+                "C": "Replace medical treatment",
+                "D": "Prevent patients from asking questions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-062",
+            "question": "Which of the following is an example of health education?",
+            "options": {
+                "A": "Arguing with a mother",
+                "B": "Blaming a parent",
+                "C": "Teaching mothers about exclusive breastfeeding",
+                "D": "Ignoring a child's nutrition"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-063",
+            "question": "Counselling differs from general health education because counselling:",
+            "options": {
+                "A": "Helps individuals explore personal concerns and make informed decisions",
+                "B": "Only provides general information to groups",
+                "C": "Does not involve listening",
+                "D": "Requires the nurse to make all decisions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-064",
+            "question": "Family conflict refers to:",
+            "options": {
+                "A": "Cooperation between family members",
+                "B": "Shared decision-making",
+                "C": "Mutual respect",
+                "D": "Disagreement arising from differences in beliefs, interests or expectations"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-065",
+            "question": "Which is an appropriate first step in resolving family conflict?",
+            "options": {
+                "A": "Taking sides immediately",
+                "B": "Identifying the source of disagreement",
+                "C": "Threatening family members",
+                "D": "Ignoring the conflict"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-066",
+            "question": "A nurse resolving family conflict should:",
+            "options": {
+                "A": "Encourage insults",
+                "B": "Force immediate agreement",
+                "C": "Listen to relevant parties and explore concerns",
+                "D": "Support the most powerful family member automatically"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-067",
+            "question": "Which of the following is a useful conflict-resolution skill?",
+            "options": {
+                "A": "Respectful communication",
+                "B": "Intimidation",
+                "C": "Blaming",
+                "D": "Threatening"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-068",
+            "question": "The primary purpose of emergency communication is to:",
+            "options": {
+                "A": "Delay treatment",
+                "B": "Avoid informing the team",
+                "C": "Provide lengthy unrelated explanations",
+                "D": "Exchange urgent and accurate information quickly"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-069",
+            "question": "During an emergency, the nurse should communicate using:",
+            "options": {
+                "A": "Unclear language",
+                "B": "Clear, concise and direct language",
+                "C": "Unnecessary medical jargon",
+                "D": "Conflicting instructions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-070",
+            "question": "Which is an important principle when communicating during emergencies?",
+            "options": {
+                "A": "Give false reassurance",
+                "B": "Hide all information",
+                "C": "Remain calm and professional",
+                "D": "Ignore family concerns"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-071",
+            "question": "Which communication practice should be avoided during a maternal emergency?",
+            "options": {
+                "A": "Providing accurate updates",
+                "B": "Giving clear instructions",
+                "C": "Alerting the healthcare team",
+                "D": "Delaying urgent action to provide lengthy explanations"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-072",
+            "question": "Interprofessional communication refers to:",
+            "options": {
+                "A": "Communication among healthcare professionals from different disciplines",
+                "B": "Communication between two strangers",
+                "C": "Family arguments",
+                "D": "Communication only between nurses"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-073",
+            "question": "Which professional primarily manages medical diagnosis and treatment?",
+            "options": {
+                "A": "Social worker",
+                "B": "Doctor",
+                "C": "Dietitian",
+                "D": "Receptionist"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-074",
+            "question": "Which professional is particularly involved in nutritional assessment?",
+            "options": {
+                "A": "Pharmacist",
+                "B": "Physiotherapist",
+                "C": "Dietitian or nutritionist",
+                "D": "Security officer"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-075",
+            "question": "Which professional helps connect families with social support services?",
+            "options": {
+                "A": "Social worker",
+                "B": "Surgeon",
+                "C": "Laboratory scientist",
+                "D": "Pharmacist"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-076",
+            "question": "What is the main purpose of interprofessional collaboration?",
+            "options": {
+                "A": "To increase professional competition",
+                "B": "To reduce family participation",
+                "C": "To allow each professional to work without communication",
+                "D": "To coordinate comprehensive patient care"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-077",
+            "question": "Which of the following is a benefit of interprofessional communication?",
+            "options": {
+                "A": "Increased duplication of care",
+                "B": "Improved patient safety and continuity",
+                "C": "Increased confusion",
+                "D": "Reduced accountability"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-078",
+            "question": "SBAR is a structured method of:",
+            "options": {
+                "A": "Conducting family recreation",
+                "B": "Providing financial counselling",
+                "C": "Communicating clinical information",
+                "D": "Measuring a child's growth"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-079",
+            "question": "In SBAR, the letter S stands for:",
+            "options": {
+                "A": "Situation",
+                "B": "Summary",
+                "C": "Support",
+                "D": "Safety"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-080",
+            "question": "In SBAR, the letter B stands for:",
+            "options": {
+                "A": "Behaviour",
+                "B": "Briefing",
+                "C": "Benefit",
+                "D": "Background"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-081",
+            "question": "In SBAR, the letter A stands for:",
+            "options": {
+                "A": "Action",
+                "B": "Assessment",
+                "C": "Advice",
+                "D": "Agreement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-082",
+            "question": "In SBAR, the letter R stands for:",
+            "options": {
+                "A": "Review",
+                "B": "Report",
+                "C": "Recommendation",
+                "D": "Response"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-083",
+            "question": "When using SBAR, the situation section describes:",
+            "options": {
+                "A": "What is happening currently",
+                "B": "The patient's childhood history only",
+                "C": "The nurse's personal opinion",
+                "D": "The family's financial status"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-084",
+            "question": "The background section of SBAR includes:",
+            "options": {
+                "A": "Unrelated information",
+                "B": "The nurse's emotions",
+                "C": "The patient's social popularity",
+                "D": "Relevant clinical history and context"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-085",
+            "question": "The assessment section of SBAR describes:",
+            "options": {
+                "A": "The proposed appointment date only",
+                "B": "The nurse's findings and clinical assessment",
+                "C": "The family's opinion only",
+                "D": "The hospital's visiting policy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-086",
+            "question": "The recommendation section of SBAR states:",
+            "options": {
+                "A": "What happened years ago",
+                "B": "The patient's occupation",
+                "C": "What action or assistance is required",
+                "D": "The family structure"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-087",
+            "question": "Which of the following is a communication barrier?",
+            "options": {
+                "A": "Excessive environmental noise",
+                "B": "Active listening",
+                "C": "Clear explanations",
+                "D": "Appropriate feedback"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-088",
+            "question": "Poor health literacy may cause:",
+            "options": {
+                "A": "Better understanding automatically",
+                "B": "Elimination of all communication barriers",
+                "C": "Improved clinical assessment",
+                "D": "Difficulty understanding health information"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-089",
+            "question": "Which approach is appropriate when communicating with a person who has hearing impairment?",
+            "options": {
+                "A": "Shout continuously",
+                "B": "Face the person and use appropriate communication aids",
+                "C": "Speak while facing away",
+                "D": "Avoid checking understanding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-090",
+            "question": "The main purpose of checking understanding is to:",
+            "options": {
+                "A": "Finish communication quickly",
+                "B": "Prevent questions",
+                "C": "Confirm that the information was understood correctly",
+                "D": "Avoid providing explanations"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-091",
+            "question": "Which action supports family participation during discharge?",
+            "options": {
+                "A": "Asking caregivers to explain how they will continue appropriate care",
+                "B": "Giving no discharge instructions",
+                "C": "Preventing questions",
+                "D": "Ignoring medication instructions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-092",
+            "question": "Family-centred communication should be adapted according to:",
+            "options": {
+                "A": "The nurse's mood",
+                "B": "Hospital popularity",
+                "C": "Family wealth only",
+                "D": "Age, language, culture and individual needs"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-093",
+            "question": "Which of the following is a non-verbal communication method?",
+            "options": {
+                "A": "Written instructions",
+                "B": "Facial expressions",
+                "C": "Spoken questions",
+                "D": "Telephone conversation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-094",
+            "question": "Which of the following is verbal communication?",
+            "options": {
+                "A": "Posture",
+                "B": "Eye contact",
+                "C": "Spoken health education",
+                "D": "Facial expression"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-095",
+            "question": "Why should nurses use simple language?",
+            "options": {
+                "A": "To improve understanding and reduce misunderstanding",
+                "B": "To demonstrate superiority",
+                "C": "To prevent questions",
+                "D": "To shorten every conversation regardless of need"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-096",
+            "question": "Silence can be therapeutic when it:",
+            "options": {
+                "A": "Demonstrates rejection",
+                "B": "Prevents communication",
+                "C": "Forces an individual to respond",
+                "D": "Allows a person time to process emotions and express thoughts"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-097",
+            "question": "Which is an appropriate way to communicate with an anxious parent?",
+            "options": {
+                "A": "Tell them to stop worrying",
+                "B": "Listen, acknowledge their concern and provide clear information",
+                "C": "Ignore their questions",
+                "D": "Give unsupported promises"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-098",
+            "question": "Which is the best example of family participation?",
+            "options": {
+                "A": "Parents are told not to approach the child",
+                "B": "Relatives are allowed to prescribe medication",
+                "C": "A mother helps comfort her child during a procedure when appropriate",
+                "D": "Parents are excluded from discharge planning"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-099",
+            "question": "Effective communication during an emergency helps to:",
+            "options": {
+                "A": "Reduce delays and improve coordination",
+                "B": "Increase confusion",
+                "C": "Prevent treatment",
+                "D": "Encourage blame"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-100",
+            "question": "The nurse should communicate bad news:",
+            "options": {
+                "A": "In a crowded public area",
+                "B": "Without checking the facts",
+                "C": "While rushing away",
+                "D": "Privately, honestly and empathetically"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-101",
+            "question": "Which is an important feature of family-centred communication?",
+            "options": {
+                "A": "Professional dominance",
+                "B": "Shared understanding",
+                "C": "Secrecy",
+                "D": "Family intimidation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-102",
+            "question": "Which is the most appropriate method for confirming a mother's understanding of newborn care?",
+            "options": {
+                "A": "Asking whether she is educated",
+                "B": "Assuming she understands",
+                "C": "Using teach-back",
+                "D": "Giving more complicated instructions"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-103",
+            "question": "Teach-back involves asking the person to:",
+            "options": {
+                "A": "Repeat or explain the information in their own words",
+                "B": "Sign a document without explanation",
+                "C": "Memorize every sentence",
+                "D": "Avoid asking questions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-104",
+            "question": "Which of the following is an example of interprofessional collaboration?",
+            "options": {
+                "A": "A nurse refusing to contact a doctor",
+                "B": "A dietitian working without the clinical team",
+                "C": "A social worker avoiding family contact",
+                "D": "A nurse, doctor and dietitian planning care together"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-105",
+            "question": "Which communication skill helps prevent misunderstanding?",
+            "options": {
+                "A": "Changing the topic",
+                "B": "Clarification",
+                "C": "Blaming",
+                "D": "Interrupting"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-106",
+            "question": "A family member who feels heard is more likely to:",
+            "options": {
+                "A": "Avoid all healthcare services",
+                "B": "Reject every explanation",
+                "C": "Participate in discussions and share relevant concerns",
+                "D": "Stop communicating"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-107",
+            "question": "Which statement about family-centred communication is correct?",
+            "options": {
+                "A": "It should respect the patient's privacy and preferences",
+                "B": "It requires disclosure of all patient information to every relative",
+                "C": "It excludes the child",
+                "D": "It allows relatives to override every patient decision"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-108",
+            "question": "What is the purpose of conflict mediation in healthcare?",
+            "options": {
+                "A": "To identify a person to punish",
+                "B": "To establish professional superiority",
+                "C": "To silence disagreement",
+                "D": "To help parties explore concerns and reach a safe, appropriate resolution"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-109",
+            "question": "Which is the best example of respectful disagreement management?",
+            "options": {
+                "A": "Ridiculing the family's beliefs",
+                "B": "Listening and explaining the clinical reasons for a recommendation",
+                "C": "Threatening the family",
+                "D": "Ending the conversation immediately"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-110",
+            "question": "During interprofessional handover, information should be:",
+            "options": {
+                "A": "Incomplete",
+                "B": "Based on rumours",
+                "C": "Accurate, relevant and timely",
+                "D": "Shared with unauthorized persons"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-111",
+            "question": "Which factor may affect a parent's ability to understand health education?",
+            "options": {
+                "A": "Health literacy",
+                "B": "The colour of the hospital walls alone",
+                "C": "The nurse's shoe size",
+                "D": "The number of clinic posters"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-112",
+            "question": "Why should the nurse avoid medical jargon when speaking with families?",
+            "options": {
+                "A": "It makes the nurse appear unprofessional",
+                "B": "It prevents all family participation",
+                "C": "It increases the length of treatment",
+                "D": "It may cause misunderstanding"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-113",
+            "question": "Which of the following best demonstrates empathy?",
+            "options": {
+                "A": "\"You should not feel that way.\"",
+                "B": "\"I can see how difficult this situation is for you.\"",
+                "C": "\"That is your problem.\"",
+                "D": "\"Stop crying.\""
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-114",
+            "question": "Which of the following is an example of an appropriate response to family anger?",
+            "options": {
+                "A": "Shouting back",
+                "B": "Ignoring the family",
+                "C": "Remaining calm and exploring the concern",
+                "D": "Threatening to discharge the patient"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-115",
+            "question": "During a maternal emergency, which person should be informed about the woman's condition?",
+            "options": {
+                "A": "Appropriate members of the clinical team, with family information shared according to her wishes and applicable rules",
+                "B": "Every visitor in the ward",
+                "C": "Unrelated patients",
+                "D": "All neighbours"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-116",
+            "question": "Which is an important communication need of an adolescent?",
+            "options": {
+                "A": "Being treated exactly like an infant",
+                "B": "Being excluded from discussions",
+                "C": "Having every private conversation disclosed automatically",
+                "D": "Respect for privacy and age-appropriate participation"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-117",
+            "question": "What should a nurse do when language differences interfere with family communication?",
+            "options": {
+                "A": "Pretend to understand",
+                "B": "Use an appropriate interpreter or language support",
+                "C": "Avoid giving health information",
+                "D": "Ask an unrelated child to interpret sensitive information whenever possible"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-118",
+            "question": "Which of the following promotes trust during communication?",
+            "options": {
+                "A": "Making promises that cannot be guaranteed",
+                "B": "Hiding important information",
+                "C": "Honesty and consistency",
+                "D": "Judging family beliefs"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-119",
+            "question": "The overall aim of family-centred communication is to:",
+            "options": {
+                "A": "Promote shared understanding and appropriate participation",
+                "B": "Give orders to families",
+                "C": "Eliminate patient autonomy",
+                "D": "Prevent questions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-120",
+            "question": "Which statement best summarizes effective family-centred communication?",
+            "options": {
+                "A": "Only the healthcare worker's opinion matters",
+                "B": "Family members should make every decision",
+                "C": "Information should be restricted to one person",
+                "D": "Respectful, clear and collaborative exchange of information"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-121",
+            "question": "A hospital allows parents to visit children but does not involve them in care planning or education. Which principle is most clearly lacking?",
+            "options": {
+                "A": "Information sharing and participation",
+                "B": "Clinical diagnosis",
+                "C": "Medication administration",
+                "D": "Infection prevention"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-122",
+            "question": "A nurse argues that involving parents will always increase workload. Which response best challenges this assumption?",
+            "options": {
+                "A": "Family participation should replace nursing care",
+                "B": "Families should perform all procedures",
+                "C": "Appropriate family education and participation can support continuity of care and improve cooperation",
+                "D": "Parents should never enter clinical areas"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-123",
+            "question": "A mother understands the treatment but cannot afford the prescribed medicines after discharge. Which response best reflects family-centred care?",
+            "options": {
+                "A": "Tell her to find the money",
+                "B": "Ignore the problem",
+                "C": "Discharge her without further assessment",
+                "D": "Explore affordability and coordinate appropriate social or healthcare support"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-124",
+            "question": "A healthcare worker provides technically correct information using complicated medical terminology. Why may this still represent ineffective communication?",
+            "options": {
+                "A": "Medical terminology is always forbidden",
+                "B": "Correct information is ineffective if the receiver cannot understand it",
+                "C": "Families should understand all medical terms",
+                "D": "Nurses should avoid explaining treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-125",
+            "question": "A father insists on receiving all information about his wife's medical condition, but she requests privacy. What should the nurse do?",
+            "options": {
+                "A": "Respect the woman's confidentiality and preferences, subject to applicable safety and legal duties",
+                "B": "Disclose everything because he is her husband",
+                "C": "Refuse to speak to the woman",
+                "D": "Ask other relatives to decide"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-126",
+            "question": "A hospital has adequate equipment but restrictive policies that prevent parents from participating in appropriate child care. What is the most relevant barrier?",
+            "options": {
+                "A": "Lack of clinical knowledge",
+                "B": "Financial instability",
+                "C": "Institutional policy restrictions",
+                "D": "Poor nutrition"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-127",
+            "question": "A family disagrees with a nurse about a child's feeding plan. What should determine the final clinical recommendation?",
+            "options": {
+                "A": "The loudest relative's opinion",
+                "B": "The nurse's personal beliefs",
+                "C": "The family's financial status",
+                "D": "Evidence-based care, the child's needs and appropriate family involvement"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-128",
+            "question": "A child is frightened during a procedure and the parent asks to comfort the child. Which response best demonstrates family-centred care?",
+            "options": {
+                "A": "Refuse all parental involvement",
+                "B": "Allow appropriate parental comfort while maintaining clinical safety",
+                "C": "Ask the parent to leave automatically",
+                "D": "Stop explaining the procedure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-129",
+            "question": "Why should family-centred care not be interpreted as transferring nursing duties to relatives?",
+            "options": {
+                "A": "Families do not understand children",
+                "B": "Relatives are never helpful",
+                "C": "Clinical responsibility and professional accountability remain with healthcare professionals",
+                "D": "Family participation is always harmful"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-130",
+            "question": "A hospital introduces staff training, flexible visiting policies and parent education. These measures are best described as:",
+            "options": {
+                "A": "Enablers of family-centred care",
+                "B": "Barriers to care",
+                "C": "Clinical complications",
+                "D": "Family conflicts"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-131",
+            "question": "Two healthcare professionals provide contradictory information to a mother about her baby's medication. What is the most important immediate response?",
+            "options": {
+                "A": "Tell the mother to choose one explanation",
+                "B": "Ignore the inconsistency",
+                "C": "Blame the other professional",
+                "D": "Clarify the correct plan through the healthcare team and communicate consistently"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-132",
+            "question": "A nurse wants to involve a family in care but the patient declines. Which principle should guide the nurse?",
+            "options": {
+                "A": "Family participation must always override the patient",
+                "B": "Patient autonomy and preferences should be respected",
+                "C": "The oldest relative must decide",
+                "D": "The nurse should ignore consent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-133",
+            "question": "A family member repeatedly interrupts clinical discussions and prevents the mother from expressing her wishes. What should the nurse do?",
+            "options": {
+                "A": "Address the situation respectfully and create space for the mother to speak privately if appropriate",
+                "B": "Allow the family member to dominate",
+                "C": "Stop assessing the mother",
+                "D": "Assume the family member knows best"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-134",
+            "question": "A nurse uses SBAR during an urgent handover. What is the greatest benefit of this method?",
+            "options": {
+                "A": "It eliminates the need for assessment",
+                "B": "It replaces clinical judgement",
+                "C": "It organizes important information to improve clarity and coordination",
+                "D": "It guarantees a particular clinical outcome"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-135",
+            "question": "A mother can repeat all discharge instructions but cannot demonstrate how to prepare her baby's prescribed feeding. What should the nurse conclude?",
+            "options": {
+                "A": "She has fully mastered the procedure",
+                "B": "The mother should be discharged immediately",
+                "C": "The problem is unimportant",
+                "D": "Further practical teaching and reassessment are required"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-136",
+            "question": "A 4-year-old child is admitted with pneumonia. The mother wants to remain with the child and help with comforting. What should the nurse do?",
+            "options": {
+                "A": "Refuse all family participation",
+                "B": "Encourage appropriate parental presence and participation while maintaining safety",
+                "C": "Ask the mother to leave immediately",
+                "D": "Allow the mother to administer all medications"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-137",
+            "question": "A father asks the nurse to explain why his newborn needs immunization. What is the best response?",
+            "options": {
+                "A": "Tell him to read about it himself",
+                "B": "Refuse to answer",
+                "C": "Explain the benefits, schedule and possible reactions in understandable language",
+                "D": "Tell him immunization is unnecessary"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-138",
+            "question": "A mother cannot understand the discharge instructions because they are written in a language she does not speak. What should the nurse do?",
+            "options": {
+                "A": "Arrange appropriate language assistance and explain the instructions",
+                "B": "Ask her to sign the form",
+                "C": "Discharge her without explanation",
+                "D": "Tell her to ask a neighbour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-139",
+            "question": "A family is angry because they have not received updates about their child's condition. What should the nurse do first?",
+            "options": {
+                "A": "Argue with the family",
+                "B": "Ignore their complaints",
+                "C": "Threaten to restrict visits",
+                "D": "Listen to their concerns and provide appropriate information"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-140",
+            "question": "A child is admitted to hospital, and the mother asks to assist with feeding. What should guide the nurse's decision?",
+            "options": {
+                "A": "The mother's financial status",
+                "B": "The child's clinical condition, feeding plan and safety",
+                "C": "The number of relatives visiting",
+                "D": "The nurse's personal preference"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-141",
+            "question": "A mother refuses to discuss her health condition in front of relatives. What should the nurse do?",
+            "options": {
+                "A": "Insist that the relatives remain",
+                "B": "Share the information anyway",
+                "C": "Arrange a private discussion",
+                "D": "Ask the family to make the decision"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-142",
+            "question": "A nurse notices that a father is struggling to understand a child's medication instructions. Which technique is most appropriate?",
+            "options": {
+                "A": "Use teach-back to assess understanding",
+                "B": "Repeat the same complicated explanation louder",
+                "C": "Ignore the difficulty",
+                "D": "Ask another patient to explain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-143",
+            "question": "A pregnant woman is experiencing severe bleeding. Her family is asking many questions while the nurse is organizing urgent care. What should the nurse prioritize?",
+            "options": {
+                "A": "Stop treatment to explain everything",
+                "B": "Ignore the family permanently",
+                "C": "Ask the family to diagnose the problem",
+                "D": "Initiate urgent care and provide concise appropriate explanations without delaying treatment"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-144",
+            "question": "A mother believes her newborn's illness is caused by a curse. Which response best demonstrates family-centred care?",
+            "options": {
+                "A": "Ridicule her belief",
+                "B": "Listen respectfully and explain the medical assessment and necessary treatment",
+                "C": "Agree that treatment is unnecessary",
+                "D": "Refuse to communicate"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-145",
+            "question": "During a neonatal emergency, a nurse must inform the paediatrician about the baby's deteriorating condition. Which communication method is most appropriate?",
+            "options": {
+                "A": "Family gossip",
+                "B": "Unstructured conversation with visitors",
+                "C": "SBAR",
+                "D": "Waiting until the next shift"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-146",
+            "question": "A father and mother disagree about whether their child should receive treatment. What should the nurse do?",
+            "options": {
+                "A": "Explore their concerns, provide accurate information and follow appropriate consent and safeguarding procedures",
+                "B": "Automatically support the father",
+                "C": "Automatically support the mother without assessment",
+                "D": "Stop all communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FCC-147",
+            "question": "A child becomes distressed when separated from the mother during hospitalization. What is the most appropriate family-centred intervention when clinically appropriate?",
+            "options": {
+                "A": "Prevent all parental visits",
+                "B": "Ignore the child's distress",
+                "C": "Discourage attachment",
+                "D": "Facilitate appropriate parental presence and comfort"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FCC-148",
+            "question": "A nurse discovers that a hospital policy prevents parents from receiving basic information about their child's care. What should the nurse do?",
+            "options": {
+                "A": "Ignore the policy and disclose everything",
+                "B": "Seek appropriate clarification and advocate for safe, appropriate information sharing",
+                "C": "Share confidential information publicly",
+                "D": "Tell parents they have no rights"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FCC-149",
+            "question": "A mother has been taught newborn cord care but remains uncertain about the procedure. What should the nurse do?",
+            "options": {
+                "A": "Assume she will learn at home",
+                "B": "Discharge her immediately",
+                "C": "Demonstrate the procedure and reassess her understanding",
+                "D": "Tell her not to ask further questions"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FCC-150",
+            "question": "A multidisciplinary team is planning the discharge of a premature newborn. Which action best demonstrates family-centred interprofessional care?",
+            "options": {
+                "A": "The team collaborates with the parents to develop a safe discharge and follow-up plan",
+                "B": "Each professional gives separate contradictory instructions",
+                "C": "The parents are excluded from planning",
+                "D": "Only the nurse makes all decisions"
+            },
+            "answer": "A"
+        }
+    ]
+}

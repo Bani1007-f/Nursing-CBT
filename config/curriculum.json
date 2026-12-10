@@ -309,12 +309,14 @@
                         {
                             "id": "bu-nsc-403",
                             "code": "BU-NSC 403",
-                            "title": "Environmental and Population Health"
+                            "title": "Environmental and Population Health",
+                            "bankFolder": "Environmental"
                         },
                         {
                             "id": "bu-nsc-405",
                             "code": "BU-NSC 405",
-                            "title": "Paediatrics I"
+                            "title": "Paediatrics I",
+                            "bankFolder": "Pediatrics I"
                         },
                         {
                             "id": "bu-nsc-407",
@@ -324,7 +326,8 @@
                         {
                             "id": "nsc-403",
                             "code": "NSC 403",
-                            "title": "Maternal and Child Health Nursing I"
+                            "title": "Maternal and Child Health Nursing I",
+                            "bankFolder": "MCH I"
                         },
                         {
                             "id": "nsc-405",

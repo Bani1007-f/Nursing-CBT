@@ -1,0 +1,1109 @@
+{
+    "course": "mch-i",
+    "topic": "Labour (Part 1)",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "L(1-001",
+            "question": "The physiological transition from pregnancy to motherhood involves changes that are:",
+            "options": {
+                "A": "Physical only",
+                "B": "Psychological only",
+                "C": "Both physical and psychological",
+                "D": "Social only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(1-002",
+            "question": "During the transition to motherhood, which of the following is affected?",
+            "options": {
+                "A": "Only the reproductive system",
+                "B": "Every system in the body",
+                "C": "Only the cardiovascular system",
+                "D": "Only the nervous system"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-003",
+            "question": "Which of the following is an important factor determining a woman's satisfaction with childbirth?",
+            "options": {
+                "A": "Personal expectations",
+                "B": "Baby's sex only",
+                "C": "Hospital building design",
+                "D": "Number of antenatal visits only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-004",
+            "question": "Which factor influencing childbirth satisfaction relates to assistance received from family and healthcare workers?",
+            "options": {
+                "A": "Personal expectations",
+                "B": "Amount of support received",
+                "C": "Maternal age",
+                "D": "Birth interval"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-005",
+            "question": "The quality of which relationship is identified as an important factor in childbirth satisfaction?",
+            "options": {
+                "A": "Mother–baby relationship only",
+                "B": "Caregiver–patient relationship",
+                "C": "Mother–neighbour relationship",
+                "D": "Midwife–hospital relationship only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-006",
+            "question": "Antenatal counselling should provide information about:",
+            "options": {
+                "A": "Only breastfeeding",
+                "B": "What to expect during labour and birth",
+                "C": "Only postnatal exercises",
+                "D": "Surgical procedures only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-007",
+            "question": "The main purpose of the midwife during labour is to:",
+            "options": {
+                "A": "Make decisions without the mother",
+                "B": "Support the mother and partner and monitor for abnormalities",
+                "C": "Prevent all uterine contractions",
+                "D": "Perform delivery without assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-008",
+            "question": "A midwife needs to understand which aspects of a woman in labour?",
+            "options": {
+                "A": "Physical process and emotional needs",
+                "B": "Financial status only",
+                "C": "Educational background only",
+                "D": "Social status only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-009",
+            "question": "Lightening usually occurs approximately how long before the onset of labour?",
+            "options": {
+                "A": "One to two days",
+                "B": "Two to three weeks",
+                "C": "Six to eight weeks",
+                "D": "Immediately after conception"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-010",
+            "question": "Lightening occurs when the:",
+            "options": {
+                "A": "Placenta separates from the uterus",
+                "B": "Lower uterine segment expands and the fetal head sinks lower",
+                "C": "Cervix closes completely",
+                "D": "Fetus moves into a transverse position"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-011",
+            "question": "Lightening is particularly noticeable in:",
+            "options": {
+                "A": "Women having their first baby",
+                "B": "Women who have had five or more births only",
+                "C": "Women who have had a caesarean section only",
+                "D": "All women during the first trimester"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-012",
+            "question": "During lightening, the fundus of the uterus:",
+            "options": {
+                "A": "Rises towards the diaphragm",
+                "B": "Descends",
+                "C": "Remains in the same position",
+                "D": "Moves towards the pelvis without the fetal head descending"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-013",
+            "question": "One benefit of lightening is that the woman may experience:",
+            "options": {
+                "A": "Increased difficulty breathing",
+                "B": "Easier breathing",
+                "C": "Complete loss of appetite",
+                "D": "Increased pressure on the diaphragm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-014",
+            "question": "Before lightening, the uterine fundus:",
+            "options": {
+                "A": "Lies below the pelvis",
+                "B": "Crowds the diaphragm",
+                "C": "Is at the symphysis pubis",
+                "D": "Has already descended into the pelvic cavity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-015",
+            "question": "Before lightening, the lower uterine segment is described as:",
+            "options": {
+                "A": "Soft and fully stretched",
+                "B": "Not soft and not stretched to accommodate the fetal head",
+                "C": "Fully dilated",
+                "D": "Completely effaced"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-016",
+            "question": "Before lightening, the lower uterine segment is described as:",
+            "options": {
+                "A": "U-shaped",
+                "B": "V-shaped",
+                "C": "Circular",
+                "D": "Flat"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-017",
+            "question": "After lightening, the lower uterine segment becomes:",
+            "options": {
+                "A": "V-shaped",
+                "B": "U-shaped",
+                "C": "Completely closed",
+                "D": "Rigid and unyielding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-018",
+            "question": "After lightening, the lower uterine segment has:",
+            "options": {
+                "A": "Softened and dilated",
+                "B": "Become harder and shorter only",
+                "C": "Returned to its non-pregnant size",
+                "D": "Closed around the fetal head"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-019",
+            "question": "The descent of the fetal head during lightening may cause increased pressure within the:",
+            "options": {
+                "A": "Thoracic cavity",
+                "B": "Pelvis",
+                "C": "Cranial cavity",
+                "D": "Abdominal wall only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-020",
+            "question": "Increased pressure within the pelvis during lightening may cause:",
+            "options": {
+                "A": "Reduced vaginal secretion",
+                "B": "Increased vaginal secretion",
+                "C": "Complete cessation of urination",
+                "D": "Reduced pelvic venous pressure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-021",
+            "question": "Which urinary symptom may increase following lightening?",
+            "options": {
+                "A": "Reduced micturition",
+                "B": "Frequent micturition",
+                "C": "Complete urinary retention in every woman",
+                "D": "Painful urination only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-022",
+            "question": "In a healthy pregnancy, the body of the uterus remains relaxed while the cervix remains:",
+            "options": {
+                "A": "Fully dilated",
+                "B": "Closed",
+                "C": "Effaced",
+                "D": "Shortened to zero length"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-023",
+            "question": "During a healthy pregnancy, the placenta helps to:",
+            "options": {
+                "A": "Produce labour pains continuously",
+                "B": "Nourish and protect the growing fetus",
+                "C": "Cause cervical dilation throughout pregnancy",
+                "D": "Expel the fetus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-024",
+            "question": "Braxton Hicks contractions are described as:",
+            "options": {
+                "A": "Progressive contractions of true labour",
+                "B": "Non-progressive contractions during pregnancy",
+                "C": "Contractions that always cause cervical dilation",
+                "D": "Contractions occurring only after delivery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-025",
+            "question": "As delivery approaches, Braxton Hicks contractions may:",
+            "options": {
+                "A": "Disappear permanently",
+                "B": "Alter and intensify into the progressive form of labour",
+                "C": "Stop fetal growth",
+                "D": "Cause immediate placental separation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-026",
+            "question": "Normal labour is spontaneous in onset and begins with:",
+            "options": {
+                "A": "High risk",
+                "B": "Low risk",
+                "C": "Severe maternal complications",
+                "D": "Placental separation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-027",
+            "question": "According to the notes, normal labour remains low risk:",
+            "options": {
+                "A": "Only at the beginning",
+                "B": "Throughout labour and delivery",
+                "C": "Only during the third stage",
+                "D": "Only after delivery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-028",
+            "question": "Normal labour involves spontaneous birth of the infant in which position?",
+            "options": {
+                "A": "Breech",
+                "B": "Vertex",
+                "C": "Transverse",
+                "D": "Shoulder"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-029",
+            "question": "According to the notes, normal labour occurs between:",
+            "options": {
+                "A": "28 and 34 weeks",
+                "B": "34 and 36 weeks",
+                "C": "37 and 42 weeks",
+                "D": "42 and 46 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(1-030",
+            "question": "Following normal labour, the mother and infant should be:",
+            "options": {
+                "A": "In good condition",
+                "B": "Admitted to intensive care",
+                "C": "Separated permanently",
+                "D": "Experiencing complications"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-031",
+            "question": "Labour in the physical sense is the process by which the fetus, placenta and membranes are:",
+            "options": {
+                "A": "Formed inside the uterus",
+                "B": "Expelled through the birth canal",
+                "C": "Attached to the uterine wall",
+                "D": "Transferred into the fallopian tube"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-032",
+            "question": "True labour can be distinguished from false labour mainly by the:",
+            "options": {
+                "A": "Colour of vaginal discharge",
+                "B": "Frequency and strength of contractions",
+                "C": "Size of the mother's breasts",
+                "D": "Fetal sex"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-033",
+            "question": "Braxton Hicks contractions are described as tightening in the abdomen that:",
+            "options": {
+                "A": "Occurs continuously without stopping",
+                "B": "Comes and goes",
+                "C": "Always becomes stronger",
+                "D": "Always causes cervical dilation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-034",
+            "question": "In false labour, contractions generally:",
+            "options": {
+                "A": "Become closer together",
+                "B": "Do not get closer together",
+                "C": "Increase steadily in intensity",
+                "D": "Cause progressive cervical dilation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-035",
+            "question": "Which statement describes contractions in true labour?",
+            "options": {
+                "A": "They are irregular and unpredictable",
+                "B": "They occur at regular intervals and become closer together",
+                "C": "They stop when the woman walks",
+                "D": "They remain unchanged throughout labour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-036",
+            "question": "In false labour, contractions may stop when the woman:",
+            "options": {
+                "A": "Changes position, walks or rests",
+                "B": "Eats a meal",
+                "C": "Drinks water only",
+                "D": "Lies on her left side only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-037",
+            "question": "True labour contractions generally continue despite:",
+            "options": {
+                "A": "Movement or change in position",
+                "B": "Cervical dilation",
+                "C": "Increasing intensity",
+                "D": "Descent of the presenting part"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-038",
+            "question": "Which feature is associated with true labour contractions?",
+            "options": {
+                "A": "Irregular frequency and intensity",
+                "B": "Regular frequency and intensity",
+                "C": "No pattern",
+                "D": "Complete absence of rhythm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-039",
+            "question": "False labour contractions are generally:",
+            "options": {
+                "A": "Regular in frequency and intensity",
+                "B": "Irregular in frequency and intensity",
+                "C": "Progressive in every case",
+                "D": "Associated with cervical dilation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-040",
+            "question": "True labour contractions usually appear in a:",
+            "options": {
+                "A": "Random pattern",
+                "B": "Regular pattern",
+                "C": "Completely unpredictable pattern",
+                "D": "Pattern that stops during movement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-041",
+            "question": "False labour contractions:",
+            "options": {
+                "A": "Appear in a regular pattern",
+                "B": "Do not appear in a regular pattern",
+                "C": "Always increase in intensity",
+                "D": "Always produce cervical effacement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-042",
+            "question": "True labour pains are described as:",
+            "options": {
+                "A": "Non-rhythmic",
+                "B": "Rhythmic",
+                "C": "Completely painless",
+                "D": "Limited to the front of the abdomen"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-043",
+            "question": "In true labour, contractions generally increase in:",
+            "options": {
+                "A": "Frequency and intensity",
+                "B": "Maternal height",
+                "C": "Vaginal pH",
+                "D": "Fetal weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-044",
+            "question": "False labour pains are generally:",
+            "options": {
+                "A": "Rhythmic and progressive",
+                "B": "Not rhythmic",
+                "C": "Always accompanied by cervical dilation",
+                "D": "Increasingly frequent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-045",
+            "question": "In true labour, contractions usually begin in the:",
+            "options": {
+                "A": "Front of the abdomen",
+                "B": "Back and move to the front",
+                "C": "Pelvic outlet only",
+                "D": "Upper chest"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-046",
+            "question": "In false labour, contractions are commonly felt:",
+            "options": {
+                "A": "In the back and move forward",
+                "B": "On the front alone",
+                "C": "In the legs only",
+                "D": "In the upper abdomen only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-047",
+            "question": "Which cervical change occurs during true labour?",
+            "options": {
+                "A": "No cervical change",
+                "B": "Cervical effacement",
+                "C": "Cervical closure",
+                "D": "Cervical thickening only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-048",
+            "question": "In false labour, cervical effacement is generally:",
+            "options": {
+                "A": "Present",
+                "B": "Absent",
+                "C": "Complete",
+                "D": "Progressive"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-049",
+            "question": "Which statement about cervical dilation is correct?",
+            "options": {
+                "A": "It occurs in true labour",
+                "B": "It occurs in all false labour",
+                "C": "It is absent in true labour",
+                "D": "It occurs only after delivery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-050",
+            "question": "Which of the following is NOT a feature of true labour?",
+            "options": {
+                "A": "Regular contractions",
+                "B": "Progressive increase in intensity",
+                "C": "Cervical dilation",
+                "D": "Contractions stop when the woman rests"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "L(1-051",
+            "question": "Which of the following is NOT a feature of false labour?",
+            "options": {
+                "A": "Irregular contractions",
+                "B": "No cervical dilation",
+                "C": "Contractions may stop with rest",
+                "D": "Progressive cervical effacement"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "L(1-052",
+            "question": "Which of the following may trigger false labour according to the notes?",
+            "options": {
+                "A": "A particularly active mother or baby",
+                "B": "Cervical dilation",
+                "C": "Placental expulsion",
+                "D": "Full cervical effacement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-053",
+            "question": "Excess pressure placed on the uterus may trigger false labour. Which example is given in the notes?",
+            "options": {
+                "A": "Empty bladder",
+                "B": "Full bladder or after sex",
+                "C": "Drinking water",
+                "D": "Sleeping"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-054",
+            "question": "Which of the following may be an early warning sign before true labour?",
+            "options": {
+                "A": "Easier breathing and urination as the baby descends",
+                "B": "Complete cessation of fetal movement",
+                "C": "Immediate placental expulsion",
+                "D": "Complete cervical closure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-055",
+            "question": "Which gastrointestinal change may occur as an early warning sign before labour?",
+            "options": {
+                "A": "Constipation only",
+                "B": "Upset stomach or diarrhoea",
+                "C": "Persistent vomiting throughout pregnancy",
+                "D": "Increased appetite only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-056",
+            "question": "The mucus plug may be discharged with a brownish, pink or reddish tinge known as:",
+            "options": {
+                "A": "Liquor",
+                "B": "Bloody show",
+                "C": "Funic souffle",
+                "D": "Uterine souffle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-057",
+            "question": "The mucus plug may be discharged:",
+            "options": {
+                "A": "Only during delivery",
+                "B": "All at once or in portions over several days",
+                "C": "Only after the placenta is expelled",
+                "D": "Only after cervical dilation reaches 10 cm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-058",
+            "question": "According to the notes, a slight increase in which measurement may occur before labour?",
+            "options": {
+                "A": "Blood pressure",
+                "B": "Height",
+                "C": "Head circumference",
+                "D": "Body temperature only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-059",
+            "question": "Two important features distinguishing true labour from other contractions are:",
+            "options": {
+                "A": "Pain and nausea",
+                "B": "Cervical effacement and dilation",
+                "C": "Frequent urination and fatigue",
+                "D": "Lightening and breast enlargement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-060",
+            "question": "Spurious labour refers to contractions that:",
+            "options": {
+                "A": "Have no effect on the cervix",
+                "B": "Always produce full cervical dilation",
+                "C": "Result in immediate birth",
+                "D": "Cause placental separation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-061",
+            "question": "In spurious labour, the contractions may be real and painful but have not yet:",
+            "options": {
+                "A": "Begun at all",
+                "B": "Settled into the rhythmic pattern of true labour",
+                "C": "Caused fetal growth",
+                "D": "Produced the placenta"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-062",
+            "question": "The appropriate response to a woman experiencing spurious labour, according to the notes, is to:",
+            "options": {
+                "A": "Reassure her",
+                "B": "Immediately perform caesarean section",
+                "C": "Ignore her complaints",
+                "D": "Induce labour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-063",
+            "question": "Labour is described as a physiological event involving changes within the myometrium, decidua and:",
+            "options": {
+                "A": "Fallopian tube",
+                "B": "Uterine cervix",
+                "C": "Ovary",
+                "D": "Vagina only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-064",
+            "question": "The changes associated with physiological labour occur gradually over a period of:",
+            "options": {
+                "A": "Minutes only",
+                "B": "Days to weeks",
+                "C": "Several months after delivery",
+                "D": "One year"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-065",
+            "question": "Once physiological labour commences, its progress is measured by:",
+            "options": {
+                "A": "Maternal weight and height",
+                "B": "Descent of the head and dilation of the cervix",
+                "C": "Breast enlargement and milk production",
+                "D": "Maternal appetite"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-066",
+            "question": "The duration of labour varies according to:",
+            "options": {
+                "A": "Parity",
+                "B": "Birth interval",
+                "C": "Psychological state",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "L(1-067",
+            "question": "Which fetal factor influences the duration of labour?",
+            "options": {
+                "A": "Fetal presentation and position",
+                "B": "Fetal sex only",
+                "C": "Fetal hair colour",
+                "D": "Fetal blood group only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-068",
+            "question": "Which maternal anatomical factor influences the duration of labour?",
+            "options": {
+                "A": "Maternal pelvic shape and size",
+                "B": "Maternal eye colour",
+                "C": "Maternal height only",
+                "D": "Maternal skin colour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-069",
+            "question": "The character of which contractions influences labour duration?",
+            "options": {
+                "A": "Intestinal contractions",
+                "B": "Uterine contractions",
+                "C": "Bladder contractions",
+                "D": "Cardiac contractions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-070",
+            "question": "According to the notes, the rate of cervical dilation is approximately 1 cm per hour for:",
+            "options": {
+                "A": "Multipara",
+                "B": "Primipara",
+                "C": "All women equally",
+                "D": "Women having twins only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-071",
+            "question": "According to the notes, the rate of cervical dilation is approximately 1.5 cm per hour for:",
+            "options": {
+                "A": "Primipara",
+                "B": "Multipara",
+                "C": "Nullipara only",
+                "D": "Women having breech presentation only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-072",
+            "question": "The first stage of labour generally takes approximately:",
+            "options": {
+                "A": "1–3 hours",
+                "B": "3–5 hours",
+                "C": "6–12 hours",
+                "D": "18–24 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(1-073",
+            "question": "The mean duration of the active phase of the first stage in primipara is approximately:",
+            "options": {
+                "A": "3.5 hours",
+                "B": "5.5 hours",
+                "C": "7.7 hours",
+                "D": "12 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(1-074",
+            "question": "The active phase of the first stage may last up to approximately how many hours in primiparous women according to the notes?",
+            "options": {
+                "A": "8 hours",
+                "B": "10 hours",
+                "C": "17.5 hours",
+                "D": "24 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(1-075",
+            "question": "The mean duration of the active phase of the first stage in multiparous women is approximately:",
+            "options": {
+                "A": "3.5 hours",
+                "B": "5.6 hours",
+                "C": "7.7 hours",
+                "D": "12 hours"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-076",
+            "question": "The active phase of the first stage may last up to approximately how many hours in multiparous women according to the notes?",
+            "options": {
+                "A": "5 hours",
+                "B": "8 hours",
+                "C": "13.8 hours",
+                "D": "17.5 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(1-077",
+            "question": "According to one school of thought, the second stage may last approximately how long in a primigravida?",
+            "options": {
+                "A": "15 minutes",
+                "B": "30 minutes",
+                "C": "2 hours",
+                "D": "6 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(1-078",
+            "question": "According to the notes, the second stage may last approximately how long in a multigravida?",
+            "options": {
+                "A": "15 minutes",
+                "B": "1 hour",
+                "C": "2 hours",
+                "D": "4 hours"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-079",
+            "question": "The third stage of labour usually lasts between:",
+            "options": {
+                "A": "1–5 minutes",
+                "B": "5–15 minutes",
+                "C": "20–30 minutes",
+                "D": "1–2 hours"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-080",
+            "question": "According to the notes, a third stage lasting up to how long may still be considered within normal limits?",
+            "options": {
+                "A": "20 minutes",
+                "B": "30 minutes",
+                "C": "45 minutes",
+                "D": "1 hour"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "L(1-081",
+            "question": "The first stage of labour is divided into which three phases?",
+            "options": {
+                "A": "Early, middle and late",
+                "B": "Latent, active and transitional",
+                "C": "Initial, delivery and recovery",
+                "D": "Contraction, expulsion and retraction"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-082",
+            "question": "The latent phase of the first stage may last approximately how long in first-time mothers?",
+            "options": {
+                "A": "1–2 hours",
+                "B": "3–4 hours",
+                "C": "6–8 hours",
+                "D": "12–15 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(1-083",
+            "question": "During the latent phase, the cervix dilates from:",
+            "options": {
+                "A": "0 cm to 4 cm",
+                "B": "4 cm to 6 cm",
+                "C": "6 cm to 8 cm",
+                "D": "8 cm to 10 cm"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-084",
+            "question": "During the latent phase, the cervical canal shortens from approximately 3 cm to:",
+            "options": {
+                "A": "2 cm",
+                "B": "1 cm",
+                "C": "Less than 0.5 cm",
+                "D": "0 cm immediately"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(1-085",
+            "question": "Adequate midwifery knowledge of the latent phase may prevent:",
+            "options": {
+                "A": "Normal cervical dilation",
+                "B": "Medical diagnosis of poor progress or failure to progress later in labour",
+                "C": "Fetal growth",
+                "D": "Placental formation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-086",
+            "question": "According to the notes, it is good practice to commence the partograph at:",
+            "options": {
+                "A": "2 cm",
+                "B": "3 cm",
+                "C": "4 cm active phase",
+                "D": "10 cm"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(1-087",
+            "question": "The active phase of the first stage is the period when the cervix undergoes:",
+            "options": {
+                "A": "No dilation",
+                "B": "More rapid dilation",
+                "C": "Closure",
+                "D": "Permanent shortening only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-088",
+            "question": "The active first stage begins when the cervix is approximately:",
+            "options": {
+                "A": "0–1 cm dilated",
+                "B": "1–2 cm dilated",
+                "C": "3–4 cm dilated",
+                "D": "8–10 cm dilated"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(1-089",
+            "question": "The active first stage is completed when the cervix reaches:",
+            "options": {
+                "A": "4 cm",
+                "B": "6 cm",
+                "C": "8 cm",
+                "D": "10 cm"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "L(1-090",
+            "question": "The transitional phase begins at approximately:",
+            "options": {
+                "A": "2 cm dilation",
+                "B": "4 cm dilation",
+                "C": "6 cm dilation",
+                "D": "8 cm dilation"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "L(1-091",
+            "question": "The transitional phase ends when the cervix reaches:",
+            "options": {
+                "A": "4 cm",
+                "B": "6 cm",
+                "C": "8 cm",
+                "D": "10 cm"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "L(1-092",
+            "question": "During the transitional phase, women may experience:",
+            "options": {
+                "A": "Reduced rectal pressure",
+                "B": "Increased rectal pressure and an uncontrollable urge to push",
+                "C": "Complete absence of contractions",
+                "D": "Reduced anxiety in every case"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-093",
+            "question": "Which emotional response may increase during the transitional phase?",
+            "options": {
+                "A": "Fear and anxiety",
+                "B": "Complete relaxation in every woman",
+                "C": "Loss of consciousness in all women",
+                "D": "Excitement only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-094",
+            "question": "Which behaviour may occur during the transitional phase?",
+            "options": {
+                "A": "Crying, shaking and asking for pain relief",
+                "B": "Complete absence of pain",
+                "C": "Sleeping throughout contractions",
+                "D": "Refusal to communicate in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(1-095",
+            "question": "The second stage of labour begins when:",
+            "options": {
+                "A": "Contractions first occur",
+                "B": "The cervix is fully dilated",
+                "C": "The placenta separates",
+                "D": "The membranes are expelled"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-096",
+            "question": "The second stage of labour involves:",
+            "options": {
+                "A": "Formation of the placenta",
+                "B": "Expulsion of the fetus",
+                "C": "Cervical ripening only",
+                "D": "Maternal recovery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-097",
+            "question": "The second stage is completed at:",
+            "options": {
+                "A": "Full cervical dilation",
+                "B": "Birth of the baby",
+                "C": "Expulsion of the placenta",
+                "D": "Completion of involution"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-098",
+            "question": "The third stage of labour involves:",
+            "options": {
+                "A": "Descent of the fetal head",
+                "B": "Separation and expulsion of the placenta and membranes",
+                "C": "Cervical dilation",
+                "D": "Formation of the lower uterine segment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(1-099",
+            "question": "The third stage begins from:",
+            "options": {
+                "A": "The onset of contractions",
+                "B": "Full cervical dilation",
+                "C": "Birth of the baby",
+                "D": "Expulsion of the mucus plug"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(1-100",
+            "question": "The fourth stage of labour is described as the:",
+            "options": {
+                "A": "Latent stage",
+                "B": "Active stage",
+                "C": "Placental stage",
+                "D": "Recovery stage"
+            },
+            "answer": "D"
+        }
+    ]
+}

@@ -1,0 +1,2209 @@
+{
+    "course": "mch-i",
+    "topic": "Family Planning",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "FP-001",
+            "question": "Family planning is best defined as the voluntary process of deciding the number and spacing of children.",
+            "options": {
+                "A": "Preventing all pregnancies",
+                "B": "Deciding the number and spacing of children",
+                "C": "Preventing childbirth permanently",
+                "D": "Treating infertility only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-002",
+            "question": "One major aim of family planning is to promote the health and welfare of the family through:",
+            "options": {
+                "A": "Unplanned childbirth",
+                "B": "Responsible reproductive decisions",
+                "C": "Permanent abstinence",
+                "D": "Early marriage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-003",
+            "question": "Family planning decisions should be based on:",
+            "options": {
+                "A": "Force and pressure",
+                "B": "Voluntary informed choice",
+                "C": "Family tradition alone",
+                "D": "Healthcare workers' preferences"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-004",
+            "question": "Which of the following is a benefit of family planning?",
+            "options": {
+                "A": "Increased infant mortality",
+                "B": "Increased adolescent pregnancy",
+                "C": "Reduction in unintended pregnancies",
+                "D": "Increased pregnancy-related complications"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-005",
+            "question": "Family planning services may include all the following EXCEPT:",
+            "options": {
+                "A": "Preconception counselling",
+                "B": "Reproductive health education",
+                "C": "Fertility health care",
+                "D": "Compulsory sterilisation"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FP-006",
+            "question": "Which of the following is a benefit of family planning to women?",
+            "options": {
+                "A": "Increased pregnancy-related health risks",
+                "B": "Prevention of pregnancy-related health risks",
+                "C": "Increased maternal mortality",
+                "D": "Reduced access to education"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-007",
+            "question": "Family planning can contribute to reducing infant mortality by:",
+            "options": {
+                "A": "Improving maternal and infant health outcomes",
+                "B": "Preventing breastfeeding",
+                "C": "Increasing birth intervals unnecessarily",
+                "D": "Preventing all childbirth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-008",
+            "question": "Family planning can help reduce the spread of HIV and other STIs through:",
+            "options": {
+                "A": "Traditional charms",
+                "B": "Appropriate condom use",
+                "C": "Calendar calculation",
+                "D": "Withdrawal alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-009",
+            "question": "The two broad categories of family planning methods identified in your notes are:",
+            "options": {
+                "A": "Temporary and permanent only",
+                "B": "Natural and artificial",
+                "C": "Surgical and traditional only",
+                "D": "Hormonal and non-hormonal only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-010",
+            "question": "Traditional family planning methods are generally methods that:",
+            "options": {
+                "A": "Require modern contraceptive devices",
+                "B": "Always involve surgery",
+                "C": "Do not use modern contraceptives or surgical procedures",
+                "D": "Require hormonal injections"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-011",
+            "question": "Traditional family planning methods have largely been:",
+            "options": {
+                "A": "Recently invented",
+                "B": "Handed down from generation to generation",
+                "C": "Developed only in hospitals",
+                "D": "Introduced through surgery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-012",
+            "question": "Which of the following is listed as a traditional family planning method in the slides?",
+            "options": {
+                "A": "Copper IUCD",
+                "B": "Waist beads",
+                "C": "Contraceptive implant",
+                "D": "Vaginal ring"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-013",
+            "question": "Which of the following is another traditional method mentioned in the slides?",
+            "options": {
+                "A": "Herbs and concoctions",
+                "B": "Combined oral pills",
+                "C": "Vasectomy",
+                "D": "Female condom"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-014",
+            "question": "Natural family planning methods mainly involve:",
+            "options": {
+                "A": "Taking daily hormones",
+                "B": "Identifying fertile and infertile periods",
+                "C": "Inserting devices into the uterus",
+                "D": "Blocking the fallopian tubes surgically"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-015",
+            "question": "Which of the following belongs to natural family planning methods?",
+            "options": {
+                "A": "Implant",
+                "B": "IUCD",
+                "C": "Fertility awareness",
+                "D": "Tubal ligation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-016",
+            "question": "The three main fertility awareness methods include calendar, BBT and:",
+            "options": {
+                "A": "Withdrawal",
+                "B": "Cervical mucus method",
+                "C": "Vasectomy",
+                "D": "Condom method"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-017",
+            "question": "Which hormone causes cervical mucus to become thin, clear and slippery as ovulation approaches?",
+            "options": {
+                "A": "Progesterone",
+                "B": "Prolactin",
+                "C": "Oestrogen",
+                "D": "Oxytocin"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-018",
+            "question": "Which hormone causes a slight rise in basal body temperature after ovulation?",
+            "options": {
+                "A": "Oestrogen",
+                "B": "Progesterone",
+                "C": "Prolactin",
+                "D": "FSH"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-019",
+            "question": "Under the influence of oestrogen, cervical mucus changes from thick and sticky to:",
+            "options": {
+                "A": "Dry and hard",
+                "B": "Thin, clear and slippery",
+                "C": "Thick and opaque",
+                "D": "Bloody and clotted"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-020",
+            "question": "Progesterone generally makes cervical mucus:",
+            "options": {
+                "A": "Thin and watery",
+                "B": "Clear and slippery",
+                "C": "Thick, opaque and sticky",
+                "D": "Completely absent"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-021",
+            "question": "The calendar method is also known as the:",
+            "options": {
+                "A": "Withdrawal method",
+                "B": "Rhythm method",
+                "C": "Implant method",
+                "D": "Temperature method"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-022",
+            "question": "The calendar method predicts fertile days using:",
+            "options": {
+                "A": "Previous menstrual cycles",
+                "B": "Blood pressure readings",
+                "C": "Body weight",
+                "D": "Breast examination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-023",
+            "question": "The calendar method is based on the understanding that an ovum can generally be fertilised within approximately:",
+            "options": {
+                "A": "6 hours after ovulation",
+                "B": "12 hours after ovulation",
+                "C": "24 hours after ovulation",
+                "D": "7 days after ovulation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-024",
+            "question": "For a woman with irregular cycles, the calendar method recommends recording the shortest and longest cycles over:",
+            "options": {
+                "A": "One to two cycles",
+                "B": "Three cycles",
+                "C": "Six to eight cycles",
+                "D": "Twelve to fifteen cycles"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-025",
+            "question": "In the calendar calculation, 18 is subtracted from the shortest cycle to determine the:",
+            "options": {
+                "A": "Last fertile day",
+                "B": "First fertile day",
+                "C": "Day of menstruation",
+                "D": "Day of implantation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-026",
+            "question": "In the calendar calculation, 11 is subtracted from the longest cycle to determine the:",
+            "options": {
+                "A": "First fertile day",
+                "B": "Last fertile day",
+                "C": "First day of menstruation",
+                "D": "Day of fertilisation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-027",
+            "question": "During the fertile period calculated using the calendar method, the couple should:",
+            "options": {
+                "A": "Have unprotected intercourse",
+                "B": "Avoid sex or use a barrier method",
+                "C": "Stop recording menstrual cycles",
+                "D": "Take antibiotics"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-028",
+            "question": "One advantage of the calendar method is that it:",
+            "options": {
+                "A": "Requires daily temperature monitoring",
+                "B": "Is inexpensive",
+                "C": "Prevents STIs",
+                "D": "Works equally well with every irregular cycle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-029",
+            "question": "A major disadvantage of the calendar method is that it:",
+            "options": {
+                "A": "Requires surgery",
+                "B": "Can be difficult with irregular menstrual cycles",
+                "C": "Causes hormonal changes",
+                "D": "Requires an injection every month"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-030",
+            "question": "The calendar method is described in the slides as approximately how effective when used correctly?",
+            "options": {
+                "A": "0.5",
+                "B": "0.65",
+                "C": "0.8",
+                "D": "0.95"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FP-031",
+            "question": "Basal body temperature refers to the body's temperature:",
+            "options": {
+                "A": "After exercise",
+                "B": "At rest",
+                "C": "During sexual intercourse",
+                "D": "After eating"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-032",
+            "question": "The BBT method depends on the slight rise in temperature associated with:",
+            "options": {
+                "A": "Increased progesterone after ovulation",
+                "B": "Reduced prolactin during breastfeeding",
+                "C": "Increased oxytocin during labour",
+                "D": "Increased insulin after meals"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-033",
+            "question": "According to the slides, the temperature rise in the BBT method is approximately:",
+            "options": {
+                "A": "0.1–0.2°C",
+                "B": "0.3–0.5°C",
+                "C": "1.0–1.5°C",
+                "D": "2.0–2.5°C"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-034",
+            "question": "A sustained temperature rise for three consecutive days suggests that:",
+            "options": {
+                "A": "Menstruation has started",
+                "B": "Ovulation has occurred",
+                "C": "Fertilisation has occurred",
+                "D": "Implantation has occurred"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-035",
+            "question": "The BBT method requires the woman to take her temperature:",
+            "options": {
+                "A": "Every evening after dinner",
+                "B": "Every morning on waking",
+                "C": "Only during menstruation",
+                "D": "After sexual intercourse"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-036",
+            "question": "Which of the following can interfere with accurate BBT interpretation?",
+            "options": {
+                "A": "Fever",
+                "B": "Drinking water",
+                "C": "Sleeping in a dark room",
+                "D": "Washing the hands"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-037",
+            "question": "One advantage of the BBT method is that it:",
+            "options": {
+                "A": "Has no hormonal side effects",
+                "B": "Prevents STIs",
+                "C": "Requires no observation",
+                "D": "Guarantees pregnancy prevention"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-038",
+            "question": "One disadvantage of the BBT method is that it:",
+            "options": {
+                "A": "Always causes infertility",
+                "B": "Requires several days of abstinence",
+                "C": "Requires surgical insertion",
+                "D": "Causes permanent amenorrhoea"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-039",
+            "question": "A special thermometer may be required when using the:",
+            "options": {
+                "A": "Withdrawal method",
+                "B": "BBT method",
+                "C": "Male condom",
+                "D": "Vasectomy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-040",
+            "question": "The cervical mucus method is also called the:",
+            "options": {
+                "A": "Ovulation method",
+                "B": "Surgical method",
+                "C": "Implant method",
+                "D": "Withdrawal method"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-041",
+            "question": "In the cervical mucus method, the woman observes changes in:",
+            "options": {
+                "A": "Urine colour",
+                "B": "Cervical secretions",
+                "C": "Blood pressure",
+                "D": "Body weight"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-042",
+            "question": "The cervical mucus associated with approaching ovulation is usually:",
+            "options": {
+                "A": "Thick and sticky",
+                "B": "Dry and hard",
+                "C": "Thin, clear and slippery",
+                "D": "Thick and opaque"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-043",
+            "question": "The mnemonic “Fertile = Wet, Infertile = Dry” helps a woman remember changes in:",
+            "options": {
+                "A": "Cervical mucus",
+                "B": "Basal temperature",
+                "C": "Menstrual blood volume",
+                "D": "Breast milk production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-044",
+            "question": "The sympto-thermal method combines fertility indicators such as:",
+            "options": {
+                "A": "Temperature and cervical mucus",
+                "B": "Blood pressure and pulse",
+                "C": "Weight and height",
+                "D": "Urine and stool colour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-045",
+            "question": "Cycle beads are designed to help couples identify:",
+            "options": {
+                "A": "The baby's sex",
+                "B": "Fertile and infertile days",
+                "C": "The onset of menopause",
+                "D": "The date of delivery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-046",
+            "question": "The Couple Bead Method combines cycle-day probabilities with observations of:",
+            "options": {
+                "A": "Cervical mucus",
+                "B": "Blood glucose",
+                "C": "Blood pressure",
+                "D": "Urine output"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-047",
+            "question": "One advantage of cycle beads is that they:",
+            "options": {
+                "A": "Require expensive equipment",
+                "B": "Use an inexpensive visual system",
+                "C": "Require surgical insertion",
+                "D": "Prevent all STIs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-048",
+            "question": "The lactational amenorrhoea method is commonly abbreviated as:",
+            "options": {
+                "A": "BBT",
+                "B": "LAM",
+                "C": "IUCD",
+                "D": "DMPA"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-049",
+            "question": "LAM uses breastfeeding as a method of:",
+            "options": {
+                "A": "Preventing ovulation temporarily",
+                "B": "Treating infertility",
+                "C": "Preventing menstruation permanently",
+                "D": "Preventing STIs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-050",
+            "question": "Which hormone plays a major role in suppressing ovulation during LAM?",
+            "options": {
+                "A": "Oestrogen",
+                "B": "Prolactin",
+                "C": "Testosterone",
+                "D": "Oxytocin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-051",
+            "question": "During breastfeeding, suckling sends neural signals to the mother's:",
+            "options": {
+                "A": "Hypothalamus",
+                "B": "Cerebellum",
+                "C": "Spinal cord",
+                "D": "Thyroid gland"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-052",
+            "question": "The hypothalamus influences which gland to secrete prolactin?",
+            "options": {
+                "A": "Thyroid gland",
+                "B": "Anterior pituitary gland",
+                "C": "Adrenal gland",
+                "D": "Pancreas"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-053",
+            "question": "Prolactin is primarily responsible for:",
+            "options": {
+                "A": "Milk production",
+                "B": "Milk ejection",
+                "C": "Uterine contraction",
+                "D": "Ovulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-054",
+            "question": "During LAM, prolactin inhibits the secretion of:",
+            "options": {
+                "A": "FSH and LH",
+                "B": "Insulin and glucagon",
+                "C": "Oestrogen and oxytocin only",
+                "D": "ADH and aldosterone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-055",
+            "question": "Inhibition of FSH and LH during LAM helps to prevent:",
+            "options": {
+                "A": "Ovulation",
+                "B": "Milk production",
+                "C": "Menstruation permanently",
+                "D": "Fertilisation after menopause"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-056",
+            "question": "According to the slides, LAM is approximately:",
+            "options": {
+                "A": "50–60% effective",
+                "B": "65–70% effective",
+                "C": "80–85% effective",
+                "D": "98–99% effective"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FP-057",
+            "question": "LAM is most suitable for a woman whose baby is:",
+            "options": {
+                "A": "Older than two years",
+                "B": "Less than six months old",
+                "C": "Older than one year",
+                "D": "Already weaned"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-058",
+            "question": "For LAM to be relied upon, the mother should also have:",
+            "options": {
+                "A": "Returned menstruation",
+                "B": "No return of menstruation",
+                "C": "Started solid feeding exclusively",
+                "D": "Stopped night breastfeeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-059",
+            "question": "Which breastfeeding pattern is required for effective LAM?",
+            "options": {
+                "A": "Occasional breastfeeding",
+                "B": "Exclusive or nearly exclusive frequent breastfeeding",
+                "C": "Breastfeeding once daily",
+                "D": "Breastfeeding only at night"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-060",
+            "question": "One advantage of LAM is that it:",
+            "options": {
+                "A": "Can be used immediately after birth",
+                "B": "Requires daily medication",
+                "C": "Protects against HIV",
+                "D": "Is effective indefinitely"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-061",
+            "question": "Which of the following is a disadvantage of LAM?",
+            "options": {
+                "A": "It has hormonal side effects",
+                "B": "It does not protect against STIs",
+                "C": "It requires surgical insertion",
+                "D": "It causes permanent infertility"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-062",
+            "question": "When should a breastfeeding mother using LAM consider another contraceptive method?",
+            "options": {
+                "A": "When the baby is over six months or another LAM criterion is no longer met",
+                "B": "Only when the baby is five years old",
+                "C": "Only when breastfeeding stops completely",
+                "D": "Never"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-063",
+            "question": "The withdrawal method is also called:",
+            "options": {
+                "A": "Coitus interruptus",
+                "B": "Rhythm method",
+                "C": "Lactational amenorrhoea",
+                "D": "Tubal ligation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-064",
+            "question": "In the withdrawal method, the man:",
+            "options": {
+                "A": "Uses a condom after ejaculation",
+                "B": "Withdraws the penis before ejaculation",
+                "C": "Takes a hormonal tablet",
+                "D": "Blocks the fallopian tube"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-065",
+            "question": "The main mechanism of withdrawal is to:",
+            "options": {
+                "A": "Suppress ovulation",
+                "B": "Prevent sperm from contacting the ovum",
+                "C": "Thicken cervical mucus",
+                "D": "Prevent menstruation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-066",
+            "question": "According to the slides, the effectiveness of withdrawal is approximately:",
+            "options": {
+                "A": "0.4",
+                "B": "0.55",
+                "C": "0.73",
+                "D": "0.99"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-067",
+            "question": "One advantage of withdrawal is that it:",
+            "options": {
+                "A": "Costs nothing",
+                "B": "Protects against HIV",
+                "C": "Requires no self-control",
+                "D": "Has no possibility of failure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-068",
+            "question": "One reason withdrawal may fail is that:",
+            "options": {
+                "A": "The ovum cannot be fertilised",
+                "B": "Sperm-containing fluid may enter the vagina before ejaculation",
+                "C": "It prevents ejaculation",
+                "D": "It destroys all sperm cells"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-069",
+            "question": "Withdrawal does not protect couples against:",
+            "options": {
+                "A": "Pregnancy only",
+                "B": "STIs, including HIV",
+                "C": "Menstrual cramps",
+                "D": "Anaemia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-070",
+            "question": "Modern contraceptive methods include all the following EXCEPT:",
+            "options": {
+                "A": "Implants",
+                "B": "Injectables",
+                "C": "IUCDs",
+                "D": "Waist beads"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FP-071",
+            "question": "Hormonal contraceptives may contain:",
+            "options": {
+                "A": "Oestrogen and progestin or progestin alone",
+                "B": "Insulin and glucagon",
+                "C": "FSH and LH only",
+                "D": "Testosterone alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-072",
+            "question": "The main action of combined oral contraceptive pills is to:",
+            "options": {
+                "A": "Stimulate ovulation",
+                "B": "Prevent ovulation",
+                "C": "Increase sperm production",
+                "D": "Cause permanent infertility"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-073",
+            "question": "Combined oral contraceptives also prevent pregnancy by:",
+            "options": {
+                "A": "Making cervical mucus thinner",
+                "B": "Thickening cervical mucus",
+                "C": "Increasing sperm motility",
+                "D": "Increasing uterine lining thickness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-074",
+            "question": "Combined oral contraceptive pills keep the uterine lining:",
+            "options": {
+                "A": "Thick",
+                "B": "Thin",
+                "C": "Infected",
+                "D": "Permanently damaged"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-075",
+            "question": "One benefit of combined oral contraceptive pills is that they can:",
+            "options": {
+                "A": "Increase menstrual cramps",
+                "B": "Reduce menstrual cramps",
+                "C": "Cause permanent infertility",
+                "D": "Prevent all STIs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-076",
+            "question": "Which of the following may improve with combined oral contraceptive use?",
+            "options": {
+                "A": "Acne",
+                "B": "HIV infection",
+                "C": "Tuberculosis",
+                "D": "Malaria"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-077",
+            "question": "Combined oral contraceptive pills may reduce the risk of:",
+            "options": {
+                "A": "Ovarian and endometrial cancers",
+                "B": "Cervical infections",
+                "C": "All reproductive cancers",
+                "D": "All sexually transmitted infections"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-078",
+            "question": "A common side effect of combined oral contraceptive pills is:",
+            "options": {
+                "A": "Breast tenderness",
+                "B": "Permanent blindness",
+                "C": "Kidney failure in every user",
+                "D": "Paralysis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-079",
+            "question": "Breakthrough bleeding refers to:",
+            "options": {
+                "A": "Bleeding between expected menstrual periods",
+                "B": "Bleeding after childbirth only",
+                "C": "Bleeding during surgery",
+                "D": "Bleeding from the urinary tract"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-080",
+            "question": "According to the slides, common early side effects of combined pills often improve within:",
+            "options": {
+                "A": "Two to three months",
+                "B": "One to two years",
+                "C": "Five years",
+                "D": "Ten years"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-081",
+            "question": "A common reason for unintended pregnancy among pill users is:",
+            "options": {
+                "A": "Taking pills consistently",
+                "B": "Missing pills",
+                "C": "Drinking water",
+                "D": "Taking the pill with food"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-082",
+            "question": "Which of the following is a cardiovascular complication associated with combined oral contraceptives?",
+            "options": {
+                "A": "Blood clots",
+                "B": "Increased bone growth",
+                "C": "Improved circulation in all users",
+                "D": "Increased oxygen production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-083",
+            "question": "Combined oral contraceptive pills may be unsuitable for a woman who:",
+            "options": {
+                "A": "Is 35 years or older and smokes cigarettes",
+                "B": "Has regular menstrual periods",
+                "C": "Wants to space pregnancies",
+                "D": "Has mild menstrual cramps"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-084",
+            "question": "Which medical history requires careful assessment before prescribing combined oral contraceptives?",
+            "options": {
+                "A": "Previous blood clots or stroke",
+                "B": "Previous common cold",
+                "C": "Previous mild headache without warning symptoms",
+                "D": "Previous minor skin injury"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-085",
+            "question": "Which of the following is another contraindication listed for combined oral contraceptives?",
+            "options": {
+                "A": "Active liver disease",
+                "B": "Normal blood pressure",
+                "C": "Normal menstrual cycle",
+                "D": "Breastfeeding history alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-086",
+            "question": "Progestin-only pills are also called:",
+            "options": {
+                "A": "Mini pills",
+                "B": "Emergency injections",
+                "C": "Copper pills",
+                "D": "Combined pills"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-087",
+            "question": "Progestin-only pills may be suitable for some women who:",
+            "options": {
+                "A": "Cannot use oestrogen",
+                "B": "Require permanent contraception",
+                "C": "Want protection against HIV",
+                "D": "Have no need for contraception"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-088",
+            "question": "Which group may benefit from progestin-only pills?",
+            "options": {
+                "A": "Some breastfeeding women",
+                "B": "All women with blood clots without assessment",
+                "C": "Women seeking permanent sterilisation",
+                "D": "Men with infertility"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-089",
+            "question": "According to the supplied lecture notes, a traditional progestin-only pill taken more than three hours late may require:",
+            "options": {
+                "A": "No action",
+                "B": "A backup method for seven days",
+                "C": "Immediate sterilisation",
+                "D": "A copper IUCD in every case"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-090",
+            "question": "A nursing responsibility before initiating hormonal contraception is to:",
+            "options": {
+                "A": "Assess medical history",
+                "B": "Ignore medication history",
+                "C": "Avoid checking blood pressure",
+                "D": "Assume the client is not pregnant"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-091",
+            "question": "Which of the following should be assessed before prescribing combined oral contraceptives?",
+            "options": {
+                "A": "Blood pressure",
+                "B": "Hair length",
+                "C": "Shoe size",
+                "D": "Eye colour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-092",
+            "question": "Vaginal contraceptive rings contain:",
+            "options": {
+                "A": "Oestrogen and progestin",
+                "B": "Prolactin alone",
+                "C": "Insulin and glucagon",
+                "D": "Copper and silver"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-093",
+            "question": "According to the slides, the vaginal ring is generally kept in place for:",
+            "options": {
+                "A": "One week",
+                "B": "Two weeks",
+                "C": "Three weeks",
+                "D": "Six months"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-094",
+            "question": "After three weeks, the vaginal ring is usually removed for:",
+            "options": {
+                "A": "One day",
+                "B": "One week",
+                "C": "Three weeks",
+                "D": "One month"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-095",
+            "question": "Contraceptive skin patches contain:",
+            "options": {
+                "A": "Oestrogen and progestin",
+                "B": "Copper only",
+                "C": "Prolactin",
+                "D": "Antibiotics"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-096",
+            "question": "According to the slides, a contraceptive patch is worn for:",
+            "options": {
+                "A": "One day",
+                "B": "One week",
+                "C": "One month",
+                "D": "Six months"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-097",
+            "question": "Which of the following is a possible patch application site?",
+            "options": {
+                "A": "Upper back",
+                "B": "Inside the uterus",
+                "C": "Cervix",
+                "D": "Fallopian tube"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-098",
+            "question": "Emergency contraception is used after:",
+            "options": {
+                "A": "Unprotected sexual intercourse or contraceptive failure",
+                "B": "Every normal menstrual period",
+                "C": "Every childbirth",
+                "D": "Every vaccination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-099",
+            "question": "Which of the following is a form of emergency contraception listed in the slides?",
+            "options": {
+                "A": "Copper IUCD",
+                "B": "Vasectomy",
+                "C": "Diaphragm alone",
+                "D": "Calendar method"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-100",
+            "question": "Emergency contraceptive pills should be taken:",
+            "options": {
+                "A": "As soon as possible after unprotected sex",
+                "B": "Only after a missed menstrual period of six months",
+                "C": "One year after intercourse",
+                "D": "Only during childbirth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-101",
+            "question": "DMPA stands for:",
+            "options": {
+                "A": "Depot medroxyprogesterone acetate",
+                "B": "Daily menstrual progesterone agent",
+                "C": "Depot menstrual pregnancy action",
+                "D": "Direct medroxyprogesterone administration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-102",
+            "question": "Depo-Provera is usually administered every:",
+            "options": {
+                "A": "One month",
+                "B": "Two months",
+                "C": "Three months",
+                "D": "Twelve months"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-103",
+            "question": "Noristerat is usually administered every:",
+            "options": {
+                "A": "Two months",
+                "B": "Three months",
+                "C": "Six months",
+                "D": "Twelve months"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-104",
+            "question": "Sayana Press is administered approximately every:",
+            "options": {
+                "A": "Two weeks",
+                "B": "Four weeks",
+                "C": "12–13 weeks",
+                "D": "Two years"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-105",
+            "question": "Sayana Press is administered through which route?",
+            "options": {
+                "A": "Oral",
+                "B": "Subcutaneous",
+                "C": "Intravenous",
+                "D": "Intradermal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-106",
+            "question": "Injectable contraceptives prevent pregnancy mainly by:",
+            "options": {
+                "A": "Stimulating ovulation",
+                "B": "Preventing ovulation and thickening cervical mucus",
+                "C": "Increasing sperm production",
+                "D": "Blocking the urethra"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-107",
+            "question": "One advantage of injectable contraception is that it:",
+            "options": {
+                "A": "Requires daily tablet use",
+                "B": "Is useful for women who struggle to remember daily pills",
+                "C": "Protects against HIV",
+                "D": "Requires no repeat dose"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-108",
+            "question": "One disadvantage of injectable contraception is:",
+            "options": {
+                "A": "Delayed return of fertility",
+                "B": "Immediate permanent infertility",
+                "C": "Increased sperm production",
+                "D": "Guaranteed regular menstruation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-109",
+            "question": "A common side effect of DMPA is:",
+            "options": {
+                "A": "Irregular or prolonged bleeding",
+                "B": "Permanent blindness",
+                "C": "Severe hearing loss",
+                "D": "Increased fertility during injection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-110",
+            "question": "Amenorrhoea associated with DMPA means:",
+            "options": {
+                "A": "Excessive menstruation",
+                "B": "Absence of menstruation",
+                "C": "Painful menstruation",
+                "D": "Irregular ovulation only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-111",
+            "question": "Other possible side effects of DMPA include:",
+            "options": {
+                "A": "Weight gain and headaches",
+                "B": "Improved vision and hearing",
+                "C": "Increased height",
+                "D": "Permanent hair growth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-112",
+            "question": "A nursing responsibility for a client receiving injectable contraception is to:",
+            "options": {
+                "A": "Explain the importance of returning for repeat injections",
+                "B": "Tell the client no further visits are needed",
+                "C": "Ignore possible bleeding changes",
+                "D": "Promise immediate fertility return in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-113",
+            "question": "A contraceptive implant is usually placed:",
+            "options": {
+                "A": "Inside the uterus",
+                "B": "Under the skin of the upper arm",
+                "C": "Inside the cervix",
+                "D": "In the fallopian tube"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-114",
+            "question": "A contraceptive implant is generally:",
+            "options": {
+                "A": "A flexible plastic rod",
+                "B": "A metal ring",
+                "C": "A liquid injection",
+                "D": "A vaginal cream"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-115",
+            "question": "Contraceptive implants release:",
+            "options": {
+                "A": "Progestin",
+                "B": "Insulin",
+                "C": "Oxytocin",
+                "D": "Antibiotics"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-116",
+            "question": "The hormone in an implant is released into the circulation by:",
+            "options": {
+                "A": "Steady diffusion",
+                "B": "Sudden daily injection",
+                "C": "Digestion in the stomach",
+                "D": "Absorption through the lungs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-117",
+            "question": "Contraceptive implants belong to the group of methods called:",
+            "options": {
+                "A": "Long-acting reversible contraception",
+                "B": "Permanent sterilisation",
+                "C": "Natural family planning",
+                "D": "Emergency-only contraception"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-118",
+            "question": "Implant insertion and removal should be performed by:",
+            "options": {
+                "A": "Any untrained person",
+                "B": "A trained healthcare professional",
+                "C": "The client's partner",
+                "D": "The client without instruction"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-119",
+            "question": "Norplant contains how many rods?",
+            "options": {
+                "A": "One",
+                "B": "Two",
+                "C": "Four",
+                "D": "Six"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FP-120",
+            "question": "Jadelle is a contraceptive implant system containing:",
+            "options": {
+                "A": "One rod",
+                "B": "Two rods",
+                "C": "Four rods",
+                "D": "Six rods"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-121",
+            "question": "Implanon is a:",
+            "options": {
+                "A": "Single-rod implant",
+                "B": "Six-rod implant",
+                "C": "Copper device",
+                "D": "Vaginal ring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-122",
+            "question": "According to the slides, Implanon provides contraception for approximately:",
+            "options": {
+                "A": "One month",
+                "B": "One year",
+                "C": "Three years",
+                "D": "Ten years"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-123",
+            "question": "One advantage of contraceptive implants is that:",
+            "options": {
+                "A": "They require daily attention",
+                "B": "Fertility returns after removal",
+                "C": "They protect against STIs",
+                "D": "They cause permanent infertility"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-124",
+            "question": "Which of the following is a possible side effect of implants?",
+            "options": {
+                "A": "Irregular bleeding",
+                "B": "Guaranteed heavy bleeding in every user",
+                "C": "Permanent loss of fertility",
+                "D": "HIV infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-125",
+            "question": "Which of the following is listed as a contraindication to implant use in the slides?",
+            "options": {
+                "A": "Breast cancer",
+                "B": "Normal menstruation",
+                "C": "Mild headache",
+                "D": "Previous uncomplicated childbirth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-126",
+            "question": "IUCD stands for:",
+            "options": {
+                "A": "Intrauterine contraceptive device",
+                "B": "Internal urinary control device",
+                "C": "Intrauterine cervical drainage",
+                "D": "Injectable uterine contraceptive drug"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-127",
+            "question": "An IUCD is placed inside the:",
+            "options": {
+                "A": "Vagina",
+                "B": "Uterus",
+                "C": "Ovary",
+                "D": "Urinary bladder"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-128",
+            "question": "The first IUCD mentioned in the slides was developed by:",
+            "options": {
+                "A": "Jack Lippes",
+                "B": "Graffenberg",
+                "C": "Alexander Fleming",
+                "D": "Louis Pasteur"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-129",
+            "question": "The Lippes Loop was developed by:",
+            "options": {
+                "A": "Graffenberg",
+                "B": "Jack Lippes",
+                "C": "Edward Jenner",
+                "D": "Robert Koch"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-130",
+            "question": "The Copper T 380A prevents pregnancy mainly by:",
+            "options": {
+                "A": "Releasing copper ions that reduce sperm motility and function",
+                "B": "Releasing insulin",
+                "C": "Increasing ovulation",
+                "D": "Stimulating sperm movement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-131",
+            "question": "Copper ions affect the environment of the:",
+            "options": {
+                "A": "Uterus and fallopian tubes",
+                "B": "Kidneys and bladder",
+                "C": "Liver and pancreas",
+                "D": "Brain and spinal cord"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-132",
+            "question": "One advantage of the Copper T IUCD is that it:",
+            "options": {
+                "A": "Requires daily attention",
+                "B": "Is effective immediately after insertion",
+                "C": "Contains oestrogen",
+                "D": "Prevents all STIs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-133",
+            "question": "The Copper T IUCD may be used as emergency contraception when inserted within:",
+            "options": {
+                "A": "24 hours only",
+                "B": "Five days of unprotected sex",
+                "C": "One month",
+                "D": "Six months"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-134",
+            "question": "Which of the following is an advantage of the Copper T IUCD?",
+            "options": {
+                "A": "It has no hormonal component",
+                "B": "It causes permanent infertility",
+                "C": "It prevents HIV",
+                "D": "It requires daily medication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-135",
+            "question": "One disadvantage of the Copper T IUCD is that it:",
+            "options": {
+                "A": "Requires a trained provider for insertion and removal",
+                "B": "Cannot be used by any woman",
+                "C": "Always causes infertility",
+                "D": "Must be taken orally"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-136",
+            "question": "Which of the following may occur after Copper T insertion?",
+            "options": {
+                "A": "Increased menstrual bleeding and cramping",
+                "B": "Permanent absence of menstruation in every user",
+                "C": "Increased ovulation",
+                "D": "Complete loss of fertility"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-137",
+            "question": "Which of the following is a potential health risk of IUCD use?",
+            "options": {
+                "A": "Uterine perforation",
+                "B": "Diabetes in every user",
+                "C": "Kidney failure in every user",
+                "D": "Permanent blindness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-138",
+            "question": "Before IUCD insertion, the healthcare provider should be reasonably sure that the woman is:",
+            "options": {
+                "A": "Pregnant",
+                "B": "Not pregnant",
+                "C": "Menopausal in every case",
+                "D": "Infertile"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-139",
+            "question": "According to the slides, IUCD insertion may be performed within how many days from the beginning of the last menstrual period?",
+            "options": {
+                "A": "Three days",
+                "B": "Five days",
+                "C": "Seven days",
+                "D": "Fourteen days"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-140",
+            "question": "Which of the following is an indication for IUCD removal?",
+            "options": {
+                "A": "The woman wants another child",
+                "B": "The woman wants to continue the method",
+                "C": "The woman has no complaints",
+                "D": "The woman is satisfied with the method"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-141",
+            "question": "The hormonal IUCD releases:",
+            "options": {
+                "A": "Levonorgestrel",
+                "B": "Copper ions only",
+                "C": "Insulin",
+                "D": "Prolactin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-142",
+            "question": "One benefit of the levonorgestrel intrauterine system is that it may:",
+            "options": {
+                "A": "Increase menstrual bleeding",
+                "B": "Reduce menstrual bleeding and cramps",
+                "C": "Cause permanent infertility",
+                "D": "Protect against HIV"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-143",
+            "question": "Barrier methods prevent pregnancy mainly by:",
+            "options": {
+                "A": "Preventing sperm from reaching the egg",
+                "B": "Suppressing all reproductive hormones",
+                "C": "Removing the ovaries",
+                "D": "Stopping menstruation permanently"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-144",
+            "question": "Which of the following is classified as a mechanical barrier method?",
+            "options": {
+                "A": "Male condom",
+                "B": "Combined pill",
+                "C": "DMPA",
+                "D": "Implant"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-145",
+            "question": "Which of the following is classified as a chemical barrier method?",
+            "options": {
+                "A": "Diaphragm",
+                "B": "Cervical cap",
+                "C": "Spermicide",
+                "D": "Male condom"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-146",
+            "question": "The male condom is placed over the:",
+            "options": {
+                "A": "Flaccid penis after intercourse",
+                "B": "Erect penis before sexual contact",
+                "C": "Scrotum",
+                "D": "Cervix"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-147",
+            "question": "The male condom should be unrolled:",
+            "options": {
+                "A": "Only halfway down the penis",
+                "B": "All the way to the base of the erect penis",
+                "C": "After ejaculation",
+                "D": "Before the penis becomes erect"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-148",
+            "question": "After ejaculation, the man should withdraw while holding the condom at its base to prevent:",
+            "options": {
+                "A": "Ovulation",
+                "B": "Slipping or spillage",
+                "C": "Menstruation",
+                "D": "Fertilisation of an already implanted embryo"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-149",
+            "question": "Which lubricant is recommended for latex condoms?",
+            "options": {
+                "A": "Petroleum jelly",
+                "B": "Edible oil",
+                "C": "Water-based lubricant",
+                "D": "Cooking oil"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-150",
+            "question": "The GATHER counselling technique stands for:",
+            "options": {
+                "A": "Greet, Ask, Tell, Help, Explain, Return visit/Refer",
+                "B": "Guide, Assess, Treat, Help, Examine, Record",
+                "C": "Greet, Advise, Test, Help, Educate, Refer",
+                "D": "Guide, Ask, Teach, Help, Evaluate, Review"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-151",
+            "question": "The two major surgical methods of contraception are:",
+            "options": {
+                "A": "Vasectomy and bilateral tubal ligation",
+                "B": "IUCD and implants",
+                "C": "Diaphragm and cervical cap",
+                "D": "DMPA and Noristerat"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-152",
+            "question": "Surgical sterilisation is generally classified as which type of contraception?",
+            "options": {
+                "A": "Natural and temporary",
+                "B": "Permanent",
+                "C": "Barrier",
+                "D": "Fertility awareness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-153",
+            "question": "Vasectomy is a surgical procedure performed on the:",
+            "options": {
+                "A": "Female reproductive system",
+                "B": "Male reproductive system",
+                "C": "Uterus",
+                "D": "Ovaries"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-154",
+            "question": "During vasectomy, which structures are cut and sealed?",
+            "options": {
+                "A": "Fallopian tubes",
+                "B": "Ureters",
+                "C": "Vasa deferentia",
+                "D": "Seminal vesicles"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-155",
+            "question": "The main purpose of vasectomy is to prevent:",
+            "options": {
+                "A": "Production of testosterone",
+                "B": "Sperm from entering the semen",
+                "C": "Production of seminal fluid",
+                "D": "Erection of the penis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-156",
+            "question": "After vasectomy, another contraceptive method should be used until:",
+            "options": {
+                "A": "The wound has healed",
+                "B": "The man has had one ejaculation",
+                "C": "Semen analysis confirms the absence of sperm",
+                "D": "Menstruation occurs"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-157",
+            "question": "According to the slides, sterility after vasectomy is usually confirmed by semen testing of:",
+            "options": {
+                "A": "One sample immediately after surgery",
+                "B": "Two ejaculated semen samples, usually around three months after the procedure",
+                "C": "Blood samples after one week",
+                "D": "Urine samples after six months"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-158",
+            "question": ". Bilateral tubal ligation prevents pregnancy by:",
+            "options": {
+                "A": "Blocking or disrupting the fallopian tubes",
+                "B": "Removing the cervix",
+                "C": "Preventing sperm production",
+                "D": "Suppressing prolactin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-159",
+            "question": "Which of the following is an important nursing responsibility before surgical sterilisation?",
+            "options": {
+                "A": "Provide information about its permanent nature and obtain informed consent",
+                "B": "Promise that reversal will always be successful",
+                "C": "Force the client to accept the procedure",
+                "D": "Avoid discussing alternative methods"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-160",
+            "question": "Which statement about surgical sterilisation is correct?",
+            "options": {
+                "A": "It protects against HIV",
+                "B": "It is a temporary contraceptive method",
+                "C": "It does not protect against sexually transmitted infections",
+                "D": "It always causes loss of sexual ability"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-161",
+            "question": "A couple visits the family-planning clinic because they want to delay their next pregnancy for three years. The nurse explains that family planning allows couples to make informed decisions about the number and spacing of children. Which is the main goal of family planning?",
+            "options": {
+                "A": "To prevent all future pregnancies",
+                "B": "To help individuals and couples decide freely on the number and spacing of children",
+                "C": "To encourage every woman to use hormonal contraception",
+                "D": "To stop menstruation permanently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-162",
+            "question": "A woman prefers a method that does not involve drugs, devices or surgery. The nurse teaches her to identify the fertile and infertile periods of her menstrual cycle. Which category of family-planning method is being discussed?",
+            "options": {
+                "A": "Surgical method",
+                "B": "Hormonal method",
+                "C": "Natural method",
+                "D": "Intrauterine method"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-163",
+            "question": "A woman has menstrual cycles of different lengths. She wants to use the calendar method but has not kept records of her previous cycles. What should the nurse advise?",
+            "options": {
+                "A": "Start counting from the day she visits the clinic",
+                "B": "Record her menstrual cycles over several months before estimating her fertile period",
+                "C": "Avoid intercourse only during menstruation",
+                "D": "Use the calendar method without keeping records"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-164",
+            "question": "A client using the calendar method becomes pregnant after ovulating earlier than expected. Which limitation of the method best explains this situation?",
+            "options": {
+                "A": "It requires a device inside the uterus",
+                "B": "Ovulation can occur earlier or later than predicted",
+                "C": "It prevents cervical mucus production",
+                "D": "It causes permanent infertility"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-165",
+            "question": "A woman wants to use the basal body temperature method. She asks when she should take her temperature for accurate tracking. What should the nurse advise?",
+            "options": {
+                "A": "Immediately after exercise",
+                "B": "Every evening before sleeping",
+                "C": "Every morning immediately after waking, before getting out of bed",
+                "D": "Only when she notices vaginal discharge"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-166",
+            "question": "A woman notices that her cervical mucus has become thin, clear, slippery and stretchy. What does this observation suggest?",
+            "options": {
+                "A": "She is approaching ovulation and may be in her fertile period",
+                "B": "She has entered menopause",
+                "C": "She is definitely pregnant",
+                "D": "She is in the infertile period throughout the month"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-167",
+            "question": "A woman is learning the sympto-thermal method. The nurse explains that it combines observations of cervical mucus with which other indicator?",
+            "options": {
+                "A": "Blood pressure and pulse",
+                "B": "Basal body temperature",
+                "C": "Body weight and height",
+                "D": "Urine colour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-168",
+            "question": "A couple uses cycle beads to identify days when pregnancy is more likely. What is the main purpose of the beads?",
+            "options": {
+                "A": "To release hormones that prevent ovulation",
+                "B": "To help track the menstrual cycle and identify potentially fertile days",
+                "C": "To detect sexually transmitted infections",
+                "D": "To prevent sperm from entering the vagina"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-169",
+            "question": "A mother has a four-month-old baby, has not resumed menstruation and breastfeeds exclusively, including at night. Which method is she using?",
+            "options": {
+                "A": "Calendar method",
+                "B": "Lactational amenorrhoea method",
+                "C": "Withdrawal method",
+                "D": "Copper IUCD"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-170",
+            "question": "A mother using LAM begins giving her six-month-old baby regular formula feeds. She has not resumed menstruation. What should the nurse explain?",
+            "options": {
+                "A": "LAM remains fully reliable until the child is one year old",
+                "B": "She should continue relying on LAM alone",
+                "C": "She no longer meets the breastfeeding criterion and should consider another contraceptive method",
+                "D": "Formula feeding increases the contraceptive effect of breastfeeding"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-171",
+            "question": "A breastfeeding mother asks why frequent suckling can delay ovulation. Which hormone is mainly stimulated by breastfeeding and contributes to this effect?",
+            "options": {
+                "A": "Insulin",
+                "B": "Prolactin",
+                "C": "Thyroxine",
+                "D": "Cortisol"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-172",
+            "question": "A couple uses withdrawal as their only contraceptive method. The woman becomes pregnant despite her partner withdrawing before ejaculation. Which explanation is most appropriate?",
+            "options": {
+                "A": "Withdrawal always prevents fertilisation",
+                "B": "Sperm-containing fluid may enter the vagina before ejaculation, and withdrawal may be poorly timed",
+                "C": "Withdrawal permanently changes ovulation",
+                "D": "The method works only during menstruation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-173",
+            "question": "A woman asks for a contraceptive method that can also reduce her risk of acquiring sexually transmitted infections. Which option should the nurse recommend?",
+            "options": {
+                "A": "Male condom",
+                "B": "Calendar method",
+                "C": "Injectable contraceptive",
+                "D": "Copper IUCD"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-174",
+            "question": "During counselling, a client says her partner puts on a condom only after genital contact has started. What should the nurse explain?",
+            "options": {
+                "A": "A condom is needed only at ejaculation",
+                "B": "The condom should be worn before genital contact or intercourse begins",
+                "C": "The condom should be removed before ejaculation",
+                "D": "A condom is effective even when used only after ejaculation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-175",
+            "question": "A man removes a condom after intercourse but fails to hold its base while withdrawing. What problem is he increasing the risk of?",
+            "options": {
+                "A": "Improved contraceptive protection",
+                "B": "Condom slipping and semen spillage",
+                "C": "Permanent infertility",
+                "D": "Increased hormone production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-176",
+            "question": "A couple asks whether they can use a male condom and a female condom simultaneously for extra protection. What should the nurse advise?",
+            "options": {
+                "A": "Yes, because using both always doubles protection",
+                "B": "Yes, but only during menstruation",
+                "C": "No, because friction between them may cause slipping or tearing",
+                "D": "No, because both methods contain hormones"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-177",
+            "question": "A woman prefers a barrier method that is inserted into the vagina and positioned over the cervix. Which method is appropriate?",
+            "options": {
+                "A": "Contraceptive implant",
+                "B": "Diaphragm",
+                "C": "Injectable contraceptive",
+                "D": "Vasectomy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-178",
+            "question": "A woman inserts her diaphragm more than two hours before intercourse. According to the lecture guidance, what should she do?",
+            "options": {
+                "A": "Remove it permanently",
+                "B": "Insert additional spermicide before intercourse",
+                "C": "Take an emergency contraceptive pill immediately",
+                "D": "Replace it with an IUCD"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-179",
+            "question": "A woman using a diaphragm asks how long it should remain in place after the final act of intercourse. Which instruction matches the lecture?",
+            "options": {
+                "A": "Remove it immediately",
+                "B": "Leave it for six to eight hours after the final intercourse",
+                "C": "Leave it for seven days",
+                "D": "Leave it in place for one month"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-180",
+            "question": "A woman uses spermicide as her only contraceptive method. During counselling, the nurse explains that it is less reliable when used alone. What is the main reason?",
+            "options": {
+                "A": "It permanently damages the uterus",
+                "B": "It has a relatively high pregnancy failure rate when used alone",
+                "C": "It prevents menstruation completely",
+                "D": "It causes ovulation every month"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-181",
+            "question": "A woman wants a contraceptive method that suppresses ovulation and is taken by mouth every day. Which method is most appropriate?",
+            "options": {
+                "A": "Combined oral contraceptive pill",
+                "B": "Copper IUCD",
+                "C": "Diaphragm",
+                "D": "Vasectomy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-182",
+            "question": "A client taking combined oral contraceptive pills reports nausea, headache and breast tenderness. What should the nurse recognise these symptoms as?",
+            "options": {
+                "A": "Possible side effects of hormonal contraception",
+                "B": "Evidence of permanent infertility",
+                "C": "Signs that the pill has failed in every case",
+                "D": "Expected symptoms of an IUCD"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-183",
+            "question": "Before providing combined oral contraceptive pills, the nurse reviews the client's medical history and measures her blood pressure. Why is this important?",
+            "options": {
+                "A": "To determine the colour of the pill packet",
+                "B": "To assess whether the method is suitable and identify possible health risks",
+                "C": "To confirm that she is infertile",
+                "D": "To determine the sex of her next child"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-184",
+            "question": "A woman frequently forgets to take her contraceptive pill every day. She wants a method that does not require daily attention. Which option would best meet her preference?",
+            "options": {
+                "A": "Daily combined pill",
+                "B": "Contraceptive implant",
+                "C": "Calendar method",
+                "D": "Withdrawal method"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-185",
+            "question": "A woman receives DMPA at the family-planning clinic. She asks when she should return for another injection. What should the nurse explain based on the lecture?",
+            "options": {
+                "A": "Every month",
+                "B": "Every two months",
+                "C": "Every three months",
+                "D": "Every twelve months"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-186",
+            "question": "A woman using DMPA reports that her monthly bleeding has become irregular and later stopped. What is the most appropriate nursing response?",
+            "options": {
+                "A": "Explain that menstrual changes, including amenorrhoea, can occur with DMPA",
+                "B": "Tell her that she has definitely become pregnant",
+                "C": "Advise her that the injection has caused permanent infertility",
+                "D": "Tell her to take another injection immediately"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-187",
+            "question": "A woman plans to become pregnant shortly after stopping injectable contraception. Which information is important for the nurse to provide?",
+            "options": {
+                "A": "Fertility always returns immediately after the last injection",
+                "B": "Return of fertility may be delayed after stopping DMPA",
+                "C": "DMPA causes permanent sterility in most women",
+                "D": "Pregnancy is impossible after using injectables"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-188",
+            "question": "A woman wants a long-acting, reversible contraceptive method placed under the skin of her upper arm. Which method should the nurse discuss?",
+            "options": {
+                "A": "Diaphragm",
+                "B": "Implant",
+                "C": "Copper IUCD",
+                "D": "Female condom"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-189",
+            "question": "A woman with a contraceptive implant complains of irregular bleeding. What should the nurse do first?",
+            "options": {
+                "A": "Remove the implant without assessment",
+                "B": "Explain that irregular bleeding can occur and assess her concerns",
+                "C": "Tell her that she must stop all contraception",
+                "D": "Advise her to use two implants"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-190",
+            "question": "A woman wants her contraceptive implant removed because she wishes to become pregnant. What should the nurse explain?",
+            "options": {
+                "A": "Implant removal requires a trained healthcare provider",
+                "B": "She should remove it herself at home",
+                "C": "It cannot be removed until menopause",
+                "D": "Removal always requires major abdominal surgery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-191",
+            "question": "A woman wants a long-acting, reversible method that contains no hormones. Which method is most suitable?",
+            "options": {
+                "A": "Combined oral contraceptive",
+                "B": "DMPA injection",
+                "C": "Copper IUCD",
+                "D": "Hormonal implant"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-192",
+            "question": "A woman with a Copper T IUCD reports heavier menstrual bleeding and mild cramps after insertion. What should the nurse explain?",
+            "options": {
+                "A": "These may occur as side effects of a copper IUCD, particularly after insertion",
+                "B": "The IUCD has definitely perforated her uterus",
+                "C": "The device is now permanently ineffective",
+                "D": "She must be pregnant"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-193",
+            "question": "A woman wants emergency contraception after unprotected intercourse five days ago. She is interested in a non-hormonal method. Which option may be considered according to the lecture?",
+            "options": {
+                "A": "Copper IUCD",
+                "B": "Contraceptive implant",
+                "C": "DMPA injection",
+                "D": "Diaphragm alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-194",
+            "question": "A woman with an active reproductive tract infection requests insertion of a copper IUCD. What is the most appropriate nursing action?",
+            "options": {
+                "A": "Proceed immediately without assessment",
+                "B": "Explain that current active RTI/STI is a reason not to insert the IUCD at that time and arrange appropriate assessment and care",
+                "C": "Tell her that IUCDs treat reproductive tract infections",
+                "D": "Insert two IUCDs instead of one"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-195",
+            "question": "A woman with a hormonal intrauterine system reports that her menstrual bleeding has become lighter and her cramps have reduced. Which hormone is responsible for this effect?",
+            "options": {
+                "A": "Oestrogen",
+                "B": "Levonorgestrel",
+                "C": "Prolactin",
+                "D": "Oxytocin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-196",
+            "question": "A woman who has an IUCD inserted asks whether it will protect her from HIV and other sexually transmitted infections. What should the nurse tell her?",
+            "options": {
+                "A": "Yes, it protects against all STIs",
+                "B": "It protects against HIV but not other STIs",
+                "C": "No, she may need condoms for STI protection",
+                "D": "It protects only during menstruation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FP-197",
+            "question": "A woman reports unprotected intercourse and a problem with her usual contraceptive method. She visits the clinic seeking a way to reduce the risk of pregnancy. Which service should the nurse discuss?",
+            "options": {
+                "A": "Emergency contraception",
+                "B": "Surgical sterilisation",
+                "C": "Menopause treatment",
+                "D": "Fertility treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FP-198",
+            "question": "A couple who have completed their family request a permanent contraceptive method for the man. The nurse explains that the procedure involves cutting and sealing the tubes that carry sperm. What is the procedure called?",
+            "options": {
+                "A": "Bilateral tubal ligation",
+                "B": "Vasectomy",
+                "C": "IUCD insertion",
+                "D": "Orchidectomy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-199",
+            "question": "A man has undergone vasectomy and asks whether he can stop using other contraceptive methods immediately. What should the nurse explain according to the lecture?",
+            "options": {
+                "A": "Yes, vasectomy prevents sperm from entering semen immediately",
+                "B": "No, backup contraception is needed until sterility is confirmed by semen testing",
+                "C": "He should use an IUCD for the rest of his life",
+                "D": "Vasectomy protects against sexually transmitted infections"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FP-200",
+            "question": "A woman visits a family-planning clinic for the first time. The nurse greets her, asks about her needs, explains available methods, helps her choose, explains how to use the method and arranges a return visit. Which counselling approach is being used?",
+            "options": {
+                "A": "SOAP",
+                "B": "GATHER",
+                "C": "APGAR",
+                "D": "RACE"
+            },
+            "answer": "B"
+        }
+    ]
+}

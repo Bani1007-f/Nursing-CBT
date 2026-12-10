@@ -14,7 +14,17 @@ const app = express();
 const PORT = process.env.PORT || 3000;
 const DATA_DIR = path.join(__dirname, "data");
 
+const nodemailer = require("nodemailer");
 
+const transporter = nodemailer.createTransport({
+    host: "smtp.gmail.com",
+    port: 587,
+    secure: false,
+    auth: {
+        user: process.env.EMAIL_USER,
+        pass: process.env.EMAIL_APP_PASSWORD
+    }
+});
 // ============================================
 // MIDDLEWARE
 // ============================================
@@ -1940,19 +1950,31 @@ function loadQuestionsFromFiles(
 // CLEAN QUESTION
 // ============================================
 
-function cleanQuestion(question, filePath, index) {
-  const fileName = path.basename(filePath, path.extname(filePath));
+function cleanQuestion(
+    question,
+    filePath = "uploaded-questions.json",
+    index = 0
+) {
+    const safeFilePath =
+        typeof filePath === "string" && filePath.trim()
+            ? filePath
+            : "uploaded-questions.json";
 
-  // Keep an existing ID if one exists
-  const existingId =
-    question.id ??
-    question.ID ??
-    question.Id ??
-    null;
+    const fileName = path.basename(
+        safeFilePath,
+        path.extname(safeFilePath)
+    );
 
-  const id = existingId
-    ? String(existingId).trim()
-    : `${slugify(fileName)}-${index + 1}`;
+    // Keep an existing ID if one exists
+    const existingId =
+        question.id ??
+        question.ID ??
+        question.Id ??
+        null;
+
+    const id = existingId
+        ? String(existingId).trim()
+        : `${slugify(fileName)}-${index + 1}`;
 
   // Support both lowercase JSON and Excel-style uppercase fields
   const questionText =
@@ -2431,8 +2453,12 @@ if (
 ) {
 
     validQuestions.push(
-        cleanQuestion(normalizedQuestion)
-    );
+    cleanQuestion(
+        normalizedQuestion,
+        req.file?.originalname || "uploaded-questions.json",
+        index
+    )
+);
 
 }
 
@@ -4246,7 +4272,7 @@ app.post(
 
 app.post("/api/auth/forgot-password", async (req, res) => {
     const genericMessage =
-        "If an account exists with that email, a password reset link will be sent shortly.";
+        "If an account exists with that email, a password reset link will be sent shortly. Please check your spam folder if you do not see it in your inbox.";
 
     try {
         const email =
@@ -4304,7 +4330,7 @@ app.post("/api/auth/forgot-password", async (req, res) => {
 
         const baseUrl = process.env.APP_BASE_URL;
 
-        if (!baseUrl || !process.env.RESEND_API_KEY || !process.env.EMAIL_FROM) {
+        if (!baseUrl || !process.env.EMAIL_USER || !process.env.EMAIL_APP_PASSWORD || !process.env.EMAIL_FROM) {
             throw new Error("Password reset email configuration is missing.");
         }
 
@@ -4315,41 +4341,26 @@ app.post("/api/auth/forgot-password", async (req, res) => {
 
         resetUrl.searchParams.set("token", token);
 
-        // Send the email through Resend.
-        const emailResponse = await fetch(
-            "https://api.resend.com/emails",
-            {
-                method: "POST",
-                headers: {
-                    Authorization: `Bearer ${process.env.RESEND_API_KEY}`,
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify({
-                    from: process.env.EMAIL_FROM,
-                    to: [user.email],
-                    subject: "Reset your Nursing CBT password",
-                    html: `
-                        <div style="font-family: Arial, sans-serif; max-width: 600px; margin: auto; line-height: 1.6;">
-                            <h2>Password reset request</h2>
-                            <p>We received a request to reset your Nursing CBT account password.</p>
-                            <p>Click below to create a new password:</p>
-                            <p>
-                                <a href="${resetUrl.toString()}" style="display: inline-block; background: #2563eb; color: white; padding: 12px 20px; text-decoration: none; border-radius: 6px;">
-                                    Reset Password
-                                </a>
-                            </p>
-                            <p>This link expires in 30 minutes and can only be used once.</p>
-                            <p>If you did not request this, you can ignore this email.</p>
-                        </div>
-                    `
-                })
-            }
-        );
+        // Send the email through Gmail.
+        await transporter.sendMail({
+    from: process.env.EMAIL_FROM,
+    to: user.email,
+    subject: "Reset your Nursing CBT password",
+    html: `
+        <div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;line-height:1.6">
+            <h2>Password reset request</h2>
+            <p>We received a request to reset your Nursing CBT password.</p>
+            <p>Click below to choose a new password:</p>
+            <a href="${resetUrl.toString()}">
+                Reset Password
+            </a>
+            <p>This link expires in 30 minutes and can only be used once.</p>
+            <p>If you did not request this, ignore this email.</p>
+        </div>
+    `
+});
 
-        if (!emailResponse.ok) {
-            const errorText = await emailResponse.text();
-            throw new Error(`Resend email error: ${errorText}`);
-        }
+       
 
         return res.json({
             success: true,

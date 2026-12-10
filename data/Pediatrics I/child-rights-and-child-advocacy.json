@@ -1,0 +1,1109 @@
+{
+    "course": "pediatrics-i",
+    "topic": "Child Rights and Child Advocacy",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "CRACA-001",
+            "question": "Child rights are best described as:",
+            "options": {
+                "A": "Privileges given to wealthy children",
+                "B": "Basic rights and freedoms every child is entitled to",
+                "C": "Rights available only to schoolchildren",
+                "D": "Benefits provided only by parents"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-002",
+            "question": "Under Article 1 of the UNCRC, a child is generally defined as a person below:",
+            "options": {
+                "A": "16 years",
+                "B": "17 years",
+                "C": "18 years",
+                "D": "21 years"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CRACA-003",
+            "question": "In Nigeria, the Child Rights Act was enacted in:",
+            "options": {
+                "A": "1999",
+                "B": "2003",
+                "C": "2005",
+                "D": "2010"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-004",
+            "question": "The Child Rights Act 2003 primarily provides a framework for:",
+            "options": {
+                "A": "Controlling family income",
+                "B": "Protecting and promoting children's rights",
+                "C": "Regulating school examinations",
+                "D": "Controlling hospital employment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-005",
+            "question": "Which of the following is NOT a major category of child rights?",
+            "options": {
+                "A": "Survival",
+                "B": "Development",
+                "C": "Protection",
+                "D": "Punishment"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CRACA-006",
+            "question": "Which right belongs to the survival category?",
+            "options": {
+                "A": "Right to life",
+                "B": "Right to vote",
+                "C": "Right to employment",
+                "D": "Right to own a business"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-007",
+            "question": "The right to education belongs mainly to:",
+            "options": {
+                "A": "Survival rights",
+                "B": "Developmental rights",
+                "C": "Protection rights",
+                "D": "Economic rights"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-008",
+            "question": "Protection against child trafficking is classified under:",
+            "options": {
+                "A": "Participation rights",
+                "B": "Survival rights",
+                "C": "Protection rights",
+                "D": "Developmental rights"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CRACA-009",
+            "question": "The right of a child to express an opinion belongs to:",
+            "options": {
+                "A": "Participation rights",
+                "B": "Survival rights",
+                "C": "Economic rights",
+                "D": "Reproductive rights"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-010",
+            "question": "Which of the following is a major principle of the UNCRC?",
+            "options": {
+                "A": "Discrimination",
+                "B": "Best interests of the child",
+                "C": "Adult dominance",
+                "D": "Financial independence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-011",
+            "question": "How many widely recognised general principles guide the UNCRC?",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Six"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CRACA-012",
+            "question": "Non-discrimination means that:",
+            "options": {
+                "A": "Only healthy children deserve care",
+                "B": "Every child should enjoy rights without unfair discrimination",
+                "C": "Children from wealthy homes receive priority",
+                "D": "Children with disabilities have fewer rights"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-013",
+            "question": "The principle of best interests requires that:",
+            "options": {
+                "A": "Parents must always make every decision",
+                "B": "The child's welfare must be a primary consideration",
+                "C": "The hospital must prioritise financial benefits",
+                "D": "Children must make all decisions independently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-014",
+            "question": "The right to life, survival and development is covered by Article:",
+            "options": {
+                "A": "2",
+                "B": "3",
+                "C": "6",
+                "D": "12"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CRACA-015",
+            "question": "Article 2 of the UNCRC deals with:",
+            "options": {
+                "A": "Non-discrimination",
+                "B": "Education",
+                "C": "Privacy",
+                "D": "Health"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-016",
+            "question": "Which article requires the child's best interests to be a primary consideration?",
+            "options": {
+                "A": "Article 1",
+                "B": "Article 3",
+                "C": "Article 6",
+                "D": "Article 9"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-017",
+            "question": "Article 4 places responsibility on governments to:",
+            "options": {
+                "A": "Implement children's rights",
+                "B": "Provide free houses to every family",
+                "C": "Employ every child",
+                "D": "Allow child labour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-018",
+            "question": "Article 5 recognises:",
+            "options": {
+                "A": "Parental guidance consistent with the child's evolving capacities",
+                "B": "The right to punish children without limits",
+                "C": "The right to child employment",
+                "D": "The right to deny education"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-019",
+            "question": "Which article addresses birth registration, name, nationality and parental care?",
+            "options": {
+                "A": "Article 6",
+                "B": "Article 7",
+                "C": "Article 8",
+                "D": "Article 12"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-020",
+            "question": "Article 8 protects the child's:",
+            "options": {
+                "A": "Identity",
+                "B": "Right to employment",
+                "C": "Right to vote",
+                "D": "Right to marry"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-021",
+            "question": "Article 9 deals with:",
+            "options": {
+                "A": "Separation from parents and the child's best interests",
+                "B": "Child labour",
+                "C": "Sexual exploitation",
+                "D": "Access to recreation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-022",
+            "question": "Which article protects the child's right to express views and be heard?",
+            "options": {
+                "A": "Article 10",
+                "B": "Article 12",
+                "C": "Article 16",
+                "D": "Article 18"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-023",
+            "question": "Article 16 of the UNCRC protects a child's right to:",
+            "options": {
+                "A": "Privacy",
+                "B": "Employment",
+                "C": "Punishment",
+                "D": "Political leadership"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-024",
+            "question": "Article 18 addresses:",
+            "options": {
+                "A": "Parental responsibilities and support for child-rearing",
+                "B": "Child trafficking",
+                "C": "Unlawful detention",
+                "D": "Freedom of religion only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-025",
+            "question": "Which article protects children against violence, abuse, neglect and maltreatment?",
+            "options": {
+                "A": "Article 16",
+                "B": "Article 18",
+                "C": "Article 19",
+                "D": "Article 23"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CRACA-026",
+            "question": "Article 20 provides special protection for children who:",
+            "options": {
+                "A": "Have no family environment",
+                "B": "Refuse to attend school",
+                "C": "Live in urban areas",
+                "D": "Have wealthy parents"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-027",
+            "question": "Article 23 addresses the rights and support needs of:",
+            "options": {
+                "A": "Children with disabilities",
+                "B": "Children who work",
+                "C": "Children who travel",
+                "D": "Children in private schools"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-028",
+            "question": "Which article recognises the child's right to the highest attainable standard of health?",
+            "options": {
+                "A": "Article 19",
+                "B": "Article 23",
+                "C": "Article 24",
+                "D": "Article 27"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CRACA-029",
+            "question": "Article 27 recognises the child's right to:",
+            "options": {
+                "A": "An adequate standard of living",
+                "B": "Political participation",
+                "C": "Employment",
+                "D": "Marriage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-030",
+            "question": "The right to education is protected under Article:",
+            "options": {
+                "A": "24",
+                "B": "27",
+                "C": "28",
+                "D": "31"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CRACA-031",
+            "question": "Article 31 protects the child's right to:",
+            "options": {
+                "A": "Rest, leisure, play and recreation",
+                "B": "Employment",
+                "C": "Political office",
+                "D": "Financial independence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-032",
+            "question": "Protection against economic exploitation and hazardous work is covered by:",
+            "options": {
+                "A": "Article 28",
+                "B": "Article 31",
+                "C": "Article 32",
+                "D": "Article 34"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CRACA-033",
+            "question": "Article 34 protects children against:",
+            "options": {
+                "A": "Sexual exploitation and sexual abuse",
+                "B": "Lack of school uniforms",
+                "C": "Family disagreement",
+                "D": "Poor examination results"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-034",
+            "question": "Which article requires measures to prevent abduction, sale and trafficking of children?",
+            "options": {
+                "A": "Article 32",
+                "B": "Article 34",
+                "C": "Article 35",
+                "D": "Article 37"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CRACA-035",
+            "question": "Article 42 requires states to:",
+            "options": {
+                "A": "Make the Convention widely known to adults and children",
+                "B": "Provide employment to children",
+                "C": "Allow children to vote",
+                "D": "Abolish parental guidance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-036",
+            "question": "Child advocacy refers to actions taken to:",
+            "options": {
+                "A": "Protect children's rights and promote their welfare",
+                "B": "Punish children who disobey",
+                "C": "Replace parental responsibilities completely",
+                "D": "Restrict children's participation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-037",
+            "question": "Which of the following is an important purpose of child advocacy?",
+            "options": {
+                "A": "Promoting children's interests in decisions affecting them",
+                "B": "Preventing children from expressing themselves",
+                "C": "Encouraging child labour",
+                "D": "Reducing access to education"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-038",
+            "question": "Which group can participate in child advocacy?",
+            "options": {
+                "A": "Nurses only",
+                "B": "Parents only",
+                "C": "Government officials only",
+                "D": "Nurses, parents, teachers and other concerned individuals"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CRACA-039",
+            "question": "A nurse who reports suspected child abuse is performing which role?",
+            "options": {
+                "A": "Child advocacy",
+                "B": "Financial management",
+                "C": "Entertainment",
+                "D": "Administration only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-040",
+            "question": "Which of the following is a warning sign of possible child abuse?",
+            "options": {
+                "A": "Unexplained repeated injuries",
+                "B": "Normal growth",
+                "C": "Good school attendance",
+                "D": "Regular immunisation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-041",
+            "question": "When a child's injuries do not match the explanation given by the caregiver, the nurse should:",
+            "options": {
+                "A": "Ignore the injuries",
+                "B": "Assess the situation and follow safeguarding procedures",
+                "C": "Immediately accuse the caregiver publicly",
+                "D": "Discharge the child"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-042",
+            "question": "Which of the following may indicate child neglect?",
+            "options": {
+                "A": "Severe malnutrition and untreated medical conditions",
+                "B": "Regular medical check-ups",
+                "C": "Adequate nutrition",
+                "D": "Appropriate clothing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-043",
+            "question": "The first responsibility of a nurse when abuse is suspected is to:",
+            "options": {
+                "A": "Ensure the child's immediate safety",
+                "B": "Interview the suspected abuser alone",
+                "C": "Publicly announce the case",
+                "D": "Send the child home immediately"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-044",
+            "question": "When a child discloses abuse, the nurse should:",
+            "options": {
+                "A": "Blame the child",
+                "B": "Listen calmly and avoid judgement",
+                "C": "Ignore the disclosure",
+                "D": "Promise that nobody will ever know"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-045",
+            "question": "Accurate documentation of suspected abuse should include:",
+            "options": {
+                "A": "Personal opinions only",
+                "B": "Objective findings and the child's statements",
+                "C": "Unverified rumours",
+                "D": "The nurse's assumptions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-046",
+            "question": "A nurse should report suspected child abuse through:",
+            "options": {
+                "A": "Appropriate safeguarding and reporting procedures",
+                "B": "Social media",
+                "C": "Unofficial community gossip",
+                "D": "Friends and neighbours"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-047",
+            "question": "Which of the following is NOT an appropriate nursing response to suspected abuse?",
+            "options": {
+                "A": "Ensuring immediate safety",
+                "B": "Documenting findings",
+                "C": "Conducting an unauthorised investigation",
+                "D": "Referring the child appropriately"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CRACA-048",
+            "question": "Informed consent refers to permission given after:",
+            "options": {
+                "A": "Adequate information has been provided and understood",
+                "B": "A nurse has completed treatment",
+                "C": "The child has been discharged",
+                "D": "A procedure has already started"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-049",
+            "question": "Assent in paediatric care refers to:",
+            "options": {
+                "A": "A child's affirmative agreement to participate in care",
+                "B": "Permission from the hospital director",
+                "C": "Refusal of all treatment",
+                "D": "Consent from an unrelated adult"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-050",
+            "question": "In routine paediatric care, informed consent is generally obtained from:",
+            "options": {
+                "A": "A legally authorised parent or guardian",
+                "B": "Any hospital visitor",
+                "C": "The child's schoolteacher",
+                "D": "Another patient"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-051",
+            "question": "In an emergency, necessary treatment should not be delayed when delay would:",
+            "options": {
+                "A": "Increase hospital workload",
+                "B": "Place the child's life or health at serious risk",
+                "C": "Require additional documentation",
+                "D": "Disturb the caregiver"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-052",
+            "question": "Confidentiality in paediatric care means:",
+            "options": {
+                "A": "Protecting the child's personal and health information",
+                "B": "Sharing all medical records publicly",
+                "C": "Refusing to communicate with parents",
+                "D": "Hiding information from every healthcare professional"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-053",
+            "question": "Confidentiality may be limited when:",
+            "options": {
+                "A": "There is suspected abuse or a serious safety concern",
+                "B": "A neighbour requests information",
+                "C": "A friend is curious",
+                "D": "A stranger asks politely"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-054",
+            "question": "A nurse who explains a procedure using language a child understands is promoting:",
+            "options": {
+                "A": "The right to information and participation",
+                "B": "Economic rights",
+                "C": "Employment rights",
+                "D": "The right to vote"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-055",
+            "question": "Providing respectful care to a child with a disability demonstrates:",
+            "options": {
+                "A": "Non-discrimination",
+                "B": "Neglect",
+                "C": "Exploitation",
+                "D": "Social isolation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-056",
+            "question": "Which of the following is a responsibility of a nurse in child advocacy?",
+            "options": {
+                "A": "Promoting access to healthcare",
+                "B": "Preventing immunisation",
+                "C": "Encouraging discrimination",
+                "D": "Ignoring safeguarding concerns"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-057",
+            "question": "A nurse educating parents about exclusive breastfeeding for the first six months is promoting:",
+            "options": {
+                "A": "Child health and welfare",
+                "B": "Child exploitation",
+                "C": "Social discrimination",
+                "D": "Child labour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-058",
+            "question": "Collaborating with social workers, teachers and doctors helps to provide:",
+            "options": {
+                "A": "Comprehensive support for children",
+                "B": "Financial competition",
+                "C": "Unnecessary separation",
+                "D": "Restricted healthcare"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-059",
+            "question": "Which of the following is a challenge to child rights protection in Nigeria?",
+            "options": {
+                "A": "Poverty",
+                "B": "Adequate healthcare resources",
+                "C": "Effective enforcement of laws",
+                "D": "Public awareness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-060",
+            "question": "Limited awareness of child rights may result in:",
+            "options": {
+                "A": "Children and parents not knowing where to seek help",
+                "B": "Better safeguarding",
+                "C": "Increased legal awareness",
+                "D": "Improved reporting"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-061",
+            "question": "Which factor may weaken child protection systems?",
+            "options": {
+                "A": "Effective reporting systems",
+                "B": "Fear and stigma surrounding reporting",
+                "C": "Professional training",
+                "D": "Public education"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-062",
+            "question": "One strategy for improving child rights protection is:",
+            "options": {
+                "A": "Strengthening child-protection and referral systems",
+                "B": "Discouraging reporting",
+                "C": "Reducing public education",
+                "D": "Ignoring harmful practices"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-063",
+            "question": "Which of the following is a role of government in protecting child rights?",
+            "options": {
+                "A": "Implementing relevant laws and policies",
+                "B": "Encouraging exploitation",
+                "C": "Preventing access to education",
+                "D": "Promoting discrimination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-064",
+            "question": "Child advocacy may involve promoting access to healthcare for children affected by:",
+            "options": {
+                "A": "Poverty and geographical isolation",
+                "B": "Wealth alone",
+                "C": "Good school performance",
+                "D": "Adequate family support"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-065",
+            "question": "The central message of child rights protection is that every child deserves:",
+            "options": {
+                "A": "Safe, respectful and equitable care",
+                "B": "Care based on family income",
+                "C": "Treatment based on social status",
+                "D": "Limited access to healthcare"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-066",
+            "question": "A nurse refuses to treat a child because the family is poor. Which principle has been violated?",
+            "options": {
+                "A": "Non-discrimination",
+                "B": "Participation",
+                "C": "Recreation",
+                "D": "Parental guidance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-067",
+            "question": "A critically ill child requires urgent treatment, but the caregiver is unavailable. What should the healthcare team do?",
+            "options": {
+                "A": "Delay treatment indefinitely",
+                "B": "Follow emergency protocols and applicable law to provide necessary treatment",
+                "C": "Discharge the child",
+                "D": "Wait until the next clinic day"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-068",
+            "question": "A 10-year-old child is about to undergo surgery. The nurse explains the procedure in simple language and listens to the child's concerns. Which principle is demonstrated?",
+            "options": {
+                "A": "Respect for the child's views",
+                "B": "Economic protection",
+                "C": "Child labour prevention",
+                "D": "Family separation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-069",
+            "question": "A nurse discovers repeated unexplained bruises on a child. What is the most appropriate action?",
+            "options": {
+                "A": "Ignore them",
+                "B": "Document findings and follow safeguarding procedures",
+                "C": "Accuse the parents publicly",
+                "D": "Send the child home without assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-070",
+            "question": "A child tells a nurse that an adult has been touching them inappropriately. The nurse should first:",
+            "options": {
+                "A": "Listen calmly and ensure the child's safety",
+                "B": "Ask the child why they allowed it",
+                "C": "Promise absolute secrecy",
+                "D": "Dismiss the statement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-071",
+            "question": "A hospital refuses immunisation to a child because of the family's ethnic background. Which right is violated?",
+            "options": {
+                "A": "Right to non-discrimination",
+                "B": "Right to recreation",
+                "C": "Right to privacy only",
+                "D": "Right to identity only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-072",
+            "question": "A nurse discusses a child's HIV status loudly in a hospital corridor where strangers can hear. Which right has been violated?",
+            "options": {
+                "A": "Right to privacy",
+                "B": "Right to education",
+                "C": "Right to recreation",
+                "D": "Right to nationality"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-073",
+            "question": "A child with a physical disability is excluded from a health programme. What should the nurse advocate for?",
+            "options": {
+                "A": "Equal access and appropriate support",
+                "B": "Permanent exclusion",
+                "C": "Separate treatment without assessment",
+                "D": "Denial of healthcare"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-074",
+            "question": "A 12-year-old is asked about their concerns before a treatment decision. This demonstrates:",
+            "options": {
+                "A": "Participation",
+                "B": "Exploitation",
+                "C": "Neglect",
+                "D": "Discrimination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-075",
+            "question": "A caregiver refuses necessary emergency treatment for a severely ill child. What should the nurse prioritise?",
+            "options": {
+                "A": "The child's best interests and applicable emergency procedures",
+                "B": "The caregiver's convenience alone",
+                "C": "Discharge without treatment",
+                "D": "Avoiding all communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-076",
+            "question": "A nurse notices that a child has not received routine immunisations because the family lives far from the clinic. The nurse should:",
+            "options": {
+                "A": "Advocate for access and facilitate referral",
+                "B": "Blame the family",
+                "C": "Ignore the situation",
+                "D": "Refuse future care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-077",
+            "question": "A child is forced to work long hours in a dangerous environment instead of attending school. Which article is most relevant?",
+            "options": {
+                "A": "Article 32",
+                "B": "Article 7",
+                "C": "Article 16",
+                "D": "Article 28"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-078",
+            "question": "A child is being sexually exploited by an adult. Which article specifically addresses this issue?",
+            "options": {
+                "A": "Article 24",
+                "B": "Article 34",
+                "C": "Article 31",
+                "D": "Article 12"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CRACA-079",
+            "question": "A child is abducted and sold to another person. Which article is particularly relevant?",
+            "options": {
+                "A": "Article 35",
+                "B": "Article 3",
+                "C": "Article 8",
+                "D": "Article 27"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-080",
+            "question": "A child is kept in detention unlawfully and subjected to cruel treatment. Which article provides protection?",
+            "options": {
+                "A": "Article 37",
+                "B": "Article 7",
+                "C": "Article 18",
+                "D": "Article 28"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-081",
+            "question": "A child who has suffered abuse needs rehabilitation and reintegration. Which article addresses this?",
+            "options": {
+                "A": "Article 39",
+                "B": "Article 12",
+                "C": "Article 16",
+                "D": "Article 24"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-082",
+            "question": "A nurse advocates for a child whose parents cannot afford essential medicines. This is an example of:",
+            "options": {
+                "A": "Promoting access to healthcare",
+                "B": "Economic exploitation",
+                "C": "Non-therapeutic communication",
+                "D": "Family discrimination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-083",
+            "question": "A school-aged child asks why an injection is necessary. The best nursing response is to:",
+            "options": {
+                "A": "Explain honestly in age-appropriate language",
+                "B": "Tell the child to remain silent",
+                "C": "Ignore the question",
+                "D": "Threaten the child"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-084",
+            "question": "A nurse learns that a child is being neglected but decides not to report because the family is influential. What has the nurse failed to do?",
+            "options": {
+                "A": "Fulfil safeguarding responsibilities",
+                "B": "Maintain recreation",
+                "C": "Promote employment",
+                "D": "Support discrimination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-085",
+            "question": "A child is separated from their parents because of a safety concern. Decisions about the separation should primarily consider:",
+            "options": {
+                "A": "The child's best interests",
+                "B": "The neighbours' opinions",
+                "C": "The hospital's financial interests",
+                "D": "The parents' social status"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-086",
+            "question": "A nurse involves a child's parents in treatment planning and also considers the child's views. This promotes:",
+            "options": {
+                "A": "Appropriate family involvement and child participation",
+                "B": "Child neglect",
+                "C": "Economic exploitation",
+                "D": "Unlawful detention"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-087",
+            "question": "A child is denied access to school because of a disability. Which article is relevant to the right to education?",
+            "options": {
+                "A": "Article 28",
+                "B": "Article 35",
+                "C": "Article 16",
+                "D": "Article 8"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-088",
+            "question": "A child is denied adequate food and safe accommodation. Which right is most directly affected?",
+            "options": {
+                "A": "Right to an adequate standard of living",
+                "B": "Right to privacy",
+                "C": "Right to identity",
+                "D": "Right to participation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-089",
+            "question": "A nurse organises a community campaign to educate parents about child abuse and neglect. This is an example of:",
+            "options": {
+                "A": "Child advocacy",
+                "B": "Child exploitation",
+                "C": "Punitive discipline",
+                "D": "Medical confidentiality breach"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-090",
+            "question": "A hospital invites parents and children to contribute to decisions about improving paediatric services. This promotes:",
+            "options": {
+                "A": "Participation and advocacy",
+                "B": "Discrimination",
+                "C": "Neglect",
+                "D": "Child labour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-091",
+            "question": "A child without a stable family environment is placed under special protection and assistance. Which article is relevant?",
+            "options": {
+                "A": "Article 20",
+                "B": "Article 31",
+                "C": "Article 2",
+                "D": "Article 42"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-092",
+            "question": "A nurse helps a child victim of trafficking access medical and social welfare services. The nurse is promoting:",
+            "options": {
+                "A": "Protection and rehabilitation",
+                "B": "Economic exploitation",
+                "C": "Unlawful detention",
+                "D": "Discrimination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-093",
+            "question": "A child is prevented from playing and resting because they are forced to work at home all day. Which article is relevant?",
+            "options": {
+                "A": "Article 31",
+                "B": "Article 24",
+                "C": "Article 7",
+                "D": "Article 16"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-094",
+            "question": "A parent refuses to provide a child with appropriate healthcare because of personal beliefs. The nurse should:",
+            "options": {
+                "A": "Educate the parent and advocate for the child's health and best interests",
+                "B": "Ignore the child's condition",
+                "C": "Publicly shame the parent",
+                "D": "Stop all communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-095",
+            "question": "A child is given the opportunity to express their opinion during a family health meeting. Which article supports this?",
+            "options": {
+                "A": "Article 12",
+                "B": "Article 19",
+                "C": "Article 27",
+                "D": "Article 32"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-096",
+            "question": "A nurse reports a suspected case of trafficking to the appropriate authorities. This action supports:",
+            "options": {
+                "A": "Article 35",
+                "B": "Article 5",
+                "C": "Article 7",
+                "D": "Article 28"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-097",
+            "question": "A child who has experienced abuse is receiving psychological support and rehabilitation. This is consistent with:",
+            "options": {
+                "A": "Article 39",
+                "B": "Article 2",
+                "C": "Article 7",
+                "D": "Article 18"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-098",
+            "question": "A government conducts public education programmes to inform children and adults about the UNCRC. Which article supports this?",
+            "options": {
+                "A": "Article 42",
+                "B": "Article 3",
+                "C": "Article 9",
+                "D": "Article 23"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-099",
+            "question": "A nurse advocates for improved immunisation services in a rural community. Which right is being promoted?",
+            "options": {
+                "A": "Right to health",
+                "B": "Right to employment",
+                "C": "Right to privacy only",
+                "D": "Right to nationality"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CRACA-100",
+            "question": "A nurse works with parents, teachers, doctors and social workers to protect a vulnerable child. This demonstrates:",
+            "options": {
+                "A": "Collaborative child advocacy",
+                "B": "Social discrimination",
+                "C": "Family neglect",
+                "D": "Non-therapeutic communication"
+            },
+            "answer": "A"
+        }
+    ]
+}

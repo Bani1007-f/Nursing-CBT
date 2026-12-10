@@ -1,0 +1,1307 @@
+{
+    "course": "mch-i",
+    "topic": "Introduction to Midwifery",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "ITM-001",
+            "question": "Midwifery is regarded as the cornerstone of which area of nursing?",
+            "options": {
+                "A": "Medical-surgical nursing",
+                "B": "Maternal and child health nursing",
+                "C": "Psychiatric nursing",
+                "D": "Community rehabilitation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-002",
+            "question": "Midwifery plays a crucial role in which additional area of healthcare?",
+            "options": {
+                "A": "Public and community health",
+                "B": "Orthopaedic surgery",
+                "C": "Dental health",
+                "D": "Occupational therapy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-003",
+            "question": "Midwifery originally developed as a natural response to the need for assistance during:",
+            "options": {
+                "A": "Childhood immunization",
+                "B": "Childbirth",
+                "C": "Menopause",
+                "D": "Family planning"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-004",
+            "question": "The traditional practice of midwifery was mainly associated with:",
+            "options": {
+                "A": "Assisting women during childbirth",
+                "B": "Performing major surgeries",
+                "C": "Treating childhood infections",
+                "D": "Managing adult chronic diseases"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-005",
+            "question": "Historically, childbirth usually took place in:",
+            "options": {
+                "A": "Specialist surgical theatres",
+                "B": "Rural settings and homes",
+                "C": "Intensive care units",
+                "D": "Medical laboratories"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-006",
+            "question": "The early history of midwifery is particularly associated with which ancient civilizations?",
+            "options": {
+                "A": "Greece, Rome and Egypt",
+                "B": "China, Japan and India",
+                "C": "Nigeria, Ghana and Kenya",
+                "D": "France, Germany and Spain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-007",
+            "question": "What was commonly used by early midwives to assist women during labour?",
+            "options": {
+                "A": "Antibiotics",
+                "B": "Herbal remedies and medicines",
+                "C": "Modern anaesthetic agents",
+                "D": "Blood transfusions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-008",
+            "question": "Skilled midwifery practice first started among which ancient people, according to the lecture notes?",
+            "options": {
+                "A": "Greeks",
+                "B": "Egyptians",
+                "C": "Romans",
+                "D": "Persians"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-009",
+            "question": "Skilled midwifery spread from Egypt to:",
+            "options": {
+                "A": "Mesopotamia",
+                "B": "Australia",
+                "C": "North America",
+                "D": "Scandinavia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-010",
+            "question": "Midwifery was legally recognized in Mesopotamia under the:",
+            "options": {
+                "A": "Code of Hammurabi",
+                "B": "Hippocratic Oath",
+                "C": "Geneva Convention",
+                "D": "Florence Nightingale Pledge"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-011",
+            "question": "Why was early midwifery not considered a global practice?",
+            "options": {
+                "A": "There were no childbirth complications",
+                "B": "There was no formal training",
+                "C": "Women did not give birth at home",
+                "D": "Herbal medicines were unavailable"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-012",
+            "question": "Which ancient figures were associated with the advancement of midwifery in Greece and Rome?",
+            "options": {
+                "A": "Hippocrates and Uranus",
+                "B": "William Harvey and Simpson",
+                "C": "Orem and Roy",
+                "D": "Freud and Erikson"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-013",
+            "question": "What did ancient Greek and Roman practitioners use to guide midwifery practice?",
+            "options": {
+                "A": "Cultural systems, physical support and herbal medicines",
+                "B": "Electronic fetal monitoring",
+                "C": "Modern surgical techniques",
+                "D": "Antibiotics and blood products"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-014",
+            "question": "During the Middle Ages, midwifery remained predominantly:",
+            "options": {
+                "A": "Male-dominated",
+                "B": "Female-dominated",
+                "C": "Hospital-based",
+                "D": "University-based"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-015",
+            "question": "Which major limitation affected midwifery during the Middle Ages?",
+            "options": {
+                "A": "Excessive use of technology",
+                "B": "Lack of formal training",
+                "C": "Too many professional organizations",
+                "D": "Excessive licensing requirements"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-016",
+            "question": "What major change occurred during the 17th and 18th centuries?",
+            "options": {
+                "A": "Midwifery became completely obsolete",
+                "B": "Physicians increasingly assumed childbirth roles",
+                "C": "Home deliveries became illegal everywhere",
+                "D": "Midwives stopped assisting women"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-017",
+            "question": "The increasing involvement of physicians in childbirth contributed to the:",
+            "options": {
+                "A": "Medicalization of childbirth",
+                "B": "Elimination of antenatal care",
+                "C": "Disappearance of obstetrics",
+                "D": "Abandonment of hospital care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-018",
+            "question": "Which century witnessed the widespread introduction of formal midwifery training and licensure examinations?",
+            "options": {
+                "A": "16th century",
+                "B": "17th century",
+                "C": "18th century",
+                "D": "19th century"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ITM-019",
+            "question": "The 20th century brought the establishment of:",
+            "options": {
+                "A": "Formal professional bodies",
+                "B": "Herbal medicine as the only treatment",
+                "C": "Home delivery as the only practice",
+                "D": "Informal apprenticeship as the only training"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-020",
+            "question": "According to the lecture notes, the global standard for midwifery was organized in:",
+            "options": {
+                "A": "1902",
+                "B": "1912",
+                "C": "1922",
+                "D": "1947"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITM-021",
+            "question": "Which organization is abbreviated as ICM?",
+            "options": {
+                "A": "International Council of Medicine",
+                "B": "International Confederation of Midwives",
+                "C": "International Committee of Mothers",
+                "D": "Institute of Clinical Midwifery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-022",
+            "question": "Modern midwives contribute significantly to:",
+            "options": {
+                "A": "Hospital care, public health and maternal and child health nursing",
+                "B": "Surgery alone",
+                "C": "Laboratory diagnosis alone",
+                "D": "Pharmaceutical manufacturing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-023",
+            "question": "The midwifery definition given by ICM describes a midwife as someone who has successfully completed:",
+            "options": {
+                "A": "Any general nursing course",
+                "B": "A recognized midwifery educational programme",
+                "C": "A short first-aid course",
+                "D": "An informal apprenticeship only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-024",
+            "question": "According to the ICM definition, a midwife must acquire the qualifications required to be:",
+            "options": {
+                "A": "A hospital administrator",
+                "B": "Registered and/or legally licensed to practise midwifery",
+                "C": "A medical laboratory scientist",
+                "D": "A specialist surgeon"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-025",
+            "question": "Which organizations adopted and ratified the ICM definition of a midwife, according to the lecture notes?",
+            "options": {
+                "A": "FIGO and WHO",
+                "B": "UNICEF and UNESCO",
+                "C": "NANNM and NMCN",
+                "D": "ICN and Red Cross"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-026",
+            "question": "According to the WHO definition, the midwife's special responsibility includes caring for women during:",
+            "options": {
+                "A": "Childhood and adolescence only",
+                "B": "Pregnancy, labour and postpartum period",
+                "C": "Menopause and old age only",
+                "D": "Surgery and rehabilitation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-027",
+            "question": "A midwife is expected to identify abnormalities and:",
+            "options": {
+                "A": "Manage every complication independently",
+                "B": "Call for assistance when needed",
+                "C": "Discharge the woman immediately",
+                "D": "Avoid referring the patient"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-028",
+            "question": "The term Anglo-Saxon 'midwife' means:",
+            "options": {
+                "A": "Woman who delivers babies",
+                "B": "With-woman",
+                "C": "Mother of women",
+                "D": "Female physician"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-029",
+            "question": "The old French term 'leveuse' and German term 'hebamme' refer to the function of:",
+            "options": {
+                "A": "Receiving the child",
+                "B": "Prescribing medicines",
+                "C": "Performing caesarean sections",
+                "D": "Examining the placenta"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-030",
+            "question": "The later French term 'sagefemme' implies:",
+            "options": {
+                "A": "Wise-woman",
+                "B": "Childbirth assistant only",
+                "C": "Female surgeon",
+                "D": "Hospital nurse"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-031",
+            "question": "Traditionally, midwives were commonly consulted about fertility, female ailments and:",
+            "options": {
+                "A": "Care of the newborn",
+                "B": "Orthopaedic injuries",
+                "C": "Adult psychiatric disorders",
+                "D": "Dental diseases"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-032",
+            "question": "Hippocrates was referred to as the father of:",
+            "options": {
+                "A": "Modern medicine",
+                "B": "Modern psychology",
+                "C": "Modern nursing administration",
+                "D": "Modern genetics"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-033",
+            "question": "According to the lecture notes, Hippocrates initiated a form of training for:",
+            "options": {
+                "A": "Surgeons",
+                "B": "Midwives",
+                "C": "Pharmacists",
+                "D": "Physiotherapists"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-034",
+            "question": "During the pre-training era, labour attendants included priests, medicine men and:",
+            "options": {
+                "A": "University lecturers",
+                "B": "Women elders",
+                "C": "Laboratory technicians",
+                "D": "Hospital administrators"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-035",
+            "question": "Ignorance of sterility and the onset of infection during the pre-training era contributed to:",
+            "options": {
+                "A": "Reduced maternal mortality",
+                "B": "Numerous infant deaths",
+                "C": "Elimination of puerperal fever",
+                "D": "Increased professional regulation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-036",
+            "question": "Who contributed to the introduction of midwifery in France and taught students to recognize abnormalities in labour?",
+            "options": {
+                "A": "Ambrose Paré",
+                "B": "William Smellie",
+                "C": "James Young Simpson",
+                "D": "William Harvey"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-037",
+            "question": "Who was one of Ambrose Paré's reputable midwives and wrote a book on Midwife Practice?",
+            "options": {
+                "A": "Louis Bougeris",
+                "B": "Mary Slessor",
+                "C": "Queen Charlotte",
+                "D": "Ramona Mercer"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-038",
+            "question": "Modern midwifery teaching in England is associated with:",
+            "options": {
+                "A": "William Smellie",
+                "B": "Sigmund Freud",
+                "C": "Dorothea Orem",
+                "D": "Sister Callista Roy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-039",
+            "question": "In what year did teaching of midwives commence in England under William Smellie?",
+            "options": {
+                "A": "1702",
+                "B": "1726",
+                "C": "1739",
+                "D": "1902"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-040",
+            "question": "The first maternity hospital in Britain mentioned in the lecture notes was:",
+            "options": {
+                "A": "Royal Maternity Hospital",
+                "B": "Queen Charlotte's Hospital",
+                "C": "Simpson Memorial Hospital",
+                "D": "Central Maternity Hospital"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-041",
+            "question": "In which year was Queen Charlotte's Hospital built?",
+            "options": {
+                "A": "1726",
+                "B": "1733",
+                "C": "1739",
+                "D": "1902"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITM-042",
+            "question": "Who studied and taught midwifery during the second century?",
+            "options": {
+                "A": "Soranus of Ephesus",
+                "B": "William Harvey",
+                "C": "Ambrose Paré",
+                "D": "James Young Simpson"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-043",
+            "question": "The first book of midwifery based on Soranus' efforts was published in Germany in:",
+            "options": {
+                "A": "1513",
+                "B": "1540",
+                "C": "1620",
+                "D": "1733"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-044",
+            "question": "In which year was the first midwifery book mentioned in the lecture notes translated into English?",
+            "options": {
+                "A": "1513",
+                "B": "1540",
+                "C": "1726",
+                "D": "1739"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-045",
+            "question": "Who discovered the circulatory system and studied blood and its functions?",
+            "options": {
+                "A": "William Harvey",
+                "B": "William Smellie",
+                "C": "Edmund Chapman",
+                "D": "Hendrick Vein Devinter"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-046",
+            "question": "William Harvey was also a specialist in:",
+            "options": {
+                "A": "Embryology",
+                "B": "Psychiatry",
+                "C": "Anaesthesiology",
+                "D": "Gynaecological surgery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-047",
+            "question": "Who invented the first midwifery forceps according to the lecture notes?",
+            "options": {
+                "A": "Chamberlain",
+                "B": "Ambrose Paré",
+                "C": "William Smellie",
+                "D": "Edmund Chapman"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-048",
+            "question": "Who disclosed the secret knowledge of the Chamberlain forceps to others?",
+            "options": {
+                "A": "James Young Simpson",
+                "B": "Smellie Lovsette",
+                "C": "William Harvey",
+                "D": "Soranus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-049",
+            "question": "Who first described the Chamberlain forceps in 1733?",
+            "options": {
+                "A": "Edmund Chapman",
+                "B": "William Smellie",
+                "C": "Ambrose Paré",
+                "D": "Hendrick Vein Devinter"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-050",
+            "question": "France Murphie is credited in the lecture notes with discovering the mechanism of:",
+            "options": {
+                "A": "Puerperal fever and breech",
+                "B": "Placental circulation",
+                "C": "Ovulation and menstruation",
+                "D": "Lactation and breastfeeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-051",
+            "question": "Which procedure involves separation of the pubic bone during labour?",
+            "options": {
+                "A": "Episiotomy",
+                "B": "Symphysiotomy",
+                "C": "Hysterectomy",
+                "D": "Amniotomy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-052",
+            "question": "Who advocated suturing of perineal tears according to the lecture notes?",
+            "options": {
+                "A": "France Murphie",
+                "B": "William Harvey",
+                "C": "Sigmund Freud",
+                "D": "Hippocrates"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-053",
+            "question": "Who described the use of pelvic bones?",
+            "options": {
+                "A": "Hendrick Vein Devinter",
+                "B": "William Smellie",
+                "C": "Ambrose Paré",
+                "D": "Edmund Chapman"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-054",
+            "question": "Who first used chloroform to relieve pain during labour?",
+            "options": {
+                "A": "Sir James Young Simpson",
+                "B": "Dr J. W. Ballantyne",
+                "C": "William Harvey",
+                "D": "Soranus of Ephesus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-055",
+            "question": "Which British queen benefited from the use of chloroform for pain relief during labour?",
+            "options": {
+                "A": "Queen Elizabeth I",
+                "B": "Queen Victoria",
+                "C": "Queen Charlotte",
+                "D": "Queen Mary"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-056",
+            "question": "Dr J. W. Ballantyne is regarded as the father of:",
+            "options": {
+                "A": "Antenatal care",
+                "B": "Modern surgery",
+                "C": "Psychotherapy",
+                "D": "Neonatal resuscitation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-057",
+            "question": "Before the arrival of missionaries in Nigeria, midwifery was mainly practised by:",
+            "options": {
+                "A": "Registered hospital midwives",
+                "B": "Grandmothers and native doctors",
+                "C": "Medical consultants",
+                "D": "Public health inspectors"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-058",
+            "question": "Which traditional practices were used for difficult and habitual abortions in pre-missionary Nigeria?",
+            "options": {
+                "A": "Ultrasound and medication",
+                "B": "Magic, incantations and juju medicine",
+                "C": "Caesarean section",
+                "D": "Blood transfusion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-059",
+            "question": "In traditional Nigerian beliefs described in the notes, twins were regarded as:",
+            "options": {
+                "A": "Signs of prosperity everywhere",
+                "B": "Bad omens",
+                "C": "Evidence of infertility",
+                "D": "A common medical complication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-060",
+            "question": "What happened to the first twin in some traditional practices when twins were being delivered?",
+            "options": {
+                "A": "The twin was immediately breastfed",
+                "B": "The twin was left on the floor until the second arrived",
+                "C": "The twin was taken to hospital",
+                "D": "The twin was immediately vaccinated"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-061",
+            "question": "Which three factors contributed to harmful traditional practices described in the lecture notes?",
+            "options": {
+                "A": "Poverty, unemployment and malnutrition",
+                "B": "Ignorance, superstitious belief and illiteracy",
+                "C": "Infection, hypertension and diabetes",
+                "D": "Education, training and awareness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-062",
+            "question": "Which missionary worked to save twins and preached against their killing in Nigeria?",
+            "options": {
+                "A": "Florence Nightingale",
+                "B": "Mary Slessor",
+                "C": "Queen Charlotte",
+                "D": "Louis Bougeris"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-063",
+            "question": "The early missionaries contributed to Nigerian midwifery mainly through:",
+            "options": {
+                "A": "Discouraging all formal education",
+                "B": "Initiating midwifery practice and training",
+                "C": "Replacing midwives with traditional healers",
+                "D": "Stopping maternal healthcare services"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-064",
+            "question": "In which year did the first two Nigerian girls qualify in Great Britain as midwives?",
+            "options": {
+                "A": "1902",
+                "B": "1912",
+                "C": "1925",
+                "D": "1927"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-065",
+            "question": "Who were the first two Nigerian girls mentioned in the lecture notes to qualify as midwives in Great Britain?",
+            "options": {
+                "A": "Mrs Pregino and Mrs Franklin",
+                "B": "Lore Green and Abimbola Gibson",
+                "C": "Mrs Franklin and Mrs Adebesi",
+                "D": "Mary Slessor and Abimbola Gibson"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-066",
+            "question": "In which year did three more Nigerian women qualify as midwives?",
+            "options": {
+                "A": "1912",
+                "B": "1920",
+                "C": "1925",
+                "D": "1931"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITM-067",
+            "question": "Midwifery training in Nigeria commenced in:",
+            "options": {
+                "A": "1912",
+                "B": "1925",
+                "C": "1927",
+                "D": "1931"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITM-068",
+            "question": "Who led the commencement of midwifery training in Nigeria?",
+            "options": {
+                "A": "Rev. W. F. Mellor",
+                "B": "William Smellie",
+                "C": "Dr J. W. Ballantyne",
+                "D": "Sir James Young Simpson"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-069",
+            "question": "Where did midwifery training in Nigeria commence under Rev. W. F. Mellor?",
+            "options": {
+                "A": "Masseys Street Dispensary",
+                "B": "Ijebu Ode African Hospital",
+                "C": "Queen Charlotte's Hospital",
+                "D": "Royal Maternity Hospital"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-070",
+            "question": "In what year was the first Midwives Ordinance published in Nigeria?",
+            "options": {
+                "A": "1927",
+                "B": "1930",
+                "C": "1931",
+                "D": "1947"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITM-071",
+            "question": "The Midwives Board of Nigeria held its first meeting in:",
+            "options": {
+                "A": "1926-12-31",
+                "B": "1931-05-10",
+                "C": "1947-11-30",
+                "D": "1968-02-29"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-072",
+            "question": "Midwives trained at Masseys Street Dispensary were registered as:",
+            "options": {
+                "A": "Grade 1 midwives",
+                "B": "Grade 2 midwives",
+                "C": "Student midwives",
+                "D": "Auxiliary nurses"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-073",
+            "question": "Midwives trained abroad were registered as:",
+            "options": {
+                "A": "Grade 1 midwives",
+                "B": "Grade 2 midwives",
+                "C": "Grade 3 midwives",
+                "D": "Unlicensed practitioners"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-074",
+            "question": "The Midwives Board maintained two registers until approximately:",
+            "options": {
+                "A": "1947",
+                "B": "1957",
+                "C": "1968/1969",
+                "D": "1979/1980"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITM-075",
+            "question": "Which ordinance created the Midwives Board in Nigeria?",
+            "options": {
+                "A": "Midwives Ordinance of 1930",
+                "B": "Nursing Ordinance of 1947",
+                "C": "NMCN Decree of 1979",
+                "D": "Midwives Act of 1902"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-076",
+            "question": "The Nursing Council was established separately in:",
+            "options": {
+                "A": "1930",
+                "B": "1931",
+                "C": "1947",
+                "D": "1977"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITM-077",
+            "question": "The Nursing and Midwifery Council of Nigeria (NMCN) was formed in:",
+            "options": {
+                "A": "1947",
+                "B": "1968",
+                "C": "1977",
+                "D": "1979"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ITM-078",
+            "question": "The NMCN was formed through which decree?",
+            "options": {
+                "A": "Decree No. 89",
+                "B": "Decree No. 12",
+                "C": "Decree No. 143",
+                "D": "Decree No. 45"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-079",
+            "question": "Which organization was established in 1977 as the primary union for the welfare and advocacy of nurses and midwives in Nigeria?",
+            "options": {
+                "A": "NMCN",
+                "B": "NANNM",
+                "C": "ICM",
+                "D": "WHO"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-080",
+            "question": "What is the full meaning of NANNM?",
+            "options": {
+                "A": "National Association of Nigerian Nurses and Midwives",
+                "B": "Nigerian Academy of Nursing and Neonatal Medicine",
+                "C": "National Association of Nursing and Medical Management",
+                "D": "Nigerian Association of Midwifery and Medical Nurses"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-081",
+            "question": "Ethics is primarily concerned with:",
+            "options": {
+                "A": "Financial management",
+                "B": "Moral rules and principles governing behaviour",
+                "C": "Physical development",
+                "D": "Hospital construction"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-082",
+            "question": "Ethics can be described as rules or principles that govern:",
+            "options": {
+                "A": "Professional salaries",
+                "B": "Right conduct",
+                "C": "Medical equipment",
+                "D": "Patient admission"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-083",
+            "question": "The three levels of ethics include meta-ethics, ethical theory and:",
+            "options": {
+                "A": "Clinical ethics",
+                "B": "Practical ethics",
+                "C": "Legal ethics",
+                "D": "Social ethics"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-084",
+            "question": "Which level of ethics examines the deeper philosophy of concepts such as right and wrong?",
+            "options": {
+                "A": "Practical ethics",
+                "B": "Meta-ethics",
+                "C": "Ethical theory",
+                "D": "Applied law"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-085",
+            "question": "Ethical theory aims to:",
+            "options": {
+                "A": "Establish mechanisms for problem-solving",
+                "B": "Eliminate professional accountability",
+                "C": "Replace professional training",
+                "D": "Prevent patient participation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-086",
+            "question": "Which level of ethics involves putting moral philosophy into practice?",
+            "options": {
+                "A": "Meta-ethics",
+                "B": "Ethical theory",
+                "C": "Practical ethics",
+                "D": "Theoretical philosophy"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITM-087",
+            "question": "Which ethical principle requires healthcare professionals to take responsibility for their actions and decisions?",
+            "options": {
+                "A": "Justice",
+                "B": "Accountability",
+                "C": "Autonomy",
+                "D": "Confidentiality"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-088",
+            "question": "Beneficence refers to the obligation to:",
+            "options": {
+                "A": "Do good and promote the patient's wellbeing",
+                "B": "Avoid documenting care",
+                "C": "Maintain professional secrecy at all costs",
+                "D": "Treat patients according to wealth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-089",
+            "question": "Non-maleficence means:",
+            "options": {
+                "A": "Respecting cultural differences",
+                "B": "Avoiding harm to patients",
+                "C": "Allowing patients to refuse all information",
+                "D": "Distributing resources unequally"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-090",
+            "question": "Which ethical principle protects private patient information?",
+            "options": {
+                "A": "Justice",
+                "B": "Confidentiality",
+                "C": "Beneficence",
+                "D": "Accountability"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-091",
+            "question": "Justice in healthcare primarily involves:",
+            "options": {
+                "A": "Fairness and equitable treatment",
+                "B": "Personal preference",
+                "C": "Concealing medical errors",
+                "D": "Avoiding patient consent"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-092",
+            "question": "Autonomy refers to the patient's right to:",
+            "options": {
+                "A": "Make informed decisions about their own care",
+                "B": "Receive treatment without explanation",
+                "C": "Avoid all professional advice",
+                "D": "Demand confidential information about others"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-093",
+            "question": "A code of ethics is best described as:",
+            "options": {
+                "A": "A hospital financial document",
+                "B": "A public declaration of the beliefs and values of a profession",
+                "C": "A list of hospital employees",
+                "D": "A medical prescription guide"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-094",
+            "question": "The ICM International Code of Ethics for Midwives was revised and reconfirmed in May 1999 in:",
+            "options": {
+                "A": "London, England",
+                "B": "Manila, Philippines",
+                "C": "Cairo, Egypt",
+                "D": "Lagos, Nigeria"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-095",
+            "question": "One major aim of the ICM is to improve the standard of care provided to:",
+            "options": {
+                "A": "Doctors and hospital administrators",
+                "B": "Women, babies and families",
+                "C": "Pharmaceutical companies",
+                "D": "Medical students only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-096",
+            "question": "The ICM Code of Ethics recognizes women as persons with:",
+            "options": {
+                "A": "Financial obligations only",
+                "B": "Human rights",
+                "C": "Limited decision-making ability",
+                "D": "No responsibility for healthcare choices"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-097",
+            "question": "Under midwives' relationships, midwives should respect a woman's:",
+            "options": {
+                "A": "Informed right of choice",
+                "B": "Financial status",
+                "C": "Educational background only",
+                "D": "Family's decisions above her own"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-098",
+            "question": "Midwives should support women's right to participate actively in:",
+            "options": {
+                "A": "Hospital administration",
+                "B": "Decisions about their care",
+                "C": "Staff recruitment",
+                "D": "Medical equipment purchasing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-099",
+            "question": "According to the ICM Code, midwives should work with other health professionals and refer women when:",
+            "options": {
+                "A": "The woman asks for a different midwife",
+                "B": "Care exceeds their competencies",
+                "C": "The hospital becomes busy",
+                "D": "The woman has no financial support"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-100",
+            "question": "The practice of midwifery requires care that respects:",
+            "options": {
+                "A": "Cultural diversity",
+                "B": "Only urban lifestyles",
+                "C": "Only religious beliefs",
+                "D": "Only hospital policies"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-101",
+            "question": "Which of the following is an important responsibility of midwives under the ICM Code?",
+            "options": {
+                "A": "Discouraging professional development",
+                "B": "Achieving personal, intellectual and professional growth",
+                "C": "Avoiding collaboration",
+                "D": "Restricting health education"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-102",
+            "question": "Midwives are expected to hold client information in confidence to protect the right to:",
+            "options": {
+                "A": "Employment",
+                "B": "Privacy",
+                "C": "Financial support",
+                "D": "Hospital admission"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-103",
+            "question": "Midwives are accountable for their decisions and actions and:",
+            "options": {
+                "A": "The related outcomes of care",
+                "B": "The patient's financial decisions",
+                "C": "All hospital policies",
+                "D": "The actions of every family member"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-104",
+            "question": "Which responsibility involves participating in the development and implementation of health policies?",
+            "options": {
+                "A": "Professional responsibility of midwives",
+                "B": "Personal financial responsibility",
+                "C": "Traditional birth attendance",
+                "D": "Hospital housekeeping"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-105",
+            "question": "Advancement of midwifery knowledge can occur through:",
+            "options": {
+                "A": "Peer review and research",
+                "B": "Avoiding formal education",
+                "C": "Restricting professional discussions",
+                "D": "Replacing evidence with assumptions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-106",
+            "question": "Which ethical principle is violated when a midwife discloses a patient's private information without justification?",
+            "options": {
+                "A": "Justice",
+                "B": "Confidentiality",
+                "C": "Beneficence",
+                "D": "Autonomy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-107",
+            "question": "Accepting a bribe that leads to preferential treatment of a patient violates the principle of:",
+            "options": {
+                "A": "Integrity and justice",
+                "B": "Autonomy only",
+                "C": "Beneficence only",
+                "D": "Confidentiality only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-108",
+            "question": "A midwife who provides appropriate care, observes the patient accurately and keeps proper records is fulfilling the:",
+            "options": {
+                "A": "Duty of care",
+                "B": "Right to strike",
+                "C": "Right to refuse documentation",
+                "D": "Principle of isolation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-109",
+            "question": "Which of the following is a potential legal issue in midwifery practice?",
+            "options": {
+                "A": "Proper documentation",
+                "B": "Informed consent",
+                "C": "Malpractice or negligence",
+                "D": "Patient education"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITM-110",
+            "question": "Performing an intervention without obtaining the patient's permission may constitute:",
+            "options": {
+                "A": "Beneficence",
+                "B": "Lack of informed consent",
+                "C": "Justice",
+                "D": "Professional development"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-111",
+            "question": "Saying something that damages a patient's reputation may constitute:",
+            "options": {
+                "A": "Defamation",
+                "B": "Autonomy",
+                "C": "Beneficence",
+                "D": "Accountability"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-112",
+            "question": "Which of the following is an ethical issue in intersectoral collaboration?",
+            "options": {
+                "A": "Fair resource distribution",
+                "B": "Professional development",
+                "C": "Health promotion",
+                "D": "Continuity of care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-113",
+            "question": "One major benefit of intersectoral collaboration in maternal and child health is that it:",
+            "options": {
+                "A": "Increases duplication of services",
+                "B": "Reduces maternal and child mortality",
+                "C": "Discourages referrals",
+                "D": "Limits continuity of care"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-114",
+            "question": "Which of the following is a challenge to intersectoral collaboration?",
+            "options": {
+                "A": "Good communication",
+                "B": "Fair information sharing",
+                "C": "Poor communication",
+                "D": "Professional training"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITM-115",
+            "question": "Which strategy can help overcome challenges in intersectoral collaboration?",
+            "options": {
+                "A": "Withholding information",
+                "B": "Intersectoral meetings and ward rounds",
+                "C": "Avoiding family-centred communication",
+                "D": "Encouraging unhealthy competition"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-116",
+            "question": "A midwife must be able to independently manage normal pregnancy, normal labour and puerperium while recognizing deviations and:",
+            "options": {
+                "A": "Refusing referrals",
+                "B": "Promptly referring when necessary",
+                "C": "Discharging all patients",
+                "D": "Avoiding further assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITM-117",
+            "question": "Which of the following is a source of law relevant to midwifery?",
+            "options": {
+                "A": "Statutory law",
+                "B": "Traditional rumours",
+                "C": "Personal opinions",
+                "D": "Informal agreements only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITM-118",
+            "question": "Which of the following is a way a midwife can protect herself legally?",
+            "options": {
+                "A": "Avoiding documentation",
+                "B": "Practising beyond her competence",
+                "C": "Following clinical guidelines and documenting thoroughly",
+                "D": "Refusing to seek assistance"
+            },
+            "answer": "C"
+        }
+    ]
+}

@@ -1,0 +1,4629 @@
+{
+    "course": "mch-i",
+    "topic": "Labour (Part II)",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "L(I-001",
+            "question": "The physiological processes in the first stage of labour involve uterine action and:",
+            "options": {
+                "A": "Placental action",
+                "B": "Mechanical actions",
+                "C": "Respiratory actions",
+                "D": "Digestive actions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-002",
+            "question": "Fundal dominance refers to the fact that each uterine contraction:",
+            "options": {
+                "A": "Starts at the cervix and moves upwards",
+                "B": "Starts in the fundus and spreads across and downwards",
+                "C": "Starts in the lower uterine segment",
+                "D": "Begins simultaneously in the vagina"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-003",
+            "question": "During fundal dominance, uterine contractions are most intense and last longest in the:",
+            "options": {
+                "A": "Cervix",
+                "B": "Lower uterine segment",
+                "C": "Fundus",
+                "D": "Vagina"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-004",
+            "question": "During a uterine contraction, the peak is reached:",
+            "options": {
+                "A": "Only at the fundus",
+                "B": "Only at the cervix",
+                "C": "Simultaneously over the whole uterus",
+                "D": "Only in the lower uterine segment"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-005",
+            "question": "Fundal dominance assists labour by allowing the cervix to:",
+            "options": {
+                "A": "Close",
+                "B": "Dilate",
+                "C": "Become thicker",
+                "D": "Move upwards permanently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-006",
+            "question": "Uterine contractions also lead to further fetal:",
+            "options": {
+                "A": "Extension and elevation",
+                "B": "Flexion and descent",
+                "C": "Abduction and rotation",
+                "D": "Retraction and elevation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-007",
+            "question": "Polarity in labour refers to the neuromuscular harmony between the:",
+            "options": {
+                "A": "Uterus and placenta",
+                "B": "Upper and lower uterine segments",
+                "C": "Cervix and vagina",
+                "D": "Bladder and uterus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-008",
+            "question": "During polarity, the upper uterine segment:",
+            "options": {
+                "A": "Contracts strongly and retracts",
+                "B": "Relaxes completely",
+                "C": "Dilates without contracting",
+                "D": "Remains inactive"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-009",
+            "question": "During polarity, the lower uterine segment:",
+            "options": {
+                "A": "Contracts strongly and closes",
+                "B": "Contracts slightly and dilates",
+                "C": "Retracts more strongly than the upper segment",
+                "D": "Remains rigid"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-010",
+            "question": "Labour may be inhibited when there is:",
+            "options": {
+                "A": "Adequate polarity",
+                "B": "Neuromuscular disharmony",
+                "C": "Normal fundal dominance",
+                "D": "Effective uterine retraction"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-011",
+            "question": "Retraction is a unique property of which muscle?",
+            "options": {
+                "A": "Skeletal muscle",
+                "B": "Uterine muscle",
+                "C": "Cardiac muscle",
+                "D": "Smooth muscle of the intestine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-012",
+            "question": "Retraction occurs when uterine muscle fibres:",
+            "options": {
+                "A": "Return completely to their original length after contraction",
+                "B": "Retain some shortening after contraction",
+                "C": "Become permanently relaxed",
+                "D": "Stop responding to contractions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-013",
+            "question": "As a result of retraction, the upper uterine segment becomes progressively:",
+            "options": {
+                "A": "Longer and thinner",
+                "B": "Shorter and thicker",
+                "C": "Wider and softer",
+                "D": "Shorter and thinner"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-014",
+            "question": "The uterine cavity gradually diminishes during labour because of:",
+            "options": {
+                "A": "Retraction",
+                "B": "Cervical mucus production",
+                "C": "Placental growth",
+                "D": "Increased amniotic fluid"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-015",
+            "question": "The uterus is functionally divided into:",
+            "options": {
+                "A": "Three segments",
+                "B": "Upper and lower segments",
+                "C": "Anterior and posterior segments",
+                "D": "Fundal and cervical cavities"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-016",
+            "question": "The longitudinal muscle fibres of the uterus:",
+            "options": {
+                "A": "Relax and lengthen",
+                "B": "Contract and retract",
+                "C": "Remain inactive",
+                "D": "Prevent cervical dilation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-017",
+            "question": "The longitudinal muscle fibres pull on the:",
+            "options": {
+                "A": "Circular muscle fibres in the lower uterine segment",
+                "B": "Placental cotyledons",
+                "C": "Vaginal muscles",
+                "D": "Bladder wall"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-018",
+            "question": "The division between the upper and lower uterine segments is called the:",
+            "options": {
+                "A": "Cervical ring",
+                "B": "Retraction ring",
+                "C": "Pelvic ring",
+                "D": "Inguinal ring"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-019",
+            "question": "The retraction ring is referred to as Bandl's ring when it:",
+            "options": {
+                "A": "Disappears after labour",
+                "B": "Becomes visible during labour",
+                "C": "Forms at the placental site",
+                "D": "Appears after delivery of the placenta"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-020",
+            "question": "Bandl's ring is mostly seen in cases of:",
+            "options": {
+                "A": "Normal labour",
+                "B": "Obstructed labour",
+                "C": "Preterm labour only",
+                "D": "False labour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-021",
+            "question": "Effacement of the cervix refers to:",
+            "options": {
+                "A": "Enlargement of the cervical opening",
+                "B": "Thinning of the cervix and shortening of the cervical canal",
+                "C": "Descent of the fetal head",
+                "D": "Separation of the placenta"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-022",
+            "question": "The normal length of the cervical canal before effacement is approximately:",
+            "options": {
+                "A": "0.5–1 cm",
+                "B": "2–3 cm",
+                "C": "4–5 cm",
+                "D": "6–7 cm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-023",
+            "question": "Complete effacement results in the cervical canal being:",
+            "options": {
+                "A": "Lengthened",
+                "B": "Obliterated",
+                "C": "Closed with thick edges",
+                "D": "Divided into two openings"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-024",
+            "question": "In a primigravida, cervical dilation usually starts:",
+            "options": {
+                "A": "Before effacement",
+                "B": "After complete effacement",
+                "C": "Before the onset of contractions",
+                "D": "After delivery of the baby"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-025",
+            "question": "In a multigravida, effacement and dilation generally occur:",
+            "options": {
+                "A": "Simultaneously",
+                "B": "Only after full dilation",
+                "C": "Separately, with dilation first",
+                "D": "After delivery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-026",
+            "question": "Cervical dilation is the enlargement of the:",
+            "options": {
+                "A": "Internal os only",
+                "B": "External os",
+                "C": "Vaginal opening",
+                "D": "Pelvic inlet"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-027",
+            "question": "Full cervical dilation at term is approximately:",
+            "options": {
+                "A": "4 cm",
+                "B": "6 cm",
+                "C": "8 cm",
+                "D": "10 cm"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "L(I-028",
+            "question": "The normal cervical dilation rate stated in the notes is approximately:",
+            "options": {
+                "A": "1–3 cm per hour",
+                "B": "4–5 cm per hour",
+                "C": "5–6 cm per hour",
+                "D": "7–8 cm per hour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-029",
+            "question": "According to the notes, the time to achieve full dilation may be approximately 12 hours in:",
+            "options": {
+                "A": "Primigravidae",
+                "B": "Multiparae",
+                "C": "Women with twins only",
+                "D": "Women with breech presentation only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-030",
+            "question": "According to the notes, the time to achieve full dilation may be approximately 6 hours in:",
+            "options": {
+                "A": "Primigravidae",
+                "B": "Multiparae",
+                "C": "Nulligravidae only",
+                "D": "Women with obstructed labour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-031",
+            "question": "The show is described as:",
+            "options": {
+                "A": "Clear watery fluid",
+                "B": "Thick, tenacious mucus usually stained with blood",
+                "C": "Pure blood from the placenta",
+                "D": "Yellowish urine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-032",
+            "question": "The blood in the show comes from ruptured:",
+            "options": {
+                "A": "Uterine arteries",
+                "B": "Capillaries where the chorion has detached from the dilating cervix",
+                "C": "Umbilical arteries",
+                "D": "Ovarian veins"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-033",
+            "question": "Mechanical factors also contribute to the progress of labour during the:",
+            "options": {
+                "A": "First stage",
+                "B": "Fourth stage",
+                "C": "Puerperium",
+                "D": "Postnatal period only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-034",
+            "question": "The formation of the bag of waters occurs as the lower uterine segment:",
+            "options": {
+                "A": "Contracts and becomes shorter",
+                "B": "Stretches",
+                "C": "Closes completely",
+                "D": "Returns to its original size"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-035",
+            "question": "During formation of the bag of waters, the chorion becomes detached from the:",
+            "options": {
+                "A": "Myometrium",
+                "B": "Decidua",
+                "C": "Cervix",
+                "D": "Placenta"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-036",
+            "question": "Increased intrauterine pressure causes the loosened part of the sac to bulge towards the:",
+            "options": {
+                "A": "External cervical os",
+                "B": "Internal cervical os",
+                "C": "Vaginal opening",
+                "D": "Pelvic outlet"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-037",
+            "question": "When the fetal head is well flexed and fits snugly into the cervix, the fluid in the protruded sac separates into:",
+            "options": {
+                "A": "Two portions",
+                "B": "Three portions",
+                "C": "Four portions",
+                "D": "Five portions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-038",
+            "question": "The fluid in front of the fetal head is called:",
+            "options": {
+                "A": "Hind waters",
+                "B": "Fore waters",
+                "C": "Liquor posterior",
+                "D": "Amniotic reserve"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-039",
+            "question": "The fluid surrounding the body of the fetus is called:",
+            "options": {
+                "A": "Fore waters",
+                "B": "Hind waters",
+                "C": "Cervical waters",
+                "D": "Pelvic waters"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-040",
+            "question": "General fluid pressure occurs because:",
+            "options": {
+                "A": "Amniotic fluid is compressible",
+                "B": "The pressure of contractions is transmitted through fluid that is not compressible",
+                "C": "The membranes have already ruptured",
+                "D": "The uterus is completely relaxed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-041",
+            "question": "General fluid pressure is transmitted throughout the uterus and over the:",
+            "options": {
+                "A": "Maternal bladder",
+                "B": "Fetal body",
+                "C": "Placental cotyledons only",
+                "D": "Cervical canal only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-042",
+            "question": "Early rupture of membranes compresses the:",
+            "options": {
+                "A": "Fetal head",
+                "B": "Placental surface",
+                "C": "Maternal bladder",
+                "D": "Cervical canal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-043",
+            "question": "Preserving general fluid pressure helps to optimise:",
+            "options": {
+                "A": "Maternal appetite",
+                "B": "Oxygen supply to the fetus during labour",
+                "C": "Maternal urine production",
+                "D": "Cervical mucus production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-044",
+            "question": "Fetal axis pressure refers to the transmission of uterine contraction force through the:",
+            "options": {
+                "A": "Short axis of the fetus",
+                "B": "Long axis of the fetus",
+                "C": "Fetal limbs",
+                "D": "Placental membranes only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-045",
+            "question": "Fetal axis pressure is transmitted towards the:",
+            "options": {
+                "A": "Presenting part and cervix",
+                "B": "Maternal diaphragm",
+                "C": "Maternal bladder",
+                "D": "Placental margin only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-046",
+            "question": "Fetal axis pressure becomes more significant when the membranes:",
+            "options": {
+                "A": "Remain intact throughout labour",
+                "B": "Rupture",
+                "C": "Become thicker",
+                "D": "Reattach to the uterus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-047",
+            "question": "Fetal axis pressure is also more significant during the:",
+            "options": {
+                "A": "First few weeks of pregnancy",
+                "B": "Second stage of labour",
+                "C": "Fourth stage of labour",
+                "D": "Puerperium"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-048",
+            "question": "The normal time for spontaneous rupture of membranes is at the:",
+            "options": {
+                "A": "Beginning of pregnancy",
+                "B": "Beginning of the latent phase",
+                "C": "End of the first stage when the cervix is fully dilated",
+                "D": "End of the fourth stage"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-049",
+            "question": "At full cervical dilation, the cervix no longer supports the:",
+            "options": {
+                "A": "Placenta",
+                "B": "Bag of waters",
+                "C": "Uterine fundus",
+                "D": "Maternal bladder"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-050",
+            "question": "According to the notes, spontaneous rupture of membranes:",
+            "options": {
+                "A": "Enables good oxygen supply to the fetus and prevents infection",
+                "B": "Always causes infection",
+                "C": "Prevents descent of the fetal head",
+                "D": "Always requires caesarean section"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-051",
+            "question": "ARM stands for:",
+            "options": {
+                "A": "Assisted Retraction of Membranes",
+                "B": "Artificial Rupture of Membranes",
+                "C": "Active Release of Mucus",
+                "D": "Amniotic Rupture Management"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-052",
+            "question": "According to the notes, artificial rupture of membranes may be performed in women with:",
+            "options": {
+                "A": "Slow labour",
+                "B": "False pregnancy",
+                "C": "Normal pregnancy without labour",
+                "D": "Complete cervical closure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-053",
+            "question": "Spurious labour involves contractions that may be:",
+            "options": {
+                "A": "Painless in every case",
+                "B": "Painful but without cervical effacement and progressive dilation",
+                "C": "Always rhythmic and progressive",
+                "D": "Associated with full cervical dilation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-054",
+            "question": "In spurious labour, contractions and pains are real but are:",
+            "options": {
+                "A": "Already producing cervical dilation",
+                "B": "Not yet rhythmic and have no effect on the cervix",
+                "C": "Always associated with show",
+                "D": "Always followed by delivery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-055",
+            "question": "According to the notes, true labour starts at approximately:",
+            "options": {
+                "A": "28–32 weeks",
+                "B": "32–36 weeks",
+                "C": "37–40 weeks",
+                "D": "41–44 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-056",
+            "question": "Which of the following is a feature of true labour?",
+            "options": {
+                "A": "Irregular painless contractions",
+                "B": "Rhythmic, painful uterine contractions",
+                "C": "No cervical changes",
+                "D": "Contractions that stop with rest"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-057",
+            "question": "True labour is associated with progressive:",
+            "options": {
+                "A": "Cervical thickening",
+                "B": "Effacement and dilation of the cervix",
+                "C": "Closure of the external os",
+                "D": "Formation of the placenta"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-058",
+            "question": "The show in true labour results from the dislodgement of the:",
+            "options": {
+                "A": "Placenta",
+                "B": "Operculum",
+                "C": "Amniotic sac",
+                "D": "Umbilical cord"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-059",
+            "question": "The operculum is the mucus plug that blocks the:",
+            "options": {
+                "A": "Vaginal opening",
+                "B": "Cervical canal during pregnancy",
+                "C": "Uterine cavity",
+                "D": "Fallopian tube"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-060",
+            "question": "The three Ps of normal labour are:",
+            "options": {
+                "A": "Pain, pressure and position",
+                "B": "Powers, passage and passenger",
+                "C": "Placenta, pelvis and pressure",
+                "D": "Presentation, position and propulsion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-061",
+            "question": "The powers of labour refer to:",
+            "options": {
+                "A": "Maternal breathing",
+                "B": "Uterine contractions",
+                "C": "Fetal movements",
+                "D": "Pelvic dimensions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-062",
+            "question": "The passage in the three Ps refers to the:",
+            "options": {
+                "A": "Fetus",
+                "B": "Placenta",
+                "C": "Pelvis",
+                "D": "Cervix only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-063",
+            "question": "The passenger includes the:",
+            "options": {
+                "A": "Fetus, placenta and membranes",
+                "B": "Uterus and cervix",
+                "C": "Pelvis and vagina",
+                "D": "Bladder and rectum"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-064",
+            "question": "Normal labour assumes that the powers are:",
+            "options": {
+                "A": "Weak",
+                "B": "Sufficient",
+                "C": "Absent",
+                "D": "Irregular"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-065",
+            "question": "Normal labour assumes that the pelvis is:",
+            "options": {
+                "A": "Inadequate",
+                "B": "Adequate",
+                "C": "Abnormally narrow",
+                "D": "Unassessed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-066",
+            "question": "Normal labour assumes that the passenger is of average size and in a:",
+            "options": {
+                "A": "Normal position",
+                "B": "Transverse position",
+                "C": "Abnormal position",
+                "D": "Breech position in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-067",
+            "question": "Complications of labour may occur when there are problems with:",
+            "options": {
+                "A": "Only the powers",
+                "B": "Only the passage",
+                "C": "Only the passenger",
+                "D": "One or more of the three Ps"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "L(I-068",
+            "question": "The first step in the admission procedure for a woman in labour is to:",
+            "options": {
+                "A": "Perform an immediate vaginal examination",
+                "B": "Make her comfortable in bed",
+                "C": "Administer an analgesic",
+                "D": "Rupture the membranes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-069",
+            "question": "During admission, the midwife should obtain the woman's:",
+            "options": {
+                "A": "General history and history of contractions",
+                "B": "Family income",
+                "C": "Educational certificates",
+                "D": "Employment history only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-070",
+            "question": "During admission, the midwife should ascertain the:",
+            "options": {
+                "A": "State of the membranes",
+                "B": "Baby's future feeding preference",
+                "C": "Maternal blood group only",
+                "D": "Exact time of conception"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-071",
+            "question": "The woman should be informed about the course of labour:",
+            "options": {
+                "A": "Only after delivery",
+                "B": "As much as time permits",
+                "C": "Only when complications occur",
+                "D": "Only during the fourth stage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-072",
+            "question": "Admission preparation includes preparation for:",
+            "options": {
+                "A": "General, abdominal and vaginal examinations",
+                "B": "Caesarean section in every case",
+                "C": "Placental examination only",
+                "D": "Neonatal surgery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-073",
+            "question": "The purpose of the general examination during admission is to:",
+            "options": {
+                "A": "Determine fetal sex",
+                "B": "Detect any abnormality",
+                "C": "Establish cervical dilation",
+                "D": "Determine placental separation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-074",
+            "question": "Abdominal examination during labour helps determine the height of the:",
+            "options": {
+                "A": "Cervix",
+                "B": "Fundus",
+                "C": "Placenta",
+                "D": "Pelvic outlet"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-075",
+            "question": "Which of the following is assessed during abdominal examination?",
+            "options": {
+                "A": "Fetal presentation",
+                "B": "Cervical effacement directly",
+                "C": "Perineal tears",
+                "D": "Placental cotyledons"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-076",
+            "question": "Which fetal characteristic is assessed during abdominal examination?",
+            "options": {
+                "A": "Lie",
+                "B": "Blood group",
+                "C": "Genotype",
+                "D": "Apgar score"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-077",
+            "question": "Abdominal examination during labour also determines the level of fetal:",
+            "options": {
+                "A": "Flexion only",
+                "B": "Engagement",
+                "C": "Lung maturity",
+                "D": "Skull ossification"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-078",
+            "question": "The extent of uterine contractions is assessed during:",
+            "options": {
+                "A": "Abdominal examination",
+                "B": "Placental examination",
+                "C": "Perineal repair",
+                "D": "Neonatal examination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-079",
+            "question": "Fetal heart rate is assessed during labour to monitor:",
+            "options": {
+                "A": "Maternal hydration only",
+                "B": "Fetal well-being",
+                "C": "Cervical effacement",
+                "D": "Placental weight"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-080",
+            "question": "Findings from the abdominal examination should be:",
+            "options": {
+                "A": "Kept in memory only",
+                "B": "Recorded",
+                "C": "Communicated only after birth",
+                "D": "Ignored if normal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-081",
+            "question": "Vaginal examination during labour should be performed using:",
+            "options": {
+                "A": "Clean technique only",
+                "B": "Aseptic technique",
+                "C": "No gloves",
+                "D": "Dry examination"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-082",
+            "question": "Which of the following is an indication for vaginal examination?",
+            "options": {
+                "A": "On admission",
+                "B": "Only after delivery",
+                "C": "Only during the fourth stage",
+                "D": "Only after placental separation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-083",
+            "question": "According to the notes, vaginal examination may be performed every:",
+            "options": {
+                "A": "30 minutes",
+                "B": "1 hour",
+                "C": "4 hours",
+                "D": "12 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-084",
+            "question": "Vaginal examination is indicated following:",
+            "options": {
+                "A": "Maternal feeding",
+                "B": "Rupture of membranes",
+                "C": "Breastfeeding",
+                "D": "Placental examination"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-085",
+            "question": "Vaginal examination may be performed to confirm the onset of the:",
+            "options": {
+                "A": "First trimester",
+                "B": "Second stage of labour",
+                "C": "Puerperium",
+                "D": "Fourth stage of labour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-086",
+            "question": "Which of the following is included in a vaginal examination tray?",
+            "options": {
+                "A": "Sterile gloves",
+                "B": "Thermometer only",
+                "C": "Blood pressure cuff",
+                "D": "Fetal weighing scale"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-087",
+            "question": "Which cleansing lotion is listed in the notes for vaginal examination?",
+            "options": {
+                "A": "Hibitane 1:2000",
+                "B": "Normal saline 10%",
+                "C": "Alcohol 70%",
+                "D": "Hydrogen peroxide 20%"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-088",
+            "question": "Which of the following is also included in the vaginal examination tray?",
+            "options": {
+                "A": "Gallipots",
+                "B": "Delivery couch",
+                "C": "Placental forceps only",
+                "D": "Oxygen cylinder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-089",
+            "question": "Before vaginal examination, the midwife should:",
+            "options": {
+                "A": "Insert fingers immediately",
+                "B": "Wash hands thoroughly",
+                "C": "Rupture the membranes",
+                "D": "Ask the woman to stand"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-090",
+            "question": "During vaginal examination, the midwife should first put on:",
+            "options": {
+                "A": "A clean apron only",
+                "B": "Sterile gloves",
+                "C": "A face mask only",
+                "D": "Sterile gown only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-091",
+            "question": "The vulva is swabbed before the examining fingers are:",
+            "options": {
+                "A": "Removed",
+                "B": "Inserted",
+                "C": "Washed in water",
+                "D": "Used to palpate the abdomen"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-092",
+            "question": "The examining fingers are smeared with:",
+            "options": {
+                "A": "Plain water",
+                "B": "Antiseptic",
+                "C": "Oil only",
+                "D": "Methylated spirit"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-093",
+            "question": "During the examination, the labia majora are separated using:",
+            "options": {
+                "A": "Two fingers of the left hand",
+                "B": "The thumb and forefinger of the right hand",
+                "C": "Both hands simultaneously",
+                "D": "A vaginal speculum only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-094",
+            "question": "The findings of vaginal examination should be:",
+            "options": {
+                "A": "Kept confidential from the clinical record",
+                "B": "Noted and recorded",
+                "C": "Reported only after delivery",
+                "D": "Ignored if the woman is comfortable"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-095",
+            "question": "Which of the following is assessed during vaginal examination?",
+            "options": {
+                "A": "Degree of cervical dilation",
+                "B": "Maternal height",
+                "C": "Fundal height",
+                "D": "Maternal weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-096",
+            "question": "Vaginal examination also assesses the degree of cervical:",
+            "options": {
+                "A": "Hypertrophy",
+                "B": "Effacement",
+                "C": "Retraction",
+                "D": "Involution"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-097",
+            "question": "If the membranes have ruptured, the vaginal examination should assess the:",
+            "options": {
+                "A": "Colour of the liquor",
+                "B": "Mother's hair colour",
+                "C": "Placental weight",
+                "D": "Fetal blood group"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-098",
+            "question": "Which fetal feature is assessed during vaginal examination?",
+            "options": {
+                "A": "Presenting part and position",
+                "B": "Fetal lung function",
+                "C": "Fetal blood pressure",
+                "D": "Fetal weight in kilograms"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-099",
+            "question": "The fontanelles and sagittal suture are assessed to determine the:",
+            "options": {
+                "A": "Maternal pelvic shape",
+                "B": "Position of the fetal head",
+                "C": "Placental separation",
+                "D": "Cervical mucus production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-100",
+            "question": "Caput formation and moulding are assessed during:",
+            "options": {
+                "A": "General examination",
+                "B": "Vaginal examination",
+                "C": "Placental examination",
+                "D": "Breast examination"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-101",
+            "question": "Station of the fetal head is determined in relation to the:",
+            "options": {
+                "A": "Sacral promontory",
+                "B": "Ischial spines",
+                "C": "Symphysis pubis only",
+                "D": "Coccyx"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-102",
+            "question": "The station of the head is zero when the presenting part is at the level of the:",
+            "options": {
+                "A": "Pelvic brim",
+                "B": "Ischial spines",
+                "C": "Pelvic outlet",
+                "D": "Sacral promontory"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-103",
+            "question": "A station of −1 indicates that the presenting part is:",
+            "options": {
+                "A": "Below the ischial spines",
+                "B": "At the pelvic outlet",
+                "C": "Above the ischial spines",
+                "D": "At the vulva"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-104",
+            "question": "A station of +1 indicates that the presenting part is:",
+            "options": {
+                "A": "Above the ischial spines",
+                "B": "At the pelvic brim",
+                "C": "Just below the ischial spines",
+                "D": "At the fundus"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-105",
+            "question": "A station of +5 indicates that the presenting part is at the:",
+            "options": {
+                "A": "Pelvic brim",
+                "B": "Ischial spines",
+                "C": "Pelvic outlet",
+                "D": "Fundus"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-106",
+            "question": "Maternal blood pressure and temperature should be checked every:",
+            "options": {
+                "A": "15 minutes",
+                "B": "30 minutes",
+                "C": "1 hour",
+                "D": "4 hours"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-107",
+            "question": "During the first stage, fetal heart rate is checked every:",
+            "options": {
+                "A": "5 minutes",
+                "B": "15 minutes",
+                "C": "30 minutes",
+                "D": "2 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-108",
+            "question": "The normal fetal heart rate range given in the notes is:",
+            "options": {
+                "A": "60–90 beats/min",
+                "B": "90–110 beats/min",
+                "C": "110–150 beats/min",
+                "D": "160–200 beats/min"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-109",
+            "question": "Which instrument may be used to assess fetal heart rate during labour?",
+            "options": {
+                "A": "Pinnard's stethoscope",
+                "B": "Sphygmomanometer",
+                "C": "Speculum",
+                "D": "Reflex hammer"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-110",
+            "question": "Cardiotocography is abbreviated as:",
+            "options": {
+                "A": "CTG",
+                "B": "ECG",
+                "C": "EEG",
+                "D": "CBG"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-111",
+            "question": "Bladder care during labour should be provided every:",
+            "options": {
+                "A": "15–30 minutes",
+                "B": "1–2 hours",
+                "C": "4–6 hours",
+                "D": "8–12 hours"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-112",
+            "question": "Urine should be tested every four hours for:",
+            "options": {
+                "A": "Glucose and bilirubin only",
+                "B": "Ketones and protein",
+                "C": "Blood group and genotype",
+                "D": "hCG and progesterone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-113",
+            "question": "According to the notes, contractions are assessed every 15 minutes to determine their:",
+            "options": {
+                "A": "Colour and odour",
+                "B": "Strength and duration",
+                "C": "Frequency of urination",
+                "D": "Effect on fetal weight"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-114",
+            "question": "The usual contraction frequency stated in the notes is:",
+            "options": {
+                "A": "1 or 2 per 10 minutes",
+                "B": "3 or 4 per 10 minutes",
+                "C": "5 or 6 per 10 minutes",
+                "D": "8 or 9 per 10 minutes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-115",
+            "question": "The duration of each contraction is usually:",
+            "options": {
+                "A": "Less than one minute",
+                "B": "Two minutes",
+                "C": "Three minutes",
+                "D": "Five minutes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-116",
+            "question": "Cervical dilation is checked approximately every:",
+            "options": {
+                "A": "30 minutes",
+                "B": "1 hour",
+                "C": "4 hours",
+                "D": "8 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-117",
+            "question": "During active labour, the notes recommend:",
+            "options": {
+                "A": "Withholding all fluids",
+                "B": "A fluid diet with water and glucose drinks",
+                "C": "Giving solid food without restriction",
+                "D": "Avoiding all oral intake in every woman"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-118",
+            "question": "During labour, the midwife should observe for:",
+            "options": {
+                "A": "Dehydration and maternal distress",
+                "B": "Hair loss",
+                "C": "Breast enlargement",
+                "D": "Increased height"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-119",
+            "question": "When membranes are intact, the woman may be allowed to:",
+            "options": {
+                "A": "Remain completely immobile",
+                "B": "Move about",
+                "C": "Walk without any assessment",
+                "D": "Leave the facility"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-120",
+            "question": "Ambulation during labour helps reduce the risk of:",
+            "options": {
+                "A": "Venacaval compression",
+                "B": "Cervical dilation",
+                "C": "Fetal engagement",
+                "D": "Placental separation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-121",
+            "question": "Ambulation may facilitate:",
+            "options": {
+                "A": "Fetal descent",
+                "B": "Placental retention",
+                "C": "Cervical closure",
+                "D": "Uterine atony"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-122",
+            "question": "Ambulation may reduce the duration of labour and the need for:",
+            "options": {
+                "A": "Antenatal care",
+                "B": "Analgesia",
+                "C": "Fetal monitoring",
+                "D": "Vaginal examination"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-123",
+            "question": "Which of the following is listed as a method of pain relief during labour?",
+            "options": {
+                "A": "Diversional therapy",
+                "B": "Complete isolation",
+                "C": "Restriction of movement",
+                "D": "Withholding reassurance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-124",
+            "question": "The pethidine dose stated in the notes is:",
+            "options": {
+                "A": "5–10 mg IM",
+                "B": "20–30 mg IM",
+                "C": "50–100 mg IM",
+                "D": "150–200 mg IM"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-125",
+            "question": "According to the notes, pethidine should not be administered if delivery is anticipated within:",
+            "options": {
+                "A": "30 minutes",
+                "B": "1 hour",
+                "C": "2 hours",
+                "D": "6 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-126",
+            "question": "The notes identify which medication as being administered in advance during the first stage?",
+            "options": {
+                "A": "Pethilorfan",
+                "B": "Oxytocin",
+                "C": "Magnesium sulphate",
+                "D": "Ergometrine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-127",
+            "question": "Bowel care during labour includes previous health education on:",
+            "options": {
+                "A": "Bowel movement",
+                "B": "Breast care",
+                "C": "Eye care",
+                "D": "Dental hygiene"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-128",
+            "question": "An empty rectum may provide a:",
+            "options": {
+                "A": "Cleaner environment during delivery",
+                "B": "Longer second stage",
+                "C": "Higher fetal heart rate",
+                "D": "Greater risk of infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-129",
+            "question": "Which of the following is included in promoting physical comfort during labour?",
+            "options": {
+                "A": "General hygiene",
+                "B": "Restriction of all movement",
+                "C": "Avoiding mouth care",
+                "D": "Keeping soiled linen unchanged"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-130",
+            "question": "Which of the following is included in physical comfort measures?",
+            "options": {
+                "A": "Changing soiled linen",
+                "B": "Withholding all fluids",
+                "C": "Avoiding grooming",
+                "D": "Restricting communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-131",
+            "question": "The second stage of labour begins with full cervical dilation and ends with:",
+            "options": {
+                "A": "Rupture of membranes",
+                "B": "Delivery of the baby",
+                "C": "Delivery of the placenta",
+                "D": "Completion of the fourth stage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-132",
+            "question": "During the second stage, uterine contractions become:",
+            "options": {
+                "A": "Weaker and shorter",
+                "B": "Stronger and longer",
+                "C": "Completely absent",
+                "D": "Painless and irregular"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-133",
+            "question": "During the second stage, uterine contractions may be:",
+            "options": {
+                "A": "More frequent in every case",
+                "B": "Less frequent, allowing recovery periods",
+                "C": "Completely absent between pushes",
+                "D": "Unrelated to fetal descent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-134",
+            "question": "The uterine action during the second stage becomes:",
+            "options": {
+                "A": "Expulsive",
+                "B": "Inhibitory",
+                "C": "Non-progressive",
+                "D": "Relaxed throughout"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-135",
+            "question": "As the presenting part reaches the pelvic floor, the mother develops an urge to:",
+            "options": {
+                "A": "Urinate only",
+                "B": "Bear down",
+                "C": "Sleep",
+                "D": "Stop contracting"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-136",
+            "question": "The urge to bear down is initially:",
+            "options": {
+                "A": "Completely involuntary",
+                "B": "Controllable to a limited extent",
+                "C": "Absent",
+                "D": "Unrelated to fetal descent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-137",
+            "question": "As the second stage progresses, the urge to bear down becomes increasingly:",
+            "options": {
+                "A": "Voluntary",
+                "B": "Compulsive and involuntary",
+                "C": "Weak",
+                "D": "Intermittent without progression"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-138",
+            "question": "As the fetal head descends, the soft tissues of the pelvis undergo:",
+            "options": {
+                "A": "No change",
+                "B": "Displacement",
+                "C": "Complete atrophy",
+                "D": "Calcification"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-139",
+            "question": "During fetal descent, the bladder is drawn:",
+            "options": {
+                "A": "Into the pelvis",
+                "B": "Up into the abdomen",
+                "C": "Behind the sacrum",
+                "D": "Outside the pelvic cavity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-140",
+            "question": "During the second stage, the urethra becomes:",
+            "options": {
+                "A": "Shorter and wider",
+                "B": "Longer and thinner",
+                "C": "Completely closed",
+                "D": "Wider and shorter"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-141",
+            "question": "The urethral lumen may become reduced, making:",
+            "options": {
+                "A": "Urination easier",
+                "B": "Urination difficult or impossible",
+                "C": "Defecation impossible",
+                "D": "Uterine contraction weaker"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-142",
+            "question": "During fetal descent, the rectum becomes flattened into the:",
+            "options": {
+                "A": "Abdominal cavity",
+                "B": "Sacral curve",
+                "C": "Uterine cavity",
+                "D": "Pelvic brim"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-143",
+            "question": "Pressure from the advancing fetal head may expel residual:",
+            "options": {
+                "A": "Urine",
+                "B": "Faecal matter",
+                "C": "Amniotic fluid",
+                "D": "Cervical mucus only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-144",
+            "question": "The levator ani muscles are displaced:",
+            "options": {
+                "A": "Medially",
+                "B": "Laterally",
+                "C": "Upwards into the abdomen",
+                "D": "Towards the bladder only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-145",
+            "question": "During the second stage, the perineal body becomes:",
+            "options": {
+                "A": "Shorter and thicker",
+                "B": "Stretched and thinned",
+                "C": "Rigid and contracted",
+                "D": "Completely relaxed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-146",
+            "question": "Which of the following is a confirmatory sign of the second stage of labour?",
+            "options": {
+                "A": "Increased appetite",
+                "B": "Bulging of the perineum",
+                "C": "Reduced contractions",
+                "D": "Fundal height increase"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-147",
+            "question": "Dilatation and gaping of the anus is a:",
+            "options": {
+                "A": "Presumptive sign of pregnancy",
+                "B": "Confirmatory sign of the second stage",
+                "C": "Sign of placental separation",
+                "D": "Sign of false labour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-148",
+            "question": "During a vaginal examination in the second stage, which finding is expected?",
+            "options": {
+                "A": "The cervix is still thick and closed",
+                "B": "No cervix is felt",
+                "C": "The cervix is progressively closing",
+                "D": "The cervix is above the fundus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-149",
+            "question": "The appearance of the presenting part on the vulva is a sign of:",
+            "options": {
+                "A": "The first trimester",
+                "B": "The second stage of labour",
+                "C": "The third stage of labour",
+                "D": "The fourth stage of labour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-150",
+            "question": "After the head is born, it is followed by the:",
+            "options": {
+                "A": "Placenta immediately",
+                "B": "Shoulders",
+                "C": "Membranes only",
+                "D": "Umbilical cord only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-151",
+            "question": "The cardinal movements are movements undertaken by the fetus while passing through the:",
+            "options": {
+                "A": "Fallopian tube",
+                "B": "Birth canal",
+                "C": "Abdominal cavity",
+                "D": "Uterine fundus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-152",
+            "question": "The cardinal movements are also called:",
+            "options": {
+                "A": "Maternal movements",
+                "B": "Mechanism of labour",
+                "C": "Placental movements",
+                "D": "Pelvic movements"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-153",
+            "question": "The mechanism of labour in the notes is described in relation to which presentation?",
+            "options": {
+                "A": "Breech",
+                "B": "Vertex",
+                "C": "Shoulder",
+                "D": "Face"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-154",
+            "question": "Vertex presentation occurs in approximately what percentage of pregnancies according to the notes?",
+            "options": {
+                "A": "0.5",
+                "B": "0.65",
+                "C": "0.8",
+                "D": "0.95"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "L(I-155",
+            "question": "Which of the following is a principle common to the mechanism of labour?",
+            "options": {
+                "A": "Descent takes place",
+                "B": "The fetus remains stationary",
+                "C": "The head avoids the pelvic floor",
+                "D": "The shoulders enter the pelvis after the body"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-156",
+            "question": "The part that leads and first meets resistance of the pelvic floor rotates forwards until it comes under the:",
+            "options": {
+                "A": "Sacrum",
+                "B": "Symphysis pubis",
+                "C": "Coccyx",
+                "D": "Ischial tuberosity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-157",
+            "question": "Whatever emerges from the pelvis will pivot under the:",
+            "options": {
+                "A": "Sacrum",
+                "B": "Pubic bone",
+                "C": "Ischial spine",
+                "D": "Coccyx"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-158",
+            "question": "Lie refers to the relationship of the fetal axis to the:",
+            "options": {
+                "A": "Maternal axis",
+                "B": "Placental axis",
+                "C": "Cervical canal",
+                "D": "Pelvic outlet only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-159",
+            "question": "Attitude refers to the relationship of the:",
+            "options": {
+                "A": "Fetal parts to one another",
+                "B": "Fetal axis to maternal axis",
+                "C": "Fetal head to the placenta",
+                "D": "Placenta to the uterus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-160",
+            "question": "Presentation is determined by the lie and the part of the fetus that:",
+            "options": {
+                "A": "Enters the pelvis first",
+                "B": "Leaves the uterus last",
+                "C": "Lies closest to the placenta",
+                "D": "Is nearest the maternal diaphragm"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-161",
+            "question": "Position refers to the relationship of a designated landmark on the presenting part to the:",
+            "options": {
+                "A": "Fetal abdomen",
+                "B": "Front, side or back of the maternal pelvis",
+                "C": "Placenta",
+                "D": "Maternal diaphragm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-162",
+            "question": "The engaging diameter is the diameter that passes through the:",
+            "options": {
+                "A": "Pelvic outlet",
+                "B": "Pelvic brim",
+                "C": "Cervical os",
+                "D": "Vaginal opening"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-163",
+            "question": "The denominator in cephalic presentation is the:",
+            "options": {
+                "A": "Sacrum",
+                "B": "Occiput",
+                "C": "Mentum",
+                "D": "Acromion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-164",
+            "question": "Station refers to the relationship of the presenting part to an imaginary line drawn between the:",
+            "options": {
+                "A": "Sacral promontory and coccyx",
+                "B": "Ischial spines",
+                "C": "Pubic tubercles",
+                "D": "Ischial tuberosities"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-165",
+            "question": "In LOA, the fetal lie is:",
+            "options": {
+                "A": "Transverse",
+                "B": "Longitudinal",
+                "C": "Oblique",
+                "D": "Unstable"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-166",
+            "question": "In LOA, the fetal attitude is one of:",
+            "options": {
+                "A": "Poor extension",
+                "B": "Good flexion",
+                "C": "Complete extension",
+                "D": "Hyperextension"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-167",
+            "question": "In LOA, the presentation is:",
+            "options": {
+                "A": "Breech",
+                "B": "Cephalic",
+                "C": "Shoulder",
+                "D": "Face"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-168",
+            "question": "In LOA, the position is:",
+            "options": {
+                "A": "Left occipito-anterior",
+                "B": "Right sacro-posterior",
+                "C": "Left sacro-anterior",
+                "D": "Right mento-posterior"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-169",
+            "question": "The denominator in LOA is the:",
+            "options": {
+                "A": "Sacrum",
+                "B": "Occiput",
+                "C": "Mentum",
+                "D": "Acromion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-170",
+            "question": "According to the notes, the presenting part in LOA is the posterior part of the:",
+            "options": {
+                "A": "Frontal bone",
+                "B": "Parietal bone",
+                "C": "Occipital bone",
+                "D": "Temporal bone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-171",
+            "question": "The first cardinal movement in the sequence is:",
+            "options": {
+                "A": "Flexion",
+                "B": "Descent",
+                "C": "Extension",
+                "D": "Restitution"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-172",
+            "question": "Descent is caused by uterine contractions which:",
+            "options": {
+                "A": "Increase space in the uterus",
+                "B": "Reduce space in the uterus and exert pressure on the fetus",
+                "C": "Stop fetal movement",
+                "D": "Relax the cervix permanently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-173",
+            "question": "The second cardinal movement in the LOA mechanism is:",
+            "options": {
+                "A": "Internal rotation",
+                "B": "Flexion",
+                "C": "Restitution",
+                "D": "Lateral flexion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-174",
+            "question": "At the onset of labour, the suboccipitofrontal diameter of approximately 10 cm lies at the:",
+            "options": {
+                "A": "Pelvic outlet",
+                "B": "Pelvic brim",
+                "C": "Vaginal opening",
+                "D": "Pelvic floor"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-175",
+            "question": "With further uterine contractions, increased flexion allows the suboccipitobregmatic diameter of approximately 9.5 cm to:",
+            "options": {
+                "A": "Leave the pelvis",
+                "B": "Descend into the pelvic cavity",
+                "C": "Rotate towards the sacrum",
+                "D": "Become wider"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-176",
+            "question": "Flexion of the fetal head facilitates engagement by presenting a:",
+            "options": {
+                "A": "Larger diameter",
+                "B": "Smaller diameter",
+                "C": "Transverse shoulder diameter",
+                "D": "Sacral diameter"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-177",
+            "question": "The third cardinal movement is:",
+            "options": {
+                "A": "Extension",
+                "B": "Internal rotation",
+                "C": "Restitution",
+                "D": "External rotation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-178",
+            "question": "During internal rotation, the leading part of the fetal head is the:",
+            "options": {
+                "A": "Forehead",
+                "B": "Occiput",
+                "C": "Chin",
+                "D": "Face"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-179",
+            "question": "During internal rotation in LOA, the occiput reaches the:",
+            "options": {
+                "A": "Fundus",
+                "B": "Pelvic floor",
+                "C": "Pelvic brim",
+                "D": "Sacral promontory"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-180",
+            "question": "The pelvic floor provides resistance that assists:",
+            "options": {
+                "A": "Flexion only",
+                "B": "Internal rotation",
+                "C": "Placental separation",
+                "D": "Cervical closure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-181",
+            "question": "According to the notes, the occiput rotates approximately how many degrees during internal rotation?",
+            "options": {
+                "A": "15°",
+                "B": "30°",
+                "C": "45°",
+                "D": "90°"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-182",
+            "question": "During internal rotation in LOA, the occiput rotates towards the:",
+            "options": {
+                "A": "Right side of the mother",
+                "B": "Left side of the mother",
+                "C": "Maternal sacrum",
+                "D": "Maternal coccyx"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-183",
+            "question": "After internal rotation, the occiput lies beneath the:",
+            "options": {
+                "A": "Sacral promontory",
+                "B": "Symphysis pubis",
+                "C": "Coccyx",
+                "D": "Ischial tuberosity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-184",
+            "question": "Following internal rotation, the sagittal suture lies in the:",
+            "options": {
+                "A": "Transverse diameter of the pelvis",
+                "B": "Anteroposterior diameter of the pelvis",
+                "C": "Oblique diameter only",
+                "D": "Pelvic inlet only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-185",
+            "question": "During internal rotation of the head, the shoulders remain in the:",
+            "options": {
+                "A": "Anteroposterior diameter",
+                "B": "Left oblique diameter",
+                "C": "Transverse diameter",
+                "D": "Right sacral diameter"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-186",
+            "question": "Internal rotation causes a slight twist in the:",
+            "options": {
+                "A": "Umbilical cord",
+                "B": "Neck of the fetus",
+                "C": "Placenta",
+                "D": "Maternal cervix"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-187",
+            "question": "The fourth cardinal movement is:",
+            "options": {
+                "A": "Flexion",
+                "B": "Extension",
+                "C": "Restitution",
+                "D": "Descent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-188",
+            "question": "Crowning occurs when the fetal head:",
+            "options": {
+                "A": "Recedes between contractions",
+                "B": "Does not recede between contractions",
+                "C": "Moves back into the uterus",
+                "D": "Remains above the pelvic brim"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-189",
+            "question": "During crowning, the occiput slips beneath the:",
+            "options": {
+                "A": "Sacral promontory",
+                "B": "Subpubic arch",
+                "C": "Coccyx",
+                "D": "Ischial spines"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-190",
+            "question": "The fifth cardinal movement is:",
+            "options": {
+                "A": "Extension",
+                "B": "Restitution",
+                "C": "Flexion",
+                "D": "Engagement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-191",
+            "question": "During extension, which parts of the fetal head sweep over the perineum?",
+            "options": {
+                "A": "Occiput, neck and shoulders",
+                "B": "Sinciput, face and chin",
+                "C": "Sacrum and buttocks",
+                "D": "Hands and feet"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-192",
+            "question": "The fetal head is born by the movement of:",
+            "options": {
+                "A": "Flexion",
+                "B": "Extension",
+                "C": "Internal rotation",
+                "D": "Lateral flexion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-193",
+            "question": "The sixth cardinal movement is:",
+            "options": {
+                "A": "Restitution",
+                "B": "Engagement",
+                "C": "Descent",
+                "D": "Flexion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-194",
+            "question": "Restitution refers to:",
+            "options": {
+                "A": "Further descent of the head",
+                "B": "Untwisting of the neck following internal rotation",
+                "C": "Expulsion of the placenta",
+                "D": "Extension of the shoulders"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-195",
+            "question": "During restitution, the occiput moves approximately 45° towards the mother's:",
+            "options": {
+                "A": "Right",
+                "B": "Left",
+                "C": "Anterior abdomen",
+                "D": "Sacrum"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-196",
+            "question": "The seventh cardinal movement is:",
+            "options": {
+                "A": "External rotation",
+                "B": "Internal rotation of the shoulders",
+                "C": "Extension",
+                "D": "Flexion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-197",
+            "question": "During internal rotation of the shoulders, the anterior shoulder reaches the:",
+            "options": {
+                "A": "Pelvic brim",
+                "B": "Pelvic floor",
+                "C": "Fundus",
+                "D": "Sacral promontory"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-198",
+            "question": "The anterior shoulder rotates approximately 45° towards the mother's:",
+            "options": {
+                "A": "Right",
+                "B": "Left",
+                "C": "Back",
+                "D": "Sacrum"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-199",
+            "question": "The shoulders are brought into the:",
+            "options": {
+                "A": "Transverse diameter of the pelvis",
+                "B": "Anteroposterior diameter of the pelvis",
+                "C": "Oblique diameter of the pelvic brim",
+                "D": "Vertical diameter of the uterus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-200",
+            "question": "Internal rotation of the shoulders occurs simultaneously with:",
+            "options": {
+                "A": "Flexion of the fetal trunk",
+                "B": "External rotation of the head",
+                "C": "Placental separation",
+                "D": "Cervical effacement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-201",
+            "question": "During external rotation, the head turns further approximately 45° in the same direction as:",
+            "options": {
+                "A": "Flexion",
+                "B": "Restitution",
+                "C": "Descent",
+                "D": "Extension"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-202",
+            "question": "After external rotation in LOA, the occiput comes to lie in the:",
+            "options": {
+                "A": "Right lateral position",
+                "B": "Left lateral position",
+                "C": "Posterior position",
+                "D": "Anterior sacral position"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-203",
+            "question": "The final movement in the delivery of the shoulders and body is:",
+            "options": {
+                "A": "Extension",
+                "B": "Lateral flexion",
+                "C": "Internal rotation",
+                "D": "Engagement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-204",
+            "question": "During lateral flexion, the anterior shoulder slips under the:",
+            "options": {
+                "A": "Sacral promontory",
+                "B": "Subpubic arch",
+                "C": "Coccyx",
+                "D": "Ischial spine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-205",
+            "question": "During lateral flexion, the posterior shoulder passes over the:",
+            "options": {
+                "A": "Pubic symphysis",
+                "B": "Perineum",
+                "C": "Maternal abdomen",
+                "D": "Sacrum"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-206",
+            "question": "The remainder of the fetal body is delivered by lateral flexion over the mother's:",
+            "options": {
+                "A": "Chest",
+                "B": "Abdomen",
+                "C": "Thigh",
+                "D": "Pelvis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-207",
+            "question": "Which sequence correctly represents the cardinal movements in the notes?",
+            "options": {
+                "A": "Flexion, descent, extension, engagement, restitution, rotation, crowning",
+                "B": "Descent, flexion, internal rotation, extension, restitution, internal rotation of shoulders, lateral flexion",
+                "C": "Descent, extension, flexion, restitution, engagement, rotation, expulsion",
+                "D": "Engagement, extension, flexion, descent, restitution, lateral flexion, rotation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-208",
+            "question": "Which movement follows internal rotation of the fetal head?",
+            "options": {
+                "A": "Restitution",
+                "B": "Extension",
+                "C": "Flexion",
+                "D": "Engagement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-209",
+            "question": "Which movement occurs after extension of the fetal head?",
+            "options": {
+                "A": "Descent",
+                "B": "Restitution",
+                "C": "Flexion",
+                "D": "Engagement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-210",
+            "question": "Which movement brings the shoulders into the anteroposterior diameter of the pelvis?",
+            "options": {
+                "A": "Internal rotation of the shoulders",
+                "B": "Extension of the head",
+                "C": "Restitution",
+                "D": "Lateral flexion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-211",
+            "question": "One principle of managing the second stage is to:",
+            "options": {
+                "A": "Prevent all uterine contractions",
+                "B": "Assist natural expulsion of the fetus",
+                "C": "Delay delivery of the head",
+                "D": "Avoid fetal monitoring"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-212",
+            "question": "Another principle of second-stage management is to prevent:",
+            "options": {
+                "A": "Cervical dilation",
+                "B": "Perineal tears",
+                "C": "Fetal descent",
+                "D": "Placental separation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-213",
+            "question": "The three Cs in the notes refer to:",
+            "options": {
+                "A": "Clean hands, clean surface, clean cutting and ligating of the cord",
+                "B": "Cervical care, cord care and contraction care",
+                "C": "Clean bed, clean baby and clean mother",
+                "D": "Clean clothes, clean room and clean instruments"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-214",
+            "question": "According to the notes, the woman is placed in which position for delivery?",
+            "options": {
+                "A": "Prone",
+                "B": "Dorsal",
+                "C": "Trendelenburg",
+                "D": "Lithotomy only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-215",
+            "question": "A clean drape should be placed:",
+            "options": {
+                "A": "Over the mother's head",
+                "B": "Under the woman",
+                "C": "Over the fetal head",
+                "D": "Under the delivery trolley"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-216",
+            "question": "During the second stage, maternal pulse rate, blood pressure, fetal heart rate and uterine contractions are monitored every:",
+            "options": {
+                "A": "1 minute",
+                "B": "5 minutes",
+                "C": "30 minutes",
+                "D": "1 hour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-217",
+            "question": "Vaginal examination before delivery helps confirm full dilation, position and station and rule out:",
+            "options": {
+                "A": "Maternal anaemia",
+                "B": "Accidental cord prolapse",
+                "C": "Breast engorgement",
+                "D": "Urinary infection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-218",
+            "question": "Which facility should be readily accessible during delivery?",
+            "options": {
+                "A": "An operating theatre only",
+                "B": "Neonatal resuscitation trolley",
+                "C": "Antenatal clinic",
+                "D": "Laboratory"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-219",
+            "question": "Which item is included in the delivery trolley?",
+            "options": {
+                "A": "Sterile sheets",
+                "B": "Food tray",
+                "C": "Urine collection bottle only",
+                "D": "Baby weighing scale only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-220",
+            "question": "Which instrument is used to cut the umbilical cord?",
+            "options": {
+                "A": "Episiotomy scissors only",
+                "B": "Cord scissors",
+                "C": "Kocher's forceps",
+                "D": "Gallipot"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-221",
+            "question": "Which of the following is included in the delivery trolley?",
+            "options": {
+                "A": "Placental dish",
+                "B": "Sphygmomanometer only",
+                "C": "Fetoscope only",
+                "D": "Thermometer only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-222",
+            "question": "Which item is used to receive fluids during delivery?",
+            "options": {
+                "A": "Kidney receiver",
+                "B": "Speculum",
+                "C": "Reflex hammer",
+                "D": "Stethoscope"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-223",
+            "question": "Which of the following is listed as part of the delivery trolley?",
+            "options": {
+                "A": "Oxytocic drug",
+                "B": "Antimalarial drug",
+                "C": "Antihypertensive drug only",
+                "D": "Oral contraceptive"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-224",
+            "question": "When the fetal head is crowning, the midwife should maintain:",
+            "options": {
+                "A": "Extension",
+                "B": "Flexion",
+                "C": "Rotation only",
+                "D": "Hyperextension"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-225",
+            "question": "During delivery of the head, the midwife should guard the:",
+            "options": {
+                "A": "Abdomen",
+                "B": "Perineum and anal area",
+                "C": "Fundus",
+                "D": "Bladder"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-226",
+            "question": "According to the notes, an episiotomy should be performed:",
+            "options": {
+                "A": "In every delivery",
+                "B": "When indicated and timed appropriately",
+                "C": "Before the second stage begins in every case",
+                "D": "After the placenta is delivered"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-227",
+            "question": "To prevent early extension of the fetal head, the mother may be asked to:",
+            "options": {
+                "A": "Bear down continuously",
+                "B": "Pant instead of bearing down",
+                "C": "Hold her breath for several minutes",
+                "D": "Stand upright"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-228",
+            "question": "The fetal head should be delivered slowly:",
+            "options": {
+                "A": "At the peak of every contraction",
+                "B": "Between contractions",
+                "C": "Before crowning",
+                "D": "During placental separation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-229",
+            "question": "The head is delivered by extension after the occiput passes beneath the:",
+            "options": {
+                "A": "Sacrum",
+                "B": "Symphysis pubis",
+                "C": "Ischial spines",
+                "D": "Coccyx"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-230",
+            "question": "Immediately after delivery of the head, the midwife should check for:",
+            "options": {
+                "A": "Placental cotyledons",
+                "B": "Cord around the neck",
+                "C": "Maternal blood group",
+                "D": "Cervical effacement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-231",
+            "question": "If the umbilical cord is around the neck, the notes advise that it may be:",
+            "options": {
+                "A": "Ignored",
+                "B": "Slipped over the shoulders or ligated if tight",
+                "C": "Pulled forcefully",
+                "D": "Cut without assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-232",
+            "question": "The notes include suction of mucus from the baby's:",
+            "options": {
+                "A": "Stomach",
+                "B": "Airways",
+                "C": "Bladder",
+                "D": "Intestines"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-233",
+            "question": "The eyelids are wiped with:",
+            "options": {
+                "A": "Wet gauze",
+                "B": "Sterile dry cotton wool swabs",
+                "C": "Antiseptic cream",
+                "D": "Methylated spirit"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-234",
+            "question": "Which action helps prevent perineal laceration?",
+            "options": {
+                "A": "Allowing rapid extension",
+                "B": "Maintaining flexion of the head",
+                "C": "Pulling the head forcefully",
+                "D": "Delivering the shoulders before external rotation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-235",
+            "question": "According to the notes, the head should be delivered:",
+            "options": {
+                "A": "At the peak of contraction",
+                "B": "Between contractions",
+                "C": "Before crowning",
+                "D": "During the next uterine contraction only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-236",
+            "question": "The shoulders should be delivered after:",
+            "options": {
+                "A": "Placental expulsion",
+                "B": "External rotation of the head",
+                "C": "Cervical effacement",
+                "D": "The fourth stage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-237",
+            "question": "The shoulders are delivered when they lie in the:",
+            "options": {
+                "A": "Transverse diameter",
+                "B": "Anteroposterior diameter",
+                "C": "Vertical diameter",
+                "D": "Oblique diameter only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-238",
+            "question": "The anterior shoulder is delivered by gentle traction in the direction of the:",
+            "options": {
+                "A": "Mother's chest",
+                "B": "Anus",
+                "C": "Mother's head",
+                "D": "Fundus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-239",
+            "question": "The posterior shoulder is delivered by gentle traction in the direction of the mother's:",
+            "options": {
+                "A": "Anus",
+                "B": "Abdomen",
+                "C": "Back",
+                "D": "Feet"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-240",
+            "question": "The remainder of the trunk is delivered gently by:",
+            "options": {
+                "A": "Forceful traction",
+                "B": "Lateral flexion over the mother's abdomen",
+                "C": "Extension of the neck",
+                "D": "Pressure on the fundus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-241",
+            "question": "The time of delivery should be:",
+            "options": {
+                "A": "Estimated",
+                "B": "Noted",
+                "C": "Ignored",
+                "D": "Recorded only after one hour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-242",
+            "question": "Apgar scores are assigned at:",
+            "options": {
+                "A": "Birth and 10 minutes only",
+                "B": "One and five minutes",
+                "C": "Five and ten hours",
+                "D": "One and six hours"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-243",
+            "question": "The baby's sex should be:",
+            "options": {
+                "A": "Recorded without informing the mother",
+                "B": "Identified with the mother",
+                "C": "Determined after discharge",
+                "D": "Ignored"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-244",
+            "question": "An identification label should be fixed on the:",
+            "options": {
+                "A": "Placenta only",
+                "B": "Baby",
+                "C": "Delivery trolley",
+                "D": "Maternal abdomen"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-245",
+            "question": "During active management of the third stage, the cord is:",
+            "options": {
+                "A": "Left unexamined",
+                "B": "Clamped and cut",
+                "C": "Pulled immediately",
+                "D": "Tied to the placenta"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-246",
+            "question": "Cord blood may be collected for blood group, rhesus factor and:",
+            "options": {
+                "A": "Mantoux test",
+                "B": "Direct Coombs test",
+                "C": "VDRL only",
+                "D": "Urinalysis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-247",
+            "question": "After delivery, the baby should be handed over for:",
+            "options": {
+                "A": "Immediate separation",
+                "B": "Immediate care",
+                "C": "Placental examination",
+                "D": "Maternal vaginal examination"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-248",
+            "question": "The third stage of labour extends from the birth of the baby to:",
+            "options": {
+                "A": "Full cervical dilation",
+                "B": "Complete expulsion of the placenta and membranes",
+                "C": "The end of the first hour postpartum",
+                "D": "The onset of uterine contractions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-249",
+            "question": "The third stage also involves control of haemorrhage from the:",
+            "options": {
+                "A": "Cervical os",
+                "B": "Placental site",
+                "C": "Vagina only",
+                "D": "Umbilical cord"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-250",
+            "question": "According to the notes, the third stage may last as long as:",
+            "options": {
+                "A": "5 minutes",
+                "B": "15 minutes",
+                "C": "30 minutes",
+                "D": "2 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-251",
+            "question": "Active management of the third stage aims to minimise:",
+            "options": {
+                "A": "Cervical dilation",
+                "B": "Blood loss and retained placenta",
+                "C": "Fetal descent",
+                "D": "Maternal appetite"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-252",
+            "question": "The third stage may be managed through:",
+            "options": {
+                "A": "Active or expectant management",
+                "B": "General or abdominal management",
+                "C": "Internal or external management",
+                "D": "Early or late pregnancy management"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-253",
+            "question": "Active management of the third stage is associated with:",
+            "options": {
+                "A": "Increased blood loss",
+                "B": "Less blood loss and reduced risk of postpartum haemorrhage",
+                "C": "Increased risk of retained placenta",
+                "D": "Delayed uterine contraction"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-254",
+            "question": "According to the WHO description in the notes, active management includes giving an oxytocic drug soon after birth, controlled cord traction and:",
+            "options": {
+                "A": "Cervical massage",
+                "B": "Uterine massage",
+                "C": "Abdominal massage only",
+                "D": "Perineal massage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-255",
+            "question": "The oxytocin dose stated in the notes for active management is:",
+            "options": {
+                "A": "2 units IM",
+                "B": "5 units IM",
+                "C": "10 units IM",
+                "D": "20 units IM"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-256",
+            "question": "According to the notes, oxytocin is given within how long after the baby's birth?",
+            "options": {
+                "A": "10 seconds",
+                "B": "One minute",
+                "C": "10 minutes",
+                "D": "30 minutes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-257",
+            "question": "Before giving oxytocin after birth, the midwife should ensure that:",
+            "options": {
+                "A": "The placenta has separated",
+                "B": "There is no second baby",
+                "C": "The cervix has closed",
+                "D": "The mother has passed urine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-258",
+            "question": "Before controlled cord traction, the midwife should wait for a strong uterine contraction of approximately:",
+            "options": {
+                "A": "30 seconds",
+                "B": "1 minute",
+                "C": "2–3 minutes",
+                "D": "10 minutes"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-259",
+            "question": "During controlled cord traction, the uterus is:",
+            "options": {
+                "A": "Pushed downwards",
+                "B": "Held up",
+                "C": "Pulled towards the vagina",
+                "D": "Left unsupported"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-260",
+            "question": "After delivery of the placenta, the uterus is massaged immediately for approximately:",
+            "options": {
+                "A": "5 seconds",
+                "B": "15 seconds",
+                "C": "1 minute",
+                "D": "5 minutes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-261",
+            "question": "Placental separation occurs because the uterus continues to:",
+            "options": {
+                "A": "Relax and enlarge",
+                "B": "Contract and retract",
+                "C": "Remain inactive",
+                "D": "Dilate and efface"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-262",
+            "question": "The placenta separates because it has no power of:",
+            "options": {
+                "A": "Respiration",
+                "B": "Contraction",
+                "C": "Circulation",
+                "D": "Nutrition"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-263",
+            "question": "Which of the following are the two methods of placental separation in the notes?",
+            "options": {
+                "A": "Schultze's and Matthew-Duncan",
+                "B": "Hegar's and Goodell's",
+                "C": "Braxton Hicks and Bandl's",
+                "D": "Leopold's and Pawlik's"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-264",
+            "question": "Schultze's method of placental separation is described as the:",
+            "options": {
+                "A": "Rarest method",
+                "B": "Commonest method",
+                "C": "Most dangerous method",
+                "D": "Slowest method"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-265",
+            "question": "In Schultze's method, placental separation starts from the:",
+            "options": {
+                "A": "Edge and moves to the centre",
+                "B": "Centre and moves to the edges",
+                "C": "Maternal surface only",
+                "D": "Membranes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-266",
+            "question": "In Schultze's method, a retroplacental clot forms and produces pressure on the:",
+            "options": {
+                "A": "Cervix",
+                "B": "Placenta",
+                "C": "Bladder",
+                "D": "Vagina"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-267",
+            "question": "In Schultze's method, which surface of the placenta appears first at the vulva?",
+            "options": {
+                "A": "Maternal surface",
+                "B": "Fetal surface",
+                "C": "Rough surface",
+                "D": "Basal surface"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-268",
+            "question": "Blood loss in Schultze's method is generally:",
+            "options": {
+                "A": "Minimal",
+                "B": "Excessive",
+                "C": "Always fatal",
+                "D": "Greater than in all other methods"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-269",
+            "question": "In Matthew-Duncan separation, separation starts from the:",
+            "options": {
+                "A": "Centre",
+                "B": "Edge",
+                "C": "Umbilical cord",
+                "D": "Placental membranes only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-270",
+            "question": "In Matthew-Duncan separation, the placenta slips out:",
+            "options": {
+                "A": "Fetal surface first",
+                "B": "Sideways, with the maternal surface seen first",
+                "C": "In a central folded position",
+                "D": "Without any membranes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-271",
+            "question": "In Matthew-Duncan separation, a retroplacental clot is:",
+            "options": {
+                "A": "Always present",
+                "B": "Absent",
+                "C": "Larger than in Schultze's method",
+                "D": "Responsible for minimal blood loss"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-272",
+            "question": "In Matthew-Duncan separation, the membranes are more likely to be:",
+            "options": {
+                "A": "Complete and smooth",
+                "B": "Ragged",
+                "C": "Absent in every case",
+                "D": "Thick and calcified"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-273",
+            "question": "Matthew-Duncan separation is associated with:",
+            "options": {
+                "A": "Less blood loss",
+                "B": "More blood loss",
+                "C": "No blood loss",
+                "D": "Immediate uterine inversion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-274",
+            "question": "The Matthew-Duncan method is sometimes referred to as:",
+            "options": {
+                "A": "Clean Schultze",
+                "B": "Dirty Duncan",
+                "C": "Bandl's method",
+                "D": "Operculum method"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-275",
+            "question": "After placental delivery, the vulva should be:",
+            "options": {
+                "A": "Left uncleaned",
+                "B": "Cleaned",
+                "C": "Covered without inspection",
+                "D": "Washed with methylated spirit"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-276",
+            "question": "After placental delivery, the midwife should check for:",
+            "options": {
+                "A": "Cervical dilation only",
+                "B": "Lacerations and suture if necessary",
+                "C": "Fetal presentation",
+                "D": "Fundal height only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-277",
+            "question": "Following placental delivery, a sterile pad should be:",
+            "options": {
+                "A": "Applied",
+                "B": "Discarded",
+                "C": "Placed inside the uterus",
+                "D": "Used to clean the placenta"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-278",
+            "question": "Wet bed linen should be:",
+            "options": {
+                "A": "Left unchanged",
+                "B": "Changed",
+                "C": "Covered with another wet sheet",
+                "D": "Removed only after discharge"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-279",
+            "question": "After placental delivery, vital signs should be taken, especially the:",
+            "options": {
+                "A": "Blood pressure",
+                "B": "Height",
+                "C": "Weight",
+                "D": "Head circumference"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-280",
+            "question": "Blood loss after placental delivery should be:",
+            "options": {
+                "A": "Estimated visually without recording",
+                "B": "Measured",
+                "C": "Ignored if the placenta is complete",
+                "D": "Recorded only after 24 hours"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-281",
+            "question": "After delivery, the placenta and membranes should be:",
+            "options": {
+                "A": "Discarded immediately",
+                "B": "Examined",
+                "C": "Washed and stored",
+                "D": "Left attached to the cord"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-282",
+            "question": "Placental examination is performed on a:",
+            "options": {
+                "A": "Bedside table without water",
+                "B": "Flat surface under running water",
+                "C": "Sterile delivery couch only",
+                "D": "Maternal abdomen"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-283",
+            "question": "Which of the following is assessed on the fetal surface of the placenta?",
+            "options": {
+                "A": "Cotyledons",
+                "B": "Umbilical cord insertion",
+                "C": "Maternal lobes",
+                "D": "Placental sulci"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-284",
+            "question": "Which of the following features of the umbilical cord is assessed?",
+            "options": {
+                "A": "Length",
+                "B": "Maternal height",
+                "C": "Fetal heart rate",
+                "D": "Cervical dilation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-285",
+            "question": "A true knot in the umbilical cord is assessed during:",
+            "options": {
+                "A": "Vaginal examination",
+                "B": "Placental examination",
+                "C": "Abdominal examination",
+                "D": "General examination"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-286",
+            "question": "Wharton's jelly is found in the:",
+            "options": {
+                "A": "Placenta only",
+                "B": "Umbilical cord",
+                "C": "Amniotic cavity",
+                "D": "Cervix"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-287",
+            "question": "A very thick umbilical cord may require strong ligation or clamping to avoid:",
+            "options": {
+                "A": "Infection",
+                "B": "Haemorrhage",
+                "C": "Fetal hypoxia",
+                "D": "Cervical trauma"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-288",
+            "question": "The usual insertion of the umbilical cord into the placenta is:",
+            "options": {
+                "A": "Marginal",
+                "B": "Central",
+                "C": "Velamentous",
+                "D": "Battledore"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-289",
+            "question": "Battledore insertion refers to cord insertion at the:",
+            "options": {
+                "A": "Centre of the placenta",
+                "B": "Edge of the placenta",
+                "C": "Membranes only",
+                "D": "Maternal surface"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-290",
+            "question": "Velamentous insertion refers to cord insertion into the:",
+            "options": {
+                "A": "Placental centre",
+                "B": "Membranes",
+                "C": "Maternal surface",
+                "D": "Cervical canal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-291",
+            "question": "The amnion is described as:",
+            "options": {
+                "A": "Opaque and friable",
+                "B": "Transparent, shining and tough",
+                "C": "Dark red and gritty",
+                "D": "Thick and easily retained"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-292",
+            "question": "The chorion is described as:",
+            "options": {
+                "A": "Transparent and shining",
+                "B": "Opaque and friable",
+                "C": "Smooth and elastic",
+                "D": "White and calcified"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-293",
+            "question": "The chorion lines the:",
+            "options": {
+                "A": "Vagina",
+                "B": "Uterus",
+                "C": "Bladder",
+                "D": "Cervix only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-294",
+            "question": "The maternal surface of the placenta contains approximately:",
+            "options": {
+                "A": "2–5 cotyledons",
+                "B": "8–10 cotyledons",
+                "C": "18–20 cotyledons",
+                "D": "30–40 cotyledons"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-295",
+            "question": "The fibrous septa separating placental lobes are called:",
+            "options": {
+                "A": "Sulci",
+                "B": "Cotyledons",
+                "C": "Villi",
+                "D": "Membranes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-296",
+            "question": "The maternal surface of the placenta is usually:",
+            "options": {
+                "A": "Bright yellow",
+                "B": "Dark red",
+                "C": "White",
+                "D": "Green"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-297",
+            "question": "Gritty substances on the maternal placental surface may represent:",
+            "options": {
+                "A": "Infarcts",
+                "B": "Normal amniotic fluid",
+                "C": "Umbilical knots",
+                "D": "Membrane tears"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-298",
+            "question": "The placenta weighs approximately what fraction of the baby's weight according to the notes?",
+            "options": {
+                "A": "One-eighth",
+                "B": "One-sixth",
+                "C": "One-quarter",
+                "D": "One-half"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-299",
+            "question": "One reason for placental examination is to check the completeness of the:",
+            "options": {
+                "A": "Cervix and vagina",
+                "B": "Placenta and membranes",
+                "C": "Uterus and bladder",
+                "D": "Umbilical cord only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-300",
+            "question": "Placental examination helps identify abnormalities such as:",
+            "options": {
+                "A": "Placenta bipartita or tripartita",
+                "B": "Hegar's sign",
+                "C": "Goodell's sign",
+                "D": "Bandl's ring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-301",
+            "question": "A succenturiate lobe is an extra lobe with a blood vessel connecting it to the placenta and may be:",
+            "options": {
+                "A": "Easily expelled in every case",
+                "B": "Retained",
+                "C": "Part of the umbilical cord",
+                "D": "Part of the amnion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-302",
+            "question": "Placental examination may help remove the:",
+            "options": {
+                "A": "Retroplacental clot",
+                "B": "Cervical mucus plug",
+                "C": "Fetal scalp blood",
+                "D": "Maternal urine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-303",
+            "question": "In a twin or triplet delivery, placental examination may help establish whether the twins are:",
+            "options": {
+                "A": "Preterm or post-term",
+                "B": "Dizygotic or monozygotic",
+                "C": "Male or female only",
+                "D": "Vertex or breech"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-304",
+            "question": "The normal blood flow through the placental site at placental separation is approximately:",
+            "options": {
+                "A": "50–100 ml/min",
+                "B": "200–300 ml/min",
+                "C": "500–800 ml/min",
+                "D": "1,000–1,500 ml/min"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-305",
+            "question": "Bleeding from the placental site must be arrested within:",
+            "options": {
+                "A": "Several hours",
+                "B": "Seconds",
+                "C": "One day",
+                "D": "One week"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-306",
+            "question": "One mechanism of haemostasis after placental separation is contraction of the oblique muscle fibres in the:",
+            "options": {
+                "A": "Lower uterine segment",
+                "B": "Upper uterine segment",
+                "C": "Cervix",
+                "D": "Vagina"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-307",
+            "question": "The contracted oblique muscle fibres act as:",
+            "options": {
+                "A": "Blood reservoirs",
+                "B": "Living ligatures",
+                "C": "Placental attachments",
+                "D": "Cervical dilators"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-308",
+            "question": "Another mechanism of haemostasis occurs when the walls of the uterus:",
+            "options": {
+                "A": "Move apart",
+                "B": "Press against each other",
+                "C": "Become thinner",
+                "D": "Stop contracting"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-309",
+            "question": "The fourth stage of labour is also referred to in the notes as:",
+            "options": {
+                "A": "Active mother care",
+                "B": "Latent care",
+                "C": "Placental care",
+                "D": "Antenatal care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-310",
+            "question": "During fourth-stage care, blood pressure and pulse are monitored to identify:",
+            "options": {
+                "A": "Shock, haemorrhage and pre-eclampsia",
+                "B": "Fetal malpresentation",
+                "C": "Cervical effacement",
+                "D": "Placental insertion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-311",
+            "question": "Uterine firmness is assessed by:",
+            "options": {
+                "A": "Measuring fundal height only",
+                "B": "Feeling the uterus to ensure it is firm",
+                "C": "Listening to fetal heart sounds",
+                "D": "Examining the cervix"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-312",
+            "question": "If the uterus is not firm, the notes advise that it should be:",
+            "options": {
+                "A": "Ignored",
+                "B": "Massaged",
+                "C": "Covered with a pad",
+                "D": "Examined after 24 hours"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-313",
+            "question": "During fourth-stage care, vaginal bleeding is assessed to ensure that the woman is not:",
+            "options": {
+                "A": "Developing nausea",
+                "B": "Bleeding excessively",
+                "C": "Developing quickening",
+                "D": "Experiencing lightening"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-314",
+            "question": "The woman should be encouraged to empty her bladder every:",
+            "options": {
+                "A": "30 minutes",
+                "B": "1 hour",
+                "C": "2 hours",
+                "D": "6 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-315",
+            "question": "The first hour after birth is particularly important for:",
+            "options": {
+                "A": "Bonding",
+                "B": "Cervical dilation",
+                "C": "Placental formation",
+                "D": "Uterine enlargement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-316",
+            "question": "Before providing other care after delivery, the midwife should:",
+            "options": {
+                "A": "Wash hands and put on gloves",
+                "B": "Perform an immediate vaginal examination",
+                "C": "Leave the woman unattended",
+                "D": "Remove the identification label"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-317",
+            "question": "Perineal care education should include washing after:",
+            "options": {
+                "A": "Eating",
+                "B": "Urinating or passing stool",
+                "C": "Sleeping",
+                "D": "Breastfeeding only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-318",
+            "question": "Which of the following is a danger sign after delivery?",
+            "options": {
+                "A": "Mild hunger",
+                "B": "Fever",
+                "C": "Increased appetite",
+                "D": "Normal lochia only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-319",
+            "question": "A bad smell from the vagina after delivery may indicate:",
+            "options": {
+                "A": "Normal involution",
+                "B": "Possible infection",
+                "C": "Normal breastfeeding",
+                "D": "Uterine enlargement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-320",
+            "question": "Excessive pain or bleeding after delivery should be:",
+            "options": {
+                "A": "Ignored",
+                "B": "Reported and assessed",
+                "C": "Managed by bed rest alone",
+                "D": "Expected in every woman"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-321",
+            "question": "Episiotomy is defined as a deliberate incision into the:",
+            "options": {
+                "A": "Cervix",
+                "B": "Perineum",
+                "C": "Uterus",
+                "D": "Placenta"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-322",
+            "question": "Episiotomy is performed to facilitate fetal delivery or enlarge the:",
+            "options": {
+                "A": "Pelvic brim",
+                "B": "Vulval outlet",
+                "C": "Uterine fundus",
+                "D": "Cervical canal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-323",
+            "question": "According to the notes, episiotomy is the:",
+            "options": {
+                "A": "First common obstetrical surgery",
+                "B": "Second most common obstetrical surgery",
+                "C": "Third most common obstetrical surgery",
+                "D": "Least common obstetrical surgery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-324",
+            "question": "Which of the following is an indication for episiotomy?",
+            "options": {
+                "A": "Rigid perineum",
+                "B": "Soft perineum",
+                "C": "Normal perineal stretching",
+                "D": "Early cervical effacement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-325",
+            "question": "A short perineum is listed as:",
+            "options": {
+                "A": "A contraindication to labour",
+                "B": "An indication for episiotomy",
+                "C": "A sign of placental separation",
+                "D": "A sign of false labour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-326",
+            "question": "Which fetal factor may be an indication for episiotomy?",
+            "options": {
+                "A": "Small fetus",
+                "B": "Large fetus",
+                "C": "Normal fetal heart rate",
+                "D": "Normal fetal position"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-327",
+            "question": "Episiotomy may be considered when a perineal tear is:",
+            "options": {
+                "A": "Unlikely",
+                "B": "Envisaged",
+                "C": "Already healed",
+                "D": "Completely absent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-328",
+            "question": "Which of the following is another indication listed in the notes?",
+            "options": {
+                "A": "Premature baby",
+                "B": "Post-term pregnancy only",
+                "C": "Maternal anaemia only",
+                "D": "Multiple pregnancy only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-329",
+            "question": "Episiotomy may be indicated in breech delivery:",
+            "options": {
+                "A": "Before labour",
+                "B": "After coming head",
+                "C": "Only after placental delivery",
+                "D": "During the first trimester"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-330",
+            "question": "Which fetal condition is listed as an indication for episiotomy?",
+            "options": {
+                "A": "Fetal distress",
+                "B": "Normal fetal movement",
+                "C": "Normal fetal heart rate",
+                "D": "Normal fetal growth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-331",
+            "question": "Which assisted delivery methods are listed as indications for episiotomy?",
+            "options": {
+                "A": "Forceps and vacuum extraction",
+                "B": "Ultrasound and Doppler",
+                "C": "Amniocentesis and CVS",
+                "D": "External cephalic version and induction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-332",
+            "question": "Mediolateral episiotomy begins at the midpoint of the:",
+            "options": {
+                "A": "Cervix",
+                "B": "Fourchette",
+                "C": "Anus",
+                "D": "Ischial spine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-333",
+            "question": "Mediolateral episiotomy is directed at approximately:",
+            "options": {
+                "A": "15°",
+                "B": "30°",
+                "C": "45°",
+                "D": "90°"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-334",
+            "question": "Mediolateral episiotomy is directed between the:",
+            "options": {
+                "A": "Ischial tuberosity and anus",
+                "B": "Pubic symphysis and coccyx",
+                "C": "Cervix and vagina",
+                "D": "Sacrum and coccyx"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-335",
+            "question": "Mediolateral episiotomy helps avoid damage to the Bartholin's gland and:",
+            "options": {
+                "A": "Urethra",
+                "B": "Anal sphincter",
+                "C": "Bladder",
+                "D": "Cervix"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-336",
+            "question": "According to the notes, the mediolateral incision is commonly used by:",
+            "options": {
+                "A": "Midwives",
+                "B": "Laboratory scientists",
+                "C": "Radiographers",
+                "D": "Pharmacists"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-337",
+            "question": "Median episiotomy follows the natural line of insertion of the:",
+            "options": {
+                "A": "Uterine muscles",
+                "B": "Perineal muscles",
+                "C": "Cervical muscles",
+                "D": "Abdominal muscles"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-338",
+            "question": "Median episiotomy is directed from the fourchette towards the:",
+            "options": {
+                "A": "Ischial spine",
+                "B": "Rectum",
+                "C": "Pubic symphysis",
+                "D": "Sacral promontory"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-339",
+            "question": "Median episiotomy:",
+            "options": {
+                "A": "Must reach the rectum",
+                "B": "Must not reach the rectum",
+                "C": "Is always directed laterally",
+                "D": "Is performed after placental delivery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-340",
+            "question": "According to the notes, median episiotomy is often used by:",
+            "options": {
+                "A": "Doctors",
+                "B": "Midwives only",
+                "C": "Nurses without training",
+                "D": "Laboratory staff"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-341",
+            "question": "One advantage of median episiotomy is that it is:",
+            "options": {
+                "A": "More painful",
+                "B": "Less painful",
+                "C": "More difficult to repair",
+                "D": "More likely to cause infection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-342",
+            "question": "A disadvantage of median episiotomy is that it may extend to a:",
+            "options": {
+                "A": "First-degree tear",
+                "B": "Third-degree tear",
+                "C": "Cervical tear",
+                "D": "Uterine rupture"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-343",
+            "question": "One benefit of episiotomy is:",
+            "options": {
+                "A": "Prolonging the second stage",
+                "B": "Shortening the second stage of labour",
+                "C": "Preventing all postpartum bleeding",
+                "D": "Preventing uterine contractions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-344",
+            "question": "Episiotomy may help prevent:",
+            "options": {
+                "A": "Fetal growth",
+                "B": "Ragged tears",
+                "C": "Cervical dilation",
+                "D": "Placental formation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-345",
+            "question": "A straight cut like episiotomy is generally:",
+            "options": {
+                "A": "More difficult to repair",
+                "B": "Easier to repair",
+                "C": "Impossible to suture",
+                "D": "More likely to cause uterine rupture"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-346",
+            "question": "Episiotomy provides more room for manipulation of:",
+            "options": {
+                "A": "Normal fetal head flexion only",
+                "B": "Abnormal presentations such as shoulder, breech or compound presentation",
+                "C": "The placenta",
+                "D": "The cervix during antenatal care"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-347",
+            "question": "Which of the following is a problem associated with episiotomy?",
+            "options": {
+                "A": "Pain",
+                "B": "Improved bonding",
+                "C": "Increased pelvic capacity",
+                "D": "Reduced risk of all tears"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-348",
+            "question": "Dyspareunia means:",
+            "options": {
+                "A": "Painful urination",
+                "B": "Painful sexual intercourse",
+                "C": "Excessive vaginal bleeding",
+                "D": "Painful uterine contractions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-349",
+            "question": "Which complication may occur following episiotomy?",
+            "options": {
+                "A": "Perineal infection",
+                "B": "Increased fetal growth",
+                "C": "Placental enlargement",
+                "D": "Cervical hypertrophy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-350",
+            "question": "A haematoma is listed as a possible complication of:",
+            "options": {
+                "A": "Antenatal care",
+                "B": "Episiotomy",
+                "C": "Quickening",
+                "D": "Lightening"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-351",
+            "question": "The local anaesthetic infiltration stated in the notes is lignocaine:",
+            "options": {
+                "A": "0.1% 1 ml",
+                "B": "0.5% 10 ml or 1% 5 ml",
+                "C": "2% 20 ml",
+                "D": "5% 1 ml"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-352",
+            "question": "The incision for episiotomy is approximately:",
+            "options": {
+                "A": "1–2 cm",
+                "B": "2–3 cm",
+                "C": "4–5 cm",
+                "D": "8–10 cm"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-353",
+            "question": "The incision is made using:",
+            "options": {
+                "A": "Blunt-ended forceps",
+                "B": "Straight, blunt-ended episiotomy scissors",
+                "C": "A scalpel only",
+                "D": "Cord scissors"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-354",
+            "question": "According to the notes, episiotomy is best given at the height of:",
+            "options": {
+                "A": "Maternal inspiration",
+                "B": "Contractions",
+                "C": "Placental separation",
+                "D": "Uterine relaxation after delivery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-355",
+            "question": "Episiotomy repair should be performed:",
+            "options": {
+                "A": "Several days later",
+                "B": "As soon as possible under aseptic technique",
+                "C": "Before delivery",
+                "D": "Without sterile instruments"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-356",
+            "question": "The position stated for episiotomy repair is:",
+            "options": {
+                "A": "Prone",
+                "B": "Lithotomy",
+                "C": "Supine with legs straight",
+                "D": "Knee-chest"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-357",
+            "question": "A first-degree perineal tear involves the:",
+            "options": {
+                "A": "Anal sphincter",
+                "B": "Fourchette only",
+                "C": "Superficial perineal muscles",
+                "D": "Rectal mucosa"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-358",
+            "question": "A second-degree perineal tear involves the fourchette and:",
+            "options": {
+                "A": "Anal sphincter",
+                "B": "Superficial perineal muscles",
+                "C": "Rectal mucosa",
+                "D": "Uterine muscle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-359",
+            "question": "Which muscles are listed as involved in a second-degree tear?",
+            "options": {
+                "A": "Bulbocavernosus, transverse perineal and pubococcygeus",
+                "B": "Anal sphincter and rectal mucosa",
+                "C": "Uterine and cervical muscles",
+                "D": "Levator ani only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-360",
+            "question": "A third-degree perineal tear involves the:",
+            "options": {
+                "A": "Fourchette only",
+                "B": "Superficial perineal muscles only",
+                "C": "Anal sphincter muscles",
+                "D": "Rectal mucosa only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-361",
+            "question": "A fourth-degree perineal tear involves the anal sphincter and:",
+            "options": {
+                "A": "Vaginal mucosa only",
+                "B": "Rectal mucosa",
+                "C": "Cervical canal",
+                "D": "Uterine muscle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-362",
+            "question": "Which degrees of perineal tears should be repaired by a doctor according to the notes?",
+            "options": {
+                "A": "First and second",
+                "B": "Second and third",
+                "C": "Third and fourth",
+                "D": "First and fourth only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-363",
+            "question": "One measure for perineal tear care is to keep the perineum:",
+            "options": {
+                "A": "Moist",
+                "B": "Dry",
+                "C": "Covered with unclean linen",
+                "D": "Unexamined"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-364",
+            "question": "Which medication group is listed in the notes for perineal tear care?",
+            "options": {
+                "A": "Antibiotics",
+                "B": "Antimalarials only",
+                "C": "Antacids",
+                "D": "Antihistamines"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-365",
+            "question": "The perineal pad should be:",
+            "options": {
+                "A": "Changed regularly",
+                "B": "Left unchanged for 24 hours",
+                "C": "Removed permanently",
+                "D": "Reused without cleaning"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-366",
+            "question": "A woman in labour has strong contractions, but the upper and lower uterine segments are not working in harmony. Which physiological process is affected?",
+            "options": {
+                "A": "Fundal dominance",
+                "B": "Polarity",
+                "C": "Retraction",
+                "D": "Effacement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-367",
+            "question": "During labour, the uterine muscle fibres remain shorter even after a contraction has passed. What is this phenomenon called?",
+            "options": {
+                "A": "Retraction",
+                "B": "Relaxation",
+                "C": "Effacement",
+                "D": "Engagement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-368",
+            "question": "A woman has prolonged obstructed labour, and a visible ring develops between the upper and lower uterine segments. What is this called?",
+            "options": {
+                "A": "Cervical ring",
+                "B": "Bandl's ring",
+                "C": "Retraction of the cervix",
+                "D": "Pelvic ring"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-369",
+            "question": "A primigravida has a fully effaced cervix before progressive dilation begins. Which normal sequence does this demonstrate?",
+            "options": {
+                "A": "Dilation before effacement",
+                "B": "Complete effacement before dilation",
+                "C": "Simultaneous dilation and delivery",
+                "D": "Placental separation before dilation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-370",
+            "question": "A multiparous woman develops cervical thinning and dilation at the same time. This is consistent with:",
+            "options": {
+                "A": "Normal labour changes in multipara",
+                "B": "Abnormal labour in every case",
+                "C": "False labour",
+                "D": "Placental separation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-371",
+            "question": "A woman has thick mucus stained with blood during labour. What is this finding called?",
+            "options": {
+                "A": "Liquor",
+                "B": "Show",
+                "C": "Hind waters",
+                "D": "Funic souffle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-372",
+            "question": "During labour, the membranes remain intact and uterine pressure is transmitted evenly through the amniotic fluid. Which mechanism is occurring?",
+            "options": {
+                "A": "Fetal axis pressure",
+                "B": "General fluid pressure",
+                "C": "Fundal dominance",
+                "D": "Retraction"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-373",
+            "question": "A woman experiences early rupture of membranes. Which consequence is identified in the notes?",
+            "options": {
+                "A": "Compression of the placental surface",
+                "B": "Increased placental surface area",
+                "C": "Complete prevention of infection",
+                "D": "Increased general fluid pressure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-374",
+            "question": "A woman is admitted with contractions. The midwife finds irregular contractions and no progressive cervical changes. Which condition is most consistent with this finding?",
+            "options": {
+                "A": "True labour",
+                "B": "Spurious labour",
+                "C": "Second stage",
+                "D": "Third stage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-375",
+            "question": "A woman in labour has a fully dilated cervix and the fetal head is at the pelvic floor. Which stage has begun?",
+            "options": {
+                "A": "First stage",
+                "B": "Second stage",
+                "C": "Third stage",
+                "D": "Fourth stage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-376",
+            "question": "During vaginal examination, the presenting part is at the level of the ischial spines. What is the station?",
+            "options": {
+                "A": "−2",
+                "B": "−1",
+                "C": "0",
+                "D": "2"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-377",
+            "question": "During vaginal examination, the fetal head is above the ischial spines. How is the station recorded?",
+            "options": {
+                "A": "Positive",
+                "B": "Negative",
+                "C": "Zero",
+                "D": "Full dilation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-378",
+            "question": "A woman in the first stage of labour has a fetal heart rate of 130 beats/min. How does this compare with the range in the notes?",
+            "options": {
+                "A": "Below normal",
+                "B": "Within the stated range",
+                "C": "Above normal",
+                "D": "It indicates fetal distress"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-379",
+            "question": "A woman is experiencing labour contractions every 15 minutes. The midwife wants to assess their strength and duration. Which assessment should be performed?",
+            "options": {
+                "A": "Abdominal palpation of contractions",
+                "B": "Placental examination",
+                "C": "Breast examination",
+                "D": "Perineal inspection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-380",
+            "question": "A woman in labour has intact membranes and is comfortable walking around. Which benefit of ambulation is expected?",
+            "options": {
+                "A": "Increased risk of venacaval compression",
+                "B": "Facilitation of fetal descent",
+                "C": "Prevention of cervical dilation",
+                "D": "Increased duration of labour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-381",
+            "question": "A woman has reached full cervical dilation and experiences an uncontrollable urge to push. Which physiological change explains this?",
+            "options": {
+                "A": "Fetal head reaching the pelvic floor",
+                "B": "Placental separation",
+                "C": "Cervical closure",
+                "D": "Uterine involution"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-382",
+            "question": "During the second stage, the fetal head descends and the perineum becomes stretched and thin. Which process is occurring?",
+            "options": {
+                "A": "Soft tissue displacement",
+                "B": "Retraction ring formation",
+                "C": "Placental separation",
+                "D": "Cervical effacement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-383",
+            "question": "During delivery, the fetal head is born, but the shoulders have not yet rotated into the anteroposterior diameter. Which movement is still required?",
+            "options": {
+                "A": "Restitution only",
+                "B": "Internal rotation of the shoulders",
+                "C": "Flexion of the head",
+                "D": "Engagement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-384",
+            "question": "A midwife observes the fetal head remaining visible at the vulva and not receding between contractions. This is:",
+            "options": {
+                "A": "Engagement",
+                "B": "Crowning",
+                "C": "Flexion",
+                "D": "Restitution"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-385",
+            "question": "A baby is born, and the midwife discovers the cord wrapped around the neck. Which immediate action is described in the notes?",
+            "options": {
+                "A": "Ignore the cord",
+                "B": "Slip the loop over the shoulders or ligate if tight",
+                "C": "Pull the cord forcefully",
+                "D": "Delay all newborn care"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-386",
+            "question": "Following birth, the midwife records Apgar scores. At which times should these be assigned according to the notes?",
+            "options": {
+                "A": "1 and 5 minutes",
+                "B": "5 and 10 minutes",
+                "C": "10 and 20 minutes",
+                "D": "30 and 60 minutes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-387",
+            "question": "Following delivery, the midwife gives oxytocin within one minute after confirming there is no second baby. Which stage is being actively managed?",
+            "options": {
+                "A": "First stage",
+                "B": "Second stage",
+                "C": "Third stage",
+                "D": "Fourth stage"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-388",
+            "question": "After giving oxytocin, the midwife waits for a strong uterine contraction before applying controlled cord traction. What is the purpose?",
+            "options": {
+                "A": "To dilate the cervix",
+                "B": "To assist placental delivery",
+                "C": "To increase fetal heart rate",
+                "D": "To prevent uterine contraction"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-389",
+            "question": "A placenta separates from the centre towards the edges, and the fetal surface appears first. Which method is this?",
+            "options": {
+                "A": "Matthew-Duncan",
+                "B": "Schultze",
+                "C": "Bandl",
+                "D": "Operculum"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-390",
+            "question": "A placenta separates from the edge towards the centre, and the maternal surface appears first. Which method is this?",
+            "options": {
+                "A": "Schultze",
+                "B": "Matthew-Duncan",
+                "C": "Hegar",
+                "D": "Osiander"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-391",
+            "question": "Following placental delivery, the midwife finds an extra placental lobe connected by blood vessels. Which abnormality is suspected?",
+            "options": {
+                "A": "Battledore insertion",
+                "B": "Succenturiate lobe",
+                "C": "Velamentous insertion",
+                "D": "Placenta previa"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-392",
+            "question": "During placental examination, the umbilical cord is found inserted at the edge of the placenta. This is called:",
+            "options": {
+                "A": "Central insertion",
+                "B": "Battledore insertion",
+                "C": "Velamentous insertion",
+                "D": "Succenturiate insertion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-393",
+            "question": "A midwife observes that the placenta has an opaque, friable membrane that lines the uterus. Which membrane is this?",
+            "options": {
+                "A": "Amnion",
+                "B": "Chorion",
+                "C": "Decidua",
+                "D": "Operculum"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-394",
+            "question": "After placental delivery, the uterus is soft and vaginal bleeding is excessive. Which assessment is most urgent?",
+            "options": {
+                "A": "Breast examination",
+                "B": "Uterine firmness and bleeding",
+                "C": "Maternal height",
+                "D": "Fetal presentation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-395",
+            "question": "During the fourth stage, the woman has excessive vaginal bleeding and a falling blood pressure. Which complication is the major concern?",
+            "options": {
+                "A": "Normal lochia",
+                "B": "Haemorrhage and shock",
+                "C": "Quickening",
+                "D": "Lightening"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-396",
+            "question": "A woman reports fever and a foul-smelling vaginal discharge after delivery. Which instruction from the notes is most relevant?",
+            "options": {
+                "A": "Ignore the symptoms",
+                "B": "Recognise these as danger signs and seek assessment",
+                "C": "Avoid washing the perineum",
+                "D": "Stop emptying the bladder"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-397",
+            "question": "A woman has a rigid perineum and a large fetus. Which procedure may be considered if clinically indicated?",
+            "options": {
+                "A": "Cervical cerclage",
+                "B": "Episiotomy",
+                "C": "Amniocentesis",
+                "D": "External cephalic version"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-398",
+            "question": "A woman develops pain and swelling following episiotomy. Which complication listed in the notes may explain this?",
+            "options": {
+                "A": "Haematoma",
+                "B": "Lightening",
+                "C": "Hegar's sign",
+                "D": "Quickening"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-399",
+            "question": "A perineal tear extends into the anal sphincter but not the rectal mucosa. What degree is this?",
+            "options": {
+                "A": "First degree",
+                "B": "Second degree",
+                "C": "Third degree",
+                "D": "Fourth degree"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-400",
+            "question": "A perineal tear involves the anal sphincter and rectal mucosa. What degree is this?",
+            "options": {
+                "A": "First degree",
+                "B": "Second degree",
+                "C": "Third degree",
+                "D": "Fourth degree"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "L(I-401",
+            "question": "Why does retraction help labour progress?",
+            "options": {
+                "A": "It increases uterine cavity size",
+                "B": "It makes the upper uterine segment progressively shorter and thicker, helping expel the fetus",
+                "C": "It prevents cervical dilation",
+                "D": "It reduces uterine contraction strength"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-402",
+            "question": "Why is polarity important during labour?",
+            "options": {
+                "A": "It ensures both uterine segments remain inactive",
+                "B": "It coordinates strong contraction of the upper segment with slight contraction and dilation of the lower segment",
+                "C": "It prevents all uterine contractions",
+                "D": "It causes the placenta to contract"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-403",
+            "question": "Why is early rupture of membranes associated with concern about fetal oxygen supply in the notes?",
+            "options": {
+                "A": "It may compress the placental surface",
+                "B": "It increases the amount of amniotic fluid",
+                "C": "It prevents fetal descent",
+                "D": "It causes the cervix to close"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-404",
+            "question": "Why does the fetal head flex during labour?",
+            "options": {
+                "A": "To present a smaller diameter for passage through the pelvis",
+                "B": "To increase the diameter of the head",
+                "C": "To prevent engagement",
+                "D": "To stop internal rotation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-405",
+            "question": "Why is internal rotation necessary in a vertex presentation?",
+            "options": {
+                "A": "To bring the occiput beneath the symphysis pubis and align the head with the pelvic outlet",
+                "B": "To move the occiput towards the sacrum",
+                "C": "To prevent the shoulders from entering the pelvis",
+                "D": "To keep the sagittal suture transverse at the outlet"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-406",
+            "question": "Why does crowning indicate that birth of the head is close?",
+            "options": {
+                "A": "The head has entered the pelvic brim",
+                "B": "The head no longer recedes between contractions",
+                "C": "The placenta has separated",
+                "D": "The cervix has started to close"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-407",
+            "question": "Why must restitution occur after delivery of the head?",
+            "options": {
+                "A": "To allow the neck to untwist following internal rotation",
+                "B": "To cause cervical effacement",
+                "C": "To deliver the placenta",
+                "D": "To increase uterine retraction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-408",
+            "question": "Why is internal rotation of the shoulders important?",
+            "options": {
+                "A": "It aligns the shoulders with the anteroposterior diameter of the pelvis",
+                "B": "It prevents delivery of the trunk",
+                "C": "It rotates the placenta",
+                "D": "It causes the cervix to dilate further"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-409",
+            "question": "Why is the anterior shoulder delivered with gentle downward traction?",
+            "options": {
+                "A": "To bring it beneath the subpubic arch",
+                "B": "To force the head back into the vagina",
+                "C": "To rotate the placenta",
+                "D": "To prevent restitution"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-410",
+            "question": "Why should the fetal head be delivered slowly between contractions?",
+            "options": {
+                "A": "To reduce uncontrolled extension and help prevent perineal injury",
+                "B": "To prevent fetal descent",
+                "C": "To stop uterine contractions",
+                "D": "To delay the third stage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-411",
+            "question": "Why is controlled cord traction performed while supporting the uterus?",
+            "options": {
+                "A": "To assist placental delivery while reducing the risk of uterine inversion",
+                "B": "To increase uterine size",
+                "C": "To prevent cervical dilation",
+                "D": "To stop uterine contraction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-412",
+            "question": "Why is the placenta examined after delivery?",
+            "options": {
+                "A": "To assess completeness and identify abnormalities that may lead to retained tissue or bleeding",
+                "B": "To determine maternal height",
+                "C": "To assess fetal lie",
+                "D": "To measure cervical dilation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-413",
+            "question": "Why is examination for a succenturiate lobe important?",
+            "options": {
+                "A": "An extra lobe may remain in the uterus and cause complications",
+                "B": "It confirms a normal fetal presentation",
+                "C": "It prevents postpartum bleeding",
+                "D": "It determines the baby's sex"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-414",
+            "question": "Why is uterine firmness assessed during the fourth stage?",
+            "options": {
+                "A": "A firm uterus helps control bleeding from the placental site",
+                "B": "A firm uterus indicates cervical dilation",
+                "C": "A firm uterus confirms fetal well-being",
+                "D": "A firm uterus prevents breastfeeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-415",
+            "question": "Why should the woman be encouraged to empty her bladder after delivery?",
+            "options": {
+                "A": "A full bladder can interfere with uterine contraction and increase bleeding risk",
+                "B": "It prevents placental formation",
+                "C": "It causes cervical dilation",
+                "D": "It stops lochia completely"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-416",
+            "question": "Which of the following theories explains that progesterone acts as a brake on uterine contractions during pregnancy?",
+            "options": {
+                "A": "Oestrogen theory",
+                "B": "Progesterone deprivation theory",
+                "C": "Oxytocin theory",
+                "D": "Prostaglandin theory"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-417",
+            "question": "According to the progesterone withdrawal theory, what happens near term to help initiate labour?",
+            "options": {
+                "A": "Progesterone increases and strengthens the uterine muscles",
+                "B": "Progesterone withdrawal removes the inhibition of uterine contractions",
+                "C": "Progesterone prevents cervical ripening",
+                "D": "Progesterone reduces the sensitivity of the uterus to oxytocin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "L(I-418",
+            "question": "Which hormone increases the synthesis of contractile proteins and builds gap junctions between uterine smooth muscle cells?",
+            "options": {
+                "A": "Progesterone",
+                "B": "Prostaglandin",
+                "C": "Oestrogen",
+                "D": "Prolactin"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "L(I-419",
+            "question": "Which hormone stimulates forceful, rhythmic uterine contractions and participates in the Ferguson reflex?",
+            "options": {
+                "A": "Oxytocin",
+                "B": "Progesterone",
+                "C": "Relaxin",
+                "D": "Prolactin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "L(I-420",
+            "question": "Which prostaglandins are identified in the notes as being primarily produced by the decidua and foetal membranes during labour initiation?",
+            "options": {
+                "A": "PGE₂ and PGF₂α",
+                "B": "FSH and LH",
+                "C": "Oestrogen and progesterone",
+                "D": "ACTH and cortisol"
+            },
+            "answer": "A"
+        }
+    ]
+}

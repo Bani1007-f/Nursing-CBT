@@ -1,0 +1,1879 @@
+{
+    "course": "mch-i",
+    "topic": "Bleeding in Late Pregnancy",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "BILP-001",
+            "question": "Bleeding from the genital tract after the 24th week of gestation and before the onset of labour is referred to as:",
+            "options": {
+                "A": "Early pregnancy bleeding",
+                "B": "Antepartum haemorrhage",
+                "C": "Postpartum haemorrhage",
+                "D": "Implantation bleeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-002",
+            "question": "Which of the following is a common cause of bleeding in late pregnancy?",
+            "options": {
+                "A": "Placenta praevia",
+                "B": "Hyperemesis gravidarum",
+                "C": "Ectopic pregnancy",
+                "D": "Cervical incompetence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-003",
+            "question": "Which of the following is NOT listed as a cause of late-pregnancy bleeding in your notes?",
+            "options": {
+                "A": "Placental abruption",
+                "B": "Ruptured vasa praevia",
+                "C": "Uterine rupture",
+                "D": "Hydatidiform mole"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BILP-004",
+            "question": "Placenta praevia occurs when the placenta is implanted:",
+            "options": {
+                "A": "In the upper uterine segment only",
+                "B": "Wholly or partially in the lower uterine segment",
+                "C": "Outside the uterus",
+                "D": "Within the cervical canal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-005",
+            "question": "Placenta praevia may be implanted on which walls of the lower uterine segment?",
+            "options": {
+                "A": "Anterior or posterior wall",
+                "B": "Right or left ovarian wall",
+                "C": "Fundal wall only",
+                "D": "Lateral vaginal wall"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-006",
+            "question": "Which of the following is a risk factor for placenta praevia?",
+            "options": {
+                "A": "Previous caesarean section",
+                "B": "First pregnancy only",
+                "C": "Low maternal age",
+                "D": "Excessive exercise"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-007",
+            "question": "A woman with a history of placenta praevia in a previous pregnancy has an increased risk of:",
+            "options": {
+                "A": "Ectopic pregnancy",
+                "B": "Placenta praevia in a subsequent pregnancy",
+                "C": "Uterine inversion",
+                "D": "Cervical incompetence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-008",
+            "question": "Which previous procedure is associated with an increased risk of placenta praevia?",
+            "options": {
+                "A": "Previous uterine instrumentation",
+                "B": "Appendicectomy",
+                "C": "Tonsillectomy",
+                "D": "Dental extraction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-009",
+            "question": "According to your notes, smoking may contribute to placenta praevia because smoking-induced relative hypoxia may cause:",
+            "options": {
+                "A": "Enlargement of the placenta",
+                "B": "Reduction in maternal blood volume",
+                "C": "Cervical shortening",
+                "D": "Premature rupture of membranes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-010",
+            "question": "Which of the following is a risk factor for placenta praevia?",
+            "options": {
+                "A": "Multiple gestation",
+                "B": "Low parity only",
+                "C": "Maternal dehydration",
+                "D": "Previous urinary tract infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-011",
+            "question": "Placenta abnormalities associated with placenta praevia include:",
+            "options": {
+                "A": "Bipartite and succenturiate lobes",
+                "B": "Hydropic and calcified kidneys",
+                "C": "Ovarian cysts",
+                "D": "Cervical fibroids only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-012",
+            "question": "Which fetal characteristic is listed as a risk factor for placenta praevia in your notes?",
+            "options": {
+                "A": "Male fetus",
+                "B": "Female fetus",
+                "C": "Post-term fetus only",
+                "D": "Low birth weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-013",
+            "question": "Placenta praevia is classified according to:",
+            "options": {
+                "A": "The degree of placental attachment to the fundus",
+                "B": "How close the placental edge is to the cervical os",
+                "C": "The weight of the placenta",
+                "D": "The fetal presentation only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-014",
+            "question": "In Type I placenta praevia, also called low implantation:",
+            "options": {
+                "A": "The placenta completely covers the cervical os",
+                "B": "The majority of the placenta is in the upper segment",
+                "C": "The edge of the placenta approaches the cervical os",
+                "D": "The placenta partially occludes the cervical os centrally"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-015",
+            "question": "Type II placenta praevia is also known as:",
+            "options": {
+                "A": "Total placenta praevia",
+                "B": "Partial placenta praevia",
+                "C": "Marginal implantation",
+                "D": "Low implantation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BILP-016",
+            "question": "In Type II placenta praevia, the placental edge:",
+            "options": {
+                "A": "Completely covers the cervical os",
+                "B": "Approaches the cervical os",
+                "C": "Is implanted outside the uterus",
+                "D": "Lies in the fundus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-017",
+            "question": "Type III placenta praevia is described as:",
+            "options": {
+                "A": "Low implantation",
+                "B": "Marginal implantation",
+                "C": "Partial placenta praevia",
+                "D": "Total placenta praevia"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BILP-018",
+            "question": "In Type III placenta praevia, the placenta:",
+            "options": {
+                "A": "Occludes a portion of the cervical os but not centrally",
+                "B": "Lies entirely in the upper uterine segment",
+                "C": "Completely covers the cervical os centrally",
+                "D": "Is attached to the ovary"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-019",
+            "question": "Type IV placenta praevia is also called:",
+            "options": {
+                "A": "Low implantation",
+                "B": "Marginal implantation",
+                "C": "Partial placenta praevia",
+                "D": "Total placenta praevia"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BILP-020",
+            "question": "In Type IV placenta praevia, the placenta:",
+            "options": {
+                "A": "Approaches the cervical os",
+                "B": "Totally obstructs the cervical os",
+                "C": "Is implanted in the fundus",
+                "D": "Covers only one side of the uterus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-021",
+            "question": "Which type of placenta praevia is associated with the possibility of very severe bleeding because it totally obstructs the cervical os?",
+            "options": {
+                "A": "Type I",
+                "B": "Type II",
+                "C": "Type III",
+                "D": "Type IV"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BILP-022",
+            "question": "Bleeding associated with placenta praevia commonly occurs during:",
+            "options": {
+                "A": "The first trimester only",
+                "B": "Late second or third trimester, or at term",
+                "C": "The puerperium only",
+                "D": "The period immediately after conception"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-023",
+            "question": "The characteristic bleeding associated with placenta praevia is usually:",
+            "options": {
+                "A": "Painful and dark red",
+                "B": "Sudden, painless and bright red",
+                "C": "Scanty and associated with severe abdominal pain",
+                "D": "Always accompanied by fever"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-024",
+            "question": "Which statement best describes the uterus in placenta praevia?",
+            "options": {
+                "A": "It is usually soft",
+                "B": "It is always board-like",
+                "C": "It is rigid and tender",
+                "D": "It is continuously contracted"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-025",
+            "question": "In placenta praevia, the presenting part may be:",
+            "options": {
+                "A": "Very low in all cases",
+                "B": "High",
+                "C": "Absent in every case",
+                "D": "Fixed in the pelvis in all cases"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-026",
+            "question": "Which fetal finding is more commonly expected in placenta praevia according to your notes?",
+            "options": {
+                "A": "Fetal heart sounds within normal limits",
+                "B": "Persistent absence of fetal heart sounds",
+                "C": "Severe fetal bradycardia in every case",
+                "D": "Fetal death in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-027",
+            "question": "Which of the following may occur with placenta praevia?",
+            "options": {
+                "A": "Abnormal lie, such as transverse lie",
+                "B": "Only cephalic presentation",
+                "C": "Shoulder dystocia in every case",
+                "D": "Complete absence of fetal movement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-028",
+            "question": "When bleeding from placenta praevia ceases, a speculum examination may be carried out to:",
+            "options": {
+                "A": "Confirm fetal death",
+                "B": "Exclude unclassified causes of bleeding",
+                "C": "Assess cervical dilatation during labour",
+                "D": "Remove the placenta"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-029",
+            "question": "Which investigation is used to reveal the site of the placenta in placenta praevia?",
+            "options": {
+                "A": "Ultrasound scan",
+                "B": "Electrocardiography",
+                "C": "Chest X-ray",
+                "D": "Urinalysis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-030",
+            "question": "Placental function monitoring may be carried out using:",
+            "options": {
+                "A": "Foetal kick chart and antenatal cardiotocography",
+                "B": "Blood glucose monitoring only",
+                "C": "Maternal weight measurement only",
+                "D": "Cervical smear testing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-031",
+            "question": "Prescribed steroids may be administered in placenta praevia to:",
+            "options": {
+                "A": "Stop all vaginal bleeding",
+                "B": "Aid fetal lung maturation",
+                "C": "Increase uterine contractions",
+                "D": "Prevent maternal hypertension"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-032",
+            "question": "Vaginal birth may be considered in:",
+            "options": {
+                "A": "Every case of major placenta praevia",
+                "B": "Minor cases of placenta praevia",
+                "C": "All cases of total placenta praevia",
+                "D": "Every case with severe haemorrhage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-033",
+            "question": "Double set-up examination is described in your notes as appropriate only in:",
+            "options": {
+                "A": "Major placenta praevia with breech presentation",
+                "B": "Marginal praevia with vertex presentation",
+                "C": "Total placenta praevia",
+                "D": "Placental abruption with fetal demise"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-034",
+            "question": "The preferred mode of delivery in major placenta praevia is generally:",
+            "options": {
+                "A": "Elective caesarean section",
+                "B": "Forceps delivery in all cases",
+                "C": "Vacuum extraction",
+                "D": "Home delivery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-035",
+            "question": "An important initial step in the active management of placenta praevia is to:",
+            "options": {
+                "A": "Establish intravenous access",
+                "B": "Encourage vigorous exercise",
+                "C": "Perform repeated vaginal examinations",
+                "D": "Administer oxytocin immediately"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-036",
+            "question": "During active management of placenta praevia, the nurse should monitor:",
+            "options": {
+                "A": "Maternal and fetal vital signs",
+                "B": "Maternal temperature only",
+                "C": "Fetal weight only",
+                "D": "Cervical length only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-037",
+            "question": "A woman with major placenta praevia and significant bleeding should be prepared for:",
+            "options": {
+                "A": "Emergency caesarean section",
+                "B": "Routine discharge home",
+                "C": "Immediate induction with no assessment",
+                "D": "Cervical cerclage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-038",
+            "question": "Which complication of placenta praevia involves abnormal adherence of the placenta to the uterine wall?",
+            "options": {
+                "A": "Placenta accreta",
+                "B": "Ectopic pregnancy",
+                "C": "Hydatidiform mole",
+                "D": "Uterine inversion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-039",
+            "question": "Which of the following is a possible complication of placenta praevia?",
+            "options": {
+                "A": "Air embolism",
+                "B": "Hyperemesis gravidarum",
+                "C": "Ovarian torsion",
+                "D": "Cervical incompetence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-040",
+            "question": "Postpartum haemorrhage may complicate placenta praevia particularly during:",
+            "options": {
+                "A": "The third stage of labour",
+                "B": "The first trimester",
+                "C": "Implantation",
+                "D": "Ovulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-041",
+            "question": "Placental abruption is defined as bleeding due to:",
+            "options": {
+                "A": "Separation of a normally situated placenta",
+                "B": "Implantation of the placenta in the cervix",
+                "C": "Rupture of fetal blood vessels over the cervical os",
+                "D": "Separation of the umbilical cord from the fetus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-042",
+            "question": "According to Henderson and Macdonald (2004), placental abruption may occur as early as the:",
+            "options": {
+                "A": "12th week",
+                "B": "18th week",
+                "C": "24th week",
+                "D": "36th week"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BILP-043",
+            "question": "Placental abruption occurs in approximately what percentage of pregnancies according to your notes?",
+            "options": {
+                "A": "1–2%",
+                "B": "5–8%",
+                "C": "10–15%",
+                "D": "20–25%"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-044",
+            "question": "Which maternal condition is a risk factor for placental abruption?",
+            "options": {
+                "A": "Hypertensive disorders of pregnancy",
+                "B": "Hypothyroidism only",
+                "C": "Mild anaemia only",
+                "D": "Rh-negative blood group alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-045",
+            "question": "Which lifestyle factor is associated with placental abruption?",
+            "options": {
+                "A": "Smoking or substance abuse",
+                "B": "Drinking adequate water",
+                "C": "Regular antenatal attendance",
+                "D": "Eating a balanced diet"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-046",
+            "question": "Traction on a short umbilical cord may contribute to:",
+            "options": {
+                "A": "Placental abruption",
+                "B": "Placenta accreta",
+                "C": "Cervical ectopy",
+                "D": "Hydatidiform mole"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-047",
+            "question": "Which of the following may cause placental abruption?",
+            "options": {
+                "A": "Trauma following a road traffic accident",
+                "B": "Mild nausea",
+                "C": "Normal fetal movement",
+                "D": "Maternal appetite changes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-048",
+            "question": "Overdistension of the uterus is a risk factor for:",
+            "options": {
+                "A": "Placental abruption",
+                "B": "Cervical polyp",
+                "C": "Vasa praevia only",
+                "D": "Implantation bleeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-049",
+            "question": "A previous history of placental abruption increases the risk of:",
+            "options": {
+                "A": "Another placental abruption",
+                "B": "Placenta praevia only",
+                "C": "Ectopic pregnancy",
+                "D": "Cervical cancer"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-050",
+            "question": "Sudden decompression of the uterus following spontaneous rupture of membranes in polyhydramnios may lead to:",
+            "options": {
+                "A": "Placental abruption",
+                "B": "Cervical ectopy",
+                "C": "Ovarian pregnancy",
+                "D": "Hydatidiform mole"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-051",
+            "question": "Placental abruption may be classified according to the visibility of bleeding as:",
+            "options": {
+                "A": "Acute, chronic or recurrent",
+                "B": "Revealed, concealed or partially revealed",
+                "C": "Mild, moderate or absent",
+                "D": "Complete or incomplete only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-052",
+            "question": "In revealed placental abruption, the site of placental separation is usually:",
+            "options": {
+                "A": "At the placental margin",
+                "B": "At the centre of the placenta",
+                "C": "Behind the entire placenta",
+                "D": "Within the umbilical cord"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-053",
+            "question": "Concealed bleeding in placental abruption occurs when the site of detachment is:",
+            "options": {
+                "A": "At the placental margin",
+                "B": "Close to the centre of the placenta",
+                "C": "Outside the uterus",
+                "D": "In the cervix"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-054",
+            "question": "In concealed placental abruption, blood may collect behind the placenta and form a:",
+            "options": {
+                "A": "Retroplacental clot",
+                "B": "Cervical polyp",
+                "C": "Hydropic vesicle",
+                "D": "Ovarian cyst"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-055",
+            "question": "A retroplacental clot that infiltrates the myometrium is called:",
+            "options": {
+                "A": "Couvelaire uterus",
+                "B": "Bicornuate uterus",
+                "C": "Inverted uterus",
+                "D": "Septate uterus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-056",
+            "question": "Partially revealed placental abruption is also known as:",
+            "options": {
+                "A": "Mixed bleeding",
+                "B": "Implantation bleeding",
+                "C": "Cervical bleeding",
+                "D": "Primary haemorrhage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-057",
+            "question": "In partially revealed placental abruption:",
+            "options": {
+                "A": "All blood is retained behind the placenta",
+                "B": "All blood is expelled immediately",
+                "C": "Some blood is concealed and some is expelled",
+                "D": "There is no bleeding"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BILP-058",
+            "question": "Mild placental abruption is usually associated with:",
+            "options": {
+                "A": "Slight blood loss",
+                "B": "Blood loss exceeding 1000 mL",
+                "C": "Severe shock in every case",
+                "D": "Immediate fetal death"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-059",
+            "question": "Moderate placental abruption is characterised by:",
+            "options": {
+                "A": "No abdominal pain",
+                "B": "Heavier blood loss and more severe abdominal pain",
+                "C": "Painless bright-red bleeding only",
+                "D": "Absence of uterine contractions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-060",
+            "question": "Severe placental abruption is considered an obstetric emergency, with blood loss exceeding:",
+            "options": {
+                "A": "200 mL",
+                "B": "500 mL",
+                "C": "750 mL",
+                "D": "1000 mL"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BILP-061",
+            "question": "In Sher's classification, Grade I placental abruption is:",
+            "options": {
+                "A": "Mild, often with a retroplacental clot identified at delivery",
+                "B": "Associated with fetal demise and coagulopathy",
+                "C": "Associated with a tense, tender abdomen and live fetus",
+                "D": "Always associated with maternal death"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-062",
+            "question": "Grade II placental abruption is characterised by:",
+            "options": {
+                "A": "Mild bleeding without symptoms",
+                "B": "Tense, tender abdomen and a live fetus",
+                "C": "Fetal demise with coagulopathy",
+                "D": "Absence of placental separation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-063",
+            "question": "Grade III placental abruption is associated with:",
+            "options": {
+                "A": "Fetal demise",
+                "B": "A normal uterus and no bleeding",
+                "C": "A live fetus in every case",
+                "D": "Mild painless bleeding only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-064",
+            "question": "Grade IIIA placental abruption involves:",
+            "options": {
+                "A": "Fetal demise without coagulopathy",
+                "B": "Fetal demise with coagulopathy",
+                "C": "A live fetus with mild bleeding",
+                "D": "Maternal shock without placental separation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-065",
+            "question": "Grade IIIB placental abruption involves:",
+            "options": {
+                "A": "Fetal demise without coagulopathy",
+                "B": "Fetal demise with coagulopathy",
+                "C": "A live fetus with normal coagulation",
+                "D": "Mild concealed bleeding only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-066",
+            "question": "Which of the following is a sign of placental abruption?",
+            "options": {
+                "A": "Acute abdominal pain",
+                "B": "Painless bleeding with a soft uterus",
+                "C": "Increased fetal movement in every case",
+                "D": "Absence of uterine tenderness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-067",
+            "question": "The colour of vaginal bleeding in placental abruption may be:",
+            "options": {
+                "A": "Bright or dark red",
+                "B": "Always pale pink",
+                "C": "Always white",
+                "D": "Greenish"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-068",
+            "question": "In placental abruption, the uterus may increase in size because of:",
+            "options": {
+                "A": "Accumulation of blood behind the placenta",
+                "B": "Reduced maternal blood volume alone",
+                "C": "Fetal growth restriction only",
+                "D": "Cervical dilatation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-069",
+            "question": "Failure of the uterus to relax between contractions in placental abruption suggests:",
+            "options": {
+                "A": "Uterine hypertonicity",
+                "B": "Normal uterine relaxation",
+                "C": "Cervical incompetence",
+                "D": "Placenta accreta"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-070",
+            "question": "Fetal heart sounds may be absent in concealed or mixed placental abruption because of:",
+            "options": {
+                "A": "Fetal compromise or demise",
+                "B": "Increased placental blood flow",
+                "C": "Normal fetal adaptation",
+                "D": "Maternal dehydration alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-071",
+            "question": "Which investigation may be used in the assessment of placental abruption?",
+            "options": {
+                "A": "Ultrasound scan",
+                "B": "Cervical smear",
+                "C": "Electroencephalography",
+                "D": "Spirometry"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-072",
+            "question": "Which laboratory investigation helps assess blood loss in placental abruption?",
+            "options": {
+                "A": "Full blood count",
+                "B": "Stool microscopy",
+                "C": "Sputum culture",
+                "D": "Liver biopsy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-073",
+            "question": "A coagulation profile is important in placental abruption because of the risk of:",
+            "options": {
+                "A": "Coagulopathy",
+                "B": "Hyperglycaemia",
+                "C": "Hyperthyroidism",
+                "D": "Urinary infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-074",
+            "question": "Which investigation helps assess kidney function in a woman with severe placental abruption?",
+            "options": {
+                "A": "Renal function test",
+                "B": "Cervical biopsy",
+                "C": "Vaginal swab only",
+                "D": "Pelvic X-ray"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-075",
+            "question": "Grouping and cross-matching are carried out in placental abruption to prepare for possible:",
+            "options": {
+                "A": "Blood transfusion",
+                "B": "Cervical cerclage",
+                "C": "Radiotherapy",
+                "D": "Dialysis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-076",
+            "question": "In the management of placental abruption, urinary output may be assessed by:",
+            "options": {
+                "A": "Inserting an indwelling catheter",
+                "B": "Restricting all fluids",
+                "C": "Measuring abdominal circumference only",
+                "D": "Performing repeated vaginal examinations"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-077",
+            "question": "In placental abruption, fundal height and abdominal girth should be assessed:",
+            "options": {
+                "A": "Hourly",
+                "B": "Once a month",
+                "C": "Only after delivery",
+                "D": "Every 24 hours in all cases"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-078",
+            "question": "Which blood products may be required in the management of severe placental abruption?",
+            "options": {
+                "A": "Blood, platelets and fresh frozen plasma",
+                "B": "Only oral iron tablets",
+                "C": "Only albumin",
+                "D": "Only glucose solution"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-079",
+            "question": "If haemorrhage is severe and the fetus is alive, the woman may be prepared for:",
+            "options": {
+                "A": "Caesarean section",
+                "B": "Routine discharge",
+                "C": "Cervical cerclage",
+                "D": "Manual removal of the placenta before delivery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-080",
+            "question": "Which of the following is a complication of placental abruption?",
+            "options": {
+                "A": "Disseminated intravascular coagulation",
+                "B": "Hyperemesis gravidarum",
+                "C": "Cervical ectopy",
+                "D": "Gestational trophoblastic disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-081",
+            "question": "Vasa praevia occurs when:",
+            "options": {
+                "A": "A fetal blood vessel lies over the cervical os in front of the presenting part",
+                "B": "The placenta implants in the upper uterine segment",
+                "C": "The maternal uterine artery ruptures",
+                "D": "The placenta separates from the uterine wall"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-082",
+            "question": "Vasa praevia is normally associated with:",
+            "options": {
+                "A": "Velamentous insertion of the cord and a succenturiate lobe",
+                "B": "Central insertion of the cord only",
+                "C": "Placenta accreta only",
+                "D": "A normal umbilical cord insertion in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-083",
+            "question": "In velamentous cord insertion, the umbilical vessels:",
+            "options": {
+                "A": "Course through the membranes before reaching the placenta",
+                "B": "Insert directly into the centre of the placenta",
+                "C": "Are completely enclosed in the placental tissue throughout",
+                "D": "Attach directly to the cervix"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-084",
+            "question": "A succenturiate placenta is characterised by:",
+            "options": {
+                "A": "A separate smaller accessory placental lobe",
+                "B": "Complete absence of placental tissue",
+                "C": "Implantation of the placenta in the cervix",
+                "D": "A placenta with no blood vessels"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-085",
+            "question": "Which finding may be felt during vaginal examination in vasa praevia?",
+            "options": {
+                "A": "A pulsating vessel",
+                "B": "A hard, tender uterus",
+                "C": "A retroplacental clot",
+                "D": "A soft cervical polyp only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-086",
+            "question": "The pulsation of a vessel in vasa praevia may be synchronous with the:",
+            "options": {
+                "A": "Fetal heart rate",
+                "B": "Maternal respiratory rate",
+                "C": "Maternal pulse only",
+                "D": "Uterine contraction rate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-087",
+            "question": "A characteristic presentation of ruptured vasa praevia is vaginal bleeding with:",
+            "options": {
+                "A": "Sudden severe fetal distress following rupture of membranes",
+                "B": "Gradual maternal hypertension",
+                "C": "Severe maternal abdominal pain without fetal changes",
+                "D": "Maternal fever and chills"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-088",
+            "question": "Which examination may be done to visualise blood vessels when diagnosing vasa praevia?",
+            "options": {
+                "A": "Speculum examination",
+                "B": "Digital rectal examination",
+                "C": "Fundal pressure examination",
+                "D": "Bimanual examination only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-089",
+            "question": "Which investigation may help diagnose vasa praevia?",
+            "options": {
+                "A": "Ultrasound scan",
+                "B": "Urinalysis only",
+                "C": "Full blood count only",
+                "D": "Chest X-ray"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-090",
+            "question": "A sinusoidal fetal heart trace on cardiotocography may be suggestive of:",
+            "options": {
+                "A": "Fetal bleeding",
+                "B": "Maternal anaemia only",
+                "C": "Normal fetal sleep",
+                "D": "Maternal dehydration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-091",
+            "question": "When vasa praevia is suspected in early labour, the notes recommend:",
+            "options": {
+                "A": "Immediate referral",
+                "B": "Waiting for spontaneous delivery at home",
+                "C": "Reassurance without assessment",
+                "D": "Routine discharge"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-092",
+            "question": "In the first stage of labour with ruptured vasa praevia, the recommended emergency delivery is:",
+            "options": {
+                "A": "Caesarean section",
+                "B": "Forceps delivery in every case",
+                "C": "Vacuum extraction",
+                "D": "Breech extraction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-093",
+            "question": "During the management of vasa praevia, which specialist should be informed?",
+            "options": {
+                "A": "Paediatrician",
+                "B": "Dermatologist",
+                "C": "Ophthalmologist",
+                "D": "Dentist"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-094",
+            "question": "If vasa praevia is diagnosed in the second stage of labour, the notes recommend expediting delivery by:",
+            "options": {
+                "A": "Episiotomy",
+                "B": "Cervical cerclage",
+                "C": "Hysterectomy in every case",
+                "D": "Manual removal of the placenta"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-095",
+            "question": "A newborn affected by significant blood loss from ruptured vasa praevia may require:",
+            "options": {
+                "A": "Resuscitation and blood transfusion",
+                "B": "Phototherapy only",
+                "C": "Routine immunisation only",
+                "D": "Gastric lavage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-096",
+            "question": "Uterine rupture is defined as:",
+            "options": {
+                "A": "An abrupt tearing of the uterus, which may be complete or incomplete",
+                "B": "Separation of the placenta from the uterine wall",
+                "C": "Implantation of the placenta in the cervix",
+                "D": "Dilation of the cervix before labour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-097",
+            "question": "Which previous uterine surgery increases the risk of uterine rupture, particularly when it involves a classical incision?",
+            "options": {
+                "A": "Caesarean section",
+                "B": "Appendicectomy",
+                "C": "Cholecystectomy",
+                "D": "Thyroidectomy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-098",
+            "question": "Which of the following is a risk factor for uterine rupture?",
+            "options": {
+                "A": "Obstructed labour",
+                "B": "Mild morning sickness",
+                "C": "Normal fetal movement",
+                "D": "Low maternal parity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-099",
+            "question": "Excessive use of which medication may contribute to uterine rupture, especially in a woman with high parity?",
+            "options": {
+                "A": "Oxytocin",
+                "B": "Iron supplements",
+                "C": "Folic acid",
+                "D": "Vitamin C"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-100",
+            "question": "In complete uterine rupture, the tear extends through:",
+            "options": {
+                "A": "The entire uterine wall and peritoneum",
+                "B": "The endometrium only",
+                "C": "The cervix only",
+                "D": "The myometrium without involving the peritoneum"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-101",
+            "question": "A woman presents with sudden, painless, bright-red vaginal bleeding in the third trimester. Her uterus is soft and fetal heart sounds are within normal limits. Which condition is most likely?",
+            "options": {
+                "A": "Placental abruption",
+                "B": "Placenta praevia",
+                "C": "Uterine rupture",
+                "D": "Vasa praevia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-102",
+            "question": "A pregnant woman has severe abdominal pain, a tense and tender uterus, and dark-red vaginal bleeding. Which condition should be suspected?",
+            "options": {
+                "A": "Placenta praevia",
+                "B": "Cervical polyp",
+                "C": "Placental abruption",
+                "D": "Implantation bleeding"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BILP-103",
+            "question": "Why can concealed placental abruption be particularly dangerous?",
+            "options": {
+                "A": "The blood loss is always visible",
+                "B": "Significant blood may collect behind the placenta without obvious vaginal bleeding",
+                "C": "It never affects the fetus",
+                "D": "It causes only mild maternal discomfort"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-104",
+            "question": "A woman has a retroplacental clot that has infiltrated the myometrium. Which condition does this suggest?",
+            "options": {
+                "A": "Couvelaire uterus",
+                "B": "Placenta praevia",
+                "C": "Vasa praevia",
+                "D": "Cervical ectopy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-105",
+            "question": "A woman has some blood collecting behind the placenta while another portion is expelled through the vagina. How is this type of abruption classified?",
+            "options": {
+                "A": "Revealed",
+                "B": "Concealed",
+                "C": "Partially revealed",
+                "D": "Grade I only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BILP-106",
+            "question": "A woman has severe placental abruption, absent fetal heart sounds and abnormal coagulation results. Which Sher's grade is most consistent with this presentation?",
+            "options": {
+                "A": "Grade I",
+                "B": "Grade II",
+                "C": "Grade IIIA",
+                "D": "Grade IIIB"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BILP-107",
+            "question": "A woman has a tense, tender abdomen but the fetus is still alive. Which Sher's grade best describes this condition?",
+            "options": {
+                "A": "Grade I",
+                "B": "Grade II",
+                "C": "Grade IIIA",
+                "D": "Grade IIIB"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-108",
+            "question": "A woman has fetal demise following placental abruption but no evidence of coagulopathy. Which classification applies?",
+            "options": {
+                "A": "Grade I",
+                "B": "Grade II",
+                "C": "Grade IIIA",
+                "D": "Grade IIIB"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BILP-109",
+            "question": "Why should maternal condition in concealed placental abruption not be judged solely by the amount of vaginal bleeding?",
+            "options": {
+                "A": "Blood may be concealed behind the placenta",
+                "B": "The fetus always prevents blood loss",
+                "C": "Vaginal bleeding is always absent in pregnancy",
+                "D": "Maternal vital signs are never affected"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-110",
+            "question": "A woman with suspected placental abruption has reduced urine output. What should the nurse consider?",
+            "options": {
+                "A": "Possible reduced renal perfusion associated with blood loss or shock",
+                "B": "Normal pregnancy-related urinary frequency",
+                "C": "Evidence of fetal lung maturity",
+                "D": "A sign of placenta praevia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-111",
+            "question": "Which combination most strongly favours placenta praevia rather than placental abruption?",
+            "options": {
+                "A": "Painful bleeding and a board-like uterus",
+                "B": "Painless bright-red bleeding and a soft uterus",
+                "C": "Dark-red bleeding and severe abdominal tenderness",
+                "D": "Concealed bleeding and uterine hypertonicity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-112",
+            "question": "Which finding is more consistent with placental abruption than placenta praevia?",
+            "options": {
+                "A": "Easily palpable fetal parts",
+                "B": "Soft uterus",
+                "C": "Hard, board-like abdomen",
+                "D": "Painless bleeding"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BILP-113",
+            "question": "A woman with placenta praevia has a high presenting part and an abnormal lie. What does this suggest?",
+            "options": {
+                "A": "Placenta praevia may be associated with abnormal lie and presentation",
+                "B": "The fetus must have died",
+                "C": "The woman has uterine rupture",
+                "D": "The placenta has completely separated"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-114",
+            "question": "Why is ultrasound important in suspected placenta praevia?",
+            "options": {
+                "A": "It helps reveal the placental site",
+                "B": "It measures maternal blood pressure",
+                "C": "It directly treats the bleeding",
+                "D": "It replaces maternal and fetal monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-115",
+            "question": "A woman with major placenta praevia develops heavy bleeding. Which preparation is most appropriate?",
+            "options": {
+                "A": "Prepare for emergency caesarean section and establish intravenous access",
+                "B": "Encourage walking to reduce bleeding",
+                "C": "Perform repeated digital vaginal examinations",
+                "D": "Discharge her when the bleeding slows"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-116",
+            "question": "Why are fetal kick charts and cardiotocography useful in monitoring placenta praevia?",
+            "options": {
+                "A": "They help assess fetal wellbeing",
+                "B": "They determine maternal blood group",
+                "C": "They measure placental weight",
+                "D": "They diagnose cervical cancer"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-117",
+            "question": "A woman in labour has vaginal bleeding immediately after rupture of membranes, followed by sudden fetal distress. The mother remains relatively stable. Which condition is most likely?",
+            "options": {
+                "A": "Placental abruption",
+                "B": "Vasa praevia",
+                "C": "Uterine rupture",
+                "D": "Placenta accreta"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-118",
+            "question": "Why is ruptured vasa praevia especially dangerous to the fetus?",
+            "options": {
+                "A": "The bleeding involves fetal blood vessels",
+                "B": "The mother always develops severe hypertension",
+                "C": "It causes maternal renal failure immediately",
+                "D": "It prevents uterine contractions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-119",
+            "question": "A pulsating vessel is detected during examination, and its pulsation matches the fetal heart rate. What does this finding suggest?",
+            "options": {
+                "A": "Vasa praevia",
+                "B": "Placenta praevia",
+                "C": "Uterine rupture",
+                "D": "Couvelaire uterus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-120",
+            "question": "A woman with suspected vasa praevia is in the first stage of labour. Which action is most appropriate according to the notes?",
+            "options": {
+                "A": "Prepare for emergency caesarean section",
+                "B": "Wait for the second stage",
+                "C": "Perform routine vaginal delivery",
+                "D": "Administer oxytocin to speed labour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-121",
+            "question": "A woman with a previous classical caesarean section is undergoing labour. Why is she considered at increased risk of uterine rupture?",
+            "options": {
+                "A": "A previous uterine scar may tear under labour stress",
+                "B": "The placenta must be in the lower segment",
+                "C": "The cervix cannot dilate",
+                "D": "The fetus is always in a transverse lie"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-122",
+            "question": "During labour, a woman suddenly experiences cessation of contractions, vaginal bleeding and deterioration of the fetal heart rate. Which emergency should be suspected?",
+            "options": {
+                "A": "Uterine rupture",
+                "B": "Normal transition to second stage",
+                "C": "Mild placenta praevia",
+                "D": "Implantation bleeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-123",
+            "question": "Why may a woman experience temporary relief from abdominal pain after complete uterine rupture?",
+            "options": {
+                "A": "The uterus has torn, reducing the previous uterine pain or contraction pattern",
+                "B": "The placenta has moved upwards",
+                "C": "The cervix has completely closed",
+                "D": "The fetus has changed position"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-124",
+            "question": "Palpable fetal parts through the maternal abdomen after sudden severe abdominal symptoms may indicate:",
+            "options": {
+                "A": "Uterine rupture",
+                "B": "Placenta praevia",
+                "C": "Cervical ectopy",
+                "D": "Vasa praevia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-125",
+            "question": "A woman with suspected uterine rupture is at a primary healthcare centre. Which action should be avoided?",
+            "options": {
+                "A": "Performing a vaginal examination",
+                "B": "Rapid assessment of vital signs",
+                "C": "Establishing intravenous access if shock is suspected",
+                "D": "Immediate referral to a higher facility"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-126",
+            "question": "Why should a woman with suspected uterine rupture be referred immediately to a higher facility?",
+            "options": {
+                "A": "Her condition may deteriorate rapidly and require emergency surgery",
+                "B": "Uterine rupture usually resolves without treatment",
+                "C": "She only needs routine antenatal care",
+                "D": "The condition is not associated with haemorrhage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-127",
+            "question": "After uterine rupture is diagnosed, the decision to repair the tear or perform hysterectomy depends mainly on:",
+            "options": {
+                "A": "The extent of the rupture",
+                "B": "The woman's height",
+                "C": "The fetal sex",
+                "D": "The time of the last meal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-128",
+            "question": "Which combination of findings suggests maternal shock following uterine rupture?",
+            "options": {
+                "A": "Tachycardia and hypotension",
+                "B": "Bradycardia and hypertension",
+                "C": "Normal pulse and high blood pressure",
+                "D": "Fever and excessive appetite"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-129",
+            "question": "Why should oxytocin be used cautiously in a woman at risk of uterine rupture?",
+            "options": {
+                "A": "Excessive uterine stimulation may increase the risk of rupture",
+                "B": "It prevents all uterine contractions",
+                "C": "It causes the placenta to implant in the cervix",
+                "D": "It prevents fetal lung maturation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-130",
+            "question": "A woman has a partial disruption of a previous uterine scar that does not involve its entire length and tends not to cause bleeding. This is called:",
+            "options": {
+                "A": "Complete rupture",
+                "B": "Dehiscence",
+                "C": "Couvelaire uterus",
+                "D": "Placental abruption"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-131",
+            "question": "A 32-year-old woman at 34 weeks of pregnancy suddenly notices painless, bright-red vaginal bleeding. Her abdomen is soft, and the fetal heart rate is normal. What is the most likely diagnosis?",
+            "options": {
+                "A": "Placental abruption",
+                "B": "Placenta praevia",
+                "C": "Uterine rupture",
+                "D": "Vasa praevia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-132",
+            "question": "A woman at 36 weeks presents with recurrent painless vaginal bleeding. Ultrasound reveals that the placenta completely covers the cervical os. Which type of placenta praevia does this represent?",
+            "options": {
+                "A": "Type I",
+                "B": "Type II",
+                "C": "Type III",
+                "D": "Type IV"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BILP-133",
+            "question": "A pregnant woman has bleeding, and ultrasound shows that the placental edge approaches the cervical os without covering it. Which type of placenta praevia is most likely?",
+            "options": {
+                "A": "Type I",
+                "B": "Type II",
+                "C": "Type III",
+                "D": "Type IV"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-134",
+            "question": "A woman with placenta praevia is admitted following another episode of bleeding. Which nursing action is most appropriate during her care?",
+            "options": {
+                "A": "Monitor maternal and fetal vital signs",
+                "B": "Encourage strenuous activity",
+                "C": "Perform repeated digital vaginal examinations",
+                "D": "Ignore fetal movement changes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-135",
+            "question": "A woman with major placenta praevia develops heavy vaginal bleeding and signs of maternal deterioration. What should the healthcare team prepare for?",
+            "options": {
+                "A": "Emergency caesarean section",
+                "B": "Routine vaginal delivery without preparation",
+                "C": "Cervical cerclage",
+                "D": "Discharge after bleeding reduces"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-136",
+            "question": "A pregnant woman with placenta praevia has stopped bleeding. The obstetrician requests a speculum examination. What is the purpose of this examination according to your notes?",
+            "options": {
+                "A": "To exclude other unclassified causes of bleeding",
+                "B": "To confirm fetal lung maturity",
+                "C": "To measure fetal weight",
+                "D": "To determine the mother's blood group"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-137",
+            "question": "A 30-year-old pregnant woman with hypertension presents with severe abdominal pain and dark-red vaginal bleeding. Her uterus is tense and tender. Which condition is most likely?",
+            "options": {
+                "A": "Placenta praevia",
+                "B": "Placental abruption",
+                "C": "Vasa praevia",
+                "D": "Cervical polyp"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-138",
+            "question": "A woman with placental abruption has severe abdominal pain, reduced urine output and signs of shock. What should the nurse be particularly concerned about?",
+            "options": {
+                "A": "Inadequate organ perfusion and possible renal failure",
+                "B": "Normal pregnancy-related changes",
+                "C": "Fetal macrosomia",
+                "D": "Cervical ectopy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-139",
+            "question": "A woman with placental abruption has no visible vaginal bleeding, but her abdomen is tense and painful, and she is becoming unstable. Which type of abruption should be suspected?",
+            "options": {
+                "A": "Revealed",
+                "B": "Concealed",
+                "C": "Partially revealed",
+                "D": "Mild revealed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-140",
+            "question": "During delivery, a retroplacental clot is discovered in a woman who had very few symptoms during pregnancy. Which classification may describe this presentation?",
+            "options": {
+                "A": "Grade I",
+                "B": "Grade II",
+                "C": "Grade IIIA",
+                "D": "Grade IIIB"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-141",
+            "question": "A woman with placental abruption has a tense, tender abdomen, and fetal heart activity is still present. Which grade of Sher's classification is most appropriate?",
+            "options": {
+                "A": "Grade I",
+                "B": "Grade II",
+                "C": "Grade IIIA",
+                "D": "Grade IIIB"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-142",
+            "question": "A woman with placental abruption has fetal demise and develops a coagulation disorder. Which grade should be documented?",
+            "options": {
+                "A": "Grade I",
+                "B": "Grade II",
+                "C": "Grade IIIA",
+                "D": "Grade IIIB"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BILP-143",
+            "question": "A woman with severe placental abruption is being prepared for treatment. Which group of investigations should the nurse expect?",
+            "options": {
+                "A": "Full blood count, coagulation profile, renal function test, and grouping and cross-matching",
+                "B": "Cervical smear, sputum culture and ECG only",
+                "C": "Urine pregnancy test and stool microscopy only",
+                "D": "Skin test and chest X-ray only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-144",
+            "question": "A woman with placental abruption has been admitted for close monitoring. Which nursing action will help assess her fluid balance and renal perfusion?",
+            "options": {
+                "A": "Insert an indwelling catheter and monitor urine output",
+                "B": "Restrict all fluids without assessment",
+                "C": "Measure her height every hour",
+                "D": "Encourage her to avoid urinating"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-145",
+            "question": "A woman with placental abruption has severe haemorrhage, but the fetus is still alive. Which intervention may be required according to your notes?",
+            "options": {
+                "A": "Caesarean section",
+                "B": "Routine discharge",
+                "C": "Cervical cerclage",
+                "D": "Manual removal of the fetus without assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-146",
+            "question": "A woman with placental abruption develops abnormal coagulation results. Which serious complication should the nurse suspect?",
+            "options": {
+                "A": "Disseminated intravascular coagulation",
+                "B": "Hyperemesis gravidarum",
+                "C": "Gestational diabetes",
+                "D": "Cervical incompetence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-147",
+            "question": "A pregnant woman has a velamentous cord insertion. The fetal vessels pass through the membranes near the cervical opening. Which complication is she at risk of developing?",
+            "options": {
+                "A": "Vasa praevia",
+                "B": "Placenta accreta",
+                "C": "Uterine inversion",
+                "D": "Ectopic pregnancy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-148",
+            "question": "A woman in labour experiences rupture of membranes followed by vaginal bleeding and sudden severe fetal distress. What should the midwife suspect?",
+            "options": {
+                "A": "Ruptured vasa praevia",
+                "B": "Mild placenta praevia",
+                "C": "Cervical polyp",
+                "D": "Maternal urinary tract infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-149",
+            "question": "During an examination, a pulsating vessel is felt, and its pulsation corresponds with the fetal heart rate. What is the likely explanation?",
+            "options": {
+                "A": "A fetal blood vessel associated with vasa praevia",
+                "B": "A maternal uterine contraction",
+                "C": "A retroplacental clot",
+                "D": "A cervical fibroid"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-150",
+            "question": "A woman with suspected ruptured vasa praevia is in the first stage of labour. What is the most appropriate delivery plan in the notes?",
+            "options": {
+                "A": "Emergency caesarean section",
+                "B": "Wait until full cervical dilatation for vaginal delivery",
+                "C": "Apply fundal pressure",
+                "D": "Delay delivery until bleeding stops"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-151",
+            "question": "A baby is delivered following ruptured vasa praevia and shows signs of severe blood loss. Which intervention may be needed?",
+            "options": {
+                "A": "Neonatal resuscitation and blood transfusion",
+                "B": "Routine bathing only",
+                "C": "Maternal iron supplementation alone",
+                "D": "Delayed assessment until the next day"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-152",
+            "question": "A woman with a previous classical caesarean section is in obstructed labour. She suddenly develops severe abdominal symptoms and vaginal bleeding. Which complication is of greatest concern?",
+            "options": {
+                "A": "Uterine rupture",
+                "B": "Placenta praevia",
+                "C": "Cervical ectopy",
+                "D": "Implantation bleeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-153",
+            "question": "During labour, a woman with a history of uterine surgery suddenly experiences cessation of contractions, reduced abdominal pain and deterioration of the fetal heart rate. What is the most likely diagnosis?",
+            "options": {
+                "A": "Uterine rupture",
+                "B": "Normal labour progression",
+                "C": "Mild placental abruption",
+                "D": "Vasa praevia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-154",
+            "question": "A woman with suspected complete uterine rupture develops profound tachycardia and hypotension. What do these findings suggest?",
+            "options": {
+                "A": "Severe maternal blood loss and shock",
+                "B": "Normal physiological adaptation",
+                "C": "Fetal lung maturity",
+                "D": "Mild dehydration only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-155",
+            "question": "A midwife at a primary healthcare centre suspects uterine rupture in a woman who is pale, weak and dizzy. What should the midwife do?",
+            "options": {
+                "A": "Rapidly assess her, establish intravenous access if shock is suspected, and arrange immediate referral",
+                "B": "Perform a digital vaginal examination",
+                "C": "Encourage her to walk",
+                "D": "Wait for spontaneous recovery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-156",
+            "question": "A woman with suspected uterine rupture is being assessed at a primary healthcare centre. Which instruction from the notes is particularly important?",
+            "options": {
+                "A": "Never perform a vaginal examination",
+                "B": "Give oxytocin immediately",
+                "C": "Delay referral until the next day",
+                "D": "Encourage pushing to complete delivery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-157",
+            "question": "A woman undergoes surgery for complete uterine rupture. The surgeon finds extensive damage to the uterus. Which factor will guide whether repair or hysterectomy is performed?",
+            "options": {
+                "A": "The extent of the rupture",
+                "B": "The woman's blood group alone",
+                "C": "The fetal sex",
+                "D": "The number of antenatal visits"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-158",
+            "question": "A woman with a previous uterine scar is receiving oxytocin during labour. Why must the medication be administered cautiously?",
+            "options": {
+                "A": "Excessive uterine stimulation may contribute to uterine rupture",
+                "B": "It causes fetal blood vessels to lie over the cervical os",
+                "C": "It prevents placental separation",
+                "D": "It causes cervical polyps"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-159",
+            "question": "A pregnant woman presents with vaginal bleeding. Examination reveals a cervical polyp, but there is no evidence of placental bleeding. Which category does this represent?",
+            "options": {
+                "A": "An incidental cause of haemorrhage",
+                "B": "Placental abruption",
+                "C": "Vasa praevia",
+                "D": "Complete uterine rupture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-160",
+            "question": "A woman at 30 weeks presents with vaginal bleeding. Further assessment identifies bleeding from a ruptured varicose vein in the vulval region. How should this cause be classified?",
+            "options": {
+                "A": "An incidental cause of late-pregnancy bleeding",
+                "B": "Placental abruption",
+                "C": "Placenta praevia",
+                "D": "Hydatidiform mole"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-161",
+            "question": "Which of the following is a complication of placental abruption that results from damage to the pituitary gland following severe blood loss?",
+            "options": {
+                "A": "Sheehan's disease",
+                "B": "Couvelaire uterus",
+                "C": "Placenta accreta",
+                "D": "Eclampsia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-162",
+            "question": "According to your notes, if the fetus is dead following placental abruption, caesarean section is performed only when:",
+            "options": {
+                "A": "The mother requests it",
+                "B": "The bleeding is life-threatening",
+                "C": "The cervix is fully dilated",
+                "D": "The placenta is posterior"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-163",
+            "question": "In placental abruption, which procedure may be considered when the fetus is dead and there is an obstruction?",
+            "options": {
+                "A": "Destructive operation",
+                "B": "Cervical cerclage",
+                "C": "Episiotomy",
+                "D": "Vacuum extraction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-164",
+            "question": "Which of the following should be included in the active management of placenta praevia?",
+            "options": {
+                "A": "Obtaining consent for surgery",
+                "B": "Encouraging strenuous exercise",
+                "C": "Performing repeated digital vaginal examinations",
+                "D": "Avoiding laboratory investigations"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-165",
+            "question": "Which congenital condition is identified in your notes as a risk factor for uterine rupture?",
+            "options": {
+                "A": "Congenital uterine anomaly",
+                "B": "Congenital cataract",
+                "C": "Congenital hearing loss",
+                "D": "Congenital skin disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-166",
+            "question": "Which obstetric practice may increase the risk of uterine rupture when excessive force is applied?",
+            "options": {
+                "A": "Fundal pressure",
+                "B": "Abdominal auscultation",
+                "C": "Fetal kick counting",
+                "D": "Measuring fundal height"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-167",
+            "question": "A woman with a previous uterine scar experiences disruption of only part of the scar, rather than its entire length. This is called:",
+            "options": {
+                "A": "Scar rupture",
+                "B": "Dehiscence",
+                "C": "Complete rupture",
+                "D": "Couvelaire uterus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BILP-168",
+            "question": "According to Jacob (2007), scar rupture refers to:",
+            "options": {
+                "A": "Disruption of the entire length of the uterine scar",
+                "B": "Disruption of only part of the scar",
+                "C": "Separation of the placenta from the uterus",
+                "D": "Tearing of the cervix alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-169",
+            "question": "In incomplete uterine rupture, which layers of the uterus are involved?",
+            "options": {
+                "A": "Endometrium and myometrium, without the peritoneum",
+                "B": "Peritoneum alone",
+                "C": "Myometrium and peritoneum only",
+                "D": "All uterine layers, including the peritoneum"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BILP-170",
+            "question": "Which of the following is listed as a possible risk factor for uterine rupture?",
+            "options": {
+                "A": "Fetal anomaly",
+                "B": "Maternal morning sickness",
+                "C": "Mild pregnancy-related oedema",
+                "D": "Normal fetal movement"
+            },
+            "answer": "A"
+        }
+    ]
+}

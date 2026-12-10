@@ -1,0 +1,2319 @@
+{
+    "course": "mch-i",
+    "topic": "Bleeding in Early Pregnancy",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "BIEP-001",
+            "question": "Bleeding in early pregnancy is defined as blood loss through the vagina during the first:",
+            "options": {
+                "A": "12 weeks",
+                "B": "20 weeks",
+                "C": "24 weeks",
+                "D": "28 weeks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-002",
+            "question": "Bleeding in early pregnancy complicates approximately what percentage of pregnancies?",
+            "options": {
+                "A": "5–10%",
+                "B": "10–15%",
+                "C": "20–30%",
+                "D": "40–50%"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-003",
+            "question": "Which of the following is a major cause of bleeding in early pregnancy?",
+            "options": {
+                "A": "Abortion",
+                "B": "Placenta praevia",
+                "C": "Abruptio placentae",
+                "D": "Uterine rupture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-004",
+            "question": "Which of the following is classified under gestational trophoblastic disease?",
+            "options": {
+                "A": "Ectopic pregnancy",
+                "B": "Hydatidiform mole",
+                "C": "Placenta praevia",
+                "D": "Cervical incompetence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-005",
+            "question": "Which of the following is an incidental cause of bleeding in early pregnancy?",
+            "options": {
+                "A": "Uterine rupture",
+                "B": "Placental abruption",
+                "C": "Cervical erosion",
+                "D": "Vasa praevia"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-006",
+            "question": "Abortion is defined as the process of partial or complete separation of the products of conception from the uterine wall:",
+            "options": {
+                "A": "After 28 weeks",
+                "B": "After fetal viability",
+                "C": "During labour only",
+                "D": "Before the age of viability"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-007",
+            "question": "What is the lay term for abortion?",
+            "options": {
+                "A": "Miscarriage",
+                "B": "Stillbirth",
+                "C": "Premature labour",
+                "D": "Ectopic pregnancy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-008",
+            "question": "According to the notes, one definition of fetal viability is a gestational age of:",
+            "options": {
+                "A": "12 weeks or 300 g",
+                "B": "20 weeks or weight below 500 g",
+                "C": "30 weeks or 1,000 g",
+                "D": "40 weeks or 2,000 g"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-009",
+            "question": "According to the notes, unsafe abortion constitutes approximately what percentage of maternal deaths in Nigeria?",
+            "options": {
+                "A": "0.05",
+                "B": "0.08",
+                "C": "0.11",
+                "D": "0.25"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-010",
+            "question": "Which of the following is a classification of abortion?",
+            "options": {
+                "A": "Placental abortion only",
+                "B": "Tubal abortion only",
+                "C": "Cervical abortion only",
+                "D": "Spontaneous abortion"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-011",
+            "question": "Spontaneous abortion refers to:",
+            "options": {
+                "A": "Involuntary loss of the products of conception",
+                "B": "Deliberate termination of an intact pregnancy",
+                "C": "Removal of the uterus",
+                "D": "Implantation outside the uterus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-012",
+            "question": "According to the notes, spontaneous abortion occurs before 28 weeks when the fetus weighs approximately:",
+            "options": {
+                "A": "500 g or more",
+                "B": "1,000 g or less",
+                "C": "1,500 g or more",
+                "D": "2,500 g or less"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-013",
+            "question": "Approximately what percentage of spontaneous abortions is associated with chromosomal disorders?",
+            "options": {
+                "A": "0.1",
+                "B": "0.25",
+                "C": "0.5",
+                "D": "0.75"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-014",
+            "question": "Which of the following is a structural cause of spontaneous abortion?",
+            "options": {
+                "A": "Nasal congestion",
+                "B": "Breast tenderness",
+                "C": "Urinary frequency",
+                "D": "Bicornuate uterus"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-015",
+            "question": "Which of the following infections may contribute to spontaneous abortion?",
+            "options": {
+                "A": "Rubella",
+                "B": "Hypertension",
+                "C": "Anaemia",
+                "D": "Asthma"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-016",
+            "question": "Which maternal medical condition can contribute to spontaneous abortion?",
+            "options": {
+                "A": "Controlled blood pressure",
+                "B": "Uncontrolled diabetes mellitus",
+                "C": "Normal thyroid function",
+                "D": "Mild breast tenderness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-017",
+            "question": "A blighted ovum is described as:",
+            "options": {
+                "A": "A pregnancy with two fetuses",
+                "B": "A fetus outside the uterus",
+                "C": "A pregnancy sac without a yolk sac or embryo",
+                "D": "A pregnancy with excessive amniotic fluid"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-018",
+            "question": "Which of the following may increase the risk of spontaneous abortion?",
+            "options": {
+                "A": "Adequate nutrition",
+                "B": "Regular antenatal care",
+                "C": "Avoidance of smoking",
+                "D": "Excessive alcohol consumption"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-019",
+            "question": "Which hormone decreases following fetal death in the pathophysiology of spontaneous abortion?",
+            "options": {
+                "A": "Human chorionic gonadotrophin",
+                "B": "Oxytocin",
+                "C": "Prolactin",
+                "D": "Insulin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-020",
+            "question": "Following the loss of HCG, which hormonal levels decrease?",
+            "options": {
+                "A": "Insulin and glucagon",
+                "B": "Progesterone and oestrogen",
+                "C": "Oxytocin and prolactin",
+                "D": "Thyroxine and adrenaline"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-021",
+            "question": "What happens when the uterine decidua sloughs off during spontaneous abortion?",
+            "options": {
+                "A": "Breast milk production begins",
+                "B": "The cervix closes permanently",
+                "C": "Bleeding occurs",
+                "D": "The placenta enlarges"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-022",
+            "question": "Which of the following is a classification of spontaneous abortion?",
+            "options": {
+                "A": "Placenta praevia",
+                "B": "Hydatidiform mole",
+                "C": "Abdominal pregnancy",
+                "D": "Threatened abortion"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-023",
+            "question": "In threatened abortion, the cervix usually remains:",
+            "options": {
+                "A": "Closed",
+                "B": "Fully dilated",
+                "C": "Partially ruptured",
+                "D": "Completely effaced"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-024",
+            "question": "Which finding is characteristic of threatened abortion?",
+            "options": {
+                "A": "Heavy bleeding with retained placenta",
+                "B": "Vaginal bleeding with or without uterine contractions",
+                "C": "Expulsion of all products of conception",
+                "D": "Fever and generalised septicaemia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-025",
+            "question": "Pain associated with threatened abortion may resemble:",
+            "options": {
+                "A": "Renal colic",
+                "B": "Labour in every case",
+                "C": "Dysmenorrhoea",
+                "D": "Severe chest pain"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-026",
+            "question": "In threatened abortion, bleeding may be:",
+            "options": {
+                "A": "Always massive",
+                "B": "Always painless and continuous",
+                "C": "Associated with expulsion of the fetus",
+                "D": "Scanty, with or without cramping or backache"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-027",
+            "question": "According to the notes, approximately what percentage of women with threatened abortion may progress to term after bleeding stops?",
+            "options": {
+                "A": "70–80%",
+                "B": "20–30%",
+                "C": "40–50%",
+                "D": "90–100%"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-028",
+            "question": "Which investigation is used to assess the presence of fetal cardiac activity in threatened abortion?",
+            "options": {
+                "A": "Chest X-ray",
+                "B": "Ultrasound scan",
+                "C": "ECG",
+                "D": "Colonoscopy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-029",
+            "question": "Which laboratory investigation is useful in evaluating threatened abortion?",
+            "options": {
+                "A": "Serum cholesterol",
+                "B": "Liver enzyme test only",
+                "C": "Human chorionic gonadotrophin level",
+                "D": "Sputum culture"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-030",
+            "question": "Which assessment should be performed in a woman with threatened abortion?",
+            "options": {
+                "A": "Assess only fetal movements",
+                "B": "Ignore the amount of bleeding",
+                "C": "Avoid checking vital signs",
+                "D": "Monitor vital signs and observe for shock"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-031",
+            "question": "In a woman with threatened abortion, what should be assessed to estimate blood loss?",
+            "options": {
+                "A": "Number of sanitary towels or perineal pads used",
+                "B": "Number of meals eaten",
+                "C": "Number of hours slept",
+                "D": "Number of fetal movements only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-032",
+            "question": "Which activity should a woman with threatened abortion be advised to avoid until bleeding stops?",
+            "options": {
+                "A": "Drinking water",
+                "B": "Sexual intercourse",
+                "C": "Eating fruits",
+                "D": "Taking prescribed supplements"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-033",
+            "question": "Imminent or inevitable abortion is characterised by:",
+            "options": {
+                "A": "Closed cervix and scanty bleeding",
+                "B": "Absence of uterine contractions",
+                "C": "Increasing bleeding and cramping with cervical dilatation",
+                "D": "No bleeding or pain"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-034",
+            "question": "In inevitable abortion, which cervical opening becomes dilated?",
+            "options": {
+                "A": "External cervical os only",
+                "B": "Both cervical openings remain closed",
+                "C": "Vaginal opening",
+                "D": "Internal cervical os"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-035",
+            "question": "Which finding may be seen in inevitable abortion?",
+            "options": {
+                "A": "Products of conception protruding through the internal os",
+                "B": "Completely closed cervix",
+                "C": "No uterine contractions",
+                "D": "Absence of blood clots"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-036",
+            "question": "What is the appropriate initial management setting for inevitable abortion?",
+            "options": {
+                "A": "Home observation without assessment",
+                "B": "Hospitalisation",
+                "C": "Routine discharge",
+                "D": "No further examination"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-037",
+            "question": "Which complication should be assessed in a woman with inevitable abortion?",
+            "options": {
+                "A": "Hyperthyroidism",
+                "B": "Gestational diabetes only",
+                "C": "Shock",
+                "D": "Nasal congestion"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-038",
+            "question": "In incomplete abortion:",
+            "options": {
+                "A": "All products of conception have been expelled",
+                "B": "The cervix is always closed",
+                "C": "The uterus is always larger than expected",
+                "D": "Some products of conception remain in the uterus"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-039",
+            "question": "Which finding is commonly associated with incomplete abortion?",
+            "options": {
+                "A": "Heavy and profuse bleeding",
+                "B": "No vaginal bleeding",
+                "C": "Absence of retained tissue",
+                "D": "Normal uterine size in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-040",
+            "question": "In incomplete abortion, the placenta is often:",
+            "options": {
+                "A": "Completely expelled",
+                "B": "Retained",
+                "C": "Calcified",
+                "D": "Implanted in the cervix"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-041",
+            "question": "Which cervical finding is associated with incomplete abortion?",
+            "options": {
+                "A": "Closed internal os",
+                "B": "Normal cervical length only",
+                "C": "Dilated internal os",
+                "D": "Completely absent cervix"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-042",
+            "question": "Which medication is listed in the notes for managing incomplete abortion at 12 weeks or less?",
+            "options": {
+                "A": "Oxytocin only",
+                "B": "Ergometrine only",
+                "C": "Methotrexate only",
+                "D": "Misoprostol"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-043",
+            "question": "In incomplete abortion, suction evacuation is performed to:",
+            "options": {
+                "A": "Remove retained products of conception",
+                "B": "Increase uterine size",
+                "C": "Prevent cervical dilatation",
+                "D": "Stimulate fetal movement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-044",
+            "question": "Which medication may be given to prevent haemorrhage following evacuation?",
+            "options": {
+                "A": "Insulin",
+                "B": "Ergometrine",
+                "C": "Salbutamol",
+                "D": "Diazepam"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-045",
+            "question": "When should RhoGAM be administered to an eligible Rhesus-negative unsensitised woman following an abortion?",
+            "options": {
+                "A": "Within 24 hours only",
+                "B": "Within 48 hours only",
+                "C": "Within 72 hours",
+                "D": "After six months"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-046",
+            "question": "Complete abortion occurs when:",
+            "options": {
+                "A": "Only the fetus is expelled",
+                "B": "The placenta remains in the uterus",
+                "C": "The cervix remains widely dilated",
+                "D": "All products of conception are expelled"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-047",
+            "question": "Which finding is expected following complete abortion?",
+            "options": {
+                "A": "The uterus is contracted on palpation",
+                "B": "The uterus is markedly enlarged",
+                "C": "Heavy bleeding continues indefinitely",
+                "D": "The cervix is always widely dilated"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-048",
+            "question": "Following complete abortion, the cervical os may be:",
+            "options": {
+                "A": "Completely ruptured",
+                "B": "Closed",
+                "C": "Permanently dilated",
+                "D": "Obstructed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-049",
+            "question": "Missed abortion refers to:",
+            "options": {
+                "A": "Expulsion of the entire pregnancy",
+                "B": "Infection of the uterine cavity only",
+                "C": "Fetal death with retention of the embryo and gestational sac",
+                "D": "Implantation outside the uterus"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-050",
+            "question": "Which finding is suggestive of missed abortion?",
+            "options": {
+                "A": "Increased fetal movements",
+                "B": "Excessive fetal growth",
+                "C": "Increasing pregnancy symptoms",
+                "D": "Regression of pregnancy signs and symptoms"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-051",
+            "question": "In missed abortion, the uterus is usually:",
+            "options": {
+                "A": "Smaller than expected for gestational age",
+                "B": "Larger than expected",
+                "C": "Normal in every case",
+                "D": "Completely absent"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-052",
+            "question": "Which investigation may reveal a broken gestational sac and absence of fetal heart movements in missed abortion?",
+            "options": {
+                "A": "CT scan",
+                "B": "Ultrasound scan",
+                "C": "ECG",
+                "D": "Pelvic X-ray"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-053",
+            "question": "Prolonged retention of a dead fetus may lead to:",
+            "options": {
+                "A": "Heartburn",
+                "B": "Ptyalism",
+                "C": "Disseminated intravascular coagulation",
+                "D": "Varicose veins"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-054",
+            "question": "DIC associated with missed abortion may result from the release of:",
+            "options": {
+                "A": "Insulin",
+                "B": "Progesterone",
+                "C": "Oxytocin",
+                "D": "Thromboplastin"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-055",
+            "question": "According to the notes, DIC may develop when a dead fetus is retained for more than approximately:",
+            "options": {
+                "A": "Five weeks",
+                "B": "Two days",
+                "C": "One week",
+                "D": "Six months"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-056",
+            "question": "Which treatment may be used for missed abortion before 12 weeks?",
+            "options": {
+                "A": "Antacid administration",
+                "B": "Misoprostol",
+                "C": "Insulin",
+                "D": "Antihypertensive medication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-057",
+            "question": "Which medication may be used for induction of labour in the management of missed abortion beyond 12 weeks?",
+            "options": {
+                "A": "Vitamin K",
+                "B": "Iron supplements",
+                "C": "Oxytocin",
+                "D": "Antacid"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-058",
+            "question": "Recurrent or habitual abortion is defined in the notes as the loss of:",
+            "options": {
+                "A": "One pregnancy",
+                "B": "Two pregnancies",
+                "C": "Two non-consecutive pregnancies",
+                "D": "Three or more consecutive pregnancies"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-059",
+            "question": "Which of the following is associated with recurrent abortion?",
+            "options": {
+                "A": "Genetic factors",
+                "B": "Nasal congestion",
+                "C": "Heartburn",
+                "D": "Breast tenderness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-060",
+            "question": "Which hormonal abnormality is associated with recurrent abortion in the notes?",
+            "options": {
+                "A": "Reduced insulin production",
+                "B": "Hypersecretion of LH in polycystic ovaries",
+                "C": "Excessive oxytocin production",
+                "D": "Reduced adrenaline"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-061",
+            "question": "Cervical incompetence is a common cause of:",
+            "options": {
+                "A": "First-trimester nausea",
+                "B": "Ectopic pregnancy",
+                "C": "Mid-trimester abortion",
+                "D": "Placenta praevia"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-062",
+            "question": "Cervical incompetence is characterised by:",
+            "options": {
+                "A": "Painful cervical closure",
+                "B": "Heavy bleeding in every case",
+                "C": "Premature placental separation",
+                "D": "Painless dilatation of the cervix"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-063",
+            "question": "Which procedure may contribute to cervical incompetence?",
+            "options": {
+                "A": "Previous cervical cone biopsy",
+                "B": "Normal breastfeeding",
+                "C": "Routine antenatal examination",
+                "D": "Normal vaginal delivery without injury"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-064",
+            "question": "Cervical cerclage involves insertion of:",
+            "options": {
+                "A": "An absorbable abdominal mesh",
+                "B": "A non-absorbable purse-string suture",
+                "C": "A urinary catheter",
+                "D": "A vaginal drainage tube"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-065",
+            "question": "According to the notes, cervical cerclage is usually performed at approximately:",
+            "options": {
+                "A": "6 weeks",
+                "B": "10 weeks",
+                "C": "14 weeks",
+                "D": "30 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-066",
+            "question": "The cervical cerclage is generally left in place until approximately:",
+            "options": {
+                "A": "20 weeks",
+                "B": "24 weeks",
+                "C": "28 weeks",
+                "D": "38 weeks or onset of labour"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-067",
+            "question": "Induced abortion is defined as:",
+            "options": {
+                "A": "Deliberate interruption of an intact pregnancy",
+                "B": "Involuntary loss of pregnancy",
+                "C": "Implantation outside the uterus",
+                "D": "Spontaneous expulsion of the placenta at term"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-068",
+            "question": "Medical termination of pregnancy is abortion conducted by:",
+            "options": {
+                "A": "An untrained person",
+                "B": "A registered practitioner in the interest of the mother",
+                "C": "A family member at home",
+                "D": "Any person without medical assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-069",
+            "question": "Which of the following is an indication for medical termination of pregnancy according to the notes?",
+            "options": {
+                "A": "Normal pregnancy symptoms",
+                "B": "Mild nausea",
+                "C": "Deteriorating systemic condition of the mother",
+                "D": "Normal fetal movement"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-070",
+            "question": "Unsafe abortion is an abortion conducted by an unskilled person or in:",
+            "options": {
+                "A": "A specialist hospital only",
+                "B": "A fully equipped operating theatre",
+                "C": "A supervised clinical environment",
+                "D": "A medically substandard environment"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-071",
+            "question": "Which of the following is a vulnerable group identified in the notes in relation to unsafe abortion?",
+            "options": {
+                "A": "Students",
+                "B": "Only elderly women",
+                "C": "Only women with multiple pregnancies",
+                "D": "Only women with hypertension"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-072",
+            "question": "Which of the following is a cause of unsafe abortion?",
+            "options": {
+                "A": "Adequate family planning access",
+                "B": "Lack of accessibility to family planning methods",
+                "C": "Regular antenatal care",
+                "D": "Availability of skilled practitioners"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-073",
+            "question": "Which of the following is listed as a method used in unsafe abortion?",
+            "options": {
+                "A": "Ultrasound examination",
+                "B": "Cervical cerclage",
+                "C": "Harmful or sharp instruments",
+                "D": "Doppler assessment"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-074",
+            "question": "Which of the following is a complication of unsafe abortion?",
+            "options": {
+                "A": "Mild nasal stuffiness",
+                "B": "Normal uterine involution",
+                "C": "Breast tenderness",
+                "D": "Uterine perforation"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-075",
+            "question": "Septic abortion is characterised by infection of:",
+            "options": {
+                "A": "The products of conception and uterus",
+                "B": "The kidneys only",
+                "C": "The respiratory system",
+                "D": "The breast tissue"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-076",
+            "question": "Which of the following is a sign of septic abortion?",
+            "options": {
+                "A": "Bradycardia without infection",
+                "B": "Pyrexia",
+                "C": "Increased fetal movement",
+                "D": "Nasal congestion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-077",
+            "question": "Which symptom may accompany septic abortion?",
+            "options": {
+                "A": "Heartburn",
+                "B": "Varicose veins",
+                "C": "Pelvic pain",
+                "D": "Breast enlargement"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-078",
+            "question": "Septic abortion may progress to:",
+            "options": {
+                "A": "Normal pregnancy continuation",
+                "B": "Mild constipation",
+                "C": "Physiological oedema",
+                "D": "Generalised septicaemia with peritonitis"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-079",
+            "question": "Which condition may predispose a woman to septic abortion?",
+            "options": {
+                "A": "Incomplete abortion",
+                "B": "Normal pregnancy",
+                "C": "Uncomplicated delivery",
+                "D": "Normal implantation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-080",
+            "question": "Which of the following contributes to septic abortion?",
+            "options": {
+                "A": "Proper sterile technique",
+                "B": "Delay in evacuation of the uterus",
+                "C": "Appropriate antibiotic therapy",
+                "D": "Early diagnosis and treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-081",
+            "question": "Which investigation is recommended in suspected septic abortion?",
+            "options": {
+                "A": "Visual acuity test",
+                "B": "ECG only",
+                "C": "Cervical and high vaginal swabs",
+                "D": "Hearing assessment"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-082",
+            "question": "Which treatment is essential in the management of septic abortion?",
+            "options": {
+                "A": "Fluid restriction",
+                "B": "Avoiding antibiotics",
+                "C": "Delaying treatment",
+                "D": "Intravenous broad-spectrum antibiotics"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-083",
+            "question": "Which intervention may be required in septic abortion when products of conception are retained?",
+            "options": {
+                "A": "Evacuation of retained products",
+                "B": "Immediate discharge",
+                "C": "Restriction of all fluids",
+                "D": "Avoidance of investigations"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-084",
+            "question": "Which additional treatment may be required in septic abortion?",
+            "options": {
+                "A": "Nasal decongestants",
+                "B": "Blood transfusion",
+                "C": "Antacids only",
+                "D": "Vitamin D alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-085",
+            "question": "Ectopic gestation refers to implantation of the fertilised ovum:",
+            "options": {
+                "A": "In the normal uterine cavity",
+                "B": "In the endometrial lining",
+                "C": "Outside the endometrial lining of the uterine cavity",
+                "D": "In the placenta after delivery"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-086",
+            "question": "According to the notes, ectopic pregnancy constitutes approximately what percentage of all pregnancies?",
+            "options": {
+                "A": "0.001",
+                "B": "0.005",
+                "C": "0.05",
+                "D": "0.015"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-087",
+            "question": "The most common site of ectopic pregnancy is the:",
+            "options": {
+                "A": "Ampulla of the fallopian tube",
+                "B": "Ovary",
+                "C": "Cervix",
+                "D": "Abdominal cavity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-088",
+            "question": "Which of the following is a risk factor for ectopic pregnancy?",
+            "options": {
+                "A": "Normal tubal anatomy",
+                "B": "Previous ectopic pregnancy",
+                "C": "Regular menstrual cycle",
+                "D": "Normal implantation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-089",
+            "question": "Which previous surgical procedure is associated with ectopic pregnancy?",
+            "options": {
+                "A": "Appendectomy in every case",
+                "B": "Normal vaginal delivery",
+                "C": "Pelvic or tubal surgery",
+                "D": "Breast surgery"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-090",
+            "question": "Which contraceptive device is listed among the risk factors for ectopic pregnancy?",
+            "options": {
+                "A": "Diaphragm",
+                "B": "Male condom",
+                "C": "Cervical cap",
+                "D": "Intrauterine contraceptive device"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-091",
+            "question": "Which of the following is a possible congenital abnormality of the fallopian tube associated with ectopic pregnancy?",
+            "options": {
+                "A": "Tubal hypoplasia",
+                "B": "Normal tubal development",
+                "C": "Normal tubal length",
+                "D": "Normal fimbriae"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-092",
+            "question": "Which medication-related intervention may increase the risk of ectopic pregnancy according to the notes?",
+            "options": {
+                "A": "Iron supplementation",
+                "B": "Ovulation-inducing drugs",
+                "C": "Antacid administration",
+                "D": "Vitamin B6 supplementation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-093",
+            "question": "Approximately what percentage of ectopic pregnancies occur in the fallopian tube?",
+            "options": {
+                "A": "0.05",
+                "B": "0.75",
+                "C": "0.97",
+                "D": "1"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-094",
+            "question": "Which tubal site is described as the narrowest and very dangerous site of ectopic implantation?",
+            "options": {
+                "A": "Ampullary",
+                "B": "Fimbrial",
+                "C": "Infundibular",
+                "D": "Interstitial"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-095",
+            "question": "Which part of the fallopian tube accounts for approximately 55% of tubal pregnancies according to the notes?",
+            "options": {
+                "A": "Ampulla",
+                "B": "Isthmus",
+                "C": "Fimbria",
+                "D": "Interstitial"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-096",
+            "question": "Which part of the fallopian tube accounts for approximately 25% of tubal pregnancies?",
+            "options": {
+                "A": "Ampulla",
+                "B": "Isthmus",
+                "C": "Infundibulum",
+                "D": "Ovary"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-097",
+            "question": "Which of the following is a rare site of ectopic pregnancy?",
+            "options": {
+                "A": "Ampullary",
+                "B": "Isthmic",
+                "C": "Interstitial",
+                "D": "Normal uterine cavity"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-098",
+            "question": "Tubal pregnancy occurs when implantation takes place:",
+            "options": {
+                "A": "In the endometrium",
+                "B": "In the placenta",
+                "C": "In the uterine fundus",
+                "D": "Along any point of the fallopian tube"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-099",
+            "question": "Which of the following may occur as an outcome of tubal pregnancy?",
+            "options": {
+                "A": "Tubal rupture",
+                "B": "Normal placental delivery",
+                "C": "Cervical dilatation at term",
+                "D": "Normal labour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-100",
+            "question": "In tubal pregnancy, the growing blastocyst may:",
+            "options": {
+                "A": "Remain completely separated from the tubal wall",
+                "B": "Erode the epithelium and attach to the muscle layer",
+                "C": "Develop a normal uterine placenta",
+                "D": "Move directly into the bladder"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-101",
+            "question": "Tubal abortion occurs when the developing fertilised ovum:",
+            "options": {
+                "A": "Separates and is expelled through the fimbrial end into the peritoneal cavity",
+                "B": "Remains attached to the uterine fundus",
+                "C": "Develops into a normal fetus",
+                "D": "Implants in the cervix"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-102",
+            "question": "Tubal abortion commonly occurs around which gestational age?",
+            "options": {
+                "A": "4 weeks",
+                "B": "8 weeks",
+                "C": "16 weeks",
+                "D": "24 weeks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-103",
+            "question": "Following tubal abortion, blood may collect in the:",
+            "options": {
+                "A": "Thoracic cavity",
+                "B": "Bladder",
+                "C": "Pouch of Douglas",
+                "D": "Pericardial cavity"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-104",
+            "question": "A collection of blood in the pouch of Douglas following tubal abortion may initially be:",
+            "options": {
+                "A": "A solid tumour",
+                "B": "A calcified mass",
+                "C": "A placental mass",
+                "D": "Fluid before later forming a mass"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-105",
+            "question": "Tubal mole occurs when:",
+            "options": {
+                "A": "Bleeding occurs around the fertilised ovum, resulting in its death",
+                "B": "The fetus develops normally",
+                "C": "The placenta implants in the fundus",
+                "D": "The cervix dilates prematurely"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-106",
+            "question": "In tubal mole, the products of conception are:",
+            "options": {
+                "A": "Completely expelled",
+                "B": "Retained in the tube",
+                "C": "Implanted in the vagina",
+                "D": "Absorbed immediately in every case"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-107",
+            "question": "Tubal rupture occurs when:",
+            "options": {
+                "A": "The uterine wall separates from the placenta",
+                "B": "The cervix becomes incompetent",
+                "C": "The tubal wall is distended until it ruptures",
+                "D": "The placenta separates after delivery"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-108",
+            "question": "If implantation occurs in the isthmus or interstitial portion, rupture may occur at approximately:",
+            "options": {
+                "A": "4 weeks",
+                "B": "6 weeks",
+                "C": "12 weeks",
+                "D": "8 weeks"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-109",
+            "question": "Blood from a ruptured ectopic pregnancy may collect in the leaves of the broad ligament, forming a:",
+            "options": {
+                "A": "Broad ligament haematoma",
+                "B": "Cervical polyp",
+                "C": "Hydatidiform mole",
+                "D": "Placental cyst"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-110",
+            "question": "Which of the following is a common symptom of ectopic pregnancy?",
+            "options": {
+                "A": "Increased fetal movement",
+                "B": "Amenorrhoea",
+                "C": "Excessive breast milk production",
+                "D": "Normal labour pains"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-111",
+            "question": "Which pain pattern may occur in ectopic pregnancy?",
+            "options": {
+                "A": "Painless abdominal enlargement only",
+                "B": "Generalised chest pain",
+                "C": "One-sided or diffuse lower abdominal pain",
+                "D": "Painless contractions at term"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-112",
+            "question": "Vaginal bleeding or spotting in ectopic pregnancy may occur following:",
+            "options": {
+                "A": "Increased fetal movement",
+                "B": "Placental delivery",
+                "C": "Normal cervical dilatation",
+                "D": "Death of the ovum and hormonal withdrawal"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-113",
+            "question": "Which examination finding may be present in an unruptured ectopic pregnancy?",
+            "options": {
+                "A": "Adnexal tenderness with a mass",
+                "B": "Normal uterine size with no tenderness in every case",
+                "C": "Palpable fetal parts through the abdomen",
+                "D": "Fully dilated cervix"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-114",
+            "question": "Which electrolyte or blood-related finding is mentioned in the notes as a possible finding in ectopic pregnancy?",
+            "options": {
+                "A": "Increased haemoglobin",
+                "B": "Low haematocrit",
+                "C": "Increased platelet count in every case",
+                "D": "Increased blood glucose"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-115",
+            "question": "Referred right shoulder pain in ectopic pregnancy may result from irritation of the:",
+            "options": {
+                "A": "Vagus nerve",
+                "B": "Sciatic nerve",
+                "C": "Subdiaphragmatic phrenic nerve",
+                "D": "Facial nerve"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-116",
+            "question": "Which finding suggests severe haemorrhage from ruptured ectopic pregnancy?",
+            "options": {
+                "A": "Increased appetite",
+                "B": "Mild breast tenderness",
+                "C": "Normal urine output",
+                "D": "Hypovolaemic shock"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-117",
+            "question": "In normal early pregnancy, HCG levels generally:",
+            "options": {
+                "A": "Double approximately every 48 hours",
+                "B": "Remain unchanged throughout pregnancy",
+                "C": "Decrease every 24 hours",
+                "D": "Disappear after implantation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-118",
+            "question": "Compared with normal pregnancy, the rise in HCG levels in ectopic pregnancy is often:",
+            "options": {
+                "A": "Faster",
+                "B": "Lower and slower",
+                "C": "Exactly the same in every case",
+                "D": "Absent from conception"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-119",
+            "question": "Which procedure may be used to confirm the diagnosis of ectopic pregnancy?",
+            "options": {
+                "A": "Colonoscopy",
+                "B": "Cystoscopy",
+                "C": "Laparoscopy",
+                "D": "Bronchoscopy"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-120",
+            "question": "Which medication is used in the medical management of selected unruptured ectopic pregnancies?",
+            "options": {
+                "A": "Oxytocin",
+                "B": "Ergometrine",
+                "C": "Misoprostol alone",
+                "D": "Methotrexate"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-121",
+            "question": "Methotrexate manages ectopic pregnancy by:",
+            "options": {
+                "A": "Destroying trophoblastic cells",
+                "B": "Increasing uterine contractions at term",
+                "C": "Stimulating fetal growth",
+                "D": "Increasing placental blood supply"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-122",
+            "question": "Which of the following is an indication for methotrexate treatment according to the notes?",
+            "options": {
+                "A": "Extensive tubal rupture",
+                "B": "Unruptured ectopic pregnancy with haemodynamic stability",
+                "C": "Severe intraperitoneal haemorrhage",
+                "D": "Intravascular collapse"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-123",
+            "question": "According to the notes, the fetal size suitable for methotrexate treatment should be:",
+            "options": {
+                "A": "5 cm or more",
+                "B": "6 cm or more",
+                "C": "3.5 cm or less",
+                "D": "8 cm or more"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-124",
+            "question": "Which of the following is a contraindication to methotrexate treatment?",
+            "options": {
+                "A": "Stable vital signs",
+                "B": "Low HCG level",
+                "C": "Desire for future pregnancy",
+                "D": "Breastfeeding"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-125",
+            "question": "Which side effect may occur following methotrexate administration?",
+            "options": {
+                "A": "Abdominal discomfort",
+                "B": "Increased fetal movements",
+                "C": "Excessive breast milk production",
+                "D": "Normal placental development"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-126",
+            "question": "Which of the following is a surgical treatment for ectopic pregnancy?",
+            "options": {
+                "A": "Cervical cerclage",
+                "B": "Salpingectomy",
+                "C": "Episiotomy",
+                "D": "Caesarean section in every case"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-127",
+            "question": "Salpingostomy involves:",
+            "options": {
+                "A": "Removal of the entire uterus",
+                "B": "Removal of the ovary",
+                "C": "Opening the fallopian tube to remove the ectopic pregnancy while conserving the tube",
+                "D": "Removal of the cervix"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-128",
+            "question": "Abdominal pregnancy is classified into:",
+            "options": {
+                "A": "Early and late types",
+                "B": "Complete and incomplete types",
+                "C": "Threatened and inevitable types",
+                "D": "Primary and secondary types"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-129",
+            "question": "Hydatidiform mole is characterised by:",
+            "options": {
+                "A": "Proliferation of trophoblastic cells and fluid-filled grape-like vesicles",
+                "B": "Normal fetal development in the uterine cavity",
+                "C": "Premature cervical dilatation",
+                "D": "Implantation of the ovum in the fallopian tube"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-130",
+            "question": "Which of the following is a possible complication of hydatidiform mole?",
+            "options": {
+                "A": "Normal labour",
+                "B": "Choriocarcinoma",
+                "C": "Normal fetal growth",
+                "D": "Cervical incompetence only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-131",
+            "question": "A woman presents with vaginal bleeding at 9 weeks. Ultrasound shows a gestational sac, and the cervix is closed. Which classification is most consistent with these findings?",
+            "options": {
+                "A": "Threatened abortion",
+                "B": "Incomplete abortion",
+                "C": "Inevitable abortion",
+                "D": "Septic abortion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-132",
+            "question": "A woman with early pregnancy bleeding has severe cramping, increasing blood loss and a dilated internal cervical os. What does this suggest?",
+            "options": {
+                "A": "Complete abortion",
+                "B": "Inevitable abortion",
+                "C": "Missed abortion",
+                "D": "Threatened abortion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-133",
+            "question": "A woman has expelled the fetus but continues to experience heavy bleeding. The placenta remains in the uterus. Which condition is most likely?",
+            "options": {
+                "A": "Complete abortion",
+                "B": "Threatened abortion",
+                "C": "Incomplete abortion",
+                "D": "Missed abortion"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-134",
+            "question": "A woman reports that all pregnancy tissue has been expelled. On examination, the uterus is contracted and the cervical os is closed. Which diagnosis is most likely?",
+            "options": {
+                "A": "Inevitable abortion",
+                "B": "Septic abortion",
+                "C": "Missed abortion",
+                "D": "Complete abortion"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-135",
+            "question": "A pregnant woman has brownish vaginal discharge, a closed cervix and regression of pregnancy symptoms. Ultrasound shows no fetal heart movement. Which condition should be suspected?",
+            "options": {
+                "A": "Missed abortion",
+                "B": "Threatened abortion",
+                "C": "Complete abortion",
+                "D": "Ectopic pregnancy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-136",
+            "question": "A woman has experienced three consecutive pregnancy losses. Which condition should be considered, and what is an important next step?",
+            "options": {
+                "A": "Threatened abortion; routine discharge",
+                "B": "Recurrent abortion; investigate underlying causes",
+                "C": "Complete abortion; no further assessment",
+                "D": "Septic abortion; prescribe antacids"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-137",
+            "question": "A woman at 18 weeks experiences painless cervical dilatation with bulging membranes. Which underlying condition is most likely?",
+            "options": {
+                "A": "Placenta praevia",
+                "B": "Ectopic pregnancy",
+                "C": "Cervical incompetence",
+                "D": "Hydatidiform mole"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-138",
+            "question": "A woman with a previous cervical cone biopsy develops recurrent mid-trimester pregnancy loss. Which explanation best fits her history?",
+            "options": {
+                "A": "Excessive progesterone",
+                "B": "Tubal obstruction",
+                "C": "Placental abruption",
+                "D": "Cervical weakness"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-139",
+            "question": "A woman with incomplete abortion develops fever, pelvic pain and general malaise. Which complication should be suspected?",
+            "options": {
+                "A": "Septic abortion",
+                "B": "Threatened abortion",
+                "C": "Complete abortion",
+                "D": "Missed abortion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-140",
+            "question": "A woman with suspected septic abortion is hypotensive and febrile. What should be prioritised?",
+            "options": {
+                "A": "Delay treatment until all results return",
+                "B": "Stabilisation, intravenous fluids and broad-spectrum antibiotics",
+                "C": "Encourage oral fluids only",
+                "D": "Discharge for home observation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-141",
+            "question": "A woman with prolonged retention of a dead fetus develops abnormal bleeding from venepuncture sites. Which complication best explains this?",
+            "options": {
+                "A": "Hyperemesis gravidarum",
+                "B": "Anaemia alone",
+                "C": "Disseminated intravascular coagulation",
+                "D": "Varicose veins"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-142",
+            "question": "A woman presents with a positive pregnancy test, unilateral lower abdominal pain and vaginal spotting. What diagnosis should be considered urgently?",
+            "options": {
+                "A": "Normal pregnancy",
+                "B": "Threatened abortion only",
+                "C": "Placenta praevia",
+                "D": "Ectopic pregnancy"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-143",
+            "question": "A woman with suspected ectopic pregnancy develops shoulder-tip pain, dizziness and hypotension. What does this combination suggest?",
+            "options": {
+                "A": "Ruptured ectopic pregnancy with internal haemorrhage",
+                "B": "Normal pregnancy progression",
+                "C": "Mild threatened abortion",
+                "D": "Cervical polyp"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-144",
+            "question": "A woman has a positive pregnancy test but her HCG level is rising more slowly than expected. She also has unilateral pelvic pain. What should the clinician investigate?",
+            "options": {
+                "A": "Normal fetal growth",
+                "B": "Ectopic pregnancy",
+                "C": "Normal implantation bleeding",
+                "D": "Hydatidiform mole only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-145",
+            "question": "A woman has an ectopic pregnancy implanted in the ampulla of the fallopian tube. Why is this location significant?",
+            "options": {
+                "A": "It is the narrowest part of the tube",
+                "B": "It is outside the reproductive tract",
+                "C": "It is the most common site of tubal ectopic pregnancy",
+                "D": "It is the normal site of implantation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-146",
+            "question": "A woman develops an ectopic pregnancy in the interstitial portion of the fallopian tube. Why is this particularly dangerous?",
+            "options": {
+                "A": "It always causes painless bleeding",
+                "B": "It cannot rupture",
+                "C": "It is easily expelled spontaneously",
+                "D": "Rupture may occur with severe haemorrhage"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-147",
+            "question": "A woman with an ectopic pregnancy is haemodynamically unstable and has evidence of tubal rupture. Which management is most appropriate?",
+            "options": {
+                "A": "Restore blood volume and proceed to emergency surgery",
+                "B": "Administer methotrexate and discharge",
+                "C": "Observe without treatment",
+                "D": "Prescribe oral iron alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-148",
+            "question": "A woman has an unruptured ectopic pregnancy, minimal symptoms, stable vital signs and desires future fertility. Which treatment may be considered if she meets the other eligibility criteria?",
+            "options": {
+                "A": "Immediate hysterectomy",
+                "B": "Methotrexate",
+                "C": "Ergometrine",
+                "D": "Oxytocin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-149",
+            "question": "A woman with ectopic pregnancy has extensive damage to the affected fallopian tube. Which surgical procedure may be necessary?",
+            "options": {
+                "A": "Salpingostomy in every case",
+                "B": "Cervical cerclage",
+                "C": "Salpingectomy",
+                "D": "Episiotomy"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-150",
+            "question": "A woman has an ectopic pregnancy and the surgeon removes the pregnancy through a linear incision while conserving the fallopian tube. What procedure was performed?",
+            "options": {
+                "A": "Salpingectomy",
+                "B": "Hysterectomy",
+                "C": "Laparotomy only",
+                "D": "Salpingostomy"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-151",
+            "question": "A woman has an ectopic pregnancy and experiences severe intraperitoneal bleeding with circulatory collapse. Why might laparotomy be preferred?",
+            "options": {
+                "A": "Extensive bleeding and instability make emergency surgical access necessary",
+                "B": "It is always preferred for every ectopic pregnancy",
+                "C": "It prevents all future pregnancies",
+                "D": "It avoids the need for resuscitation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-152",
+            "question": "A woman has an ectopic pregnancy implanted in the abdominal cavity following expulsion from a ruptured fallopian tube. This is classified as:",
+            "options": {
+                "A": "Primary abdominal pregnancy",
+                "B": "Secondary abdominal pregnancy",
+                "C": "Cervical pregnancy",
+                "D": "Heterotopic pregnancy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-153",
+            "question": "A woman has an ectopic pregnancy implanted directly on the peritoneal surface. Which type is this?",
+            "options": {
+                "A": "Secondary abdominal pregnancy",
+                "B": "Tubal pregnancy",
+                "C": "Primary abdominal pregnancy",
+                "D": "Ovarian pregnancy"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-154",
+            "question": "A woman has persistent abdominal pain, abnormal fetal lie and superficial fetal parts on abdominal examination. Which condition should be suspected?",
+            "options": {
+                "A": "Normal intrauterine pregnancy",
+                "B": "Threatened abortion",
+                "C": "Cervical pregnancy",
+                "D": "Abdominal pregnancy"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-155",
+            "question": "A woman has an ectopic pregnancy and a separate intrauterine pregnancy. Which condition does this describe?",
+            "options": {
+                "A": "Heterotopic pregnancy",
+                "B": "Complete abortion",
+                "C": "Hydatidiform mole",
+                "D": "Tubal mole"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-156",
+            "question": "A woman has painless vaginal bleeding following implantation of the fertilised ovum. The bleeding is minimal and occurs around the expected menstrual period. What is the likely cause?",
+            "options": {
+                "A": "Incomplete abortion",
+                "B": "Implantation bleeding",
+                "C": "Tubal rupture",
+                "D": "Septic abortion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-157",
+            "question": "A woman with early pregnancy bleeding has a cervical polyp identified on examination. Which statement is most accurate?",
+            "options": {
+                "A": "It is always an ectopic pregnancy",
+                "B": "It indicates fetal death",
+                "C": "It is an incidental cause of pregnancy bleeding",
+                "D": "It is a type of spontaneous abortion"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-158",
+            "question": "A woman with a hydatidiform mole has vaginal bleeding, a uterus larger than gestational age and very high HCG levels. Which condition is most likely?",
+            "options": {
+                "A": "Threatened abortion",
+                "B": "Tubal pregnancy",
+                "C": "Cervical incompetence",
+                "D": "Hydatidiform mole"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-159",
+            "question": "Ultrasound reveals multiple fluid-filled grape-like vesicles with no fetal tissue. Which type of molar pregnancy is most likely?",
+            "options": {
+                "A": "Complete mole",
+                "B": "Partial mole",
+                "C": "Heterotopic pregnancy",
+                "D": "Abdominal pregnancy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-160",
+            "question": "Ultrasound reveals an abnormal triploid pregnancy with some fetal tissue and evidence of trophoblastic proliferation. Which type is most likely?",
+            "options": {
+                "A": "Complete mole",
+                "B": "Partial mole",
+                "C": "Tubal mole",
+                "D": "Cervical mole"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-161",
+            "question": "Which molar pregnancy is more commonly associated with choriocarcinoma according to the notes?",
+            "options": {
+                "A": "Partial mole",
+                "B": "Normal pregnancy",
+                "C": "Complete mole",
+                "D": "Abdominal pregnancy"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-162",
+            "question": "A woman with suspected molar pregnancy has uterine size greater than expected, absent fetal heart sounds and hyperemesis. Which investigation is most useful to confirm the diagnosis?",
+            "options": {
+                "A": "ECG",
+                "B": "Urinalysis alone",
+                "C": "Chest X-ray",
+                "D": "Ultrasound scan"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-163",
+            "question": "A woman with a hydatidiform mole develops severe haemorrhage. Which treatment may be required according to the notes?",
+            "options": {
+                "A": "Suction evacuation and curettage",
+                "B": "Cervical cerclage",
+                "C": "Methotrexate for ectopic pregnancy",
+                "D": "Expectant management only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-164",
+            "question": "A woman with molar pregnancy develops features of pre-eclampsia before the usual period. Which explanation is most appropriate?",
+            "options": {
+                "A": "Normal physiological blood pressure change",
+                "B": "Molar pregnancy may be associated with early pre-eclampsia",
+                "C": "It confirms ectopic pregnancy",
+                "D": "It indicates complete abortion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-165",
+            "question": "A pregnant woman reports vaginal bleeding, but examination reveals that the source is actually the urinary tract. How should this be classified?",
+            "options": {
+                "A": "Threatened abortion",
+                "B": "Placenta praevia",
+                "C": "Diagnostic error or misidentified source of bleeding",
+                "D": "Hydatidiform mole"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-166",
+            "question": "A 23-year-old woman at 10 weeks of pregnancy reports slight vaginal bleeding and mild lower abdominal cramps. Examination reveals a closed cervix. What is the most likely diagnosis?",
+            "options": {
+                "A": "Threatened abortion",
+                "B": "Incomplete abortion",
+                "C": "Inevitable abortion",
+                "D": "Septic abortion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-167",
+            "question": "A woman at 14 weeks presents with heavy vaginal bleeding, severe abdominal cramps and products of conception protruding through the internal cervical os. Which condition is most likely?",
+            "options": {
+                "A": "Missed abortion",
+                "B": "Inevitable abortion",
+                "C": "Complete abortion",
+                "D": "Recurrent abortion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-168",
+            "question": "A woman at 11 weeks reports passing fetal tissue but continues to bleed heavily. Ultrasound shows retained placental tissue. What is the most likely diagnosis?",
+            "options": {
+                "A": "Threatened abortion",
+                "B": "Complete abortion",
+                "C": "Incomplete abortion",
+                "D": "Missed abortion"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-169",
+            "question": "A woman at 9 weeks experiences bleeding and cramping, followed by complete expulsion of the products of conception. Her uterus is contracted and the cervix is closed. What is the diagnosis?",
+            "options": {
+                "A": "Septic abortion",
+                "B": "Missed abortion",
+                "C": "Inevitable abortion",
+                "D": "Complete abortion"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-170",
+            "question": "A woman at 12 weeks attends antenatal clinic because her pregnancy symptoms have disappeared. She reports brownish vaginal discharge. Ultrasound shows no fetal heart activity and a broken gestational sac. What is the most likely condition?",
+            "options": {
+                "A": "Missed abortion",
+                "B": "Threatened abortion",
+                "C": "Incomplete abortion",
+                "D": "Ectopic pregnancy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-171",
+            "question": "A woman with missed abortion has retained the dead fetus for over five weeks. She develops bleeding from her gums and intravenous sites. Which complication should the nurse suspect?",
+            "options": {
+                "A": "Hyperemesis gravidarum",
+                "B": "Disseminated intravascular coagulation",
+                "C": "Heart failure",
+                "D": "Gestational diabetes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-172",
+            "question": "A woman at 17 weeks has experienced three consecutive pregnancy losses. Investigations reveal painless cervical dilatation. Which intervention may help prevent another loss?",
+            "options": {
+                "A": "Methotrexate administration",
+                "B": "Immediate hysterectomy",
+                "C": "Cervical cerclage",
+                "D": "Ergometrine administration"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-173",
+            "question": "A woman at 18 weeks presents with painless vaginal bleeding and bulging fetal membranes. Which condition should the nurse suspect?",
+            "options": {
+                "A": "Threatened abortion",
+                "B": "Ectopic pregnancy",
+                "C": "Complete abortion",
+                "D": "Cervical incompetence"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-174",
+            "question": "A woman at 10 weeks presents with fever, pelvic pain, offensive vaginal discharge and a history of induced abortion. What is the most likely diagnosis?",
+            "options": {
+                "A": "Septic abortion",
+                "B": "Threatened abortion",
+                "C": "Complete abortion",
+                "D": "Missed abortion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-175",
+            "question": "A woman with septic abortion is admitted with fever, hypotension and tachycardia. Which intervention is most appropriate?",
+            "options": {
+                "A": "Discharge after giving analgesics",
+                "B": "Begin resuscitation and intravenous broad-spectrum antibiotics",
+                "C": "Restrict all fluids",
+                "D": "Delay treatment until the next day"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-176",
+            "question": "A woman with septic abortion has retained products of conception. After stabilisation and appropriate antibiotic treatment, what intervention may be necessary?",
+            "options": {
+                "A": "Cervical cerclage",
+                "B": "Methotrexate administration",
+                "C": "Evacuation of retained products",
+                "D": "Salpingectomy"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-177",
+            "question": "A woman presents with a positive pregnancy test, amenorrhoea and severe right-sided lower abdominal pain. She also reports slight vaginal bleeding. Which diagnosis should be investigated?",
+            "options": {
+                "A": "Normal intrauterine pregnancy",
+                "B": "Complete abortion",
+                "C": "Placenta praevia",
+                "D": "Ectopic pregnancy"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-178",
+            "question": "A woman with a suspected ectopic pregnancy suddenly develops severe abdominal pain, dizziness, shoulder-tip pain and hypotension. What is the most likely explanation?",
+            "options": {
+                "A": "Ruptured ectopic pregnancy with internal haemorrhage",
+                "B": "Normal pregnancy discomfort",
+                "C": "Mild threatened abortion",
+                "D": "Cervical polyp"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-179",
+            "question": "A woman with ectopic pregnancy has a tender adnexal mass and a low haematocrit. What does this combination suggest?",
+            "options": {
+                "A": "Normal pregnancy",
+                "B": "Possible internal bleeding from ectopic pregnancy",
+                "C": "Complete abortion",
+                "D": "Normal implantation bleeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-180",
+            "question": "A 29-year-old woman has an ectopic pregnancy in the ampullary portion of the fallopian tube. Why is this site important?",
+            "options": {
+                "A": "It is the rarest site of ectopic pregnancy",
+                "B": "It is the normal site of implantation",
+                "C": "It is the most common site of ectopic pregnancy",
+                "D": "It cannot rupture"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-181",
+            "question": "A woman has ectopic pregnancy implanted in the narrow interstitial portion of the fallopian tube. She suddenly develops severe abdominal pain and collapse. Which complication is most likely?",
+            "options": {
+                "A": "Complete abortion",
+                "B": "Cervical incompetence",
+                "C": "Hydatidiform mole",
+                "D": "Interstitial tubal rupture"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-182",
+            "question": "A woman with ectopic pregnancy is haemodynamically stable, has an unruptured tubal pregnancy and wishes to preserve future fertility. Which treatment may be considered?",
+            "options": {
+                "A": "Methotrexate, provided she meets eligibility criteria",
+                "B": "Immediate hysterectomy",
+                "C": "Ergometrine administration",
+                "D": "Oxytocin infusion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-183",
+            "question": "A woman receiving methotrexate for ectopic pregnancy returns for follow-up. Which parameter is particularly important to monitor?",
+            "options": {
+                "A": "Maternal height",
+                "B": "Serial HCG levels",
+                "C": "Fetal movements",
+                "D": "Cervical length only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-184",
+            "question": "A woman with ectopic pregnancy has extensive tubal damage. The surgeon removes the affected fallopian tube. What procedure has been performed?",
+            "options": {
+                "A": "Salpingostomy",
+                "B": "Cervical cerclage",
+                "C": "Salpingectomy",
+                "D": "Oophorectomy"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-185",
+            "question": "A woman with an ectopic pregnancy undergoes a linear incision in the fallopian tube to remove the pregnancy while preserving the tube. Which procedure is this?",
+            "options": {
+                "A": "Hysterectomy",
+                "B": "Salpingectomy",
+                "C": "Laparotomy",
+                "D": "Salpingostomy"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-186",
+            "question": "A woman with ectopic pregnancy develops severe intraperitoneal bleeding and circulatory collapse. Which surgical approach may be preferred?",
+            "options": {
+                "A": "Laparotomy",
+                "B": "Cervical cerclage",
+                "C": "Suction evacuation",
+                "D": "Vaginal delivery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-187",
+            "question": "A woman has an ectopic pregnancy implanted on the peritoneal surface after a previous tubal pregnancy ruptured and was expelled. Which condition does this represent?",
+            "options": {
+                "A": "Primary abdominal pregnancy",
+                "B": "Secondary abdominal pregnancy",
+                "C": "Heterotopic pregnancy",
+                "D": "Cervical pregnancy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-188",
+            "question": "A woman with abdominal pregnancy presents with persistent lower abdominal pain, vomiting, constipation and vaginal spotting. On examination, fetal parts are unusually superficial and the fetal lie is abnormal. What is the likely diagnosis?",
+            "options": {
+                "A": "Threatened abortion",
+                "B": "Complete abortion",
+                "C": "Abdominal pregnancy",
+                "D": "Tubal mole"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-189",
+            "question": "A pregnant woman is diagnosed with two simultaneous pregnancies: one within the uterus and another in the fallopian tube. What is this condition called?",
+            "options": {
+                "A": "Complete abortion",
+                "B": "Hydatidiform mole",
+                "C": "Abdominal pregnancy",
+                "D": "Heterotopic pregnancy"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-190",
+            "question": "A woman at approximately the time of her expected menstrual period notices a few spots of vaginal blood. She has no significant pain, and the bleeding is much lighter than her normal menstrual flow. What is the likely cause?",
+            "options": {
+                "A": "Implantation bleeding",
+                "B": "Incomplete abortion",
+                "C": "Tubal rupture",
+                "D": "Septic abortion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-191",
+            "question": "A pregnant woman has light vaginal bleeding. Examination reveals a cervical polyp, while ultrasound confirms an ongoing intrauterine pregnancy. What is the likely source of bleeding?",
+            "options": {
+                "A": "Ectopic pregnancy",
+                "B": "Incidental cervical cause",
+                "C": "Hydatidiform mole",
+                "D": "Missed abortion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-192",
+            "question": "A woman at 12 weeks presents with vaginal bleeding, excessive vomiting and a uterus larger than expected. No fetal heart sounds are detected, and HCG levels are very high. What should be suspected?",
+            "options": {
+                "A": "Threatened abortion",
+                "B": "Tubal abortion",
+                "C": "Hydatidiform mole",
+                "D": "Cervical incompetence"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-193",
+            "question": "A woman undergoes ultrasound examination and the scan reveals a placenta containing multiple fluid-filled grape-like vesicles without embryonic or fetal tissue. Which condition is most likely?",
+            "options": {
+                "A": "Partial mole",
+                "B": "Ectopic pregnancy",
+                "C": "Missed abortion",
+                "D": "Complete hydatidiform mole"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-194",
+            "question": "A woman has a molar pregnancy with an abnormal triploid chromosomal pattern of 69XXX. Some fetal tissue is present. Which type of mole is this?",
+            "options": {
+                "A": "Partial hydatidiform mole",
+                "B": "Complete hydatidiform mole",
+                "C": "Tubal mole",
+                "D": "Abdominal mole"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-195",
+            "question": "A woman diagnosed with complete hydatidiform mole asks why follow-up is important. Which complication is she particularly at risk of developing according to the notes?",
+            "options": {
+                "A": "Cervical incompetence",
+                "B": "Choriocarcinoma",
+                "C": "Tubal rupture",
+                "D": "Placenta praevia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-196",
+            "question": "A woman with molar pregnancy develops severe vaginal haemorrhage. Which procedure may be performed to remove the abnormal tissue?",
+            "options": {
+                "A": "Cervical cerclage",
+                "B": "Salpingectomy",
+                "C": "Suction evacuation and curettage",
+                "D": "Episiotomy"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-197",
+            "question": "A woman with a suspected molar pregnancy has very high HCG levels and develops features of hyperthyroidism. What explains this finding?",
+            "options": {
+                "A": "Reduced progesterone production",
+                "B": "Tubal obstruction",
+                "C": "Cervical incompetence",
+                "D": "Thyrotropin-like activity associated with molar tissue"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "BIEP-198",
+            "question": "A woman with molar pregnancy develops anaemia and an ovarian cyst. Which statement best describes her condition?",
+            "options": {
+                "A": "These are recognised complications of hydatidiform mole",
+                "B": "These findings confirm normal pregnancy",
+                "C": "They indicate cervical incompetence",
+                "D": "They are diagnostic of tubal rupture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-199",
+            "question": "A pregnant woman reports bleeding, but careful assessment reveals blood originating from haemorrhoids rather than the vagina. What should the healthcare provider recognise?",
+            "options": {
+                "A": "Complete abortion",
+                "B": "An incidental or misidentified source of bleeding",
+                "C": "Ectopic pregnancy",
+                "D": "Hydatidiform mole"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-200",
+            "question": "A woman presents with early pregnancy bleeding. The healthcare provider needs to distinguish between abortion, ectopic pregnancy, molar pregnancy and cervical causes. Which approach is most appropriate?",
+            "options": {
+                "A": "Diagnose based on bleeding colour alone",
+                "B": "Assume every case is threatened abortion",
+                "C": "Take a detailed history, assess the woman and use appropriate investigations such as ultrasound",
+                "D": "Wait until the bleeding becomes severe"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-201",
+            "question": "A complete hydatidiform mole develops from which type of ovum?",
+            "options": {
+                "A": "A normal ovum containing 23 chromosomes",
+                "B": "An anuclear ovum containing no maternal genetic material",
+                "C": "An ovum containing 46 maternal chromosomes",
+                "D": "A fertilised ovum with a normal embryo"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-202",
+            "question": "According to your notes, a complete mole commonly develops when a haploid sperm containing 23X fertilises an empty ovum and then:",
+            "options": {
+                "A": "Loses its chromosomes",
+                "B": "Duplicates before the first cell division",
+                "C": "Combines with another normal ovum",
+                "D": "Develops into a normal embryo"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-203",
+            "question": "What is the usual chromosomal constitution of a complete hydatidiform mole according to your notes?",
+            "options": {
+                "A": "46XX, entirely paternal in origin",
+                "B": "69XXX",
+                "C": "69XXY",
+                "D": "46XY, entirely maternal in origin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIEP-204",
+            "question": "The 46XX chromosomal set in a complete mole is described as being:",
+            "options": {
+                "A": "Entirely maternal in origin",
+                "B": "Half maternal and half paternal",
+                "C": "Totally paternal in origin",
+                "D": "Made up of three chromosome sets"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-205",
+            "question": "Which statement best describes the hydropic vesicles in a complete mole?",
+            "options": {
+                "A": "They are vascular and contain fetal tissue",
+                "B": "They are avascular, with no embryonic or fetal tissue or membranes",
+                "C": "They contain a normally developing fetus",
+                "D": "They contain traces of normal fetal circulation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-206",
+            "question": "A partial hydatidiform mole is associated with which chromosomal constitution?",
+            "options": {
+                "A": "46XX only",
+                "B": "46XY only",
+                "C": "69XXX or 69XXY",
+                "D": "23X only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIEP-207",
+            "question": "A partial mole most often develops when:",
+            "options": {
+                "A": "An empty ovum is fertilised by one sperm",
+                "B": "A normal ovum containing 23 chromosomes is fertilised by two sperms",
+                "C": "An ovum is not fertilised",
+                "D": "Two normal ova combine before fertilisation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-208",
+            "question": "What is the term used when a normal ovum is fertilised by two sperms, producing a triploid chromosome set?",
+            "options": {
+                "A": "Monospermy",
+                "B": "Dispermy",
+                "C": "Implantation",
+                "D": "Ovulation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-209",
+            "question": "Which feature helps distinguish a partial mole from a complete mole?",
+            "options": {
+                "A": "A partial mole is always entirely paternal",
+                "B": "A partial mole may be associated with a fetus and traces of fetal circulation",
+                "C": "A partial mole has no embryonic or fetal tissue",
+                "D": "A partial mole always has 46XX chromosomes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIEP-210",
+            "question": "Compared with complete moles, partial moles are:",
+            "options": {
+                "A": "More likely to develop malignant changes",
+                "B": "Equally likely to develop malignant changes",
+                "C": "Less likely to develop malignant changes",
+                "D": "Always associated with choriocarcinoma"
+            },
+            "answer": "C"
+        }
+    ]
+}

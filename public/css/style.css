@@ -1948,6 +1948,142 @@ button, input, select, textarea {
     margin-top: 6px;
 }
 
+/* ================================
+   UPLOAD PAGE
+================================ */
+
+.upload-page {
+    background: #f5f7fa;
+    min-height: 100vh;
+    font-family: 'Inter', sans-serif;
+    color: #172f49;
+}
+
+/* Header and logo */
+
+.upload-page .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 6%;
+    background: #ffffff;
+    border-bottom: 1px solid #e5eaf0;
+}
+
+.upload-page .logo img {
+    display: block;
+    width: 220px;
+    max-height: 75px;
+    object-fit: contain;
+}
+
+/* Main content */
+
+.upload-container {
+    max-width: 760px;
+    margin: 55px auto;
+    padding: 0 20px;
+}
+
+.upload-card {
+    background: #ffffff;
+    padding: 38px;
+    border-radius: 16px;
+    border: 1px solid #e5eaf0;
+    box-shadow: 0 8px 28px rgba(23, 47, 73, 0.06);
+}
+
+.upload-card h1 {
+    font-family: 'Sora', sans-serif;
+    font-size: 26px;
+    margin: 0 0 30px;
+    color: #172f49;
+}
+
+/* Form fields */
+
+.upload-card label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.upload-card select,
+.upload-card input[type="text"],
+.upload-card input[type="file"] {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid #d8e0e8;
+    border-radius: 8px;
+    background: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    color: #172f49;
+    margin-bottom: 20px;
+}
+
+.upload-card select:focus,
+.upload-card input:focus {
+    outline: none;
+    border-color: #398f89;
+    box-shadow: 0 0 0 3px rgba(57, 143, 137, 0.12);
+}
+
+/* Buttons */
+
+.upload-card button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #398f89;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.upload-card button:hover {
+    background: #28736e;
+}
+
+#upload-button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+}
+
+/* Message */
+
+#message {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .upload-page .topbar {
+        padding: 12px 5%;
+    }
+
+    .upload-page .logo img {
+        width: 165px;
+        max-height: 60px;
+    }
+
+    .upload-container {
+        margin: 25px auto;
+    }
+
+    .upload-card {
+        padding: 24px 18px;
+    }
+}
+
 /* ==========================================
    ACCESSIBILITY
 ========================================== */
@@ -1958,6 +2094,7 @@ button, input, select, textarea {
     outline: 3px solid #74bcb5;
     outline-offset: 4px;
 }
+
 
 /* ==========================================
    RESPONSIVE DESIGN
@@ -2022,3 +2159,5 @@ button, input, select, textarea {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
+
+
