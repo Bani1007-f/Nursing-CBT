@@ -1,0 +1,669 @@
+{
+    "course": "environmental",
+    "topic": "Environment",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "ENVI-001",
+            "question": "Which statement best describes the environment?",
+            "options": {
+                "A": "The physical surroundings alone",
+                "B": "All external conditions and influences affecting living organisms",
+                "C": "Only the natural resources around humans",
+                "D": "The social relationships within a community"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ENVI-002",
+            "question": "Environmental health is primarily concerned with which of the following?",
+            "options": {
+                "A": "Treatment of diseases after they occur",
+                "B": "Physical fitness and personal hygiene alone",
+                "C": "Assessing and controlling environmental factors that may affect health",
+                "D": "Providing hospital care to people exposed to pollution"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ENVI-003",
+            "question": "Which of the following is NOT one of the major activities of environmental health?",
+            "options": {
+                "A": "Assessment",
+                "B": "Correction",
+                "C": "Control",
+                "D": "Genetic modification"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ENVI-004",
+            "question": "The assessment activity in environmental health involves:",
+            "options": {
+                "A": "Identifying environmental hazards and their possible health effects",
+                "B": "Treating all individuals in a hospital",
+                "C": "Distributing medicines to affected persons",
+                "D": "Replacing all natural resources"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ENVI-005",
+            "question": "Correcting environmental health problems involves:",
+            "options": {
+                "A": "Ignoring hazards that affect only a few people",
+                "B": "Taking action to remove or reduce identified hazards",
+                "C": "Recording diseases without intervention",
+                "D": "Waiting for an outbreak before acting"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ENVI-006",
+            "question": "Which activity involves ensuring that environmental hazards remain within acceptable limits?",
+            "options": {
+                "A": "Migration",
+                "B": "Conservation",
+                "C": "Control",
+                "D": "Adaptation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ENVI-007",
+            "question": "Preventing environmental health problems means:",
+            "options": {
+                "A": "Acting only after an outbreak occurs",
+                "B": "Providing treatment without identifying causes",
+                "C": "Restricting environmental health activities to hospitals",
+                "D": "Taking measures to stop hazards or their effects before they occur"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ENVI-008",
+            "question": "An ecosystem is best described as:",
+            "options": {
+                "A": "A group of humans living in one community",
+                "B": "Living organisms interacting with one another and their physical environment",
+                "C": "All non-living things in a geographical area",
+                "D": "A place where only plants and animals survive"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ENVI-009",
+            "question": "Which of the following is a biotic component of an ecosystem?",
+            "options": {
+                "A": "Soil",
+                "B": "Sunlight",
+                "C": "Bacteria",
+                "D": "Temperature"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ENVI-010",
+            "question": "Which of the following is an abiotic component of an ecosystem?",
+            "options": {
+                "A": "Fungi",
+                "B": "Plants",
+                "C": "Animals",
+                "D": "Water"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ENVI-011",
+            "question": "A habitat refers to:",
+            "options": {
+                "A": "The natural place where an organism lives",
+                "B": "The number of organisms in a population",
+                "C": "The interaction between two different ecosystems",
+                "D": "The total number of species on Earth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ENVI-012",
+            "question": "Biodiversity refers to:",
+            "options": {
+                "A": "The number of humans in a country",
+                "B": "The variety of living organisms in an area or on Earth",
+                "C": "The amount of rainfall in an ecosystem",
+                "D": "The total quantity of non-renewable resources"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ENVI-013",
+            "question": "Why is biodiversity important to environmental health?",
+            "options": {
+                "A": "It prevents all infectious diseases",
+                "B": "It eliminates the need for conservation",
+                "C": "It supports ecosystem stability and essential ecological processes",
+                "D": "It ensures that all organisms have identical habitats"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ENVI-014",
+            "question": "Sustainability involves:",
+            "options": {
+                "A": "Using resources as quickly as possible",
+                "B": "Preventing all human use of natural resources",
+                "C": "Focusing only on economic development",
+                "D": "Meeting present needs without compromising future generations' ability to meet theirs"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ENVI-015",
+            "question": "Conservation is best described as:",
+            "options": {
+                "A": "Protecting and managing natural resources to prevent their destruction",
+                "B": "Using all available resources for immediate benefit",
+                "C": "Preventing humans from interacting with nature",
+                "D": "Converting natural habitats into urban areas"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ENVI-016",
+            "question": "Pollution occurs when:",
+            "options": {
+                "A": "Natural resources are used responsibly",
+                "B": "Harmful substances or forms of energy contaminate the environment",
+                "C": "Organisms interact within an ecosystem",
+                "D": "Waste is properly treated before disposal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ENVI-017",
+            "question": "Which of the following is an example of air pollution?",
+            "options": {
+                "A": "Properly treated drinking water",
+                "B": "Composting organic waste",
+                "C": "Smoke released from industrial activities",
+                "D": "Planting trees in a community"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ENVI-018",
+            "question": "Discharging untreated sewage into a river mainly causes:",
+            "options": {
+                "A": "Noise pollution",
+                "B": "Soil conservation",
+                "C": "Improved biodiversity",
+                "D": "Water pollution"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ENVI-019",
+            "question": "Excessive use of pesticides may result in:",
+            "options": {
+                "A": "Soil and water contamination",
+                "B": "Increased water purity",
+                "C": "Elimination of all environmental risks",
+                "D": "Improved air quality"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ENVI-020",
+            "question": "Climate change refers to:",
+            "options": {
+                "A": "Daily changes in atmospheric temperature",
+                "B": "Long-term changes in temperature and weather patterns",
+                "C": "Seasonal variation in rainfall only",
+                "D": "The movement of people between countries"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ENVI-021",
+            "question": "Which human activity contributes significantly to climate change?",
+            "options": {
+                "A": "Recycling paper",
+                "B": "Planting trees",
+                "C": "Burning fossil fuels",
+                "D": "Using energy-efficient appliances"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ENVI-022",
+            "question": "Greenhouse gases contribute to global warming by:",
+            "options": {
+                "A": "Destroying all atmospheric oxygen",
+                "B": "Preventing sunlight from reaching Earth",
+                "C": "Removing heat from the atmosphere",
+                "D": "Trapping heat within the atmosphere"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ENVI-023",
+            "question": "Which of the following is a greenhouse gas?",
+            "options": {
+                "A": "Carbon dioxide",
+                "B": "Nitrogen",
+                "C": "Argon",
+                "D": "Helium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ENVI-024",
+            "question": "A person's carbon footprint refers to:",
+            "options": {
+                "A": "The amount of land occupied by their home",
+                "B": "The total greenhouse gas emissions associated with their activities",
+                "C": "The quantity of oxygen they consume",
+                "D": "The number of trees in their neighbourhood"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ENVI-025",
+            "question": "Which of the following is a renewable energy source?",
+            "options": {
+                "A": "Coal",
+                "B": "Petroleum",
+                "C": "Solar energy",
+                "D": "Natural gas"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ENVI-026",
+            "question": "Which of the following is a non-renewable energy source?",
+            "options": {
+                "A": "Wind",
+                "B": "Solar",
+                "C": "Hydropower",
+                "D": "Coal"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ENVI-027",
+            "question": "Human dependence on the environment is demonstrated by the need for:",
+            "options": {
+                "A": "Air, water, food and natural resources",
+                "B": "Artificial materials only",
+                "C": "Industrial production without natural resources",
+                "D": "Technology without ecological support"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ENVI-028",
+            "question": "Human adaptation to the environment involves:",
+            "options": {
+                "A": "Destroying natural habitats to meet every need",
+                "B": "Adjusting behaviour or practices to cope with environmental conditions",
+                "C": "Preventing all environmental changes",
+                "D": "Removing all organisms from an ecosystem"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ENVI-029",
+            "question": "Which of the following is an example of human modification of the environment?",
+            "options": {
+                "A": "Breathing clean air",
+                "B": "Drinking water from a protected source",
+                "C": "Constructing roads and buildings",
+                "D": "Experiencing seasonal changes"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ENVI-030",
+            "question": "Scenario: A community cuts down large areas of forest to build houses. Over time, soil erosion and loss of wildlife increase. Which human-environment interaction is most directly demonstrated?",
+            "options": {
+                "A": "Human adaptation",
+                "B": "Human dependence",
+                "C": "Natural succession",
+                "D": "Human modification and its environmental impact"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ENVI-031",
+            "question": "Which environmental health service focuses on ensuring access to safe drinking water and proper sanitation?",
+            "options": {
+                "A": "Water, sanitation and hygiene services",
+                "B": "Occupational health services",
+                "C": "Food inspection services",
+                "D": "Vector surveillance services"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ENVI-032",
+            "question": "Food hygiene aims primarily to:",
+            "options": {
+                "A": "Increase food production regardless of safety",
+                "B": "Prevent contamination and foodborne diseases",
+                "C": "Make all food products last indefinitely",
+                "D": "Replace the need for food inspection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ENVI-033",
+            "question": "Vector control is concerned with:",
+            "options": {
+                "A": "Improving hospital infrastructure",
+                "B": "Monitoring workplace productivity",
+                "C": "Preventing and controlling organisms that transmit diseases",
+                "D": "Increasing the population of disease-carrying insects"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ENVI-034",
+            "question": "Which of the following is an example of a disease vector?",
+            "options": {
+                "A": "Earthworm",
+                "B": "Butterfly",
+                "C": "Domestic chicken",
+                "D": "Mosquito"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ENVI-035",
+            "question": "Pest control is important because pests may:",
+            "options": {
+                "A": "Damage property, contaminate food and transmit diseases",
+                "B": "Improve all forms of sanitation",
+                "C": "Prevent the spread of infectious diseases",
+                "D": "Eliminate environmental pollution"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ENVI-036",
+            "question": "Occupational health and safety focuses on:",
+            "options": {
+                "A": "Treating only work-related infectious diseases",
+                "B": "Protecting workers from hazards in their workplaces",
+                "C": "Providing housing for all employees",
+                "D": "Increasing working hours to improve productivity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ENVI-037",
+            "question": "Environmental Impact Assessment (EIA) is carried out to:",
+            "options": {
+                "A": "Determine the number of workers needed for a project",
+                "B": "Measure only the financial profit of a project",
+                "C": "Predict and evaluate possible environmental effects before a project proceeds",
+                "D": "Replace environmental laws with voluntary agreements"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ENVI-038",
+            "question": "Environmental health surveillance involves:",
+            "options": {
+                "A": "Treating individuals without collecting information",
+                "B": "Monitoring only hospital admissions",
+                "C": "Preventing communities from reporting hazards",
+                "D": "Systematically collecting and analysing information about environmental conditions and health risks"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ENVI-039",
+            "question": "Community mobilisation in environmental health aims to:",
+            "options": {
+                "A": "Encourage community participation in identifying and addressing environmental problems",
+                "B": "Transfer all environmental responsibilities to hospitals",
+                "C": "Prevent residents from participating in decisions",
+                "D": "Replace public health workers with community leaders"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ENVI-040",
+            "question": "Environmental health education is important because it:",
+            "options": {
+                "A": "Removes the need for environmental regulations",
+                "B": "Helps people understand hazards and adopt healthier environmental practices",
+                "C": "Guarantees that pollution will never occur",
+                "D": "Focuses exclusively on treating environmental diseases"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ENVI-041",
+            "question": "Environmental health laws and regulations are intended to:",
+            "options": {
+                "A": "Encourage uncontrolled disposal of waste",
+                "B": "Replace all community health activities",
+                "C": "Set standards and enforce practices that protect environmental and public health",
+                "D": "Restrict access to safe water"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ENVI-042",
+            "question": "Licensing and inspection of food premises help to:",
+            "options": {
+                "A": "Increase the number of food businesses without regulation",
+                "B": "Prevent the use of all traditional foods",
+                "C": "Eliminate the need for food handlers",
+                "D": "Ensure that food establishments meet required health and safety standards"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ENVI-043",
+            "question": "Which of the following best represents the goal of environmental health?",
+            "options": {
+                "A": "Creating conditions that protect human health from environmental hazards",
+                "B": "Eliminating all human interaction with the environment",
+                "C": "Focusing only on the treatment of pollution-related diseases",
+                "D": "Increasing industrial activities without restrictions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ENVI-044",
+            "question": "Which environmental condition is most likely to encourage the breeding of mosquitoes?",
+            "options": {
+                "A": "Properly covered water storage",
+                "B": "Stagnant water around homes",
+                "C": "Regular removal of refuse",
+                "D": "Well-maintained drainage systems"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ENVI-045",
+            "question": "A major health consequence of poor sanitation is:",
+            "options": {
+                "A": "Reduced transmission of faecal-oral infections",
+                "B": "Improved water quality",
+                "C": "Increased risk of diarrhoeal diseases",
+                "D": "Elimination of disease vectors"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ENVI-046",
+            "question": "Scenario: Residents of a community frequently develop diarrhoea after drinking from a nearby stream. Which environmental health intervention should receive immediate attention?",
+            "options": {
+                "A": "Increasing the number of hospitals only",
+                "B": "Encouraging residents to continue using the stream",
+                "C": "Spraying insecticides around the stream",
+                "D": "Assessing and improving the safety of the community's water supply"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ENVI-047",
+            "question": "Scenario: A factory releases untreated chemical waste into a river used by nearby households. Which environmental health action is most appropriate?",
+            "options": {
+                "A": "Investigate the contamination, control the discharge and protect the affected population",
+                "B": "Advise residents to boil the water without investigating the chemicals",
+                "C": "Wait until more people become ill",
+                "D": "Relocate the factory without assessing the risk"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ENVI-048",
+            "question": "Critical thinking: Why should environmental health programmes combine prevention and control rather than focus only on treatment?",
+            "options": {
+                "A": "Treatment is always less expensive than prevention",
+                "B": "Environmental hazards can affect entire populations, so reducing exposure can prevent disease before it occurs",
+                "C": "Environmental diseases cannot be treated",
+                "D": "Prevention removes the need for surveillance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ENVI-049",
+            "question": "Critical thinking: A community has clean water but poor waste disposal. Which conclusion is most appropriate?",
+            "options": {
+                "A": "The community has achieved complete environmental health",
+                "B": "Waste disposal is unrelated to health",
+                "C": "Environmental health requires attention to several interconnected conditions, not water alone",
+                "D": "Clean water automatically prevents all environmental diseases"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ENVI-050",
+            "question": "Scenario: During a rainy season, blocked drainage causes flooding and increases mosquito breeding. Which intervention addresses both the immediate and underlying environmental problems?",
+            "options": {
+                "A": "Treating only people with malaria",
+                "B": "Distributing mosquito nets without addressing drainage",
+                "C": "Closing the community health centre",
+                "D": "Clearing drainage, improving waste management and implementing vector control"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ENVI-051",
+            "question": "Critical thinking: Why is ecosystem balance important for human health?",
+            "options": {
+                "A": "Disruption of ecosystems can affect food supplies, water quality and disease patterns",
+                "B": "Ecosystem balance affects only wild animals",
+                "C": "Humans can survive without natural resources",
+                "D": "Ecosystem changes never influence human disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ENVI-052",
+            "question": "Critical thinking: A community replaces a forest with farmland to increase food production. Which factor should be considered before expanding the project?",
+            "options": {
+                "A": "Only the immediate quantity of food produced",
+                "B": "The long-term effects on soil, biodiversity, water and community health",
+                "C": "Only the number of workers employed",
+                "D": "Whether the farmland is close to a hospital"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ENVI-053",
+            "question": "Scenario: A health worker discovers that household refuse is regularly burned, producing smoke that affects residents. Which health concern is most directly associated with this practice?",
+            "options": {
+                "A": "Improved respiratory function",
+                "B": "Reduced exposure to air pollutants",
+                "C": "Respiratory problems due to air pollution",
+                "D": "Increased availability of clean air"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ENVI-054",
+            "question": "Which of the following is the best example of sustainable environmental practice?",
+            "options": {
+                "A": "Clearing all forests to increase development",
+                "B": "Using resources without considering future availability",
+                "C": "Dumping waste in unused land",
+                "D": "Using resources responsibly while protecting their availability for future generations"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ENVI-055",
+            "question": "Which action is most appropriate for reducing household waste pollution?",
+            "options": {
+                "A": "Sorting waste, recycling suitable materials and disposing of refuse safely",
+                "B": "Dumping refuse into drainage channels",
+                "C": "Burning all household waste",
+                "D": "Disposing of waste in nearby rivers"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ENVI-056",
+            "question": "Critical thinking: Why is environmental surveillance important even when no disease outbreak has occurred?",
+            "options": {
+                "A": "It is useful only after an outbreak",
+                "B": "It can identify emerging hazards and support early preventive action",
+                "C": "It replaces the need for environmental inspection",
+                "D": "It guarantees that no hazard will develop"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ENVI-057",
+            "question": "Scenario: Workers in a factory develop skin irritation after handling chemicals without protective equipment. Which service is most directly responsible for addressing this risk?",
+            "options": {
+                "A": "Food hygiene",
+                "B": "Water sanitation",
+                "C": "Occupational health and safety",
+                "D": "Biodiversity conservation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ENVI-058",
+            "question": "Critical thinking: Which approach best demonstrates the relationship between environmental health and public health?",
+            "options": {
+                "A": "Treating every environmental problem as an individual issue",
+                "B": "Focusing only on hospital-based treatment",
+                "C": "Ignoring environmental conditions when planning health services",
+                "D": "Improving environmental conditions to reduce health risks across the population"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ENVI-059",
+            "question": "Scenario: A local government plans a major road construction project near a wetland. What should be undertaken before construction to identify possible environmental consequences?",
+            "options": {
+                "A": "Environmental Impact Assessment",
+                "B": "Routine immunisation",
+                "C": "Population census alone",
+                "D": "Hospital accreditation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ENVI-060",
+            "question": "Which combination best represents essential environmental health services?",
+            "options": {
+                "A": "Hospital treatment, surgery and rehabilitation only",
+                "B": "Safe water, sanitation, food hygiene, pollution control and vector management",
+                "C": "Drug prescription, laboratory testing and surgery",
+                "D": "Population registration and birth certification only"
+            },
+            "answer": "B"
+        }
+    ]
+}

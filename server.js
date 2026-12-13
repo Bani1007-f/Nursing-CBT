@@ -1,4 +1,6 @@
+
 require("dotenv").config();
+const { sendGmail } = require("./services/gmail");
 const express = require("express");
 const fs = require("fs");
 const path = require("path");
@@ -37,29 +39,33 @@ app.use(
     })
 );
 
-function requireAdmin(req, res, next) {
-    if (!req.session.userId) {
-        return res.status(401).json({
-            error: "Login required."
-        });
+async function requireAdmin(req, res, next) {
+    try {
+        if (!req.session.userId) {
+            return res.status(401).json({
+                error: "Login required."
+            });
+        }
+
+        const user = await auth.getUserById(req.session.userId);
+
+        if (!user) {
+            return res.status(401).json({
+                error: "Session expired. Please log in again."
+            });
+        }
+
+        if (user.role !== "admin") {
+            return res.status(403).json({
+                error: "Admin access required."
+            });
+        }
+
+        req.user = user;
+        next();
+    } catch (error) {
+        next(error);
     }
-
-    const user = auth.getUserById(req.session.userId);
-
-    if (!user) {
-        return res.status(401).json({
-            error: "Session expired. Please log in again."
-        });
-    }
-
-    if (user.role !== "admin") {
-        return res.status(403).json({
-            error: "Admin access required."
-        });
-    }
-
-    req.user = user;
-    next();
 }
 
 // ============================================
@@ -2222,7 +2228,7 @@ app.post(
     "/api/upload-questions",
     requireAdmin,
     upload.single("questionFile"),
-    (req, res) => {
+    async (req, res) => {
 
         try {
 
@@ -2247,7 +2253,7 @@ app.post(
             // ========================================
 
                 const user =
-                auth.getUserById(
+                await auth.getUserById(
                     req.session.userId
                 );
 
@@ -4009,7 +4015,7 @@ function findQuestionInFile(
 
 app.post(
     "/api/auth/register",
-    (req, res) => {
+    async (req, res) => {
 
         try {
 
@@ -4021,7 +4027,7 @@ app.post(
 
 
             const result =
-                auth.registerUser(
+                await auth.registerUser(
                     name || "",
                     email || "",
                     password || ""
@@ -4083,7 +4089,7 @@ app.post(
 
 app.post(
     "/api/auth/login",
-    (req, res) => {
+    async (req, res) => {
 
         try {
 
@@ -4109,7 +4115,7 @@ app.post(
 
 
             const result =
-                auth.loginUser(
+                await auth.loginUser(
                     email,
                     password
                 );
@@ -4167,7 +4173,7 @@ app.post(
 
 app.get(
     "/api/auth/me",
-    (req, res) => {
+    async (req, res) => {
 
         if (
             !req.session.userId
@@ -4184,7 +4190,7 @@ app.get(
 
 
         const user =
-            auth.getUserById(
+            await auth.getUserById(
                 req.session.userId
             );
 
@@ -4341,26 +4347,31 @@ app.post("/api/auth/forgot-password", async (req, res) => {
 
         resetUrl.searchParams.set("token", token);
 
-        // Send the email through Gmail.
-        await transporter.sendMail({
-    from: process.env.EMAIL_FROM,
-    to: user.email,
-    subject: "Reset your Nursing CBT password",
-    html: `
-        <div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;line-height:1.6">
-            <h2>Password reset request</h2>
-            <p>We received a request to reset your Nursing CBT password.</p>
-            <p>Click below to choose a new password:</p>
-            <a href="${resetUrl.toString()}">
-                Reset Password
-            </a>
-            <p>This link expires in 30 minutes and can only be used once.</p>
-            <p>If you did not request this, ignore this email.</p>
-        </div>
-    `
-});
+       // Send the email through Gmail API.
+        await sendGmail({
+            to: user.email,
+            subject: "Reset your Nursing CBT password",
+            html: `
+                <div style="font-family:Arial,sans-serif;max-width:600px;margin:auto;line-height:1.6">
+                    <h2>Password reset request</h2>
 
-       
+                    <p>We received a request to reset your Nursing CBT password.</p>
+
+                    <p>Click below to choose a new password:</p>
+
+                    <p>
+                        <a href="${resetUrl.toString()}"
+                           style="display:inline-block;padding:12px 20px;background:#2563eb;color:#ffffff;text-decoration:none;border-radius:5px">
+                            Reset Password
+                        </a>
+                    </p>
+
+                    <p>This link expires in 30 minutes and can only be used once.</p>
+
+                    <p>If you did not request this, you can ignore this email.</p>
+                </div>
+            `
+        });
 
         return res.json({
             success: true,
@@ -4382,7 +4393,7 @@ app.post("/api/auth/forgot-password", async (req, res) => {
 // COMPLETE PASSWORD RESET
 // ============================================
 
-app.post("/api/auth/reset-password", (req, res) => {
+app.post("/api/auth/reset-password", async (req, res) => {
     try {
         const { token, password, confirmPassword } = req.body;
 
@@ -4416,7 +4427,7 @@ app.post("/api/auth/reset-password", (req, res) => {
             .update(token)
             .digest("hex");
 
-        const resetRecord = db.prepare(`
+        const resetRecord = await db.prepare(`
             SELECT id, user_id
             FROM password_reset_tokens
             WHERE token_hash = ?
@@ -4430,23 +4441,24 @@ app.post("/api/auth/reset-password", (req, res) => {
             });
         }
 
-        const completeReset = db.transaction(() => {
-            const updated = auth.resetUserPassword(
-                resetRecord.user_id,
-                password
-            );
+        await db.transaction(async (tx) => {
+            const passwordHash = auth.hashPassword(password);
 
-            if (!updated) {
+            const updated = await tx.prepare(`
+                UPDATE users
+                SET password_hash = ?
+                WHERE id = ?
+            `).run(passwordHash, resetRecord.user_id);
+
+            if (!updated.changes) {
                 throw new Error("Could not update the password.");
             }
 
-            db.prepare(`
+            await tx.prepare(`
                 DELETE FROM password_reset_tokens
                 WHERE user_id = ?
             `).run(resetRecord.user_id);
         });
-
-        completeReset();
 
         return res.json({
             success: true,
@@ -4471,7 +4483,7 @@ app.post("/api/auth/reset-password", (req, res) => {
 app.post(
     "/api/admin/promote-user",
     requireAdmin,
-    (req, res) => {
+    async (req, res) => {
         try {
             const email = String(
                 req.body.email || ""
@@ -4484,7 +4496,7 @@ app.post(
                 });
             }
 
-            const targetUser = db.prepare(`
+            const targetUser = await db.prepare(`
                 SELECT id, name, email, role
                 FROM users
                 WHERE email = ?
@@ -4505,13 +4517,13 @@ app.post(
                 });
             }
 
-            db.prepare(`
+            await db.prepare(`
                 UPDATE users
                 SET role = 'admin'
                 WHERE id = ?
             `).run(targetUser.id);
 
-            const updatedUser = auth.getUserById(
+            const updatedUser = await auth.getUserById(
                 targetUser.id
             );
 
@@ -4557,7 +4569,7 @@ app.delete(
             const password = req.body.password;
 
             // Confirm that the account still exists
-            const user = auth.getUserById(userId);
+            const user = await auth.getUserById(userId);
 
             if (!user) {
                 return res.status(404).json({
@@ -4567,7 +4579,7 @@ app.delete(
             }
 
             // Require the current password
-            if (!auth.verifyUserPassword(userId, password)) {
+            if (!(await auth.verifyUserPassword(userId, password))) {
                 return res.status(401).json({
                     success: false,
                     error: "The password you entered is incorrect."
@@ -4576,11 +4588,11 @@ app.delete(
 
             // Prevent deletion of the last administrator
             if (user.role === "admin") {
-                const adminCount = db.prepare(`
+                const adminCount = (await db.prepare(`
                     SELECT COUNT(*) AS count
                     FROM users
                     WHERE role = 'admin'
-                `).get().count;
+                `).get()).count;
 
                 if (adminCount <= 1) {
                     return res.status(403).json({
@@ -4591,7 +4603,7 @@ app.delete(
             }
 
             // Delete only the currently logged-in user's account
-            const result = db.prepare(`
+            const result = await db.prepare(`
                 DELETE FROM users
                 WHERE id = ?
             `).run(userId);
@@ -4646,7 +4658,7 @@ app.delete(
 
 app.post(
     "/api/attempts",
-    (req, res) => {
+    async (req, res) => {
 
         try {
 
@@ -4731,11 +4743,11 @@ app.post(
 
 
             // ========================================
-            // CREATE ATTEMPT
+            // SAVE ATTEMPT AND INDIVIDUAL QUESTIONS
             // ========================================
 
-            const createAttempt =
-                db.prepare(`
+            const savedAttempt = await db.transaction(async (tx) => {
+                const attemptResult = await tx.prepare(`
                     INSERT INTO test_attempts (
                         user_id,
                         course,
@@ -4754,117 +4766,40 @@ app.post(
                         @percentage,
                         @time_taken
                     )
-                `);
-
-
-            const attemptResult =
-                createAttempt.run({
-
-                    user_id:
-    req.session.userId || null,
-
-                    course:
-                        course,
-
-                    topic:
-                        topic,
-
-                    score:
-                        score,
-
-                    total_questions:
-                        totalQuestions,
-
-                    percentage:
-                        Number(percentage),
-
-                    time_taken:
-                        Number.isFinite(
-                            Number(timeTaken)
-                        )
-                            ? Number(timeTaken)
-                            : null
-
+                `).run({
+                    user_id: req.session.userId,
+                    course,
+                    topic,
+                    score,
+                    total_questions: totalQuestions,
+                    percentage: Number(percentage),
+                    time_taken: Number.isFinite(Number(timeTaken))
+                        ? Number(timeTaken)
+                        : null
                 });
 
+                const attemptId = attemptResult.lastInsertRowid;
 
-            const attemptId =
-                attemptResult.lastInsertRowid;
+                for (const question of questions) {
+                    await tx.prepare(`
+                        INSERT INTO attempt_questions (
+                            attempt_id,
+                            question_id,
+                            selected_answer,
+                            correct_answer,
+                            is_correct
+                        )
+                        VALUES (?, ?, ?, ?, ?)
+                    `).run(
+                        attemptId,
+                        question.questionId || null,
+                        question.selectedAnswer || null,
+                        question.correctAnswer || null,
+                        question.isCorrect ? 1 : 0
+                    );
+                }
 
-
-            // ========================================
-            // SAVE INDIVIDUAL QUESTIONS
-            // ========================================
-
-            const createQuestion =
-                db.prepare(`
-                    INSERT INTO attempt_questions (
-                        attempt_id,
-                        question_id,
-                        selected_answer,
-                        correct_answer,
-                        is_correct
-                    )
-                    VALUES (
-                        @attempt_id,
-                        @question_id,
-                        @selected_answer,
-                        @correct_answer,
-                        @is_correct
-                    )
-                `);
-
-
-            const saveQuestions =
-                db.transaction(
-                    questionResults => {
-
-                        for (
-                            const question
-                            of questionResults
-                        ) {
-
-                            createQuestion.run({
-
-                                attempt_id:
-                                    attemptId,
-
-                                question_id:
-                                    question.questionId ||
-                                    null,
-
-                                selected_answer:
-                                    question.selectedAnswer ||
-                                    null,
-
-                                correct_answer:
-                                    question.correctAnswer ||
-                                    null,
-
-                                is_correct:
-                                    question.isCorrect
-                                        ? 1
-                                        : 0
-
-                            });
-
-                        }
-
-                    }
-                );
-
-
-            saveQuestions(
-                questions
-            );
-
-
-            // ========================================
-            // GET SAVED ATTEMPT
-            // ========================================
-
-            const savedAttempt =
-                db.prepare(`
+                return tx.prepare(`
                     SELECT
                         id,
                         user_id,
@@ -4877,10 +4812,8 @@ app.post(
                         completed_at
                     FROM test_attempts
                     WHERE id = ?
-                `).get(
-                    attemptId
-                );
-
+                `).get(attemptId);
+            });
 
            return res.status(201).json({
 
@@ -4941,7 +4874,7 @@ app.post(
 
 app.get(
     "/api/attempts",
-    (req, res) => {
+    async (req, res) => {
 
         try {
 
@@ -4966,7 +4899,7 @@ app.get(
             // ========================================
 
             const attempts =
-                db.prepare(`
+                await db.prepare(`
                     SELECT
                         id,
                         course,
@@ -5021,7 +4954,7 @@ app.get(
 
 app.get(
     "/api/attempts/:id",
-    (req, res) => {
+    async (req, res) => {
 
         try {
 
@@ -5065,7 +4998,7 @@ app.get(
             // ========================================
 
             const attempt =
-                db.prepare(`
+                await db.prepare(`
                     SELECT
                         id,
                         user_id,
@@ -5102,7 +5035,7 @@ app.get(
             // ========================================
 
             const questionResults =
-                db.prepare(`
+                await db.prepare(`
                     SELECT
                         id,
                         question_id,
@@ -5207,7 +5140,7 @@ app.get(
 
 app.get(
     "/api/dashboard",
-    (req, res) => {
+    async (req, res) => {
 
         try {
 
@@ -5236,21 +5169,21 @@ app.get(
             // ========================================
 
             const statistics =
-                db.prepare(`
+                await db.prepare(`
                     SELECT
-                        COUNT(*) AS totalTests,
+                        COUNT(*) AS "totalTests",
                         COALESCE(
-                            ROUND(AVG(percentage), 1),
+                            ROUND(AVG(percentage)::numeric, 1),
                             0
-                        ) AS averageScore,
+                        ) AS "averageScore",
                         COALESCE(
                             MAX(percentage),
                             0
-                        ) AS highestScore,
+                        ) AS "highestScore",
                         COALESCE(
                             SUM(total_questions),
                             0
-                        ) AS totalQuestions
+                        ) AS "totalQuestions"
                     FROM test_attempts
                     WHERE user_id = ?
                 `).get(
@@ -5263,14 +5196,14 @@ app.get(
             // ========================================
 
             const answerStatistics =
-                db.prepare(`
+                await db.prepare(`
                     SELECT
                         COALESCE(
                             SUM(is_correct),
                             0
-                        ) AS correctAnswers,
+                        ) AS "correctAnswers",
 
-                        COUNT(*) AS answeredQuestions
+                        COUNT(*) AS "answeredQuestions"
 
                     FROM attempt_questions aq
 
@@ -5288,7 +5221,7 @@ app.get(
             // ========================================
 
             const recentTests =
-                db.prepare(`
+                await db.prepare(`
                     SELECT
                         id,
                         course,
@@ -5316,19 +5249,19 @@ app.get(
             // ========================================
 
             const coursePerformance =
-                db.prepare(`
+                await db.prepare(`
                     SELECT
                         course,
 
-                        COUNT(*) AS testsTaken,
+                        COUNT(*) AS "testsTaken",
 
                         ROUND(
-                            AVG(percentage),
+                            AVG(percentage)::numeric,
                             1
-                        ) AS averageScore,
+                        ) AS "averageScore",
 
                         MAX(percentage)
-                            AS highestScore
+                            AS "highestScore"
 
                     FROM test_attempts
 
@@ -5336,7 +5269,7 @@ app.get(
 
                     GROUP BY course
 
-                    ORDER BY averageScore DESC
+                    ORDER BY "averageScore" DESC
                 `).all(
                     userId
                 );
@@ -5607,14 +5540,19 @@ app.put("/api/admin/course-banks/assign", requireAdmin, (req, res) => {
 });
 
 
-app.listen(
-    PORT,
-    "0.0.0.0",
-    () => {
-
-        console.log(
-            `CBT server running at http://localhost:${PORT}`
+db.ready
+    .then(() => {
+        app.listen(
+            PORT,
+            "0.0.0.0",
+            () => {
+                console.log(
+                    `CBT server running at http://localhost:${PORT}`
+                );
+            }
         );
-
-    }
-);
+    })
+    .catch((error) => {
+        console.error("Could not initialize the database:", error);
+        process.exit(1);
+    });

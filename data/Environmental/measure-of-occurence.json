@@ -1,0 +1,449 @@
+{
+    "course": "environmental",
+    "topic": "Measure of occurence",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "MOO-001",
+            "question": "In epidemiology, morbidity refers to which of the following?",
+            "options": {
+                "A": "Occurrence of death in a population",
+                "B": "Occurrence of disease, injury or disability in a population",
+                "C": "Number of births in a population",
+                "D": "Number of hospital facilities"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-002",
+            "question": "Mortality refers to the occurrence of which event in a population?",
+            "options": {
+                "A": "Disease",
+                "B": "Disability",
+                "C": "Death",
+                "D": "Recovery"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MOO-003",
+            "question": "Which of the following are the two primary measures of morbidity?",
+            "options": {
+                "A": "Incidence and mortality",
+                "B": "Prevalence and incidence",
+                "C": "Mortality and case-fatality",
+                "D": "Birth rate and death rate"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-004",
+            "question": "Prevalence measures the proportion of individuals who have a particular disease at what time?",
+            "options": {
+                "A": "Only at the beginning of an outbreak",
+                "B": "At a specific point or during a specified period",
+                "C": "Only after treatment",
+                "D": "Only when they develop complications"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-005",
+            "question": "Point prevalence refers to the proportion of a population with a disease at:",
+            "options": {
+                "A": "A single point in time",
+                "B": "Any time within five years",
+                "C": "The end of an outbreak",
+                "D": "The beginning and end of a study only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MOO-006",
+            "question": "Which of the following is used as the numerator when calculating point prevalence?",
+            "options": {
+                "A": "Number of new cases only",
+                "B": "Number of deaths",
+                "C": "Number of existing cases at that particular time",
+                "D": "Total number of people at risk"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MOO-007",
+            "question": "The formula for prevalence is:",
+            "options": {
+                "A": "New cases ÷ population at risk × 100",
+                "B": "Total cases (new and existing) ÷ total population × 100",
+                "C": "Deaths ÷ diagnosed cases × 100",
+                "D": "Total population ÷ existing cases × 100"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-008",
+            "question": "A survey identifies 5 people with influenza out of 100 people on January 1st. What is the point prevalence?",
+            "options": {
+                "A": "0.02",
+                "B": "0.05",
+                "C": "0.1",
+                "D": "0.2"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-009",
+            "question": "What does point prevalence provide?",
+            "options": {
+                "A": "A prediction of future deaths",
+                "B": "A snapshot of disease burden at a particular time",
+                "C": "The rate of recovery from disease",
+                "D": "The number of new cases over several years"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-010",
+            "question": "Period prevalence measures the proportion of a population that has a disease:",
+            "options": {
+                "A": "At one exact moment only",
+                "B": "During a specified period",
+                "C": "Only before diagnosis",
+                "D": "Only at the end of treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-011",
+            "question": "Which cases are included in period prevalence?",
+            "options": {
+                "A": "Only newly diagnosed cases",
+                "B": "Only existing cases at the beginning",
+                "C": "Both existing and newly diagnosed cases during the specified period",
+                "D": "Only fatal cases"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MOO-012",
+            "question": "A study finds that 20 out of 100 people had influenza at some point during January. What is the period prevalence?",
+            "options": {
+                "A": "0.05",
+                "B": "0.1",
+                "C": "0.2",
+                "D": "0.25"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MOO-013",
+            "question": "Which measure provides a broader picture of disease burden over a duration?",
+            "options": {
+                "A": "Point prevalence",
+                "B": "Period prevalence",
+                "C": "Case-fatality rate",
+                "D": "Mortality rate"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-014",
+            "question": "Incidence measures the occurrence of:",
+            "options": {
+                "A": "All existing cases",
+                "B": "New cases of a disease over a specified period",
+                "C": "All deaths from a disease",
+                "D": "All disabilities in a population"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-015",
+            "question": "Incidence provides insight into the risk of:",
+            "options": {
+                "A": "Dying from any cause",
+                "B": "Developing a disease within a given timeframe",
+                "C": "Recovering from a disease",
+                "D": "Becoming immune to a disease"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-016",
+            "question": "Which of the following are the two distinct measures of incidence?",
+            "options": {
+                "A": "Point and period incidence",
+                "B": "Mortality and morbidity incidence",
+                "C": "Cumulative incidence and incidence rate",
+                "D": "Prevalence and mortality"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MOO-017",
+            "question": "The incidence rate formula presented in the notes is:",
+            "options": {
+                "A": "Total cases ÷ total population",
+                "B": "Number of new cases in a time period ÷ total population at risk",
+                "C": "Deaths ÷ total diagnosed cases",
+                "D": "Existing cases ÷ total population"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-018",
+            "question": "Cumulative incidence is calculated using:",
+            "options": {
+                "A": "All existing cases divided by total population",
+                "B": "New cases divided by individuals at risk at the beginning of the period",
+                "C": "Deaths divided by total population",
+                "D": "New cases divided by total person-time"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-019",
+            "question": "Which population is considered when calculating cumulative incidence?",
+            "options": {
+                "A": "Individuals already deceased",
+                "B": "Individuals at risk at the beginning of the period",
+                "C": "Only individuals who have recovered",
+                "D": "Everyone regardless of disease status"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-020",
+            "question": "Cumulative incidence represents the:",
+            "options": {
+                "A": "Frequency of deaths per year",
+                "B": "Probability or risk of developing a disease during a specified period",
+                "C": "Total number of existing cases",
+                "D": "Average duration of illness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-021",
+            "question": "A study follows 1,000 people for one year. None has influenza initially, but 100 develop it. What is the cumulative incidence?",
+            "options": {
+                "A": "0.01",
+                "B": "0.05",
+                "C": "0.1",
+                "D": "0.2"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MOO-022",
+            "question": "Cumulative incidence is particularly useful when:",
+            "options": {
+                "A": "Participants are followed for the same clearly defined period",
+                "B": "Participants are followed for completely unknown periods",
+                "C": "Only deaths are being recorded",
+                "D": "There is no defined population at risk"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MOO-023",
+            "question": "Incidence rate accounts for:",
+            "options": {
+                "A": "Only existing cases",
+                "B": "Varying periods of risk among individuals",
+                "C": "Only the total population at the end of a study",
+                "D": "Only the number of deaths"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-024",
+            "question": "Incidence rate is particularly useful when individuals:",
+            "options": {
+                "A": "Have identical follow-up periods",
+                "B": "Enter and leave a study population at different times",
+                "C": "Have already recovered",
+                "D": "Are not at risk of the disease"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-025",
+            "question": "Person-time refers to:",
+            "options": {
+                "A": "The total number of people in a community",
+                "B": "The sum of the periods each individual was at risk",
+                "C": "The number of deaths recorded",
+                "D": "The time required to treat one patient"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-026",
+            "question": "Which of the following is the appropriate denominator for an incidence rate?",
+            "options": {
+                "A": "Total population regardless of follow-up",
+                "B": "Total person-time at risk",
+                "C": "Total number of existing cases",
+                "D": "Total number of deaths"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-027",
+            "question": "A study identifies 50 new cases among participants contributing 2,000 person-years at risk. What is the incidence rate per 1,000 person-years?",
+            "options": {
+                "A": "10",
+                "B": "15",
+                "C": "25",
+                "D": "50"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MOO-028",
+            "question": "The major difference between cumulative incidence and incidence rate is that incidence rate:",
+            "options": {
+                "A": "Includes only existing cases",
+                "B": "Accounts for person-time and varying follow-up periods",
+                "C": "Excludes new cases",
+                "D": "Measures only deaths"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-029",
+            "question": "Which of the following is a measure of mortality?",
+            "options": {
+                "A": "Point prevalence",
+                "B": "Period prevalence",
+                "C": "Mortality rate",
+                "D": "Cumulative incidence"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MOO-030",
+            "question": "Mortality rate quantifies the frequency of:",
+            "options": {
+                "A": "New cases of disease",
+                "B": "Existing cases of disease",
+                "C": "Deaths in a specific population during a certain period",
+                "D": "Recoveries in a population"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MOO-031",
+            "question": "Mortality rate is commonly expressed as deaths per:",
+            "options": {
+                "A": "10 or 50 people only",
+                "B": "1,000 or 100,000 people per year",
+                "C": "100 diagnosed cases only",
+                "D": "500 hospital admissions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-032",
+            "question": "In the mortality rate formula, what does the scaling factor achieve?",
+            "options": {
+                "A": "Removes existing cases",
+                "B": "Makes the rate more interpretable",
+                "C": "Calculates the duration of illness",
+                "D": "Identifies the source of infection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-033",
+            "question": "A city has a population of 500,000 and records 2,000 deaths in one year. What is its mortality rate per 1,000 population?",
+            "options": {
+                "A": "2 per 1,000",
+                "B": "4 per 1,000",
+                "C": "10 per 1,000",
+                "D": "20 per 1,000"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-034",
+            "question": "Case-fatality rate measures the:",
+            "options": {
+                "A": "Proportion of the population that has a disease",
+                "B": "Proportion of diagnosed individuals who die from the disease",
+                "C": "Number of new cases in a year",
+                "D": "Number of deaths from all causes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-035",
+            "question": "Case-fatality rate is commonly used to assess the:",
+            "options": {
+                "A": "Spread of a disease in a population",
+                "B": "Severity or lethality of a disease",
+                "C": "Number of people at risk",
+                "D": "Duration of the incubation period"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-036",
+            "question": "Which is the correct formula for case-fatality rate?",
+            "options": {
+                "A": "Total population ÷ deaths × 100",
+                "B": "New cases ÷ population at risk × 100",
+                "C": "Deaths from a disease ÷ total diagnosed cases × 100",
+                "D": "Existing cases ÷ total population × 100"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MOO-037",
+            "question": "Five hundred people are diagnosed with a disease, and 50 die from it. What is the case-fatality rate?",
+            "options": {
+                "A": "0.05",
+                "B": "0.1",
+                "C": "0.15",
+                "D": "0.2"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-038",
+            "question": "Which statement correctly distinguishes morbidity from mortality?",
+            "options": {
+                "A": "Morbidity measures death, while mortality measures illness",
+                "B": "Morbidity measures illness, while mortality measures death",
+                "C": "Both measure only new cases",
+                "D": "Both measure only deaths"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-039",
+            "question": "A public health officer wants to know how many people currently have hypertension in a community. Which measure is most appropriate?",
+            "options": {
+                "A": "Incidence",
+                "B": "Prevalence",
+                "C": "Case-fatality rate",
+                "D": "Mortality rate"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MOO-040",
+            "question": "A researcher wants to determine the risk of developing a new disease among healthy individuals followed for one year. Which measure is most appropriate?",
+            "options": {
+                "A": "Point prevalence",
+                "B": "Period prevalence",
+                "C": "Cumulative incidence",
+                "D": "Case-fatality rate"
+            },
+            "answer": "C"
+        }
+    ]
+}

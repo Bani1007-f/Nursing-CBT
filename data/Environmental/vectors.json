@@ -1,0 +1,1109 @@
+{
+    "course": "environmental",
+    "topic": "Vectors",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "VECT-001",
+            "question": "A pest is best defined as an organism that causes damage to:",
+            "options": {
+                "A": "Human blood cells only",
+                "B": "Crops, food or property",
+                "C": "Water bodies only",
+                "D": "Domestic animals only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-002",
+            "question": "Which of the following is an example of a pest?",
+            "options": {
+                "A": "Anopheles mosquito",
+                "B": "Cockroach",
+                "C": "Tsetse fly",
+                "D": "Blackfly"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-003",
+            "question": "A vector is an arthropod or other animal that:",
+            "options": {
+                "A": "Destroys agricultural crops",
+                "B": "Transmits diseases from infected hosts to humans or other humans",
+                "C": "Produces food for humans",
+                "D": "Prevents the spread of infections"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-004",
+            "question": "Which of the following is an example of a disease vector?",
+            "options": {
+                "A": "Termite",
+                "B": "Bedbug",
+                "C": "Mosquito",
+                "D": "Butterfly"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "VECT-005",
+            "question": "Disease transmission by vectors may occur through:",
+            "options": {
+                "A": "Inoculation or biting directly or indirectly",
+                "B": "Consumption of cooked food only",
+                "C": "Exposure to sunlight",
+                "D": "Physical exercise"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-006",
+            "question": "Which of the following pests can also function as a vector?",
+            "options": {
+                "A": "Rat",
+                "B": "Butterfly",
+                "C": "Earthworm",
+                "D": "Grasshopper"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-007",
+            "question": "Rats are associated with the transmission of:",
+            "options": {
+                "A": "Malaria only",
+                "B": "Lassa fever and plague",
+                "C": "Yellow fever only",
+                "D": "Sleeping sickness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-008",
+            "question": "The primary purpose of pest and vector control is to:",
+            "options": {
+                "A": "Increase the population of insects",
+                "B": "Manage and reduce pest and vector populations",
+                "C": "Encourage the breeding of insects",
+                "D": "Eliminate all domestic animals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-009",
+            "question": "Which vector is associated with diarrhoeal diseases, typhoid fever and cholera?",
+            "options": {
+                "A": "Housefly",
+                "B": "Tsetse fly",
+                "C": "Flea",
+                "D": "Tick"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-010",
+            "question": "Tsetse flies are responsible for transmitting:",
+            "options": {
+                "A": "Malaria",
+                "B": "Sleeping sickness",
+                "C": "Typhoid fever",
+                "D": "Plague"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-011",
+            "question": "Which of the following diseases is transmitted by mosquitoes?",
+            "options": {
+                "A": "Scabies",
+                "B": "Malaria",
+                "C": "Relapsing fever",
+                "D": "Typhus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-012",
+            "question": "Which group of diseases is associated with mosquitoes in the notes?",
+            "options": {
+                "A": "Malaria, dengue fever, filariasis and yellow fever",
+                "B": "Plague, typhus and scabies",
+                "C": "Cholera, typhoid and sleeping sickness",
+                "D": "Leptospirosis, plague and scabies"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-013",
+            "question": "Rats are associated with which group of diseases?",
+            "options": {
+                "A": "Malaria, yellow fever and dengue",
+                "B": "Leptospirosis, Lassa fever and plague",
+                "C": "Typhoid, cholera and scabies",
+                "D": "Sleeping sickness and filariasis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-014",
+            "question": "Fleas are associated with:",
+            "options": {
+                "A": "Typhus and plague",
+                "B": "Malaria and yellow fever",
+                "C": "Scabies and cholera",
+                "D": "Sleeping sickness and dengue"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-015",
+            "question": "Which disease is associated with mites?",
+            "options": {
+                "A": "Scabies",
+                "B": "Malaria",
+                "C": "Plague",
+                "D": "Filariasis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-016",
+            "question": "Lice are associated with:",
+            "options": {
+                "A": "Epidemic typhus and relapsing fever",
+                "B": "Yellow fever and malaria",
+                "C": "Dengue and chikungunya",
+                "D": "Cholera and typhoid"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-017",
+            "question": "Which diseases are associated with ticks?",
+            "options": {
+                "A": "Relapsing fever and spotted fever",
+                "B": "Malaria and dengue",
+                "C": "Sleeping sickness and plague",
+                "D": "Cholera and scabies"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-018",
+            "question": "Snails are associated with the transmission of:",
+            "options": {
+                "A": "Schistosomiasis",
+                "B": "Malaria",
+                "C": "Lassa fever",
+                "D": "Typhoid fever"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-019",
+            "question": "Which of the following is a major factor attracting pests and vectors?",
+            "options": {
+                "A": "Proper sanitation",
+                "B": "Poor waste management",
+                "C": "Regular environmental cleaning",
+                "D": "Adequate drainage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-020",
+            "question": "Stagnant water encourages the presence and breeding of:",
+            "options": {
+                "A": "Mosquitoes",
+                "B": "Earthworms",
+                "C": "Butterflies",
+                "D": "Domestic birds"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-021",
+            "question": "Food crumbs, spills, clutter and bushy environments contribute to:",
+            "options": {
+                "A": "Reduced pest populations",
+                "B": "Attraction of pests and vectors",
+                "C": "Elimination of breeding sites",
+                "D": "Improved environmental sanitation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-022",
+            "question": "Which sanitation problem may attract pests and vectors?",
+            "options": {
+                "A": "Adequate toilets",
+                "B": "Proper sewage disposal",
+                "C": "Lack of adequate sanitation facilities",
+                "D": "Regular waste collection"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "VECT-023",
+            "question": "Overcrowding can contribute to the attraction and spread of:",
+            "options": {
+                "A": "Pests and vectors",
+                "B": "Beneficial microorganisms only",
+                "C": "Domestic crops",
+                "D": "Clean water sources"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-024",
+            "question": "Which human activity can contribute to changes in pest and vector distribution?",
+            "options": {
+                "A": "Global trade and travel",
+                "B": "Proper handwashing",
+                "C": "Food refrigeration",
+                "D": "Routine cleaning"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-025",
+            "question": "Habitat disturbance and land-use changes may result from:",
+            "options": {
+                "A": "Deforestation and land clearing",
+                "B": "Proper waste segregation",
+                "C": "Regular drainage maintenance",
+                "D": "Recycling household materials"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-026",
+            "question": "Which of the following is an example of an agricultural activity that may alter vector habitats?",
+            "options": {
+                "A": "Land clearing for farming",
+                "B": "Handwashing",
+                "C": "Indoor residual spraying",
+                "D": "Proper refuse collection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-027",
+            "question": "Climatic and environmental factors affecting pest populations include:",
+            "options": {
+                "A": "Climate change and lack of natural enemies",
+                "B": "Proper food storage and sanitation",
+                "C": "Regular vaccination",
+                "D": "Waste recycling only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-028",
+            "question": "Biological factors affecting pest and vector populations include:",
+            "options": {
+                "A": "Natural predators",
+                "B": "Household refuse bins",
+                "C": "Door screens",
+                "D": "Chemical pesticides"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-029",
+            "question": "Which of the following is a chemical method of vector control?",
+            "options": {
+                "A": "Introducing fish into ponds",
+                "B": "Using insecticides",
+                "C": "Installing window screens",
+                "D": "Removing stagnant water"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-030",
+            "question": "Larvicides are used to control vectors at which stage?",
+            "options": {
+                "A": "Adult stage",
+                "B": "Larval stage",
+                "C": "Egg-laying adult stage only",
+                "D": "Pupal stage only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-031",
+            "question": "Which of the following is an example of chemical vector control?",
+            "options": {
+                "A": "Indoor residual spraying",
+                "B": "Window screening",
+                "C": "Introducing mosquito-eating fish",
+                "D": "Environmental sanitation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-032",
+            "question": "LLINs are associated with which vector-control approach?",
+            "options": {
+                "A": "Chemical control",
+                "B": "Biological control",
+                "C": "Mechanical control only",
+                "D": "Cultural control only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-033",
+            "question": "What does LLIN refer to in malaria prevention?",
+            "options": {
+                "A": "Long-lasting insecticidal nets",
+                "B": "Low-level indoor nets",
+                "C": "Long-lasting infectious needles",
+                "D": "Locally linked insecticide networks"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-034",
+            "question": "Biological vector control involves the use of:",
+            "options": {
+                "A": "Chemical sprays only",
+                "B": "Natural predators or biological agents",
+                "C": "Physical barriers only",
+                "D": "Burning waste"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-035",
+            "question": "Introducing fish that feed on mosquito larvae is an example of:",
+            "options": {
+                "A": "Chemical control",
+                "B": "Biological control",
+                "C": "Mechanical control",
+                "D": "Cultural control"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-036",
+            "question": "Which method uses physical barriers to prevent vectors from entering homes?",
+            "options": {
+                "A": "Insecticide spraying",
+                "B": "Window and door screens",
+                "C": "Larviciding",
+                "D": "Introducing predators"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-037",
+            "question": "Traps, heat and cold are examples of:",
+            "options": {
+                "A": "Mechanical or physical control",
+                "B": "Chemical control",
+                "C": "Biological control",
+                "D": "Immunological control"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-038",
+            "question": "Environmental or cultural vector control involves:",
+            "options": {
+                "A": "Increasing breeding sites",
+                "B": "Modifying the environment to make it less attractive to vectors",
+                "C": "Introducing disease-carrying animals",
+                "D": "Avoiding sanitation activities"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-039",
+            "question": "Which of the following is an example of environmental vector control?",
+            "options": {
+                "A": "Improving sanitation and managing waste properly",
+                "B": "Increasing stagnant water",
+                "C": "Leaving refuse uncovered",
+                "D": "Allowing bushes to grow around houses"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-040",
+            "question": "What is the major public health importance of pest and vector control?",
+            "options": {
+                "A": "Increasing insect populations",
+                "B": "Preventing diseases such as malaria and yellow fever",
+                "C": "Encouraging environmental pollution",
+                "D": "Increasing agricultural losses"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-041",
+            "question": "Vector control has an economic benefit because it:",
+            "options": {
+                "A": "Increases healthcare expenditure",
+                "B": "Reduces economic losses",
+                "C": "Increases the cost of agricultural production",
+                "D": "Encourages disease outbreaks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-042",
+            "question": "Vector control contributes directly to reducing:",
+            "options": {
+                "A": "Morbidity and mortality associated with vector-borne diseases",
+                "B": "Population growth",
+                "C": "Natural predators",
+                "D": "Environmental resources"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-043",
+            "question": "Which population particularly benefits from effective vector control?",
+            "options": {
+                "A": "Vulnerable communities",
+                "B": "Only healthy adults",
+                "C": "Only industrial workers",
+                "D": "Only livestock owners"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-044",
+            "question": "Integrated Vector Management (IVM) is recommended by:",
+            "options": {
+                "A": "UNICEF",
+                "B": "WHO",
+                "C": "UNESCO",
+                "D": "FAO only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-045",
+            "question": "Integrated Vector Management is best described as:",
+            "options": {
+                "A": "The use of insecticides alone",
+                "B": "A coordinated approach using rational decision-making for optimal vector-control resources",
+                "C": "The elimination of all insects",
+                "D": "The treatment of infected humans only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-046",
+            "question": "One major aim of IVM is to improve the:",
+            "options": {
+                "A": "Cost-effectiveness of vector control",
+                "B": "Breeding capacity of vectors",
+                "C": "Spread of vector-borne diseases",
+                "D": "Dependence on a single pesticide"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-047",
+            "question": "Which of the following is a major consideration in Integrated Vector Management?",
+            "options": {
+                "A": "Ecological soundness",
+                "B": "Increased environmental contamination",
+                "C": "Uncontrolled chemical use",
+                "D": "Elimination of natural predators"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-048",
+            "question": "The ultimate goal of IVM is to prevent the transmission of:",
+            "options": {
+                "A": "All non-communicable diseases",
+                "B": "Vector-borne diseases",
+                "C": "Nutritional disorders",
+                "D": "Genetic disorders"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-049",
+            "question": "Which of the following diseases is specifically mentioned as a target of IVM?",
+            "options": {
+                "A": "Japanese encephalitis",
+                "B": "Diabetes mellitus",
+                "C": "Hypertension",
+                "D": "Sickle cell disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-050",
+            "question": "Which of the following is another disease targeted by Integrated Vector Management?",
+            "options": {
+                "A": "Chagas disease",
+                "B": "Peptic ulcer disease",
+                "C": "Asthma",
+                "D": "Tuberculosis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-051",
+            "question": "The first principle of vector and pest control is to:",
+            "options": {
+                "A": "Spray every household daily",
+                "B": "Know as much as possible about the vector",
+                "C": "Kill all domestic animals",
+                "D": "Focus only on adult vectors"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-052",
+            "question": "Knowledge of a vector's breeding location helps health workers to:",
+            "options": {
+                "A": "Identify appropriate control measures",
+                "B": "Increase its population",
+                "C": "Prevent the use of sanitation",
+                "D": "Avoid community education"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-053",
+            "question": "Which information is important when studying a disease vector?",
+            "options": {
+                "A": "Its breeding sites, resting places and feeding habits",
+                "B": "Its colour alone",
+                "C": "Its size alone",
+                "D": "The number of houses in a community"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-054",
+            "question": "Knowing the time of day a vector is most active is important because it helps to:",
+            "options": {
+                "A": "Determine appropriate control and personal protection measures",
+                "B": "Increase human exposure",
+                "C": "Encourage vector breeding",
+                "D": "Eliminate the need for surveillance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-055",
+            "question": "The second principle of vector control emphasizes:",
+            "options": {
+                "A": "Preventing vectors from breeding",
+                "B": "Treating only infected humans",
+                "C": "Increasing adult vector populations",
+                "D": "Ignoring immature stages"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-056",
+            "question": "Vector-borne diseases may be prevented at the earliest stage by:",
+            "options": {
+                "A": "Preventing vectors from existing or breeding",
+                "B": "Waiting until adults transmit disease",
+                "C": "Increasing stagnant water",
+                "D": "Avoiding environmental management"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-057",
+            "question": "The third principle of vector control recommends targeting vectors at:",
+            "options": {
+                "A": "Their infant or immature stages",
+                "B": "Only their adult stages",
+                "C": "Only after disease transmission",
+                "D": "The end of their life cycle"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-058",
+            "question": "Why is it preferable to target vectors during immature stages?",
+            "options": {
+                "A": "They are easier to control before reaching maturity",
+                "B": "They transmit more diseases at that stage",
+                "C": "They are more resistant to pesticides",
+                "D": "They no longer require breeding sites"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-059",
+            "question": "The fourth principle of vector control focuses on:",
+            "options": {
+                "A": "Controlling adult vectors to prevent disease transmission",
+                "B": "Encouraging adult vectors to reproduce",
+                "C": "Controlling only domestic animals",
+                "D": "Avoiding personal protection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-060",
+            "question": "Personal protection is identified as which principle of vector control?",
+            "options": {
+                "A": "First",
+                "B": "Second",
+                "C": "Third",
+                "D": "Fifth"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "VECT-061",
+            "question": "Which of the following represents an integrated approach to vector control?",
+            "options": {
+                "A": "Cleaning the environment, blocking entry, trapping and spraying when necessary",
+                "B": "Spraying without removing breeding sites",
+                "C": "Using only mosquito nets",
+                "D": "Treating infected individuals without environmental control"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-062",
+            "question": "The overall purpose of vector and pest control can be summarized as:",
+            "options": {
+                "A": "Increasing the distance between humans and healthcare facilities",
+                "B": "Breaking the link between disease-carrying animals and humans",
+                "C": "Increasing insect reproduction",
+                "D": "Eliminating all microorganisms from the environment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-063",
+            "question": "Malaria is transmitted by which mosquito genus?",
+            "options": {
+                "A": "Aedes",
+                "B": "Anopheles",
+                "C": "Culex",
+                "D": "Simulium"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-064",
+            "question": "In malaria transmission, humans serve as the primary reservoir for:",
+            "options": {
+                "A": "Trypanosomes",
+                "B": "Plasmodium parasites",
+                "C": "Filariasis worms",
+                "D": "Schistosoma eggs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-065",
+            "question": "According to the notes, malaria is Nigeria's:",
+            "options": {
+                "A": "Least prevalent vector-borne disease",
+                "B": "Most prevalent vector-borne disease",
+                "C": "Only mosquito-borne disease",
+                "D": "Only parasitic disease"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-066",
+            "question": "Yellow fever is transmitted by:",
+            "options": {
+                "A": "Anopheles mosquitoes",
+                "B": "Aedes mosquitoes",
+                "C": "Tsetse flies",
+                "D": "Blackflies"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-067",
+            "question": "Which animals may serve as sylvatic reservoirs for yellow fever?",
+            "options": {
+                "A": "Non-human primates",
+                "B": "Domestic cats only",
+                "C": "Rats only",
+                "D": "Cattle only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-068",
+            "question": "In urban yellow fever transmission cycles, humans serve as:",
+            "options": {
+                "A": "The main source of soil contamination",
+                "B": "Hosts sustaining urban transmission cycles",
+                "C": "Intermediate hosts for snails",
+                "D": "The vector responsible for transmission"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-069",
+            "question": "Dengue fever is transmitted primarily by:",
+            "options": {
+                "A": "Aedes mosquitoes",
+                "B": "Tsetse flies",
+                "C": "Blackflies",
+                "D": "Houseflies"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-070",
+            "question": "Which mosquito species is particularly associated with dengue fever and chikungunya in the notes?",
+            "options": {
+                "A": "Anopheles gambiae",
+                "B": "Aedes aegypti",
+                "C": "Culex quinquefasciatus",
+                "D": "Simulium damnosum"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-071",
+            "question": "In urban settings, humans are the main reservoir for:",
+            "options": {
+                "A": "Dengue fever and chikungunya",
+                "B": "Schistosomiasis only",
+                "C": "Sleeping sickness only",
+                "D": "Onchocerciasis only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-072",
+            "question": "Lymphatic filariasis may be transmitted by which group of mosquitoes?",
+            "options": {
+                "A": "Anopheles, Aedes and Culex",
+                "B": "Only Simulium",
+                "C": "Only Aedes",
+                "D": "Only Anopheles"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-073",
+            "question": "In lymphatic filariasis, humans act as the primary reservoir for:",
+            "options": {
+                "A": "Plasmodium parasites",
+                "B": "Filarial worms",
+                "C": "Trypanosomes",
+                "D": "Schistosoma eggs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-074",
+            "question": "Onchocerciasis is also known as:",
+            "options": {
+                "A": "Sleeping sickness",
+                "B": "River blindness",
+                "C": "Yellow fever",
+                "D": "Dengue fever"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-075",
+            "question": "Onchocerciasis is transmitted by:",
+            "options": {
+                "A": "Blackflies",
+                "B": "Houseflies",
+                "C": "Fleas",
+                "D": "Lice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-076",
+            "question": "Which blackfly genus is associated with river blindness?",
+            "options": {
+                "A": "Aedes",
+                "B": "Simulium",
+                "C": "Culex",
+                "D": "Anopheles"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-077",
+            "question": "Blackflies transmitting onchocerciasis are commonly found near:",
+            "options": {
+                "A": "Fast-flowing rivers",
+                "B": "Dry deserts",
+                "C": "Deep underground wells",
+                "D": "Domestic refuse bins"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-078",
+            "question": "In onchocerciasis transmission, humans serve as the:",
+            "options": {
+                "A": "Main reservoir",
+                "B": "Vector",
+                "C": "Intermediate snail host",
+                "D": "Biological control agent"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-079",
+            "question": "Schistosomiasis is also called:",
+            "options": {
+                "A": "Filariasis",
+                "B": "Bilharziasis",
+                "C": "River blindness",
+                "D": "Sleeping sickness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-080",
+            "question": "Which organism acts as the intermediate host or vector in schistosomiasis?",
+            "options": {
+                "A": "Mosquito",
+                "B": "Freshwater snail",
+                "C": "Tsetse fly",
+                "D": "Housefly"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-081",
+            "question": "Schistosomiasis transmission is associated with:",
+            "options": {
+                "A": "Contaminated freshwater habitats",
+                "B": "Dry, sandy environments",
+                "C": "Airborne droplets",
+                "D": "Contaminated food packaging only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-082",
+            "question": "How are schistosome eggs released into the environment to maintain transmission?",
+            "options": {
+                "A": "Through infected humans and sometimes animals shedding eggs into water",
+                "B": "Through mosquito bites",
+                "C": "Through infected rats contaminating food",
+                "D": "Through airborne particles"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-083",
+            "question": "African trypanosomiasis is commonly known as:",
+            "options": {
+                "A": "River blindness",
+                "B": "Sleeping sickness",
+                "C": "Yellow fever",
+                "D": "Dengue fever"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-084",
+            "question": "African trypanosomiasis is transmitted by:",
+            "options": {
+                "A": "Tsetse flies",
+                "B": "Aedes mosquitoes",
+                "C": "Fleas",
+                "D": "Blackflies"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-085",
+            "question": "Which animals may serve as reservoirs for African trypanosomiasis?",
+            "options": {
+                "A": "Wild or domestic animals",
+                "B": "Freshwater snails only",
+                "C": "Fish only",
+                "D": "Houseflies"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-086",
+            "question": "The reservoir animals for African trypanosomiasis may include:",
+            "options": {
+                "A": "Livestock and game animals",
+                "B": "Only monkeys",
+                "C": "Only rats",
+                "D": "Only domestic poultry"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-087",
+            "question": "A community experiences increased malaria cases after residents allow stagnant water to accumulate around their homes. Which control measure should be prioritized?",
+            "options": {
+                "A": "Eliminating stagnant water and breeding sites",
+                "B": "Increasing the number of water containers",
+                "C": "Leaving vegetation untouched",
+                "D": "Avoiding environmental sanitation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-088",
+            "question": "A public health nurse discovers mosquito larvae in a community pond. Which intervention represents biological control?",
+            "options": {
+                "A": "Introducing fish that feed on mosquito larvae",
+                "B": "Spraying perfume around the pond",
+                "C": "Covering nearby windows",
+                "D": "Burning household refuse"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-089",
+            "question": "A household installs screens on its windows and doors to prevent mosquitoes from entering. This is an example of:",
+            "options": {
+                "A": "Biological control",
+                "B": "Mechanical or physical control",
+                "C": "Chemical control",
+                "D": "Medical treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-090",
+            "question": "A community uses indoor residual spraying and long-lasting insecticidal nets to reduce malaria transmission. Which control approach is being used?",
+            "options": {
+                "A": "Chemical control",
+                "B": "Biological control",
+                "C": "Nutritional control",
+                "D": "Surgical control"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-091",
+            "question": "A health worker is planning a vector-control programme but does not know where the mosquitoes breed or when they are most active. Which principle has not been properly applied?",
+            "options": {
+                "A": "Personal protection",
+                "B": "Knowing as much as possible about the vector",
+                "C": "Controlling adult vectors only",
+                "D": "Using chemical methods alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-092",
+            "question": "A local government removes refuse, clears bushes and improves drainage to reduce mosquito breeding. This represents:",
+            "options": {
+                "A": "Environmental or cultural control",
+                "B": "Biological control only",
+                "C": "Chemical control only",
+                "D": "Pharmaceutical control"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-093",
+            "question": "A vector-control programme focuses only on killing adult mosquitoes but ignores breeding sites. Which principle is being neglected?",
+            "options": {
+                "A": "Preventing the vector from breeding",
+                "B": "Personal protection",
+                "C": "Disease surveillance",
+                "D": "Treating infected individuals"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-094",
+            "question": "A nurse advises a family to use insecticide-treated nets to reduce mosquito bites while sleeping. Which principle is being applied?",
+            "options": {
+                "A": "Personal protection",
+                "B": "Biological control",
+                "C": "Waste recycling",
+                "D": "Self-sufficiency"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-095",
+            "question": "An outbreak investigation identifies Aedes mosquitoes as the suspected vector. Which disease pair should the health team particularly consider?",
+            "options": {
+                "A": "Dengue fever and chikungunya",
+                "B": "Malaria and sleeping sickness",
+                "C": "Plague and typhus",
+                "D": "Scabies and relapsing fever"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-096",
+            "question": "A patient living near a fast-flowing river develops symptoms associated with river blindness. Which vector is most likely involved?",
+            "options": {
+                "A": "Tsetse fly",
+                "B": "Simulium blackfly",
+                "C": "Aedes mosquito",
+                "D": "Housefly"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-097",
+            "question": "A community has frequent cases of sleeping sickness, and livestock and game animals are suspected reservoirs. Which vector should be investigated?",
+            "options": {
+                "A": "Tsetse fly",
+                "B": "Flea",
+                "C": "Tick",
+                "D": "Mite"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VECT-098",
+            "question": "A public health team discovers freshwater snails in a water body used by people with schistosomiasis. What role do these snails play?",
+            "options": {
+                "A": "Primary human reservoir",
+                "B": "Intermediate host or vector",
+                "C": "Definitive human host",
+                "D": "Chemical control agent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-099",
+            "question": "A public health officer combines environmental sanitation, biological control, physical barriers and insecticide use where necessary. Which approach does this demonstrate?",
+            "options": {
+                "A": "Single-method vector control",
+                "B": "Integrated vector and pest control",
+                "C": "Uncontrolled pesticide use",
+                "D": "Passive disease treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VECT-100",
+            "question": "Which statement best describes the relationship between pests and vectors?",
+            "options": {
+                "A": "All pests transmit diseases, but vectors do not cause damage",
+                "B": "Some pests can also function as vectors, but not all pests transmit diseases",
+                "C": "All vectors are plants",
+                "D": "Pests and vectors have no relationship"
+            },
+            "answer": "B"
+        }
+    ]
+}

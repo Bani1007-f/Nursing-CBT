@@ -1,0 +1,779 @@
+{
+    "course": "environmental",
+    "topic": "Food Safety and Hygiene",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "FSAH-001",
+            "question": "Food is primarily consumed by humans to supply the body with nutrients needed for which purpose?",
+            "options": {
+                "A": "Excretion and digestion only",
+                "B": "Growth, development and optimal health",
+                "C": "Production of body heat only",
+                "D": "Prevention of all infections"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-002",
+            "question": "Food safety is important because the safety of food consumed determines the:",
+            "options": {
+                "A": "Economic status of the consumer",
+                "B": "Health status of the consumer",
+                "C": "Social status of the consumer",
+                "D": "Food preference of the consumer"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-003",
+            "question": "Foodborne diseases refer to diseases of which nature resulting from contaminated food or water?",
+            "options": {
+                "A": "Genetic or hereditary",
+                "B": "Infectious or toxic",
+                "C": "Nutritional only",
+                "D": "Psychological"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-004",
+            "question": "Which of the following is NOT a major category of hazard responsible for food contamination?",
+            "options": {
+                "A": "Physical",
+                "B": "Chemical",
+                "C": "Biological",
+                "D": "Emotional"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FSAH-005",
+            "question": "Food contamination can occur during which stages of the food supply chain?",
+            "options": {
+                "A": "Production and processing only",
+                "B": "Storage and transportation only",
+                "C": "Production, processing, storage, transportation and distribution",
+                "D": "Consumption alone"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FSAH-006",
+            "question": "Food safety describes the impact of food on:",
+            "options": {
+                "A": "Human health",
+                "B": "Agricultural production only",
+                "C": "Food prices",
+                "D": "Food appearance only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-007",
+            "question": "Food safety involves handling, preparation and storage of food in ways that:",
+            "options": {
+                "A": "Increase food production",
+                "B": "Reduce the risk of foodborne illnesses",
+                "C": "Improve food colour only",
+                "D": "Increase food shelf price"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-008",
+            "question": "Which of the following best distinguishes food safety from food quality?",
+            "options": {
+                "A": "Food safety concerns health hazards, while food quality concerns product attributes acceptable to consumers",
+                "B": "Food safety concerns taste, while food quality concerns microorganisms",
+                "C": "Both refer exclusively to food appearance",
+                "D": "Food quality is determined only by government"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-009",
+            "question": "Which of the following is one of the five principles of food safety?",
+            "options": {
+                "A": "Mixing raw and cooked foods",
+                "B": "Cleaning food properly",
+                "C": "Storing all foods at room temperature",
+                "D": "Washing meat with chemicals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-010",
+            "question": "Separating raw food from cooked food is important primarily to prevent:",
+            "options": {
+                "A": "Food dehydration",
+                "B": "Cross-contamination",
+                "C": "Nutrient absorption",
+                "D": "Food fermentation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-011",
+            "question": "Which of the following is NOT among the five principles of food safety?",
+            "options": {
+                "A": "Cooking food properly",
+                "B": "Storage at the right temperature",
+                "C": "Using safe water and raw materials",
+                "D": "Leaving cooked food uncovered"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FSAH-012",
+            "question": "Which vulnerable groups are particularly affected by unsafe food and water?",
+            "options": {
+                "A": "Only healthy adults",
+                "B": "Children, elderly people and the sick",
+                "C": "Only food handlers",
+                "D": "Only pregnant women"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-013",
+            "question": "Pesticide residues and certain agricultural practices may increase the risk of:",
+            "options": {
+                "A": "Endocrine disruption and certain cancers",
+                "B": "Improved immunity",
+                "C": "Better digestion",
+                "D": "Reduced food contamination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-014",
+            "question": "Aflatoxin is a type of:",
+            "options": {
+                "A": "Mineral salt",
+                "B": "Mycotoxin",
+                "C": "Vitamin",
+                "D": "Protein"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-015",
+            "question": "Mycotoxins are produced by:",
+            "options": {
+                "A": "Bacteria in drinking water",
+                "B": "Moulds",
+                "C": "Mosquitoes",
+                "D": "Human digestive enzymes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-016",
+            "question": "Prolonged ingestion of low to moderate levels of mycotoxins may result in:",
+            "options": {
+                "A": "Chronic health effects",
+                "B": "Immediate immunity",
+                "C": "Increased appetite only",
+                "D": "Improved growth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-017",
+            "question": "Aflatoxin has been linked to which adverse health outcome in children?",
+            "options": {
+                "A": "Stunting",
+                "B": "Improved bone development",
+                "C": "Increased height",
+                "D": "Reduced risk of infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-018",
+            "question": "Lack of cold-chain storage and transportation of perishable foods increases the risk of:",
+            "options": {
+                "A": "Improved food preservation",
+                "B": "Pathogen transmission and foodborne illnesses",
+                "C": "Reduced bacterial growth",
+                "D": "Increased nutritional quality"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-019",
+            "question": "Which of the following is a consequence of poor access to safe food and water in rural areas and urban slums?",
+            "options": {
+                "A": "Reduced diarrhoeal diseases",
+                "B": "Diarrhoea and malnutrition",
+                "C": "Improved nutritional status",
+                "D": "Increased food preservation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-020",
+            "question": "According to the four steps to food safety, the refrigerator should be maintained at:",
+            "options": {
+                "A": "60°F or below",
+                "B": "50°F or below",
+                "C": "40°F or below",
+                "D": "70°F or below"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FSAH-021",
+            "question": "Perishable food should normally be refrigerated within:",
+            "options": {
+                "A": "30 minutes",
+                "B": "1 hour",
+                "C": "2 hours",
+                "D": "5 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FSAH-022",
+            "question": "When the outdoor temperature is above 90°F, perishable food should be refrigerated within:",
+            "options": {
+                "A": "30 minutes",
+                "B": "1 hour",
+                "C": "2 hours",
+                "D": "4 hours"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-023",
+            "question": "Which of the following is an acceptable method of thawing frozen food safely?",
+            "options": {
+                "A": "Leaving it outside overnight",
+                "B": "Placing it in hot sunlight",
+                "C": "Thawing it in the refrigerator",
+                "D": "Leaving it uncovered on the kitchen floor"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FSAH-024",
+            "question": "Food hygiene refers to:",
+            "options": {
+                "A": "Conditions and measures necessary to ensure food safety from production to consumption",
+                "B": "The appearance of food alone",
+                "C": "The nutritional content of food only",
+                "D": "The process of increasing food prices"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-025",
+            "question": "Food can become contaminated at which point during the food supply chain?",
+            "options": {
+                "A": "Only during cooking",
+                "B": "Only during transportation",
+                "C": "At any point from harvesting or slaughtering to consumption",
+                "D": "Only during storage"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FSAH-026",
+            "question": "Inadequate food hygiene can lead to:",
+            "options": {
+                "A": "Foodborne diseases and death",
+                "B": "Improved food quality",
+                "C": "Increased food shelf life",
+                "D": "Reduced contamination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-027",
+            "question": "How long should hands be washed with soap and water before, during and after food preparation and before eating?",
+            "options": {
+                "A": "5 seconds",
+                "B": "10 seconds",
+                "C": "20 seconds",
+                "D": "2 minutes"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FSAH-028",
+            "question": "Which practice is recommended when cleaning fruits and vegetables?",
+            "options": {
+                "A": "Washing them with running water",
+                "B": "Wiping them with a dry cloth only",
+                "C": "Soaking them in contaminated water",
+                "D": "Leaving them unwashed until consumption"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-029",
+            "question": "Why should separate cutting boards be used for raw meat and vegetables?",
+            "options": {
+                "A": "To improve the colour of vegetables",
+                "B": "To prevent cross-contamination",
+                "C": "To increase the cooking temperature",
+                "D": "To preserve food flavour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-030",
+            "question": "A food handler uses the same knife to cut raw chicken and cooked meat without washing it. Which food safety principle has been violated?",
+            "options": {
+                "A": "Refrigeration",
+                "B": "Separation",
+                "C": "Proper storage",
+                "D": "Safe purchasing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-031",
+            "question": "Which is the recommended safe minimum internal temperature for cooking meat according to the supplied notes?",
+            "options": {
+                "A": "145°F",
+                "B": "155°F",
+                "C": "165°F",
+                "D": "180°F"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FSAH-032",
+            "question": "Fish should be cooked until it reaches 145°F or until:",
+            "options": {
+                "A": "It becomes completely dry",
+                "B": "The flesh is opaque and separates easily with a fork",
+                "C": "The skin changes colour",
+                "D": "The bones become soft"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-033",
+            "question": "Eggs should be cooked until:",
+            "options": {
+                "A": "The yolk and white are firm",
+                "B": "The yolk remains runny",
+                "C": "The white is partially cooked",
+                "D": "The shell becomes brown"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-034",
+            "question": "Why should leftovers be heated thoroughly to 165°F?",
+            "options": {
+                "A": "To improve their sweetness",
+                "B": "To destroy microorganisms that may have survived or multiplied during storage",
+                "C": "To increase their water content",
+                "D": "To improve their appearance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-035",
+            "question": "When reheating sauces, soups and stocks, what should be done?",
+            "options": {
+                "A": "Warm them slightly",
+                "B": "Bring them to a boil",
+                "C": "Leave them at room temperature",
+                "D": "Add cold water only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-036",
+            "question": "Why should cold spots be avoided when cooking food in a microwave?",
+            "options": {
+                "A": "Cold spots improve food taste",
+                "B": "Bacteria may survive in inadequately heated areas",
+                "C": "They increase food moisture",
+                "D": "They destroy all nutrients"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-037",
+            "question": "Foodborne illnesses are typically:",
+            "options": {
+                "A": "Infectious or poisonous in nature",
+                "B": "Hereditary only",
+                "C": "Caused exclusively by vitamin deficiency",
+                "D": "Non-communicable in all cases"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-038",
+            "question": "Which of the following can cause foodborne illnesses?",
+            "options": {
+                "A": "Bacteria, viruses, parasites and chemical compounds",
+                "B": "Vitamins and minerals only",
+                "C": "Carbohydrates alone",
+                "D": "Water and oxygen only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-039",
+            "question": "Chemical exposure through contaminated food may cause:",
+            "options": {
+                "A": "Acute toxicity and long-term disorders",
+                "B": "Improved immunity",
+                "C": "Increased nutritional value",
+                "D": "Better digestion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-040",
+            "question": "More than how many diseases, ranging from diarrhoea to cancer, are associated with unsafe food according to the notes?",
+            "options": {
+                "A": "50",
+                "B": "100",
+                "C": "200",
+                "D": "500"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FSAH-041",
+            "question": "According to the WHO 2015 report mentioned in the notes, more than how many cases of foodborne illnesses could occur annually worldwide?",
+            "options": {
+                "A": "60 million",
+                "B": "200 million",
+                "C": "400 million",
+                "D": "600 million"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FSAH-042",
+            "question": "Approximately how many deaths annually were associated with foodborne diseases in the WHO estimate cited in the notes?",
+            "options": {
+                "A": "42,000",
+                "B": "120,000",
+                "C": "420,000",
+                "D": "2 million"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FSAH-043",
+            "question": "Which age group is disproportionately affected by foodborne infections?",
+            "options": {
+                "A": "Children under five years",
+                "B": "Adults aged 30–40 only",
+                "C": "Adolescents only",
+                "D": "Adults above 50 only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-044",
+            "question": "According to the World Bank report cited in the notes, the annual productivity loss associated with foodborne diseases in low- and middle-income countries is estimated at:",
+            "options": {
+                "A": "US$15 billion",
+                "B": "US$50 billion",
+                "C": "US$95.2 billion",
+                "D": "US$200 billion"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FSAH-045",
+            "question": "The annual cost of treating foodborne illnesses in low- and middle-income countries is estimated at:",
+            "options": {
+                "A": "US$5 billion",
+                "B": "US$15 billion",
+                "C": "US$50 billion",
+                "D": "US$95.2 billion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-046",
+            "question": "Food quality refers to the combination of attributes or characteristics that determine the:",
+            "options": {
+                "A": "Degree of acceptability of a product to the user",
+                "B": "Number of microorganisms in the body",
+                "C": "Level of government regulation alone",
+                "D": "Amount of pesticide in food"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-047",
+            "question": "Which of the following is commonly used by consumers to assess food quality?",
+            "options": {
+                "A": "Freshness, taste and appearance",
+                "B": "Production cost alone",
+                "C": "Government ownership",
+                "D": "Storage location only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-048",
+            "question": "Food safety is primarily concerned with:",
+            "options": {
+                "A": "The absence or control of harmful substances and hazards",
+                "B": "Food taste and colour alone",
+                "C": "Consumer preference alone",
+                "D": "The market value of food"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-049",
+            "question": "Which statement about food safety and food quality is correct?",
+            "options": {
+                "A": "They are exactly the same concept",
+                "B": "Food quality is always determined by government",
+                "C": "Food safety concerns health protection, while food quality includes consumer acceptability",
+                "D": "Food safety is concerned only with packaging"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FSAH-050",
+            "question": "In Nigeria, which organisation was alerted to a botulism outbreak linked to food consumption in Abuja in January 2018?",
+            "options": {
+                "A": "National Population Commission",
+                "B": "Nigeria Centre for Disease Control",
+                "C": "Federal Road Safety Corps",
+                "D": "National Agency for Food and Drug Administration and Control alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-051",
+            "question": "Which of the following foodborne pathogens was identified in fresh-cut ready-to-eat foods sold in Nigeria?",
+            "options": {
+                "A": "Escherichia coli",
+                "B": "Plasmodium falciparum",
+                "C": "Mycobacterium tuberculosis",
+                "D": "Clostridium tetani"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-052",
+            "question": "Which group of organisms includes pathogens of public health importance isolated from ready-to-eat foods in Nigeria?",
+            "options": {
+                "A": "E. coli, Salmonella, Shigella, Staphylococcus aureus and Clostridium species",
+                "B": "Plasmodium, Giardia and Ascaris only",
+                "C": "HIV, HBV and HCV",
+                "D": "Vibrio cholerae alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-053",
+            "question": "Which approach should be used to control food safety and suitability?",
+            "options": {
+                "A": "A science-based preventive approach",
+                "B": "Treatment after every outbreak only",
+                "C": "Visual inspection alone",
+                "D": "Consumer complaints only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-054",
+            "question": "Why should food handlers be aware of hazards associated with raw materials and ingredients?",
+            "options": {
+                "A": "To increase food prices",
+                "B": "To identify and control potential contamination during production and preparation",
+                "C": "To reduce food variety",
+                "D": "To avoid food labelling"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-055",
+            "question": "Control measures used to achieve acceptable food safety levels should be:",
+            "options": {
+                "A": "Based on personal opinion",
+                "B": "Scientifically validated",
+                "C": "Applied without monitoring",
+                "D": "Changed every day"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-056",
+            "question": "Which of the following should accompany the application of food safety control measures?",
+            "options": {
+                "A": "Monitoring, corrective actions, verification and documentation",
+                "B": "Advertising and packaging only",
+                "C": "Sales and distribution alone",
+                "D": "Cooking and serving only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-057",
+            "question": "Food hygiene systems should be reviewed periodically and whenever:",
+            "options": {
+                "A": "There is a significant change that may affect potential hazards or control measures",
+                "B": "Food prices increase slightly",
+                "C": "A new customer enters the shop",
+                "D": "The business changes its logo"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-058",
+            "question": "Which of the following demonstrates management commitment to food safety?",
+            "options": {
+                "A": "Ignoring food handler complaints",
+                "B": "Providing sufficient resources for an effective food hygiene system",
+                "C": "Allowing untrained staff to prepare food",
+                "D": "Avoiding communication among personnel"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-059",
+            "question": "Why is leadership important in cultivating a positive food safety culture?",
+            "options": {
+                "A": "It sets the right direction and engages personnel in food safety practices",
+                "B": "It replaces the need for food hygiene",
+                "C": "It eliminates the need for monitoring",
+                "D": "It focuses only on profit"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-060",
+            "question": "Management can ensure an effective food hygiene system by:",
+            "options": {
+                "A": "Avoiding documentation",
+                "B": "Clearly communicating roles, responsibilities and authorities",
+                "C": "Removing staff supervision",
+                "D": "Ignoring regulatory requirements"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-061",
+            "question": "A food business introduces new equipment that may affect contamination risks. What should management do?",
+            "options": {
+                "A": "Continue using the old hygiene system without review",
+                "B": "Review the food hygiene system and modify controls where necessary",
+                "C": "Stop all food production permanently",
+                "D": "Ignore the possible hazards"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-062",
+            "question": "A woman prepares raw chicken and then uses the same unwashed chopping board to slice tomatoes for a salad. What is the most likely risk?",
+            "options": {
+                "A": "Chemical poisoning from vitamins",
+                "B": "Cross-contamination of the ready-to-eat salad",
+                "C": "Loss of food colour",
+                "D": "Increased nutritional value"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-063",
+            "question": "A family leaves cooked rice and meat on the kitchen table for five hours before refrigerating them. Which food safety practice has been neglected?",
+            "options": {
+                "A": "Refrigerating perishable food promptly",
+                "B": "Washing vegetables",
+                "C": "Separating raw and cooked food",
+                "D": "Using safe raw materials"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-064",
+            "question": "A pregnant woman develops vomiting and diarrhoea after eating contaminated ready-to-eat food. Which category of disease is most likely involved?",
+            "options": {
+                "A": "Foodborne illness",
+                "B": "Genetic disorder",
+                "C": "Endocrine disorder",
+                "D": "Musculoskeletal disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-065",
+            "question": "A community experiences repeated diarrhoeal outbreaks because street vendors use contaminated water to wash fruits. Which intervention would best address the immediate food safety problem?",
+            "options": {
+                "A": "Encourage vendors to improve food appearance",
+                "B": "Ensure safe water is used for washing and food preparation",
+                "C": "Increase the number of food stalls",
+                "D": "Store all fruits in sunlight"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-066",
+            "question": "A household stores raw fish above cooked food in the refrigerator. What is the most appropriate correction?",
+            "options": {
+                "A": "Place raw fish below and separate it from cooked food",
+                "B": "Cover cooked food with a cloth only",
+                "C": "Leave the refrigerator door open",
+                "D": "Store both foods in the same uncovered container"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-067",
+            "question": "A child living in an area with poor food storage facilities develops repeated diarrhoea and shows signs of malnutrition. Which explanation best links these conditions?",
+            "options": {
+                "A": "Unsafe food may cause repeated foodborne illness, contributing to poor nutritional status",
+                "B": "Food contamination always increases appetite",
+                "C": "Malnutrition prevents foodborne infections",
+                "D": "Food storage has no relationship with health"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-068",
+            "question": "A food processing company applies control measures but does not monitor whether they are working. What is the major weakness in its food safety system?",
+            "options": {
+                "A": "Lack of monitoring and verification",
+                "B": "Excessive food production",
+                "C": "Overuse of refrigeration",
+                "D": "Too much communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FSAH-069",
+            "question": "A consumer rejects a food product because of its poor taste and appearance, although it has no identified harmful contamination. This decision relates mainly to:",
+            "options": {
+                "A": "Food safety",
+                "B": "Food quality",
+                "C": "Foodborne disease",
+                "D": "Food hygiene"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FSAH-070",
+            "question": "A food manufacturer discovers that a new ingredient may introduce a chemical hazard. What is the best action?",
+            "options": {
+                "A": "Continue production because the ingredient is approved by the supplier",
+                "B": "Assess the hazard, review control measures and verify their effectiveness",
+                "C": "Wait for consumers to report illness",
+                "D": "Reduce the cooking time"
+            },
+            "answer": "B"
+        }
+    ]
+}

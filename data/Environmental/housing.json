@@ -1,0 +1,339 @@
+{
+    "course": "environmental",
+    "topic": "Housing",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "HOUS-001",
+            "question": "Housing is considered a core:",
+            "options": {
+                "A": "Social determinant of health",
+                "B": "Biological determinant only",
+                "C": "Genetic determinant",
+                "D": "Nutritional determinant"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-002",
+            "question": "Housing influences physical, mental and community well-being through:",
+            "options": {
+                "A": "Physical living conditions, affordability and neighbourhood surroundings",
+                "B": "Food preferences alone",
+                "C": "Genetic inheritance",
+                "D": "Educational qualifications only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-003",
+            "question": "Which of the following is identified in WHO housing and health guidelines as a factor affecting health?",
+            "options": {
+                "A": "Crowding",
+                "B": "Hair colour",
+                "C": "Blood group",
+                "D": "Eye colour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-004",
+            "question": "Which of the following is a physical housing hazard?",
+            "options": {
+                "A": "Dampness and mould",
+                "B": "Adequate ventilation",
+                "C": "Safe drinking water",
+                "D": "Proper sanitation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-005",
+            "question": "Poor ventilation in a household can increase exposure to:",
+            "options": {
+                "A": "Indoor air pollutants",
+                "B": "Clean oxygen only",
+                "C": "Purified water",
+                "D": "Food nutrients"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-006",
+            "question": "Inadequate sanitation and poor waste management increase the risk of:",
+            "options": {
+                "A": "Waterborne and vector-borne diseases",
+                "B": "Improved immunity",
+                "C": "Reduced infectious diseases",
+                "D": "Better respiratory health"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-007",
+            "question": "Which of the following diseases may be associated with poor housing, sanitation and hygiene in Nigeria?",
+            "options": {
+                "A": "Malaria, typhoid and cholera",
+                "B": "Diabetes and sickle cell disease only",
+                "C": "Osteoarthritis and glaucoma",
+                "D": "Hypertension alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-008",
+            "question": "Overcrowding and housing instability may contribute to:",
+            "options": {
+                "A": "Chronic stress, anxiety and depression",
+                "B": "Improved mental health",
+                "C": "Reduced psychological stress",
+                "D": "Better sleep quality"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-009",
+            "question": "How can high housing costs negatively affect household health?",
+            "options": {
+                "A": "They may leave less money for nutritious food, utilities, transport and medical care",
+                "B": "They increase access to all healthcare services",
+                "C": "They automatically improve nutrition",
+                "D": "They eliminate financial stress"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-010",
+            "question": "Which of the following is an appropriate home improvement measure for reducing health risks?",
+            "options": {
+                "A": "Fixing leaks and improving ventilation",
+                "B": "Blocking all windows",
+                "C": "Allowing stagnant water to accumulate",
+                "D": "Keeping refuse inside living spaces"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-011",
+            "question": "Building and health codes are important because they:",
+            "options": {
+                "A": "Support healthy housing standards and reduce health hazards",
+                "B": "Encourage overcrowding",
+                "C": "Increase indoor pollution",
+                "D": "Replace the need for sanitation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-012",
+            "question": "A Health Impact Assessment can help to:",
+            "options": {
+                "A": "Align housing and urban planning with public health goals",
+                "B": "Increase housing costs",
+                "C": "Eliminate the need for building standards",
+                "D": "Replace community health services"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-013",
+            "question": "Which factor contributes to Nigeria's housing deficit according to the notes?",
+            "options": {
+                "A": "Rapid urbanisation",
+                "B": "Excessive availability of affordable housing",
+                "C": "Reduced population movement",
+                "D": "Unlimited mortgage access"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-014",
+            "question": "Which of the following contributes to structural and supply gaps in Nigerian housing?",
+            "options": {
+                "A": "High land and building material costs",
+                "B": "Excessive availability of social amenities",
+                "C": "Low urbanisation",
+                "D": "Universal access to mortgages"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-015",
+            "question": "Which sanitation practice is identified as a problem in some crowded urban and rural areas in Nigeria?",
+            "options": {
+                "A": "Open waste dumping",
+                "B": "Proper sewage treatment",
+                "C": "Safe refuse disposal",
+                "D": "Improved toilet facilities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-016",
+            "question": "High occupancy ratios and poor indoor airflow can trap which of the following inside homes?",
+            "options": {
+                "A": "Moisture, heat and pollutants",
+                "B": "Only oxygen",
+                "C": "Clean water vapour without any health effect",
+                "D": "Food nutrients"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-017",
+            "question": "Reliance on firewood and charcoal in poorly ventilated homes increases exposure to:",
+            "options": {
+                "A": "Indoor particulate matter and carbon dioxide",
+                "B": "Clean atmospheric oxygen",
+                "C": "Groundwater minerals",
+                "D": "Foodborne pathogens only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-018",
+            "question": "Stagnant water, poor drainage and weak sanitation can encourage the spread of:",
+            "options": {
+                "A": "Malaria, typhoid, cholera and diarrhoeal diseases",
+                "B": "Diabetes and hypertension only",
+                "C": "Sickle cell disease",
+                "D": "Osteoporosis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-019",
+            "question": "Overcrowding, dampness and indoor smoke may contribute to:",
+            "options": {
+                "A": "Cough, bronchitis, asthma and pneumonia",
+                "B": "Improved respiratory function",
+                "C": "Reduced lung infections",
+                "D": "Increased lung capacity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-020",
+            "question": "Households living in lower-quality housing may experience:",
+            "options": {
+                "A": "More frequent illness and higher out-of-pocket medical expenses",
+                "B": "Fewer illnesses",
+                "C": "Lower healthcare costs in all cases",
+                "D": "Improved health automatically"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-021",
+            "question": "Which practice can help control cooking smoke inside the home?",
+            "options": {
+                "A": "Keeping cooking areas well-ventilated",
+                "B": "Cooking in sealed rooms",
+                "C": "Burning biomass continuously indoors",
+                "D": "Blocking ventilation openings"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-022",
+            "question": "Which action can reduce mosquito breeding around a household?",
+            "options": {
+                "A": "Clearing stagnant water around the compound",
+                "B": "Leaving containers filled with rainwater",
+                "C": "Blocking drainage channels",
+                "D": "Keeping broken gutters unrepaired"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-023",
+            "question": "Which of the following is recommended to protect household water and waste hygiene?",
+            "options": {
+                "A": "Treat or boil uncertain drinking water and dispose of refuse away from water sources",
+                "B": "Dump refuse beside wells",
+                "C": "Drink untreated water",
+                "D": "Store sewage near the kitchen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-024",
+            "question": "Which housing conditions can cause or worsen infectious, respiratory, chronic and mental health conditions?",
+            "options": {
+                "A": "Dampness, mould, poor ventilation, overcrowding and pests",
+                "B": "Adequate sanitation and ventilation",
+                "C": "Proper drainage and safe water",
+                "D": "Sufficient living space"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-025",
+            "question": "Dampness, mould, dust and pests such as cockroaches and rodents may trigger:",
+            "options": {
+                "A": "Asthma attacks and allergic symptoms",
+                "B": "Improved respiratory function",
+                "C": "Increased oxygen absorption",
+                "D": "Reduced allergic reactions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-026",
+            "question": "Overcrowding and poor ventilation can increase the spread of which airborne infections?",
+            "options": {
+                "A": "Tuberculosis and influenza",
+                "B": "Malaria and yellow fever only",
+                "C": "Cholera and typhoid only",
+                "D": "Diabetes and hypertension"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-027",
+            "question": "Long-term exposure to indoor cooking smoke, radon or asbestos may increase the risk of:",
+            "options": {
+                "A": "Chronic lung disease and lung cancer",
+                "B": "Improved lung function",
+                "C": "Reduced respiratory infections",
+                "D": "Better cardiovascular health"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-028",
+            "question": "Poor sanitation and unsafe drinking water may spread E. coli, Salmonella, Shigella and rotavirus, causing:",
+            "options": {
+                "A": "Diarrhoea, dysentery, typhoid and hepatitis A",
+                "B": "Asthma and bronchitis only",
+                "C": "Diabetes and hypertension",
+                "D": "Sickle cell disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-029",
+            "question": "Peeling lead paint, contaminated pipes and soil can cause lead poisoning, particularly affecting:",
+            "options": {
+                "A": "Brain and nervous system development in young children",
+                "B": "Adult hair growth",
+                "C": "Bone length in older adults only",
+                "D": "Visual acuity in all adults"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HOUS-030",
+            "question": "A household uses a faulty cooking appliance in a poorly ventilated room. Which potentially fatal exposure should be suspected?",
+            "options": {
+                "A": "Carbon monoxide poisoning",
+                "B": "Foodborne infection",
+                "C": "Water hardness",
+                "D": "Lead deficiency"
+            },
+            "answer": "A"
+        }
+    ]
+}

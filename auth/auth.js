@@ -1,279 +1,136 @@
-const bcrypt =
-    require("bcrypt");
+const bcrypt = require("bcrypt");
+const db = require("../database/db");
 
-const db =
-    require("../database/db");
+// ============================================
+// PASSWORD HELPERS
+// ============================================
 
+function hashPassword(password) {
+    return bcrypt.hashSync(password, 12);
+}
 
 // ============================================
 // REGISTER USER
 // ============================================
 
-function registerUser(
-    name,
-    email,
-    password
-) {
+async function registerUser(name, email, password) {
+    name = typeof name === "string" ? name.trim() : "";
+    email = typeof email === "string" ? email.trim().toLowerCase() : "";
 
-    // ----------------------------------------
-    // CLEAN INPUT
-    // ----------------------------------------
-
-    name =
-        name.trim();
-
-    email =
-        email.trim().toLowerCase();
-
-
-    // ----------------------------------------
-    // CHECK REQUIRED FIELDS
-    // ----------------------------------------
-
-    if (
-        !name ||
-        !email ||
-        !password
-    ) {
-
+    if (!name || !email || !password) {
         return {
-
-            success:
-                false,
-
-            error:
-                "Name, email and password are required."
-
+            success: false,
+            error: "Name, email and password are required."
         };
-
     }
 
-
-    // ----------------------------------------
-    // BASIC PASSWORD CHECK
-    // ----------------------------------------
-
-    if (
-        password.length < 6
-    ) {
-
+    if (password.length < 6) {
         return {
-
-            success:
-                false,
-
-            error:
-                "Password must be at least 6 characters."
-
+            success: false,
+            error: "Password must be at least 6 characters."
         };
-
     }
 
-
-    // ----------------------------------------
-    // CHECK EXISTING USER
-    // ----------------------------------------
-
-    const existingUser =
-        db.prepare(`
+    try {
+        const existingUser = await db.prepare(`
             SELECT id
             FROM users
             WHERE email = ?
         `).get(email);
 
+        if (existingUser) {
+            return {
+                success: false,
+                error: "An account with this email already exists."
+            };
+        }
 
-    if (existingUser) {
+        const passwordHash = hashPassword(password);
 
-        return {
-
-            success:
-                false,
-
-            error:
-                "An account with this email already exists."
-
-        };
-
-    }
-
-
-    // ----------------------------------------
-    // HASH PASSWORD
-    // ----------------------------------------
-
-    const passwordHash =
-        bcrypt.hashSync(
-            password,
-            12
-        );
-
-
-    // ----------------------------------------
-    // CREATE USER
-    // ----------------------------------------
-
-    try {
-
-        const result =
-            db.prepare(`
-                INSERT INTO users (
-                    name,
-                    email,
-                    password_hash
-                )
-                VALUES (?, ?, ?)
-            `).run(
+        const result = await db.prepare(`
+            INSERT INTO users (
                 name,
                 email,
-                passwordHash
-            );
-
+                password_hash
+            )
+            VALUES (?, ?, ?)
+        `).run(name, email, passwordHash);
 
         return {
-
-            success:
-                true,
-
+            success: true,
             user: {
-
-                id:
-                    result.lastInsertRowid,
-
+                id: result.lastInsertRowid,
                 name,
-
                 email
-
             }
-
         };
-
-    }
-
-    catch (error) {
-
-        console.error(
-            "Registration error:",
-            error
-        );
-
-
+    } catch (error) {
+        console.error("Registration error:", error);
         return {
-
-            success:
-                false,
-
-            error:
-                "Could not create the account."
-
+            success: false,
+            error: "Could not create the account."
         };
-
     }
-
 }
-
 
 // ============================================
 // LOGIN USER
 // ============================================
 
-function loginUser(
-    email,
-    password
-) {
+async function loginUser(email, password) {
+    email = typeof email === "string" ? email.trim().toLowerCase() : "";
 
-    email =
-        email.trim().toLowerCase();
-
-
-    const user =
-        db.prepare(`
-            SELECT
-                id,
-                name,
-                email,
-                password_hash
-            FROM users
-            WHERE email = ?
-        `).get(email);
-
+    const user = await db.prepare(`
+        SELECT
+            id,
+            name,
+            email,
+            password_hash,
+            role
+        FROM users
+        WHERE email = ?
+    `).get(email);
 
     if (!user) {
-
         return {
-
-            success:
-                false,
-
-            error:
-                "Invalid email or password."
-
+            success: false,
+            error: "Invalid email or password."
         };
-
     }
 
-
-    const passwordMatches =
-        bcrypt.compareSync(
-            password,
-            user.password_hash
-        );
-
+    const passwordMatches = bcrypt.compareSync(
+        password,
+        user.password_hash
+    );
 
     if (!passwordMatches) {
-
         return {
-
-            success:
-                false,
-
-            error:
-                "Invalid email or password."
-
+            success: false,
+            error: "Invalid email or password."
         };
-
     }
 
-
     return {
-
-        success:
-            true,
-
+        success: true,
         user: {
-
-            id:
-                user.id,
-
-            name:
-                user.name,
-
-            email:
-                user.email
-
+            id: user.id,
+            name: user.name,
+            email: user.email,
+            role: user.role
         }
-
     };
-
 }
-
 
 // ============================================
 // VERIFY CURRENT PASSWORD
 // ============================================
 
-function verifyUserPassword(
-    userId,
-    password
-) {
-
-    if (
-        typeof password !== "string" ||
-        !password
-    ) {
+async function verifyUserPassword(userId, password) {
+    if (typeof password !== "string" || !password) {
         return false;
     }
 
-    const user = db.prepare(`
+    const user = await db.prepare(`
         SELECT password_hash
         FROM users
         WHERE id = ?
@@ -283,21 +140,14 @@ function verifyUserPassword(
         return false;
     }
 
-    return bcrypt.compareSync(
-        password,
-        user.password_hash
-    );
-
+    return bcrypt.compareSync(password, user.password_hash);
 }
 
 // ============================================
 // GET USER
 // ============================================
 
-function getUserById(
-    userId
-) {
-
+async function getUserById(userId) {
     return db.prepare(`
         SELECT
             id,
@@ -308,14 +158,13 @@ function getUserById(
         FROM users
         WHERE id = ?
     `).get(userId);
-
 }
 
 // ============================================
 // RESET USER PASSWORD
 // ============================================
 
-function resetUserPassword(userId, newPassword) {
+async function resetUserPassword(userId, newPassword) {
     if (
         typeof newPassword !== "string" ||
         newPassword.length < 6
@@ -323,9 +172,9 @@ function resetUserPassword(userId, newPassword) {
         return false;
     }
 
-    const passwordHash = bcrypt.hashSync(newPassword, 12);
+    const passwordHash = hashPassword(newPassword);
 
-    const result = db.prepare(`
+    const result = await db.prepare(`
         UPDATE users
         SET password_hash = ?
         WHERE id = ?
@@ -335,14 +184,10 @@ function resetUserPassword(userId, newPassword) {
 }
 
 module.exports = {
-
     registerUser,
-
     loginUser,
-
     getUserById,
-    
     verifyUserPassword,
-    resetUserPassword
-
+    resetUserPassword,
+    hashPassword
 };

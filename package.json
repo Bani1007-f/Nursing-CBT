@@ -5,7 +5,9 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "test:neon": "node test-neon.js",
+    "migrate:sqlite": "node scripts/migrate-sqlite-to-neon.js"
   },
   "dependencies": {
     "bcrypt": "^6.0.0",
@@ -13,6 +15,7 @@
     "dotenv": "^18.0.10",
     "express": "^5.1.0",
     "express-session": "^1.19.0",
+    "googleapis": "^191.0.0",
     "multer": "^2.2.0",
     "nodemailer": "^10.6.1",
     "pg": "^8.23.1"

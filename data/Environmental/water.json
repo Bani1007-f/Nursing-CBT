@@ -1,0 +1,2759 @@
+{
+    "course": "environmental",
+    "topic": "Water",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "WATE-001",
+            "question": "The hydrologic cycle is also known as the:",
+            "options": {
+                "A": "Nitrogen cycle",
+                "B": "Water cycle",
+                "C": "Carbon cycle",
+                "D": "Oxygen cycle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-002",
+            "question": "The hydrologic cycle refers to the continuous movement of water from:",
+            "options": {
+                "A": "The soil to plants only",
+                "B": "The atmosphere to Earth's surface, below ground and back to the atmosphere",
+                "C": "Rivers to oceans only",
+                "D": "Oceans to rivers only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-003",
+            "question": "Which of the following provides the energy responsible for evaporation in the hydrologic cycle?",
+            "options": {
+                "A": "Moonlight",
+                "B": "Wind",
+                "C": "Sun",
+                "D": "Gravity alone"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-004",
+            "question": "Evaporation is the process by which:",
+            "options": {
+                "A": "Water vapour changes into liquid",
+                "B": "Liquid water changes into invisible water vapour",
+                "C": "Water falls from clouds",
+                "D": "Water enters underground rocks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-005",
+            "question": "Transpiration refers to the release of water vapour into the atmosphere through:",
+            "options": {
+                "A": "Animal skin",
+                "B": "Plant leaves",
+                "C": "Soil cracks",
+                "D": "Ocean waves"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-006",
+            "question": "Condensation occurs when:",
+            "options": {
+                "A": "Water vapour cools and changes into tiny water droplets or ice crystals",
+                "B": "Rainwater enters the soil",
+                "C": "Water evaporates from oceans",
+                "D": "Water flows downhill"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-007",
+            "question": "Which process leads to cloud formation?",
+            "options": {
+                "A": "Infiltration",
+                "B": "Condensation",
+                "C": "Percolation",
+                "D": "Surface runoff"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-008",
+            "question": "Precipitation occurs when:",
+            "options": {
+                "A": "Water vapour rises from plants",
+                "B": "Water droplets in clouds become heavy and fall to Earth",
+                "C": "Water moves underground",
+                "D": "Water evaporates from lakes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-009",
+            "question": "Which of the following is a form of precipitation?",
+            "options": {
+                "A": "Infiltration",
+                "B": "Transpiration",
+                "C": "Hail",
+                "D": "Percolation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-010",
+            "question": "Surface runoff refers to:",
+            "options": {
+                "A": "Water moving sideways underground",
+                "B": "Rainwater flowing over the ground downhill",
+                "C": "Water vapour rising into the atmosphere",
+                "D": "Water retained by plant roots"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-011",
+            "question": "Surface runoff eventually enters:",
+            "options": {
+                "A": "Only underground aquifers",
+                "B": "Streams, rivers and other water bodies",
+                "C": "The atmosphere directly",
+                "D": "Plant tissues only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-012",
+            "question": "Surface outflow describes water flowing:",
+            "options": {
+                "A": "Out of surface water bodies or reservoirs towards downstream areas or the sea",
+                "B": "From clouds into the soil",
+                "C": "From plants into the atmosphere",
+                "D": "From rocks into the atmosphere"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-013",
+            "question": "Infiltration is the process by which:",
+            "options": {
+                "A": "Water soaks into the upper layers of soil",
+                "B": "Water evaporates from oceans",
+                "C": "Water falls as snow",
+                "D": "Water flows out of reservoirs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-014",
+            "question": "Water retained in the upper soil layers and used by plant roots is called:",
+            "options": {
+                "A": "Groundwater",
+                "B": "Soil moisture",
+                "C": "Surface outflow",
+                "D": "Brine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-015",
+            "question": "The water table refers to:",
+            "options": {
+                "A": "The lowest level of the ocean",
+                "B": "The upper level of the underground zone where soil and rock spaces are completely filled with water",
+                "C": "The depth of a river",
+                "D": "The level of water in a storage tank"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-016",
+            "question": "Below the water table, the underground zone is generally:",
+            "options": {
+                "A": "Completely dry",
+                "B": "Saturated with water",
+                "C": "Filled with air only",
+                "D": "Frozen throughout the year"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-017",
+            "question": "Subsurface flow involves water moving:",
+            "options": {
+                "A": "Sideways underground towards streams, lakes or oceans",
+                "B": "Upwards into clouds",
+                "C": "Downhill over the land surface only",
+                "D": "Through plant leaves"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-018",
+            "question": "Percolation refers to water moving:",
+            "options": {
+                "A": "Deeper through soil and rock layers to recharge underground water",
+                "B": "From clouds to the ground",
+                "C": "From rivers into the atmosphere",
+                "D": "From plants into the soil surface only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-019",
+            "question": "Groundwater is water stored:",
+            "options": {
+                "A": "In clouds",
+                "B": "Beneath Earth's surface in spaces between soil and rocks",
+                "C": "Only in oceans",
+                "D": "On the surface of rivers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-020",
+            "question": "Groundwater outflow occurs when:",
+            "options": {
+                "A": "Underground water slowly flows into larger water bodies",
+                "B": "Rainwater evaporates",
+                "C": "Plants absorb atmospheric moisture",
+                "D": "Water freezes in glaciers"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-021",
+            "question": "Saltwater intrusion occurs when:",
+            "options": {
+                "A": "Freshwater moves into the ocean",
+                "B": "Salty ocean water moves inland underground into freshwater groundwater sources",
+                "C": "Rainwater becomes distilled",
+                "D": "Groundwater changes into ice"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-022",
+            "question": "Saltwater intrusion is particularly common in:",
+            "options": {
+                "A": "Mountainous inland areas",
+                "B": "Coastal areas",
+                "C": "Desert areas without aquifers",
+                "D": "Frozen regions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-023",
+            "question": "Approximately what percentage of Earth's surface is covered by oceans?",
+            "options": {
+                "A": "0.25",
+                "B": "0.5",
+                "C": "0.71",
+                "D": "0.9"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-024",
+            "question": "Oceans are important in the hydrologic cycle because they:",
+            "options": {
+                "A": "Contain most of the water that evaporates into the atmosphere",
+                "B": "Contain all freshwater on Earth",
+                "C": "Prevent precipitation",
+                "D": "Stop groundwater movement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-025",
+            "question": "Which of the following is NOT a stage or process of the hydrologic cycle?",
+            "options": {
+                "A": "Evaporation",
+                "B": "Condensation",
+                "C": "Precipitation",
+                "D": "Photosynthesis"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WATE-026",
+            "question": "Water can be classified according to which of the following criteria?",
+            "options": {
+                "A": "Location, salinity, hardness, physical state, purity and use",
+                "B": "Colour alone",
+                "C": "Temperature alone",
+                "D": "Taste alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-027",
+            "question": "Which of the following is an example of surface water?",
+            "options": {
+                "A": "Aquifer",
+                "B": "River",
+                "C": "Underground rock fracture",
+                "D": "Deep groundwater"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-028",
+            "question": "Water stored in underground aquifers is classified according to location as:",
+            "options": {
+                "A": "Atmospheric water",
+                "B": "Surface water",
+                "C": "Groundwater",
+                "D": "Frozen water"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-029",
+            "question": "Water present as vapour, clouds and precipitation is classified as:",
+            "options": {
+                "A": "Groundwater",
+                "B": "Atmospheric water",
+                "C": "Surface water",
+                "D": "Brine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-030",
+            "question": "Water stored in glaciers, ice sheets and permafrost is called:",
+            "options": {
+                "A": "Frozen water",
+                "B": "Brackish water",
+                "C": "Greywater",
+                "D": "Reclaimed water"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-031",
+            "question": "According to the USGS figures cited in the notes, oceans, seas and bays contain approximately what percentage of Earth's total water?",
+            "options": {
+                "A": "0.687",
+                "B": "0.301",
+                "C": "0.025",
+                "D": "0.965"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WATE-032",
+            "question": "Approximately what percentage of Earth's total water is freshwater?",
+            "options": {
+                "A": "0.025",
+                "B": "0.301",
+                "C": "0.687",
+                "D": "0.965"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-033",
+            "question": "Of Earth's freshwater, approximately what percentage is stored in ice caps, glaciers and permanent snow?",
+            "options": {
+                "A": "0.025",
+                "B": "0.301",
+                "C": "0.687",
+                "D": "0.965"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-034",
+            "question": "Approximately what percentage of Earth's freshwater is groundwater?",
+            "options": {
+                "A": "0.025",
+                "B": "0.301",
+                "C": "0.687",
+                "D": "0.965"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-035",
+            "question": "Lakes and rivers together contain less than what percentage of Earth's freshwater?",
+            "options": {
+                "A": "0.003",
+                "B": "0.025",
+                "C": "0.1",
+                "D": "0.301"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-036",
+            "question": "Although lakes and rivers contain a very small percentage of global freshwater, they are important because they:",
+            "options": {
+                "A": "Supply much of the water people use daily",
+                "B": "Contain most of Earth's freshwater",
+                "C": "Produce all groundwater",
+                "D": "Prevent saltwater intrusion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-037",
+            "question": "According to the notes, atmospheric water accounts for approximately what volume at any moment?",
+            "options": {
+                "A": "12,900 km³",
+                "B": "35,000 km³",
+                "C": "68,700 km³",
+                "D": "96,500 km³"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-038",
+            "question": "Atmospheric water represents approximately what percentage of Earth's total water?",
+            "options": {
+                "A": "0.001",
+                "B": "0.00001",
+                "C": "0.025",
+                "D": "0.301"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-039",
+            "question": "Salinity refers to the:",
+            "options": {
+                "A": "Amount of dissolved salts present in water",
+                "B": "Amount of oxygen in water",
+                "C": "Temperature of water",
+                "D": "Amount of suspended soil"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-040",
+            "question": "The USGS classifies water according to dissolved salt concentration measured in:",
+            "options": {
+                "A": "Milligrams per litre only",
+                "B": "Parts per million",
+                "C": "Degrees Celsius",
+                "D": "Grains per kilogram"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-041",
+            "question": "In dilute water, 1 ppm is approximately equal to:",
+            "options": {
+                "A": "1 mg/L",
+                "B": "10 mg/L",
+                "C": "100 mg/L",
+                "D": "1 g/L"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-042",
+            "question": "Freshwater contains less than how much dissolved salt according to the USGS classification in the notes?",
+            "options": {
+                "A": "1,000 ppm",
+                "B": "3,000 ppm",
+                "C": "10,000 ppm",
+                "D": "35,000 ppm"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-043",
+            "question": "Slightly saline water contains approximately:",
+            "options": {
+                "A": "Less than 1,000 ppm",
+                "B": "1,000–3,000 ppm",
+                "C": "3,000–10,000 ppm",
+                "D": "10,000–35,000 ppm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-044",
+            "question": "Moderately saline water contains approximately:",
+            "options": {
+                "A": "1,000–3,000 ppm",
+                "B": "3,000–10,000 ppm",
+                "C": "10,000–35,000 ppm",
+                "D": "Above 35,000 ppm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-045",
+            "question": "Highly saline water contains approximately:",
+            "options": {
+                "A": "Less than 1,000 ppm",
+                "B": "1,000–3,000 ppm",
+                "C": "3,000–10,000 ppm",
+                "D": "10,000–35,000 ppm"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WATE-046",
+            "question": "The average salinity of seawater is approximately:",
+            "options": {
+                "A": "1,000 ppm",
+                "B": "10,000 ppm",
+                "C": "35,000 ppm",
+                "D": "100,000 ppm"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-047",
+            "question": "Seawater contains approximately what percentage of salt by weight?",
+            "options": {
+                "A": "0.005",
+                "B": "0.01",
+                "C": "0.02",
+                "D": "0.035"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WATE-048",
+            "question": "Freshwater is defined in the notes as water containing less than:",
+            "options": {
+                "A": "1,000 ppm dissolved salts",
+                "B": "3,000 ppm dissolved salts",
+                "C": "10,000 ppm dissolved salts",
+                "D": "35,000 ppm dissolved salts"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-049",
+            "question": "Brackish water is water that is:",
+            "options": {
+                "A": "Less salty than freshwater",
+                "B": "Saltier than freshwater but less salty than seawater",
+                "C": "Saltier than seawater",
+                "D": "Completely free of dissolved salts"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-050",
+            "question": "Which of the following is a common location of brackish water?",
+            "options": {
+                "A": "Estuaries",
+                "B": "Glaciers",
+                "C": "Freshwater springs only",
+                "D": "Mountain snowfields"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-051",
+            "question": "Saltwater is water containing:",
+            "options": {
+                "A": "No dissolved minerals",
+                "B": "More dissolved salts than the freshwater limit",
+                "C": "Less salt than freshwater",
+                "D": "Only calcium bicarbonate"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-052",
+            "question": "Brine refers to water that is:",
+            "options": {
+                "A": "Less salty than freshwater",
+                "B": "Saltier than seawater",
+                "C": "Completely purified",
+                "D": "Naturally distilled"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-053",
+            "question": "Which of the following is an example of a natural location where brine occurs?",
+            "options": {
+                "A": "Dead Sea",
+                "B": "Amazon River",
+                "C": "Lake Victoria",
+                "D": "Freshwater springs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-054",
+            "question": "The approximate salinity of the Dead Sea is:",
+            "options": {
+                "A": "35 g/kg",
+                "B": "100 g/kg",
+                "C": "200 g/kg",
+                "D": "340 g/kg"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WATE-055",
+            "question": "Water hardness refers mainly to the amount of dissolved:",
+            "options": {
+                "A": "Sodium and potassium",
+                "B": "Calcium and magnesium",
+                "C": "Iron and oxygen",
+                "D": "Chlorine and iodine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-056",
+            "question": "Hard water commonly forms deposits known as:",
+            "options": {
+                "A": "Sludge",
+                "B": "Limescale",
+                "C": "Flocs",
+                "D": "Sediments"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-057",
+            "question": "Why does hard water require more soap to produce lather?",
+            "options": {
+                "A": "Calcium and magnesium salts interfere with soap lather formation",
+                "B": "It contains excessive oxygen",
+                "C": "It has no dissolved minerals",
+                "D": "It contains too much chlorine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-058",
+            "question": "Groundwater passing through limestone or chalk commonly becomes:",
+            "options": {
+                "A": "Soft water",
+                "B": "Hard water",
+                "C": "Distilled water",
+                "D": "Deionised water"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-059",
+            "question": "The residue formed by hard water is generally:",
+            "options": {
+                "A": "Highly poisonous in all cases",
+                "B": "Not dangerous, although it may be unsightly",
+                "C": "Radioactive",
+                "D": "Infectious"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-060",
+            "question": "Temporary hardness is caused mainly by:",
+            "options": {
+                "A": "Calcium and magnesium bicarbonates",
+                "B": "Calcium and magnesium sulphates",
+                "C": "Sodium chloride",
+                "D": "Potassium nitrate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-061",
+            "question": "Temporary hardness can be removed by boiling because bicarbonates:",
+            "options": {
+                "A": "Evaporate completely",
+                "B": "Precipitate as carbonates",
+                "C": "Change into chlorides",
+                "D": "Become sodium salts"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-062",
+            "question": "Permanent hardness is mainly caused by:",
+            "options": {
+                "A": "Calcium and magnesium bicarbonates",
+                "B": "Calcium and magnesium sulphates and chlorides",
+                "C": "Dissolved oxygen",
+                "D": "Carbon dioxide alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-063",
+            "question": "Why does boiling not remove permanent hardness?",
+            "options": {
+                "A": "It is caused by sulphates and chlorides that do not precipitate through ordinary boiling",
+                "B": "It contains no minerals",
+                "C": "It is caused by bacteria",
+                "D": "It is caused by suspended particles"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-064",
+            "question": "Which methods can be used to remove permanent hardness?",
+            "options": {
+                "A": "Boiling only",
+                "B": "Ion exchange or chemical softening",
+                "C": "Sunlight only",
+                "D": "Sedimentation alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-065",
+            "question": "Soft water is characterised by:",
+            "options": {
+                "A": "High concentrations of calcium and magnesium",
+                "B": "Little calcium and magnesium",
+                "C": "High concentrations of dissolved salt in all cases",
+                "D": "High bacterial content"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-066",
+            "question": "Which water is naturally soft?",
+            "options": {
+                "A": "Seawater",
+                "B": "Rainwater",
+                "C": "Brine",
+                "D": "Hard groundwater"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-067",
+            "question": "Domestic ion-exchange water softeners replace calcium and magnesium with:",
+            "options": {
+                "A": "Chlorine",
+                "B": "Sodium",
+                "C": "Iron",
+                "D": "Aluminium"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-068",
+            "question": "According to the hardness classification in the notes, soft water contains calcium carbonate of:",
+            "options": {
+                "A": "0–60 mg/L",
+                "B": "61–120 mg/L",
+                "C": "121–180 mg/L",
+                "D": "Above 180 mg/L"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-069",
+            "question": "Water with calcium carbonate concentration of 121–180 mg/L is classified as:",
+            "options": {
+                "A": "Soft",
+                "B": "Moderately hard",
+                "C": "Hard",
+                "D": "Very hard"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-070",
+            "question": "Water containing calcium carbonate above 180 mg/L is classified as:",
+            "options": {
+                "A": "Soft",
+                "B": "Moderately hard",
+                "C": "Hard",
+                "D": "Very hard"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WATE-071",
+            "question": "Distilled water is produced by:",
+            "options": {
+                "A": "Filtration only",
+                "B": "Boiling water and condensing the vapour",
+                "C": "Adding chlorine to water",
+                "D": "Passing water through sand"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-072",
+            "question": "During distillation, dissolved salts are left behind because:",
+            "options": {
+                "A": "They evaporate faster than water",
+                "B": "Water vapour is condensed separately from the dissolved salts",
+                "C": "They become microorganisms",
+                "D": "They are converted into gases"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-073",
+            "question": "Why is distilled water not considered completely chemically pure?",
+            "options": {
+                "A": "It contains large amounts of bacteria",
+                "B": "Some volatile substances may evaporate with the water",
+                "C": "It always contains high salt concentrations",
+                "D": "It contains faecal matter"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-074",
+            "question": "When exposed to air, distilled water absorbs carbon dioxide and becomes:",
+            "options": {
+                "A": "Slightly acidic",
+                "B": "Highly alkaline",
+                "C": "Radioactive",
+                "D": "Saline"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-075",
+            "question": "Deionised water is produced by passing water through:",
+            "options": {
+                "A": "Sand filters",
+                "B": "Ion-exchange resins",
+                "C": "Charcoal only",
+                "D": "Boiling chambers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-076",
+            "question": "Which of the following may remain in deionised water because ion exchange alone does not remove it?",
+            "options": {
+                "A": "Charged ions",
+                "B": "All dissolved salts",
+                "C": "Uncharged organic compounds and microorganisms",
+                "D": "Calcium ions"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-077",
+            "question": "Ultrapure water is commonly produced through several purification processes, including:",
+            "options": {
+                "A": "Reverse osmosis, ion exchange and ultraviolet treatment",
+                "B": "Sedimentation alone",
+                "C": "Boiling alone",
+                "D": "Chlorination alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-078",
+            "question": "Ultrapure water is commonly used in:",
+            "options": {
+                "A": "Ordinary household cooking only",
+                "B": "Laboratories and semiconductor industries",
+                "C": "Swimming pools only",
+                "D": "Agricultural irrigation only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-079",
+            "question": "Heavy water is represented by which chemical formula?",
+            "options": {
+                "A": "H₂O",
+                "B": "CO₂",
+                "C": "D₂O",
+                "D": "NaCl"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-080",
+            "question": "Heavy water contains hydrogen atoms replaced by:",
+            "options": {
+                "A": "Oxygen",
+                "B": "Deuterium",
+                "C": "Chlorine",
+                "D": "Nitrogen"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-081",
+            "question": "Deuterium differs from ordinary hydrogen because it contains:",
+            "options": {
+                "A": "Two protons",
+                "B": "One neutron",
+                "C": "No electrons",
+                "D": "Two neutrons and no protons"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-082",
+            "question": "Heavy water is approximately how much denser than ordinary water?",
+            "options": {
+                "A": "0.02",
+                "B": "0.05",
+                "C": "0.11",
+                "D": "0.25"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-083",
+            "question": "Heavy water freezes at approximately:",
+            "options": {
+                "A": "0°C",
+                "B": "3.82°C",
+                "C": "10°C",
+                "D": "25°C"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-084",
+            "question": "Heavy water boils at approximately:",
+            "options": {
+                "A": "90°C",
+                "B": "100°C",
+                "C": "101.4°C",
+                "D": "110°C"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-085",
+            "question": "Heavy water is mainly used as a neutron moderator in certain:",
+            "options": {
+                "A": "Food processing industries",
+                "B": "Nuclear reactors",
+                "C": "Water storage tanks",
+                "D": "Agricultural systems"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-086",
+            "question": "Raw water refers to water collected directly from:",
+            "options": {
+                "A": "Sterile laboratory containers",
+                "B": "Rivers, reservoirs or aquifers before treatment",
+                "C": "Bottled water factories after purification",
+                "D": "Household taps after disinfection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-087",
+            "question": "Why can raw water be dangerous even when it looks clear?",
+            "options": {
+                "A": "It may contain disease-causing organisms",
+                "B": "It always contains excessive salt",
+                "C": "It contains no oxygen",
+                "D": "It is always radioactive"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-088",
+            "question": "Potable water is water that is:",
+            "options": {
+                "A": "Safe for human consumption",
+                "B": "Suitable only for industrial use",
+                "C": "Untreated wastewater",
+                "D": "Always completely mineral-free"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-089",
+            "question": "The safety of drinking water is determined by:",
+            "options": {
+                "A": "Its appearance alone",
+                "B": "Established drinking-water standards",
+                "C": "Its taste alone",
+                "D": "Its temperature"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-090",
+            "question": "Which of the following is a suitable use of non-potable water?",
+            "options": {
+                "A": "Drinking directly",
+                "B": "Toilet flushing",
+                "C": "Preparing infant formula",
+                "D": "Drinking during pregnancy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-091",
+            "question": "Reclaimed water is also known as:",
+            "options": {
+                "A": "Raw water",
+                "B": "Recycled water",
+                "C": "Brine",
+                "D": "Heavy water"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-092",
+            "question": "Reclaimed water refers to:",
+            "options": {
+                "A": "Untreated seawater",
+                "B": "Wastewater that has been treated and reused",
+                "C": "Water obtained directly from clouds",
+                "D": "Water containing no dissolved minerals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-093",
+            "question": "Which city in Namibia has used treated wastewater as part of its drinking-water supply since 1968?",
+            "options": {
+                "A": "Lagos",
+                "B": "Windhoek",
+                "C": "Abuja",
+                "D": "Nairobi"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-094",
+            "question": "Blackwater consists mainly of:",
+            "options": {
+                "A": "Shower and bath water",
+                "B": "Urine, faeces and toilet flush water",
+                "C": "Rainwater from roofs",
+                "D": "Industrial cooling water"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-095",
+            "question": "Why does blackwater require full treatment before disposal or reuse?",
+            "options": {
+                "A": "It contains pathogens from faeces and nutrients from urine",
+                "B": "It contains only clean rainwater",
+                "C": "It contains no microorganisms",
+                "D": "It is naturally sterile"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-096",
+            "question": "Greywater is wastewater generated from:",
+            "options": {
+                "A": "Toilets only",
+                "B": "Showers, baths, washbasins, laundry and washing dishes",
+                "C": "Industrial mines only",
+                "D": "Rainfall alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-097",
+            "question": "Approximately what percentage of household wastewater in homes with flush toilets is greywater?",
+            "options": {
+                "A": "0.2",
+                "B": "0.4",
+                "C": "0.6",
+                "D": "0.9"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-098",
+            "question": "Compared with blackwater, greywater generally contains:",
+            "options": {
+                "A": "More faecal pathogens",
+                "B": "Fewer pathogens",
+                "C": "More faeces",
+                "D": "More industrial chemicals in every case"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-099",
+            "question": "Which of the following is a possible use of treated greywater?",
+            "options": {
+                "A": "Drinking without treatment",
+                "B": "Toilet flushing and irrigation",
+                "C": "Preparing food directly",
+                "D": "Sterilising surgical instruments without further treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-100",
+            "question": "Yellowwater refers to:",
+            "options": {
+                "A": "Faeces and flushing water",
+                "B": "Urine collected separately from faeces",
+                "C": "Wastewater from industries",
+                "D": "Rainwater collected from roads"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-101",
+            "question": "Brownwater consists of:",
+            "options": {
+                "A": "Faeces and flushing water collected separately from most urine",
+                "B": "Shower water only",
+                "C": "Urine alone",
+                "D": "Industrial wastewater"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-102",
+            "question": "Approximately how many litres of urine does one person produce annually according to the notes?",
+            "options": {
+                "A": "50 litres",
+                "B": "100 litres",
+                "C": "300 litres",
+                "D": "500 litres"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WATE-103",
+            "question": "Approximately what percentage of nitrogen excreted by the body is contained in urine?",
+            "options": {
+                "A": "0.2",
+                "B": "0.4",
+                "C": "0.8",
+                "D": "1"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-104",
+            "question": "Approximately what percentage of phosphorus excreted by the body is contained in urine?",
+            "options": {
+                "A": "0.25",
+                "B": "0.55",
+                "C": "0.75",
+                "D": "0.95"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-105",
+            "question": "Stormwater refers to:",
+            "options": {
+                "A": "Wastewater from toilets",
+                "B": "Rainwater running off roofs, roads and other surfaces",
+                "C": "Water from industrial cooling systems",
+                "D": "Water from showers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-106",
+            "question": "Stormwater may collect which contaminants as it runs over surfaces?",
+            "options": {
+                "A": "Oil, metals and litter",
+                "B": "Only dissolved oxygen",
+                "C": "Vitamins and proteins",
+                "D": "Sterile minerals only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-107",
+            "question": "Heavy rainfall may cause stormwater to:",
+            "options": {
+                "A": "Overload drainage systems",
+                "B": "Improve all sewage systems automatically",
+                "C": "Eliminate surface pollution",
+                "D": "Prevent flooding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-108",
+            "question": "Industrial wastewater is generated by:",
+            "options": {
+                "A": "Households alone",
+                "B": "Factories, mines and power plants",
+                "C": "Rainfall only",
+                "D": "Plant transpiration"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-109",
+            "question": "Why may industrial wastewater require pretreatment before discharge into a sewer?",
+            "options": {
+                "A": "Its composition depends on the industrial activity and may contain harmful substances",
+                "B": "It always contains only clean water",
+                "C": "It has no environmental effect",
+                "D": "It is naturally potable"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-110",
+            "question": "Spring water is obtained from:",
+            "options": {
+                "A": "An underground formation where water flows naturally to the surface",
+                "B": "A confined aquifer only",
+                "C": "A desalination plant",
+                "D": "A river after filtration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-111",
+            "question": "Artesian water is obtained from:",
+            "options": {
+                "A": "An unprotected surface pond",
+                "B": "A confined aquifer where the water level stands above the top of the aquifer",
+                "C": "A rainfall collection tank",
+                "D": "An industrial wastewater system"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-112",
+            "question": "Mineral water contains at least how much total dissolved solids according to the notes?",
+            "options": {
+                "A": "50 ppm",
+                "B": "100 ppm",
+                "C": "250 ppm",
+                "D": "1,000 ppm"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-113",
+            "question": "According to the notes, no minerals may be added to:",
+            "options": {
+                "A": "Mineral water",
+                "B": "Reclaimed water",
+                "C": "Raw water",
+                "D": "Stormwater"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-114",
+            "question": "Purified bottled water may be produced through:",
+            "options": {
+                "A": "Distillation, deionisation or reverse osmosis",
+                "B": "Sedimentation alone",
+                "C": "Natural evaporation only",
+                "D": "Adding sugar and salt"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-115",
+            "question": "Sparkling bottled water contains:",
+            "options": {
+                "A": "No dissolved gases",
+                "B": "The same amount of carbon dioxide after treatment as when it emerged from its source",
+                "C": "Only oxygen",
+                "D": "Excessive chlorine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-116",
+            "question": "Under the WHO/UNICEF Joint Monitoring Programme, safely managed drinking water must be:",
+            "options": {
+                "A": "Collected from any unprotected source",
+                "B": "From an improved source on the premises, available when needed and free from faecal and priority chemical contamination",
+                "C": "Collected within 30 minutes only",
+                "D": "Obtained directly from surface water"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-117",
+            "question": "A basic drinking-water service requires collection from an improved source with a round trip taking no more than:",
+            "options": {
+                "A": "10 minutes",
+                "B": "20 minutes",
+                "C": "30 minutes",
+                "D": "60 minutes"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-118",
+            "question": "A limited drinking-water service is one where:",
+            "options": {
+                "A": "Water comes from an improved source but collection takes more than 30 minutes",
+                "B": "Water comes from an unprotected well",
+                "C": "Water is collected directly from a river without treatment",
+                "D": "Water is available on the premises at all times"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-119",
+            "question": "Which of the following is an example of an unimproved drinking-water source?",
+            "options": {
+                "A": "Protected borehole",
+                "B": "Unprotected well",
+                "C": "Piped water",
+                "D": "Protected spring"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-120",
+            "question": "Under the WHO/UNICEF classification, water collected directly from rivers, lakes, ponds and streams without treatment is classified as:",
+            "options": {
+                "A": "Safely managed",
+                "B": "Basic",
+                "C": "Limited",
+                "D": "Surface water"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WATE-121",
+            "question": "Water purification is the process of removing impurities, microorganisms, parasites, minerals and other contaminants from:",
+            "options": {
+                "A": "Potable water",
+                "B": "Raw water",
+                "C": "Distilled water",
+                "D": "Ultrapure water"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-122",
+            "question": "Which of the following is a major source of natural water pollution?",
+            "options": {
+                "A": "Natural processes",
+                "B": "Proper sanitation",
+                "C": "Water filtration",
+                "D": "Household boiling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-123",
+            "question": "Man-made water pollution results mainly from:",
+            "options": {
+                "A": "Natural rainfall",
+                "B": "Human activities, including urbanisation and industrialisation",
+                "C": "Condensation",
+                "D": "Groundwater recharge"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-124",
+            "question": "Which of the following is a major source of man-made water pollution?",
+            "options": {
+                "A": "Agricultural pollutants",
+                "B": "Clean rainfall",
+                "C": "Water evaporation",
+                "D": "Plant transpiration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-125",
+            "question": "Which of the following is considered a physical water pollutant?",
+            "options": {
+                "A": "Heat",
+                "B": "Vitamin C",
+                "C": "Glucose",
+                "D": "Protein"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-126",
+            "question": "Water purification can remove which group of microorganisms?",
+            "options": {
+                "A": "Bacteria, algae, viruses and fungi",
+                "B": "Red blood cells only",
+                "C": "Human hormones only",
+                "D": "Plant roots only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-127",
+            "question": "Which of the following parasites may be removed during water purification?",
+            "options": {
+                "A": "Giardia and Cryptosporidium",
+                "B": "Plasmodium and Trypanosoma only",
+                "C": "Schistosoma alone",
+                "D": "Taenia alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-128",
+            "question": "Which of the following toxic substances may be removed during water purification?",
+            "options": {
+                "A": "Lead, arsenic and manganese",
+                "B": "Glucose and vitamins",
+                "C": "Proteins and carbohydrates",
+                "D": "Oxygen and hydrogen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-129",
+            "question": "Why is a small amount of disinfectant usually left in treated water at the end of treatment?",
+            "options": {
+                "A": "To increase water hardness",
+                "B": "To prevent recontamination during distribution",
+                "C": "To increase water salinity",
+                "D": "To improve water temperature"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-130",
+            "question": "Which of the following is an importance of water purification?",
+            "options": {
+                "A": "Prevention of waterborne diseases",
+                "B": "Increased microbial contamination",
+                "C": "Increased turbidity",
+                "D": "Increased toxic metal concentration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-131",
+            "question": "Water purification methods are broadly classified into:",
+            "options": {
+                "A": "Natural and artificial methods",
+                "B": "Chemical and biological diseases",
+                "C": "Hard and soft methods",
+                "D": "Freshwater and saltwater methods"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-132",
+            "question": "Which of the following is a natural method of water purification?",
+            "options": {
+                "A": "Aeration",
+                "B": "Reverse osmosis",
+                "C": "Chlorination",
+                "D": "Nanofiltration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-133",
+            "question": "Which of the following is NOT listed as a natural water purification method?",
+            "options": {
+                "A": "Sedimentation",
+                "B": "Sunlight",
+                "C": "Dilution",
+                "D": "Reverse osmosis"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WATE-134",
+            "question": "Artificial water purification is divided into:",
+            "options": {
+                "A": "Surface and groundwater",
+                "B": "Large-scale and small-scale purification",
+                "C": "Freshwater and brackish water",
+                "D": "Temporary and permanent purification"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-135",
+            "question": "The main aim of large-scale water purification is to:",
+            "options": {
+                "A": "Make water clean and safe for public consumption",
+                "B": "Increase water hardness",
+                "C": "Remove all naturally occurring minerals regardless of need",
+                "D": "Convert freshwater into seawater"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-136",
+            "question": "Groundwater from wells and springs may require little treatment apart from:",
+            "options": {
+                "A": "Sedimentation",
+                "B": "Disinfection",
+                "C": "Coagulation",
+                "D": "Flocculation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-137",
+            "question": "Which chemical may be used to disinfect groundwater because it is cheap, easy to use and reliable when properly applied?",
+            "options": {
+                "A": "Bleaching powder",
+                "B": "Sodium bicarbonate",
+                "C": "Potassium nitrate",
+                "D": "Calcium carbonate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-138",
+            "question": "Why does surface water from rivers, streams, lakes and reservoirs usually require extensive treatment?",
+            "options": {
+                "A": "It is usually more turbid and polluted",
+                "B": "It contains no microorganisms",
+                "C": "It is always chemically pure",
+                "D": "It has no suspended particles"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-139",
+            "question": "What are the three major stages of large-scale water purification?",
+            "options": {
+                "A": "Storage, filtration and disinfection",
+                "B": "Boiling, evaporation and condensation",
+                "C": "Coagulation, boiling and freezing",
+                "D": "Aeration, dilution and transpiration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-140",
+            "question": "During the storage stage of water treatment, water is:",
+            "options": {
+                "A": "Collected from its source and kept in natural or artificial reservoirs",
+                "B": "Passed through membranes immediately",
+                "C": "Mixed with sewage",
+                "D": "Exposed to industrial chemicals"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-141",
+            "question": "What is the approximate optimum storage period for water during large-scale purification?",
+            "options": {
+                "A": "1–2 days",
+                "B": "3–5 days",
+                "C": "10–14 days",
+                "D": "30–40 days"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-142",
+            "question": "During storage, approximately what percentage of suspended contaminants may settle at the bottom through gravity?",
+            "options": {
+                "A": "0.25",
+                "B": "0.5",
+                "C": "0.75",
+                "D": "0.9"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WATE-143",
+            "question": "During chemical purification in storage, dissolved oxygen helps:",
+            "options": {
+                "A": "Anaerobic bacteria produce methane",
+                "B": "Aerobic bacteria oxidise organic matter",
+                "C": "Increase water salinity",
+                "D": "Prevent all sedimentation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-144",
+            "question": "Which chemical change may occur during water storage?",
+            "options": {
+                "A": "Free ammonia decreases and nitrate increases",
+                "B": "Nitrate decreases and ammonia increases",
+                "C": "All minerals disappear",
+                "D": "Chlorine becomes sodium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-145",
+            "question": "During biological purification in storage, which process helps reduce bacteria?",
+            "options": {
+                "A": "Antibiosis and oxidation",
+                "B": "Photosynthesis alone",
+                "C": "Saltwater intrusion",
+                "D": "Evaporation only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-146",
+            "question": "The bacterial count in stored river water may decrease by up to approximately how much within the first 5–7 days?",
+            "options": {
+                "A": "0.1",
+                "B": "0.3",
+                "C": "0.6",
+                "D": "0.9"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WATE-147",
+            "question": "Why should water not be stored for excessively long periods?",
+            "options": {
+                "A": "Algae and other vegetation may grow, causing unpleasant smell and colour",
+                "B": "All microorganisms multiply indefinitely",
+                "C": "Water becomes seawater",
+                "D": "Water loses all oxygen immediately"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-148",
+            "question": "Filtration involves passing water through materials commonly consisting of:",
+            "options": {
+                "A": "Sand and charcoal",
+                "B": "Plastic and rubber",
+                "C": "Glass and iron only",
+                "D": "Cotton and paper only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-149",
+            "question": "Filtration helps remove:",
+            "options": {
+                "A": "Smaller suspended particles",
+                "B": "All dissolved salts",
+                "C": "All gases",
+                "D": "All chemical compounds"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-150",
+            "question": "Slow sand filtration can reduce bacterial content by approximately:",
+            "options": {
+                "A": "20–30%",
+                "B": "50–60%",
+                "C": "98–99%",
+                "D": "10–20%"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-151",
+            "question": "What is the approximate filtration rate of a slow sand filter?",
+            "options": {
+                "A": "100–400 L/m²/hour",
+                "B": "1,000–2,000 L/m²/hour",
+                "C": "4,000–7,500 L/m²/hour",
+                "D": "10,000 L/m²/hour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-152",
+            "question": "What is the approximate sand particle diameter in slow sand filtration?",
+            "options": {
+                "A": "0.2–0.3 mm",
+                "B": "0.4–0.7 mm",
+                "C": "1–2 mm",
+                "D": "2–3 mm"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-153",
+            "question": "Which of the following is a disadvantage of slow sand filters?",
+            "options": {
+                "A": "They require a large land area",
+                "B": "They are very difficult to operate",
+                "C": "They cannot remove bacteria",
+                "D": "They require continuous backwashing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-154",
+            "question": "In slow sand filtration, the water above the sand acts as a:",
+            "options": {
+                "A": "Settling reservoir",
+                "B": "Chemical disinfectant",
+                "C": "Storage tank for chlorine",
+                "D": "Pressure chamber"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-155",
+            "question": "In slow sand filtration, mechanical straining occurs when:",
+            "options": {
+                "A": "Particles cannot pass through spaces between sand grains and are retained",
+                "B": "Water evaporates",
+                "C": "Chlorine destroys all dissolved salts",
+                "D": "Oxygen is removed"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-156",
+            "question": "The biological layer in a slow sand filter helps remove:",
+            "options": {
+                "A": "Organic matter and bacteria",
+                "B": "All dissolved minerals",
+                "C": "Sodium chloride only",
+                "D": "Heavy water molecules"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-157",
+            "question": "Which of the following is an advantage of slow sand filters?",
+            "options": {
+                "A": "Simple construction and operation",
+                "B": "High construction cost compared with rapid filters",
+                "C": "Requirement for frequent backwashing",
+                "D": "Very high operating speed"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-158",
+            "question": "E. coli reduction in slow sand filtration is approximately:",
+            "options": {
+                "A": "0.5",
+                "B": "0.75",
+                "C": "0.9",
+                "D": "0.999"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WATE-159",
+            "question": "Rapid sand filtration is classified as a:",
+            "options": {
+                "A": "Biological filter",
+                "B": "Mechanical filter",
+                "C": "Natural filter",
+                "D": "Membrane filter"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-160",
+            "question": "What is the approximate filtration rate of rapid sand filters?",
+            "options": {
+                "A": "100–400 L/m²/hour",
+                "B": "500–1,000 L/m²/hour",
+                "C": "4,000–7,500 L/m²/hour",
+                "D": "10–20 L/m²/hour"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-161",
+            "question": "Which type of pretreatment is required for rapid sand filtration?",
+            "options": {
+                "A": "Coagulation and sedimentation",
+                "B": "Boiling and freezing",
+                "C": "Evaporation and condensation",
+                "D": "Chlorination alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-162",
+            "question": "Rapid sand filters are commonly cleaned through:",
+            "options": {
+                "A": "Scraping the upper sand layer",
+                "B": "Backwashing",
+                "C": "Adding more soil",
+                "D": "Sunlight exposure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-163",
+            "question": "Which of the following is an example of a gravity-type rapid sand filter?",
+            "options": {
+                "A": "Paterson's filter",
+                "B": "Candy's filter",
+                "C": "Pasteur Chamberland filter",
+                "D": "Berkefeld filter"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-164",
+            "question": "Which of the following is an example of a pressure-type rapid sand filter?",
+            "options": {
+                "A": "Paterson's filter",
+                "B": "Candy's filter",
+                "C": "Katadyn filter",
+                "D": "Pasteur Chamberland filter"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-165",
+            "question": "Coagulation involves adding chemicals such as alum to raw water to:",
+            "options": {
+                "A": "Remove suspended particles and impurities",
+                "B": "Increase water hardness",
+                "C": "Increase microbial growth",
+                "D": "Produce dissolved salts"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-166",
+            "question": "Which of the following is commonly used as a coagulant?",
+            "options": {
+                "A": "Aluminium sulphate (alum)",
+                "B": "Sodium chloride",
+                "C": "Potassium permanganate",
+                "D": "Calcium carbonate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-167",
+            "question": "Coagulants have which electrical charge according to the notes?",
+            "options": {
+                "A": "Negative",
+                "B": "Positive",
+                "C": "Neutral",
+                "D": "Alternating"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-168",
+            "question": "Alum is commonly used at approximately what concentration during water treatment?",
+            "options": {
+                "A": "1–2 mg/L",
+                "B": "5–40 mg/L",
+                "C": "50–100 mg/L",
+                "D": "100–200 mg/L"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-169",
+            "question": "During coagulation, tiny sticky particles formed by the action of coagulants are called:",
+            "options": {
+                "A": "Sludge",
+                "B": "Flocs",
+                "C": "Spores",
+                "D": "Sediments"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-170",
+            "question": "A community water supply has undergone filtration but has not yet been disinfected. Which major treatment stage is still required to destroy disease-causing microorganisms?",
+            "options": {
+                "A": "Storage",
+                "B": "Disinfection",
+                "C": "Infiltration",
+                "D": "Sedimentation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-171",
+            "question": "Filtration is one of the oldest and most widely used methods of:",
+            "options": {
+                "A": "Food preservation",
+                "B": "Water purification",
+                "C": "Water desalination only",
+                "D": "Wastewater production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-172",
+            "question": "Filtration involves passing water through filtering materials commonly consisting of:",
+            "options": {
+                "A": "Sand and charcoal",
+                "B": "Plastic and rubber",
+                "C": "Cement and iron",
+                "D": "Salt and limestone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-173",
+            "question": "Filtration primarily removes:",
+            "options": {
+                "A": "Dissolved gases",
+                "B": "Smaller suspended particles",
+                "C": "All dissolved salts",
+                "D": "All chemical substances"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-174",
+            "question": "Approximately what percentage of bacterial content can filtration reduce?",
+            "options": {
+                "A": "20–30%",
+                "B": "40–50%",
+                "C": "98–99%",
+                "D": "1"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-175",
+            "question": "Filtration can reduce water turbidity from approximately:",
+            "options": {
+                "A": "5 ppm to 50 ppm",
+                "B": "50 ppm to 5 ppm",
+                "C": "100 ppm to 200 ppm",
+                "D": "500 ppm to 50 ppm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-176",
+            "question": "Which of the following are the two major types of sand filters?",
+            "options": {
+                "A": "Gravity and pressure filters",
+                "B": "Slow and rapid sand filters",
+                "C": "Biological and chemical filters",
+                "D": "Household and industrial filters"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-177",
+            "question": "Slow sand filtration is classified as a:",
+            "options": {
+                "A": "Mechanical filter",
+                "B": "Biological filter",
+                "C": "Chemical filter",
+                "D": "Membrane filter"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-178",
+            "question": "Rapid sand filtration is classified as a:",
+            "options": {
+                "A": "Biological filter",
+                "B": "Mechanical filter",
+                "C": "Natural filter",
+                "D": "Chemical filter"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-179",
+            "question": "Slow sand filters were first used in which country in 1804?",
+            "options": {
+                "A": "England",
+                "B": "Scotland",
+                "C": "United States",
+                "D": "Germany"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-180",
+            "question": "Slow sand filters were later introduced into which city?",
+            "options": {
+                "A": "London",
+                "B": "New York",
+                "C": "Paris",
+                "D": "Rome"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-181",
+            "question": "What is the approximate filtration rate of slow sand filters?",
+            "options": {
+                "A": "100–400 L/m²/hour",
+                "B": "400–800 L/m²/hour",
+                "C": "1,000–2,000 L/m²/hour",
+                "D": "4,000–7,500 L/m²/hour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-182",
+            "question": "What is the approximate diameter of sand particles used in slow sand filtration?",
+            "options": {
+                "A": "0.1–0.2 mm",
+                "B": "0.2–0.3 mm",
+                "C": "0.4–0.7 mm",
+                "D": "1–2 mm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-183",
+            "question": "Which of the following is a characteristic of slow sand filters?",
+            "options": {
+                "A": "They occupy a large land area",
+                "B": "They require very high pressure",
+                "C": "They are cleaned through frequent backwashing",
+                "D": "They have very high filtration rates"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-184",
+            "question": "What is the pretreatment method commonly used before slow sand filtration?",
+            "options": {
+                "A": "Coagulation only",
+                "B": "Sedimentation",
+                "C": "Reverse osmosis",
+                "D": "Chlorination only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-185",
+            "question": "How are slow sand filters cleaned?",
+            "options": {
+                "A": "By backwashing with compressed air",
+                "B": "By scraping the upper sand layer",
+                "C": "By adding alum",
+                "D": "By boiling the sand"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-186",
+            "question": "In slow sand filtration, the water above the sand acts as a:",
+            "options": {
+                "A": "Chemical disinfectant",
+                "B": "Settling reservoir",
+                "C": "Pressure chamber",
+                "D": "Chlorination tank"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-187",
+            "question": "During sedimentation in slow sand filtration, particles settle on the:",
+            "options": {
+                "A": "Bottom of the storage tank",
+                "B": "Sand surface",
+                "C": "Top of the water reservoir",
+                "D": "Outlet pipe"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-188",
+            "question": "Mechanical straining occurs when:",
+            "options": {
+                "A": "Water evaporates from the filter",
+                "B": "Particles cannot pass through spaces between sand grains and are retained",
+                "C": "Chlorine destroys the particles",
+                "D": "Dissolved salts become insoluble"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-189",
+            "question": "Adhesion in slow sand filtration refers to:",
+            "options": {
+                "A": "Particles sticking to sand grains and the biological layer",
+                "B": "Particles dissolving completely in water",
+                "C": "Water passing through the filter under pressure",
+                "D": "Sand particles breaking down"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-190",
+            "question": "The biological layer in slow sand filtration helps to:",
+            "options": {
+                "A": "Increase water turbidity",
+                "B": "Remove organic matter and retain bacteria",
+                "C": "Increase dissolved salts",
+                "D": "Prevent sedimentation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-191",
+            "question": "The biological layer in slow sand filtration is also involved in oxidising:",
+            "options": {
+                "A": "Sodium into potassium",
+                "B": "Ammonia into nitrates",
+                "C": "Chlorine into oxygen",
+                "D": "Calcium into magnesium"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-192",
+            "question": "In slow sand filtration, soluble iron and manganese compounds are converted into:",
+            "options": {
+                "A": "Soluble gases",
+                "B": "Insoluble hydroxides",
+                "C": "Sodium salts",
+                "D": "Organic acids"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-193",
+            "question": "Which of the following is an advantage of slow sand filters?",
+            "options": {
+                "A": "They are simple to construct and operate",
+                "B": "They occupy very little space",
+                "C": "They require expensive equipment",
+                "D": "They need frequent backwashing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-194",
+            "question": "Slow sand filters are generally less expensive to construct than:",
+            "options": {
+                "A": "Household filters",
+                "B": "Rapid sand filters",
+                "C": "Charcoal filters",
+                "D": "Ceramic filters"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-195",
+            "question": "Approximately what percentage of bacteria can slow sand filters remove?",
+            "options": {
+                "A": "50–60%",
+                "B": "70–80%",
+                "C": "98–99%",
+                "D": "20–30%"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-196",
+            "question": "According to the supplied notes, approximately what percentage of E. coli can slow sand filters remove?",
+            "options": {
+                "A": "0.5%",
+                "B": "0.75%",
+                "C": "0.9%",
+                "D": "0.999%"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WATE-197",
+            "question": "Rapid sand filters were first installed in which country in 1885?",
+            "options": {
+                "A": "Scotland",
+                "B": "United Kingdom",
+                "C": "United States",
+                "D": "Canada"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-198",
+            "question": "What is the approximate filtration rate of rapid sand filters?",
+            "options": {
+                "A": "100–400 L/m²/hour",
+                "B": "500–1,000 L/m²/hour",
+                "C": "4,000–7,500 L/m²/hour",
+                "D": "10,000–15,000 L/m²/hour"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-199",
+            "question": "What is the approximate diameter of sand particles used in rapid sand filtration?",
+            "options": {
+                "A": "0.2–0.3 mm",
+                "B": "0.4–0.7 mm",
+                "C": "1–2 mm",
+                "D": "2–3 mm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-200",
+            "question": "Which pretreatment processes are required before rapid sand filtration?",
+            "options": {
+                "A": "Sedimentation alone",
+                "B": "Coagulation and sedimentation",
+                "C": "Boiling and chlorination",
+                "D": "Distillation and evaporation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-201",
+            "question": "How are rapid sand filters cleaned?",
+            "options": {
+                "A": "Scraping the upper sand layer only",
+                "B": "Backwashing",
+                "C": "Adding more alum",
+                "D": "Allowing the sand to dry naturally"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-202",
+            "question": "Approximately what percentage of bacteria can rapid sand filters remove?",
+            "options": {
+                "A": "20–30%",
+                "B": "50–60%",
+                "C": "70–80%",
+                "D": "98–99%"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WATE-203",
+            "question": "Which of the following is a type of gravity rapid sand filter?",
+            "options": {
+                "A": "Candy's filter",
+                "B": "Paterson's filter",
+                "C": "Berkefeld filter",
+                "D": "Chamberland filter"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-204",
+            "question": "Which of the following is a type of pressure rapid sand filter?",
+            "options": {
+                "A": "Paterson's filter",
+                "B": "Slow sand filter",
+                "C": "Candy's filter",
+                "D": "Biological sand filter"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-205",
+            "question": "What is the first stage in the five-stage rapid sand filtration process?",
+            "options": {
+                "A": "Flocculation",
+                "B": "Sedimentation",
+                "C": "Coagulation",
+                "D": "Filtration"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-206",
+            "question": "Which of the following chemicals may be added as coagulants during rapid sand filtration?",
+            "options": {
+                "A": "Aluminium sulphate, ferric sulphate and ferric chloride",
+                "B": "Sodium chloride and glucose",
+                "C": "Calcium carbonate and sodium bicarbonate",
+                "D": "Potassium nitrate and iodine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-207",
+            "question": "What is the electrical charge of coagulants used in the process described in the notes?",
+            "options": {
+                "A": "Negative",
+                "B": "Positive",
+                "C": "Neutral",
+                "D": "Variable only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-208",
+            "question": "What is the approximate concentration of alum commonly used during coagulation?",
+            "options": {
+                "A": "1–2 mg/L",
+                "B": "5–40 mg/L",
+                "C": "50–100 mg/L",
+                "D": "100–200 mg/L"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-209",
+            "question": "What is the purpose of adding alum during coagulation?",
+            "options": {
+                "A": "To increase water hardness",
+                "B": "To form sticky particles that collect suspended impurities",
+                "C": "To remove all dissolved oxygen",
+                "D": "To increase microbial growth"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-210",
+            "question": "After adding the coagulant, water is vigorously mixed in a mixing chamber during:",
+            "options": {
+                "A": "Sedimentation",
+                "B": "Rapid mixing",
+                "C": "Filtration",
+                "D": "Disinfection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-211",
+            "question": "What is the main purpose of rapid mixing?",
+            "options": {
+                "A": "To allow water to evaporate",
+                "B": "To distribute alum evenly throughout the water",
+                "C": "To remove all dissolved salts",
+                "D": "To destroy all parasites"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-212",
+            "question": "During flocculation, water is gently stirred for approximately:",
+            "options": {
+                "A": "5 minutes",
+                "B": "10 minutes",
+                "C": "30 minutes",
+                "D": "2 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-213",
+            "question": "The motor-driven paddles used during flocculation rotate at approximately:",
+            "options": {
+                "A": "2–4 rpm",
+                "B": "10–15 rpm",
+                "C": "20–30 rpm",
+                "D": "40–50 rpm"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-214",
+            "question": "What happens during flocculation?",
+            "options": {
+                "A": "Small particles combine to form larger, thicker flocs",
+                "B": "Water changes into vapour",
+                "C": "All dissolved salts precipitate",
+                "D": "Chlorine evaporates"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-215",
+            "question": "Which substance forms a white, thick precipitate during flocculation?",
+            "options": {
+                "A": "Sodium chloride",
+                "B": "Aluminium hydroxide",
+                "C": "Calcium sulphate",
+                "D": "Potassium nitrate"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-216",
+            "question": "During sedimentation in rapid sand filtration, water remains in sedimentation tanks for approximately:",
+            "options": {
+                "A": "10–20 minutes",
+                "B": "30–60 minutes",
+                "C": "2–6 hours",
+                "D": "10–14 days"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-217",
+            "question": "The settled material at the bottom of sedimentation tanks is called:",
+            "options": {
+                "A": "Flocculant",
+                "B": "Sludge",
+                "C": "Brine",
+                "D": "Scum"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-218",
+            "question": "At least what percentage of flocculent precipitate should be removed before filtration?",
+            "options": {
+                "A": "0.5",
+                "B": "0.75",
+                "C": "0.9",
+                "D": "0.95"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WATE-219",
+            "question": "When a rapid sand filter becomes dirty or its floc layer becomes too thick, it is cleaned through:",
+            "options": {
+                "A": "Scraping only",
+                "B": "Backwashing using water and sometimes air",
+                "C": "Adding additional coagulant",
+                "D": "Increasing the sand particle size"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-220",
+            "question": "Which statement correctly compares rapid and slow sand filtration?",
+            "options": {
+                "A": "Rapid filtration is approximately 40–50 times faster and occupies less space",
+                "B": "Slow filtration is 40–50 times faster and requires no land",
+                "C": "Both have identical filtration rates",
+                "D": "Rapid filtration does not require pretreatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-221",
+            "question": "Blackwater consists mainly of:",
+            "options": {
+                "A": "Shower and bath water",
+                "B": "Urine, faeces and toilet flush water",
+                "C": "Rainwater",
+                "D": "Industrial cooling water"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-222",
+            "question": "Why does blackwater require full treatment before disposal or reuse?",
+            "options": {
+                "A": "It contains faecal pathogens and nutrients from urine",
+                "B": "It contains only clean water",
+                "C": "It is naturally sterile",
+                "D": "It contains only soap"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-223",
+            "question": "Greywater is generated from which of the following household activities?",
+            "options": {
+                "A": "Toilet flushing only",
+                "B": "Showers, baths, washbasins, laundry and dishwashing",
+                "C": "Industrial mining",
+                "D": "Rainfall alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-224",
+            "question": "Approximately what percentage of household wastewater in homes with flush toilets is greywater?",
+            "options": {
+                "A": "0.2",
+                "B": "0.4",
+                "C": "0.6",
+                "D": "0.9"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-225",
+            "question": "Compared with blackwater, greywater generally contains:",
+            "options": {
+                "A": "More faecal pathogens",
+                "B": "Fewer pathogens",
+                "C": "More faecal matter",
+                "D": "More urine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-226",
+            "question": "Yellowwater refers to:",
+            "options": {
+                "A": "Faeces and flushing water",
+                "B": "Urine collected separately from faeces",
+                "C": "Rainwater collected from roofs",
+                "D": "Wastewater from factories"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-227",
+            "question": "Brownwater consists of:",
+            "options": {
+                "A": "Urine alone",
+                "B": "Shower water and bath water",
+                "C": "Faeces and flushing water collected separately from most urine",
+                "D": "Industrial wastewater"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-228",
+            "question": "Approximately how many litres of urine does one person produce annually?",
+            "options": {
+                "A": "100 litres",
+                "B": "200 litres",
+                "C": "300 litres",
+                "D": "500 litres"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "WATE-229",
+            "question": "Stormwater is defined as:",
+            "options": {
+                "A": "Wastewater from toilets",
+                "B": "Rainwater running off roofs, roads and other surfaces",
+                "C": "Wastewater from factories",
+                "D": "Water from household washing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-230",
+            "question": "Industrial wastewater is generated by:",
+            "options": {
+                "A": "Households alone",
+                "B": "Factories, mines and power plants",
+                "C": "Rainfall and evaporation",
+                "D": "Rivers and lakes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-231",
+            "question": "Disinfection is the process of:",
+            "options": {
+                "A": "Removing all dissolved salts from water",
+                "B": "Destroying disease-causing microorganisms in water",
+                "C": "Removing water hardness",
+                "D": "Increasing water turbidity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-232",
+            "question": "Chlorination refers to:",
+            "options": {
+                "A": "Adding chlorine to water to destroy disease-causing microorganisms",
+                "B": "Adding calcium to water to remove hardness",
+                "C": "Adding oxygen to water",
+                "D": "Passing water through a sand filter"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-233",
+            "question": "Which of the following are forms in which chlorine may be applied during water treatment?",
+            "options": {
+                "A": "Chlorine gas, chloramines and perchloron",
+                "B": "Oxygen gas, nitrogen and hydrogen",
+                "C": "Sodium chloride and glucose only",
+                "D": "Alum and ferric sulphate only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-234",
+            "question": "Why is chlorine gas preferred for large-scale water treatment?",
+            "options": {
+                "A": "It is relatively cheap, efficient, quick-acting and easy to use",
+                "B": "It is completely non-toxic",
+                "C": "It removes all dissolved salts",
+                "D": "It requires no safety precautions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-235",
+            "question": "What is an important disadvantage of chlorine gas?",
+            "options": {
+                "A": "It cannot destroy bacteria",
+                "B": "It is poisonous and harmful to the eyes",
+                "C": "It increases water hardness",
+                "D": "It has no disinfectant action"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-236",
+            "question": "What instrument is used to measure, control and administer chlorine gas into water?",
+            "options": {
+                "A": "Paterson's chloronome",
+                "B": "Turbidity meter",
+                "C": "Hygrometer",
+                "D": "Barometer"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-237",
+            "question": "Which of the following is a function of chlorination?",
+            "options": {
+                "A": "Killing pathogenic bacteria in water",
+                "B": "Increasing the number of microorganisms",
+                "C": "Increasing water turbidity",
+                "D": "Producing groundwater"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-238",
+            "question": "Chlorination helps oxidise which of the following substances?",
+            "options": {
+                "A": "Manganese, hydrogen sulphide and iron",
+                "B": "Sodium, potassium and calcium only",
+                "C": "Glucose and proteins",
+                "D": "Nitrogen and oxygen only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-239",
+            "question": "Chlorination can improve water taste and odour by:",
+            "options": {
+                "A": "Adding fragrance to water",
+                "B": "Destroying some odour-producing substances",
+                "C": "Increasing salt concentration",
+                "D": "Removing all minerals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-240",
+            "question": "Chlorination helps control the growth of:",
+            "options": {
+                "A": "Algae",
+                "B": "Fish",
+                "C": "Aquatic plants in all environments",
+                "D": "All beneficial organisms in the soil"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-241",
+            "question": "Why should water be clear and free from turbidity before chlorination?",
+            "options": {
+                "A": "Chlorine is less effective in turbid water",
+                "B": "Turbidity increases chlorine effectiveness",
+                "C": "Chlorine works only in muddy water",
+                "D": "Clear water requires no disinfection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-242",
+            "question": "What must be properly estimated during chlorination?",
+            "options": {
+                "A": "The quantity of chlorine added",
+                "B": "The size of the reservoir only",
+                "C": "The amount of sand used",
+                "D": "The temperature of the surrounding air"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-243",
+            "question": "Why must chlorine remain in contact with water for a sufficient period?",
+            "options": {
+                "A": "To allow enough time to destroy microorganisms",
+                "B": "To increase water hardness",
+                "C": "To allow sedimentation to occur",
+                "D": "To remove dissolved minerals"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-244",
+            "question": "According to the supplied notes, free chlorine should be present for at least:",
+            "options": {
+                "A": "10 minutes",
+                "B": "30 minutes",
+                "C": "One hour",
+                "D": "24 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-245",
+            "question": "What is the minimum recommended free chlorine concentration in the notes for one hour?",
+            "options": {
+                "A": "0.1 mg/L",
+                "B": "0.2 mg/L",
+                "C": "0.5 mg/L",
+                "D": "5 mg/L"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "WATE-246",
+            "question": "What is the major importance of residual chlorine in treated water?",
+            "options": {
+                "A": "It prevents microbial recontamination during storage and distribution",
+                "B": "It increases water salinity",
+                "C": "It removes all suspended particles",
+                "D": "It prevents water evaporation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-247",
+            "question": "Which of the following organisms are NOT effectively destroyed by ordinary doses of chlorination?",
+            "options": {
+                "A": "Most pathogenic bacteria",
+                "B": "Spores, protozoal cysts and helminthic ova",
+                "C": "Some disease-causing bacteria",
+                "D": "Many bacterial contaminants"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-248",
+            "question": "Which tests are used to detect residual chlorine in water?",
+            "options": {
+                "A": "Orthotolidine test and Orthotolidine Arsenite test",
+                "B": "Benedict's test and Fehling's test",
+                "C": "Widal test and Mantoux test",
+                "D": "Biuret test and iodine test"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "WATE-249",
+            "question": "Which of the following is a disadvantage of chlorination?",
+            "options": {
+                "A": "It is relatively inexpensive",
+                "B": "It may form halogenated compounds, some of which are carcinogenic",
+                "C": "It is easy to apply",
+                "D": "It kills almost all bacterial contaminants"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "WATE-250",
+            "question": "Why is chlorination particularly useful after water treatment and before distribution?",
+            "options": {
+                "A": "It leaves residual disinfectant that protects against recontamination",
+                "B": "It converts all water into distilled water",
+                "C": "It removes every dissolved chemical",
+                "D": "It prevents the need for water storage"
+            },
+            "answer": "A"
+        }
+    ]
+}

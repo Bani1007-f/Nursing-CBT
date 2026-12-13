@@ -1,0 +1,339 @@
+{
+    "course": "environmental",
+    "topic": "Air Quality",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "AQ-001",
+            "question": "Air pollution is defined as the contamination of the air we breathe by which agents?",
+            "options": {
+                "A": "Chemical, physical or biological agents",
+                "B": "Nutritional agents only",
+                "C": "Genetic agents",
+                "D": "Psychological agents"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-002",
+            "question": "Air pollution may occur in which environments?",
+            "options": {
+                "A": "Outdoor environments only",
+                "B": "Indoor environments only",
+                "C": "Both indoor and outdoor environments",
+                "D": "Industrial environments only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AQ-003",
+            "question": "Air pollution is considered an important determinant of:",
+            "options": {
+                "A": "Health",
+                "B": "Population size only",
+                "C": "Food quality",
+                "D": "Economic development alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-004",
+            "question": "Which of the following statements about exposure to particulate matter is correct?",
+            "options": {
+                "A": "Only high concentrations produce adverse effects",
+                "B": "Adverse health effects can occur even at relatively low concentrations",
+                "C": "Particulate matter has no effect on healthy people",
+                "D": "There is a universally safe exposure threshold below which no adverse effects occur"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AQ-005",
+            "question": "Which particulate matter is considered particularly harmful to human health?",
+            "options": {
+                "A": "PM50 and PM100",
+                "B": "PM10 and PM2.5",
+                "C": "PM20 and PM30",
+                "D": "PM100 and PM200"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AQ-006",
+            "question": "PM2.5 refers to particulate matter with a diameter of:",
+            "options": {
+                "A": "2.5 micrometres or less",
+                "B": "10 micrometres or more",
+                "C": "25 micrometres",
+                "D": "50 micrometres"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-007",
+            "question": "Which of the following is a major source of particulate matter?",
+            "options": {
+                "A": "Vehicle exhaust",
+                "B": "Clean drinking water",
+                "C": "Proper food storage",
+                "D": "Solar energy alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-008",
+            "question": "Which of the following is a major precursor of secondary particulate matter in the atmosphere?",
+            "options": {
+                "A": "Nitrogen oxides",
+                "B": "Oxygen",
+                "C": "Hydrogen",
+                "D": "Helium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-009",
+            "question": "Which group contains gases of concern in air pollution?",
+            "options": {
+                "A": "Ground-level ozone, nitrogen oxides, sulphur dioxide and carbon monoxide",
+                "B": "Oxygen, hydrogen and helium",
+                "C": "Nitrogen, oxygen and water vapour only",
+                "D": "Calcium, sodium and potassium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-010",
+            "question": "Carbon monoxide in polluted air is commonly produced by:",
+            "options": {
+                "A": "Traffic, energy production and burning",
+                "B": "Rainfall",
+                "C": "Photosynthesis",
+                "D": "Water purification"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-011",
+            "question": "Which seasonal factor can increase air pollution levels in Nigeria?",
+            "options": {
+                "A": "Harmattan and dry-season conditions",
+                "B": "Heavy rainfall throughout the year",
+                "C": "Increased groundwater levels",
+                "D": "Ocean tides"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-012",
+            "question": "During the dry/Harmattan season, air pollution may increase due to:",
+            "options": {
+                "A": "Dust, traffic, generator emissions and biomass burning",
+                "B": "Increased water filtration",
+                "C": "Reduced human activities",
+                "D": "Improved ventilation everywhere"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-013",
+            "question": "What is one immediate effect of breathing polluted air?",
+            "options": {
+                "A": "Airway irritation",
+                "B": "Improved lung capacity",
+                "C": "Increased oxygen delivery",
+                "D": "Reduced inflammation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-014",
+            "question": "Exposure to polluted air can cause inflammation, oxidative stress and:",
+            "options": {
+                "A": "Airway irritation",
+                "B": "Increased immunity",
+                "C": "Improved cardiovascular function",
+                "D": "Reduced respiratory symptoms"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-015",
+            "question": "Which of the following is a possible short-term effect of air pollution?",
+            "options": {
+                "A": "Coughing",
+                "B": "Lung cancer immediately after one exposure",
+                "C": "Chronic cardiovascular disease in every exposed person",
+                "D": "Permanent disability in all individuals"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-016",
+            "question": "Long-term exposure to air pollution increases the risk of:",
+            "options": {
+                "A": "Heart disease, stroke and chronic respiratory disease",
+                "B": "Improved lung function",
+                "C": "Reduced risk of cancer",
+                "D": "Improved cardiovascular health"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-017",
+            "question": "Which of the following respiratory conditions is associated with long-term air pollution exposure?",
+            "options": {
+                "A": "Chronic obstructive pulmonary disease",
+                "B": "Appendicitis",
+                "C": "Peptic ulcer disease",
+                "D": "Osteoarthritis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-018",
+            "question": "Exposure to polluted air has been associated with which reproductive outcome?",
+            "options": {
+                "A": "Adverse birth outcomes",
+                "B": "Increased fertility in all women",
+                "C": "Prevention of congenital abnormalities",
+                "D": "Reduced pregnancy complications"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-019",
+            "question": "Which groups are particularly vulnerable to the effects of air pollution?",
+            "options": {
+                "A": "Children and older adults",
+                "B": "Only healthy young adults",
+                "C": "Only athletes",
+                "D": "Only industrial workers"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-020",
+            "question": "Which of the following individuals belongs to a higher-risk group for air pollution exposure?",
+            "options": {
+                "A": "A pregnant woman",
+                "B": "A healthy person with no exposure",
+                "C": "A person living in a pollution-free environment",
+                "D": "A person using clean indoor air"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-021",
+            "question": "Why may people with existing heart or lung conditions be more vulnerable to air pollution?",
+            "options": {
+                "A": "Their underlying conditions may increase their susceptibility to pollution-related effects",
+                "B": "They have complete resistance to pollutants",
+                "C": "Their lungs automatically remove all particles",
+                "D": "They do not inhale polluted air"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-022",
+            "question": "A child living near a busy road frequently develops coughing and wheezing. Which environmental factor is a likely contributor?",
+            "options": {
+                "A": "Exposure to vehicle-related air pollution",
+                "B": "Excessive groundwater consumption",
+                "C": "Poor food refrigeration",
+                "D": "Water hardness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-023",
+            "question": "A community experiences increased respiratory complaints during Harmattan. Which explanation is most appropriate?",
+            "options": {
+                "A": "Increased dust and particulate matter may worsen respiratory irritation",
+                "B": "Increased rainfall produces carbon monoxide",
+                "C": "Water hardness increases airborne bacteria",
+                "D": "Food contamination directly causes all respiratory symptoms"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-024",
+            "question": "A factory releases large quantities of nitrogen oxides and sulphur dioxide. What is the major public health concern?",
+            "options": {
+                "A": "Air pollution and adverse respiratory and cardiovascular effects",
+                "B": "Improved air quality",
+                "C": "Reduced particulate matter formation",
+                "D": "Increased water purification"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-025",
+            "question": "A pregnant woman works outdoors in an area with heavy traffic and industrial emissions. Why should she be considered at increased risk?",
+            "options": {
+                "A": "Pregnant individuals are among the higher-risk groups for air pollution effects",
+                "B": "Pregnancy protects against inhaled pollutants",
+                "C": "Air pollution affects only children",
+                "D": "Outdoor exposure is always harmless"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-026",
+            "question": "Which of the following best explains why air pollution does not affect everyone equally?",
+            "options": {
+                "A": "Differences in exposure, socioeconomic conditions, underlying health and access to medical care",
+                "B": "Everyone has identical exposure and susceptibility",
+                "C": "Only age determines the effects",
+                "D": "Pollution affects only people with low income"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-027",
+            "question": "A patient with asthma experiences worsening wheezing after prolonged exposure to smoke. Which explanation is most appropriate?",
+            "options": {
+                "A": "Air pollution can trigger airway irritation and asthma flare-ups",
+                "B": "Smoke improves airway function",
+                "C": "Asthma prevents reactions to pollutants",
+                "D": "Air pollution affects only the cardiovascular system"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-028",
+            "question": "Which of the following is an example of a source of indoor particulate matter in Nigerian households?",
+            "options": {
+                "A": "Burning firewood and charcoal",
+                "B": "Using treated drinking water",
+                "C": "Proper waste collection",
+                "D": "Opening windows regularly"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-029",
+            "question": "A community health nurse wants to reduce the effects of air pollution among residents. Which advice is most appropriate?",
+            "options": {
+                "A": "Reduce exposure to smoke and improve indoor ventilation",
+                "B": "Burn household waste indoors",
+                "C": "Keep cooking areas poorly ventilated",
+                "D": "Encourage continuous use of charcoal in enclosed rooms"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AQ-030",
+            "question": "A person experiences persistent cough and breathlessness after years of exposure to industrial emissions. Which conclusion is most appropriate?",
+            "options": {
+                "A": "Long-term exposure may contribute to chronic respiratory disease",
+                "B": "Air pollution causes only temporary eye irritation",
+                "C": "Industrial emissions have no long-term health effects",
+                "D": "The symptoms must be caused by food poisoning"
+            },
+            "answer": "A"
+        }
+    ]
+}
