@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Kangaroo Mother Care",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "KMC-001",
+            "question": "What is Kangaroo Mother Care?",
+            "options": {
+                "A": "Feeding with formula only",
+                "B": "Skin-to-skin care combined with appropriate feeding and follow-up",
+                "C": "Keeping babies in incubators permanently",
+                "D": "Giving newborns regular baths"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-002",
+            "question": "Which babies particularly benefit from KMC?",
+            "options": {
+                "A": "Only macrosomic babies",
+                "B": "Preterm and low-birth-weight babies",
+                "C": "Only post-term babies",
+                "D": "Only babies with congenital cataracts"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-003",
+            "question": "Where is the baby positioned during KMC?",
+            "options": {
+                "A": "On the mother's back",
+                "B": "Upright against the caregiver's bare chest",
+                "C": "On the floor",
+                "D": "Inside a feeding container"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-004",
+            "question": "Which is a major component of KMC?",
+            "options": {
+                "A": "Skin-to-skin contact",
+                "B": "Water supplementation",
+                "C": "Routine separation",
+                "D": "Delayed feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "KMC-005",
+            "question": "Which type of KMC involves prolonged skin-to-skin contact?",
+            "options": {
+                "A": "Continuous KMC",
+                "B": "Intermittent KMC",
+                "C": "Delayed KMC",
+                "D": "Surgical KMC"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "KMC-006",
+            "question": "Which type involves shorter repeated skin-to-skin periods?",
+            "options": {
+                "A": "Continuous KMC",
+                "B": "Intermittent KMC",
+                "C": "Permanent incubator care",
+                "D": "Passive care"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-007",
+            "question": "Which feeding method is encouraged during KMC?",
+            "options": {
+                "A": "Exclusive plain water",
+                "B": "Breast milk feeding",
+                "C": "Sugar water",
+                "D": "Routine fruit juice"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-008",
+            "question": "What is the main thermal benefit of KMC?",
+            "options": {
+                "A": "Increases heat loss",
+                "B": "Helps maintain body temperature",
+                "C": "Causes hypothermia",
+                "D": "Prevents all infections"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-009",
+            "question": "Which body part provides warmth during KMC?",
+            "options": {
+                "A": "Caregiver's chest",
+                "B": "Caregiver's feet",
+                "C": "Caregiver's hands only",
+                "D": "Caregiver's head"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "KMC-010",
+            "question": "What is the recommended neonatal temperature during KMC?",
+            "options": {
+                "A": "34–35°C",
+                "B": "36.5–37.5°C",
+                "C": "38–39°C",
+                "D": "40–41°C"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-011",
+            "question": "KMC helps improve which maternal-infant outcome?",
+            "options": {
+                "A": "Separation",
+                "B": "Bonding",
+                "C": "Reduced attachment",
+                "D": "Feeding refusal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-012",
+            "question": "Which is a benefit of KMC for breastfeeding?",
+            "options": {
+                "A": "Reduces milk production",
+                "B": "Promotes feeding cues and breastfeeding",
+                "C": "Prevents lactation",
+                "D": "Delays milk production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-013",
+            "question": "What is the recommended duration of KMC each day when possible?",
+            "options": {
+                "A": "30 minutes only",
+                "B": "Ideally 8–24 hours",
+                "C": "1 hour weekly",
+                "D": "Only during bathing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-014",
+            "question": "Which other caregiver may provide KMC when the mother is unavailable?",
+            "options": {
+                "A": "A trained father or suitable caregiver",
+                "B": "Any untrained visitor",
+                "C": "A stranger",
+                "D": "No one"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "KMC-015",
+            "question": "What is the correct position of the baby's head during KMC?",
+            "options": {
+                "A": "Neck fully flexed",
+                "B": "Head turned to one side with neck slightly extended",
+                "C": "Face buried in the chest",
+                "D": "Head hanging backwards"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-016",
+            "question": "Why must the baby's airway remain visible and unobstructed?",
+            "options": {
+                "A": "To increase sweating",
+                "B": "To maintain adequate breathing",
+                "C": "To increase feeding volume",
+                "D": "To reduce weight"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-017",
+            "question": "Which device may be used to secure the baby during KMC?",
+            "options": {
+                "A": "Appropriate KMC wrap",
+                "B": "Tight plastic covering",
+                "C": "Ordinary adhesive tape",
+                "D": "Restrictive bandage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "KMC-018",
+            "question": "Which condition requires close monitoring during KMC?",
+            "options": {
+                "A": "Apnoea",
+                "B": "Normal sleeping",
+                "C": "Normal feeding",
+                "D": "Normal skin colour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "KMC-019",
+            "question": "Which of the following is a warning sign during KMC?",
+            "options": {
+                "A": "Normal sucking",
+                "B": "Cyanosis",
+                "C": "Comfortable sleep",
+                "D": "Normal breathing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-020",
+            "question": "Which measurement is important during KMC?",
+            "options": {
+                "A": "Body temperature",
+                "B": "Hair length",
+                "C": "Eye colour",
+                "D": "Nail length"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "KMC-021",
+            "question": "What is the primary reason KMC supports weight gain?",
+            "options": {
+                "A": "Reduced feeding",
+                "B": "Improved feeding and reduced cold stress",
+                "C": "Increased energy loss",
+                "D": "Reduced nutrient absorption"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-022",
+            "question": "Which of the following is a potential danger of incorrect KMC positioning?",
+            "options": {
+                "A": "Airway obstruction",
+                "B": "Improved breathing",
+                "C": "Increased feeding",
+                "D": "Better oxygenation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "KMC-023",
+            "question": "What is an important nursing responsibility during KMC?",
+            "options": {
+                "A": "Teach correct positioning",
+                "B": "Prevent maternal involvement",
+                "C": "Avoid monitoring",
+                "D": "Discourage breastfeeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "KMC-024",
+            "question": "Which of the following is true about KMC and incubators?",
+            "options": {
+                "A": "They can never be used in the same care plan",
+                "B": "They may complement each other",
+                "C": "KMC replaces all intensive care",
+                "D": "Incubators are always harmful"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-025",
+            "question": "What does KMC stand for?",
+            "options": {
+                "A": "Kangaroo Medical Condition",
+                "B": "Kangaroo Mother Care",
+                "C": "Kangaroo Metabolic Control",
+                "D": "Kangaroo Maternal Clinic"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-026",
+            "question": "Which WHO recommendation applies to KMC?",
+            "options": {
+                "A": "It should only begin after six months",
+                "B": "It should begin as soon as possible for eligible preterm and LBW infants",
+                "C": "It should be avoided in all premature babies",
+                "D": "It is only for babies above 4 kg"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-027",
+            "question": "Which of the following is a benefit of KMC for the caregiver?",
+            "options": {
+                "A": "Increased separation",
+                "B": "Improved confidence and involvement in care",
+                "C": "Reduced bonding",
+                "D": "Inability to breastfeed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-028",
+            "question": "Which sign may indicate that a baby is not tolerating KMC?",
+            "options": {
+                "A": "Stable temperature",
+                "B": "Severe respiratory distress",
+                "C": "Normal feeding",
+                "D": "Comfortable positioning"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-029",
+            "question": "KMC can contribute to reduced risk of:",
+            "options": {
+                "A": "Hypothermia",
+                "B": "Normal bonding",
+                "C": "Breast milk production",
+                "D": "Maternal attachment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "KMC-030",
+            "question": "What should be done if the baby develops apnoea during KMC?",
+            "options": {
+                "A": "Continue without assessment",
+                "B": "Provide immediate assessment and appropriate intervention",
+                "C": "Cover the face",
+                "D": "Give plain water"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-031",
+            "question": "A stable 1.8 kg premature baby is placed against the mother's bare chest. What is being practised?",
+            "options": {
+                "A": "Exchange transfusion",
+                "B": "KMC",
+                "C": "Phototherapy",
+                "D": "Tube feeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-032",
+            "question": "During KMC, the baby's nose becomes covered by the mother's clothing. What should the nurse do?",
+            "options": {
+                "A": "Leave it covered",
+                "B": "Reposition the baby to maintain an open airway",
+                "C": "Tighten the wrap",
+                "D": "Turn the baby's head downwards"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-033",
+            "question": "A mother reports that she is becoming tired during prolonged KMC. What should the nurse do?",
+            "options": {
+                "A": "Force her to continue",
+                "B": "Provide support and arrange an appropriate caregiver or rest period",
+                "C": "Discharge the baby immediately",
+                "D": "Stop all skin-to-skin care permanently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-034",
+            "question": "A baby undergoing KMC develops a temperature of 35.9°C. What is the priority?",
+            "options": {
+                "A": "Ignore the finding",
+                "B": "Assess and provide appropriate thermal support",
+                "C": "Reduce clothing further",
+                "D": "Give cold water"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-035",
+            "question": "A father holds his premature baby skin-to-skin because the mother is temporarily unavailable. Is this appropriate?",
+            "options": {
+                "A": "No, only mothers can provide KMC",
+                "B": "Yes, a suitable trained caregiver can provide KMC",
+                "C": "Only if the baby is above 4 kg",
+                "D": "Only after one year"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-036",
+            "question": "A baby develops cyanosis and apnoea while receiving KMC. What is the priority?",
+            "options": {
+                "A": "Continue KMC without interruption",
+                "B": "Immediately assess airway and breathing and initiate emergency care",
+                "C": "Give oral milk",
+                "D": "Wait for the mother"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-037",
+            "question": "A mother is taught to express breast milk while practising KMC. What is the main benefit?",
+            "options": {
+                "A": "Reduces nutrition",
+                "B": "Supports adequate breast milk feeding",
+                "C": "Prevents milk production",
+                "D": "Increases bilirubin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-038",
+            "question": "A baby is stable but requires an incubator for prescribed medical support. What is the best approach to KMC?",
+            "options": {
+                "A": "Never consider KMC",
+                "B": "Assess suitability and provide KMC when safely feasible",
+                "C": "Remove the baby from all monitoring",
+                "D": "Discontinue medical treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "KMC-039",
+            "question": "A nurse notices the baby's neck is excessively flexed during KMC. What is the risk?",
+            "options": {
+                "A": "Airway obstruction",
+                "B": "Increased weight",
+                "C": "Hyperglycaemia",
+                "D": "Increased haemoglobin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "KMC-040",
+            "question": "A mother asks why KMC is encouraged for her low-birth-weight baby. What is the best explanation?",
+            "options": {
+                "A": "It prevents all diseases",
+                "B": "It supports warmth, feeding, bonding and survival",
+                "C": "It replaces all medical treatment",
+                "D": "It prevents the need for follow-up"
+            },
+            "answer": "B"
+        }
+    ]
+}

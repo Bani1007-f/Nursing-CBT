@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Transient tachypnea of the newborn",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "TTOTN-001",
+            "question": "TTN stands for:",
+            "options": {
+                "A": "Temporary thoracic necrosis",
+                "B": "Transient tachypnea of the newborn",
+                "C": "Terminal tachycardia of neonates",
+                "D": "Transient tissue necrosis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TTOTN-002",
+            "question": "TTN is mainly associated with:",
+            "options": {
+                "A": "Retention of lung fluid",
+                "B": "Destruction of red blood cells",
+                "C": "Reduced fetal growth",
+                "D": "Excessive birth weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-003",
+            "question": "TTN is described in the notes as:",
+            "options": {
+                "A": "Severe pulmonary infection",
+                "B": "Mild respiratory distress",
+                "C": "Congenital heart disease",
+                "D": "Severe birth trauma"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TTOTN-004",
+            "question": "TTN usually occurs:",
+            "options": {
+                "A": "Several weeks after birth",
+                "B": "Within a few hours of birth",
+                "C": "After six months",
+                "D": "During adolescence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TTOTN-005",
+            "question": "TTN usually resolves by:",
+            "options": {
+                "A": "12 hours",
+                "B": "24 hours",
+                "C": "72 hours",
+                "D": "7 days"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TTOTN-006",
+            "question": "Another description of TTN in the notes is:",
+            "options": {
+                "A": "Transient pulmonary oedema",
+                "B": "Permanent lung damage",
+                "C": "Neonatal pneumonia",
+                "D": "Pulmonary haemorrhage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-007",
+            "question": "Which of the following is a predisposing factor for TTN?",
+            "options": {
+                "A": "Caesarean birth",
+                "B": "Maternal anaemia alone",
+                "C": "Placental abruption",
+                "D": "Rh incompatibility"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-008",
+            "question": "Which maternal medication-related factor is associated with TTN?",
+            "options": {
+                "A": "Sedation",
+                "B": "Iron supplementation",
+                "C": "Vitamin K",
+                "D": "Folic acid"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-009",
+            "question": "Which labour-related factor predisposes a newborn to TTN?",
+            "options": {
+                "A": "Prolonged labour",
+                "B": "Short labour only",
+                "C": "Early breastfeeding",
+                "D": "Normal labour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-010",
+            "question": "Which fetal condition is listed as a predisposing factor for TTN?",
+            "options": {
+                "A": "Fetal macrosomia",
+                "B": "Microcephaly",
+                "C": "IUGR",
+                "D": "Congenital anaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-011",
+            "question": "During fetal life, the lungs are filled with:",
+            "options": {
+                "A": "Air",
+                "B": "Serous fluid",
+                "C": "Blood",
+                "D": "Amniotic membrane"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TTOTN-012",
+            "question": "During fetal life, gas exchange occurs mainly through the:",
+            "options": {
+                "A": "Lungs",
+                "B": "Placenta",
+                "C": "Kidneys",
+                "D": "Skin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TTOTN-013",
+            "question": "At birth, the fluid in the lungs must be removed and replaced with:",
+            "options": {
+                "A": "Blood",
+                "B": "Air",
+                "C": "Mucus",
+                "D": "Amniotic fluid"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TTOTN-014",
+            "question": "Passage through the birth canal helps remove lung fluid through:",
+            "options": {
+                "A": "Compression of the thorax",
+                "B": "Increased renal filtration",
+                "C": "Increased heart rate",
+                "D": "Reduced pulmonary circulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-015",
+            "question": "Which process removes the remaining lung fluid after birth?",
+            "options": {
+                "A": "Pulmonary circulation and lymphatic drainage",
+                "B": "Gastric emptying",
+                "C": "Renal excretion alone",
+                "D": "Increased sweating"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-016",
+            "question": "TTN occurs when lung fluid is:",
+            "options": {
+                "A": "Removed too rapidly",
+                "B": "Removed slowly or incompletely",
+                "C": "Completely absent before birth",
+                "D": "Replaced by blood"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TTOTN-017",
+            "question": "Which of the following is a manifestation of TTN?",
+            "options": {
+                "A": "Tachypnea",
+                "B": "Severe bradycardia only",
+                "C": "Abdominal distension",
+                "D": "Convulsions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-018",
+            "question": "Expiratory grunting in a newborn with TTN is a sign of:",
+            "options": {
+                "A": "Respiratory distress",
+                "B": "Normal digestion",
+                "C": "Hypoglycaemia",
+                "D": "Anaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-019",
+            "question": "Which of the following may be observed in a newborn with TTN?",
+            "options": {
+                "A": "Nasal flaring",
+                "B": "Increased appetite",
+                "C": "Excessive urination",
+                "D": "Normal respiratory effort without distress"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-020",
+            "question": "Retractions in a newborn with TTN indicate:",
+            "options": {
+                "A": "Increased work of breathing",
+                "B": "Normal respiratory adaptation",
+                "C": "Improved oxygenation",
+                "D": "Normal feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-021",
+            "question": "The respiratory rate in TTN may reach:",
+            "options": {
+                "A": "40–60 breaths/minute",
+                "B": "60–80 breaths/minute",
+                "C": "100–140 breaths/minute",
+                "D": "150–180 breaths/minute"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TTOTN-022",
+            "question": "Which colour change may occur in TTN?",
+            "options": {
+                "A": "Mild cyanosis",
+                "B": "Yellow discoloration only",
+                "C": "Green discoloration",
+                "D": "Complete absence of skin colour changes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-023",
+            "question": "TTN may have manifestations similar to:",
+            "options": {
+                "A": "Respiratory distress syndrome and pneumonia",
+                "B": "Haemolytic disease and IUGR",
+                "C": "Macrosomia and hypoglycaemia",
+                "D": "Neonatal jaundice and anaemia only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-024",
+            "question": "The feature that helps distinguish TTN in the notes is that symptoms rarely last beyond:",
+            "options": {
+                "A": "24 hours",
+                "B": "48 hours",
+                "C": "72 hours",
+                "D": "14 days"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TTOTN-025",
+            "question": "The main focus of nursing management of TTN is:",
+            "options": {
+                "A": "Adequate oxygenation",
+                "B": "Increasing birth weight",
+                "C": "Preventing haemolysis",
+                "D": "Treating jaundice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-026",
+            "question": "During TTN, IV fluids or gavage feeding may be provided until:",
+            "options": {
+                "A": "The respiratory rate decreases enough to allow safe oral feeding",
+                "B": "The infant develops jaundice",
+                "C": "The infant reaches one month",
+                "D": "The respiratory rate increases"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-027",
+            "question": "Supplemental oxygen may be administered through:",
+            "options": {
+                "A": "Nasal cannula or oxygen mask",
+                "B": "Feeding tube only",
+                "C": "Urinary catheter",
+                "D": "Intramuscular injection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-028",
+            "question": "A neutral thermal environment is maintained to:",
+            "options": {
+                "A": "Minimize oxygen demand",
+                "B": "Increase respiratory distress",
+                "C": "Increase fluid retention",
+                "D": "Prevent breastfeeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-029",
+            "question": "As TTN resolves, the respiratory rate declines to:",
+            "options": {
+                "A": "100 breaths/minute or less",
+                "B": "80 breaths/minute or less",
+                "C": "60 breaths/minute or less",
+                "D": "30 breaths/minute or less"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TTOTN-030",
+            "question": "Which nursing intervention supports parents during TTN?",
+            "options": {
+                "A": "Providing reassurance and progress reports",
+                "B": "Avoiding communication",
+                "C": "Separating parents from the newborn",
+                "D": "Withholding information"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-031",
+            "question": "A newborn develops rapid breathing a few hours after birth. The nurse suspects retained lung fluid. Which condition is most likely?",
+            "options": {
+                "A": "TTN",
+                "B": "IUGR",
+                "C": "Haemolytic disease",
+                "D": "Macrosomia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-032",
+            "question": "A newborn delivered by caesarean section develops respiratory distress shortly after birth. Which predisposing factor is present?",
+            "options": {
+                "A": "Caesarean birth",
+                "B": "Maternal anaemia",
+                "C": "Rh incompatibility",
+                "D": "Congenital infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-033",
+            "question": "A newborn with TTN has a respiratory rate of 120 breaths per minute. This finding is:",
+            "options": {
+                "A": "Below the expected range",
+                "B": "Within the normal range",
+                "C": "Within the range described for TTN",
+                "D": "Evidence of recovery"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TTOTN-034",
+            "question": "A newborn with TTN has nasal flaring, grunting and chest retractions. These findings suggest:",
+            "options": {
+                "A": "Respiratory distress",
+                "B": "Normal transition",
+                "C": "Haemolysis",
+                "D": "Hypoglycaemia alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-035",
+            "question": "A newborn with TTN is unable to feed safely because of rapid breathing. What should the nurse anticipate?",
+            "options": {
+                "A": "IV fluids and/or gavage feeding",
+                "B": "Immediate unrestricted oral feeding",
+                "C": "Withholding all fluids permanently",
+                "D": "Immediate discharge"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-036",
+            "question": "A newborn with TTN requires oxygen. Which intervention is appropriate?",
+            "options": {
+                "A": "Administer supplemental oxygen as prescribed",
+                "B": "Restrict oxygen completely",
+                "C": "Give oral antibiotics automatically",
+                "D": "Begin exchange transfusion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-037",
+            "question": "A newborn's respiratory distress is improving, and the respiratory rate has fallen to 58 breaths per minute. This suggests:",
+            "options": {
+                "A": "Resolution of TTN",
+                "B": "Worsening TTN",
+                "C": "Severe haemolysis",
+                "D": "Development of IUGR"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-038",
+            "question": "A nurse cares for a newborn with TTN. Why should unnecessary stimulation be minimized?",
+            "options": {
+                "A": "To reduce oxygen demand",
+                "B": "To increase respiratory rate",
+                "C": "To promote fluid retention",
+                "D": "To increase metabolic activity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-039",
+            "question": "A mother is worried because her newborn is receiving oxygen for TTN. Which response is most appropriate?",
+            "options": {
+                "A": "Explain the condition and provide progress updates",
+                "B": "Tell her not to ask questions",
+                "C": "Avoid discussing the newborn's condition",
+                "D": "Tell her the condition is permanent"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TTOTN-040",
+            "question": "A newborn continues to have respiratory symptoms beyond 72 hours. What should the nurse recognize?",
+            "options": {
+                "A": "This is longer than the usual course described for TTN and needs reassessment",
+                "B": "This is always normal TTN",
+                "C": "The newborn is fully recovered",
+                "D": "Feeding should be stopped permanently"
+            },
+            "answer": "A"
+        }
+    ]
+}

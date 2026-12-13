@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Incubator Use",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "IU-001",
+            "question": "What is a neonatal incubator?",
+            "options": {
+                "A": "A feeding device",
+                "B": "A temperature-controlled enclosed environment for newborns",
+                "C": "A surgical instrument",
+                "D": "A respiratory suction device"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-002",
+            "question": "What is the primary purpose of an incubator?",
+            "options": {
+                "A": "To increase feeding frequency",
+                "B": "To maintain the baby's body temperature",
+                "C": "To increase bilirubin",
+                "D": "To prevent all infections"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-003",
+            "question": "Which babies commonly require incubator care?",
+            "options": {
+                "A": "Only post-term babies",
+                "B": "Premature and low-birth-weight babies",
+                "C": "Only babies above 4 kg",
+                "D": "Only babies with cleft palate"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-004",
+            "question": "Which type of incubator has an enclosed transparent chamber?",
+            "options": {
+                "A": "Closed incubator",
+                "B": "Radiant warmer",
+                "C": "Oxygen hood",
+                "D": "Open cot"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IU-005",
+            "question": "Which device provides heat through an overhead source?",
+            "options": {
+                "A": "Closed incubator",
+                "B": "Radiant warmer",
+                "C": "Feeding pump",
+                "D": "Suction machine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-006",
+            "question": "Which incubator is specifically designed for transporting newborns?",
+            "options": {
+                "A": "Air-controlled incubator",
+                "B": "Transport incubator",
+                "C": "Standard cot",
+                "D": "Phototherapy unit"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-007",
+            "question": "What does a servo-controlled incubator use to regulate heat?",
+            "options": {
+                "A": "Blood pressure cuff",
+                "B": "Skin temperature probe",
+                "C": "Feeding tube",
+                "D": "Stethoscope"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-008",
+            "question": "An air-controlled incubator regulates:",
+            "options": {
+                "A": "The baby's blood glucose",
+                "B": "The incubator air temperature",
+                "C": "The baby's haemoglobin",
+                "D": "The baby's bilirubin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-009",
+            "question": "What is the normal neonatal temperature range?",
+            "options": {
+                "A": "34.0–35.0°C",
+                "B": "36.5–37.5°C",
+                "C": "38.0–39.0°C",
+                "D": "39.0–40.0°C"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-010",
+            "question": "Neonatal hypothermia is generally defined as a temperature below:",
+            "options": {
+                "A": "38°C",
+                "B": "37.5°C",
+                "C": "36.5°C",
+                "D": "35°C only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IU-011",
+            "question": "Mild neonatal hypothermia is classified as:",
+            "options": {
+                "A": "36.0–36.4°C",
+                "B": "32.0–35.9°C",
+                "C": "Below 30°C",
+                "D": "38.0–39.0°C"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IU-012",
+            "question": "Moderate neonatal hypothermia is approximately:",
+            "options": {
+                "A": "36.5–37.5°C",
+                "B": "32.0–35.9°C",
+                "C": "37.6–38.0°C",
+                "D": "Above 39°C"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-013",
+            "question": "Severe neonatal hypothermia occurs below:",
+            "options": {
+                "A": "36.5°C",
+                "B": "35°C",
+                "C": "34°C",
+                "D": "32°C"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "IU-014",
+            "question": "Which is a major mechanism of heat loss in newborns?",
+            "options": {
+                "A": "Evaporation",
+                "B": "Digestion",
+                "C": "Blood clotting",
+                "D": "Bilirubin conjugation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IU-015",
+            "question": "Heat loss from a wet newborn's skin is called:",
+            "options": {
+                "A": "Radiation",
+                "B": "Evaporation",
+                "C": "Conduction",
+                "D": "Convection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-016",
+            "question": "Heat loss when a baby touches a cold surface is called:",
+            "options": {
+                "A": "Conduction",
+                "B": "Radiation",
+                "C": "Evaporation",
+                "D": "Metabolism"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IU-017",
+            "question": "Heat loss to nearby cold objects without direct contact is called:",
+            "options": {
+                "A": "Convection",
+                "B": "Radiation",
+                "C": "Conduction",
+                "D": "Evaporation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-018",
+            "question": "Heat loss through moving air is called:",
+            "options": {
+                "A": "Convection",
+                "B": "Conduction",
+                "C": "Radiation",
+                "D": "Evaporation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IU-019",
+            "question": "Why are premature babies more susceptible to hypothermia?",
+            "options": {
+                "A": "Thick subcutaneous fat",
+                "B": "Immature thermoregulation and limited fat stores",
+                "C": "Increased muscle mass",
+                "D": "Increased heat production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-020",
+            "question": "What is the recommended normal axillary temperature range for a newborn?",
+            "options": {
+                "A": "34–35°C",
+                "B": "36.5–37.5°C",
+                "C": "38–39°C",
+                "D": "40–41°C"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-021",
+            "question": "What is the purpose of humidity control in an incubator?",
+            "options": {
+                "A": "To increase feeding",
+                "B": "To reduce excessive water loss through immature skin",
+                "C": "To increase RBC production",
+                "D": "To prevent all respiratory infections"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-022",
+            "question": "Which is a possible consequence of neonatal hypothermia?",
+            "options": {
+                "A": "Hypoglycaemia",
+                "B": "Hyperactivity",
+                "C": "Increased bone growth",
+                "D": "Hypercalcaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IU-023",
+            "question": "What may happen to oxygen consumption during cold stress?",
+            "options": {
+                "A": "It decreases completely",
+                "B": "It increases",
+                "C": "It remains zero",
+                "D": "It stops"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-024",
+            "question": "What should be done before placing a baby in an incubator?",
+            "options": {
+                "A": "Leave it cold",
+                "B": "Check cleanliness, function and prescribed settings",
+                "C": "Switch off the power",
+                "D": "Remove all monitoring equipment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-025",
+            "question": "Why should incubator access ports be opened only when necessary?",
+            "options": {
+                "A": "To increase bilirubin",
+                "B": "To minimise heat and humidity loss",
+                "C": "To prevent feeding",
+                "D": "To increase oxygen consumption"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-026",
+            "question": "Which is an important nursing responsibility during incubator care?",
+            "options": {
+                "A": "Ignoring temperature readings",
+                "B": "Regularly monitoring the baby's temperature",
+                "C": "Feeding without prescription",
+                "D": "Leaving the baby unattended"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-027",
+            "question": "What is a major risk of an incorrectly positioned skin temperature probe?",
+            "options": {
+                "A": "Incorrect temperature regulation",
+                "B": "Increased haemoglobin",
+                "C": "Increased weight",
+                "D": "Improved immunity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IU-028",
+            "question": "Which environmental condition can increase neonatal heat loss?",
+            "options": {
+                "A": "Warm blankets",
+                "B": "Cold drafts",
+                "C": "Appropriate clothing",
+                "D": "Skin-to-skin contact"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-029",
+            "question": "Why must incubators be cleaned according to hospital protocol?",
+            "options": {
+                "A": "To increase temperature",
+                "B": "To reduce infection transmission",
+                "C": "To increase humidity",
+                "D": "To improve feeding reflexes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-030",
+            "question": "Which condition may occur when a baby becomes excessively hot?",
+            "options": {
+                "A": "Hyperthermia",
+                "B": "Hypothermia",
+                "C": "Anaemia",
+                "D": "Hypocalcaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IU-031",
+            "question": "A premature baby has a temperature of 35.8°C. How should this be classified?",
+            "options": {
+                "A": "Normal",
+                "B": "Mild hypothermia",
+                "C": "Moderate hypothermia",
+                "D": "Hyperthermia"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IU-032",
+            "question": "A newborn is placed in a cold incubator. What is the most likely immediate risk?",
+            "options": {
+                "A": "Hyperglycaemia",
+                "B": "Hypothermia",
+                "C": "Polycythaemia",
+                "D": "Hypercalcaemia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-033",
+            "question": "A nurse notices that the incubator temperature is normal but the baby's temperature is 38°C. What should the nurse do?",
+            "options": {
+                "A": "Ignore the finding",
+                "B": "Assess the baby, probe and environmental settings, and report the abnormality",
+                "C": "Increase the incubator temperature",
+                "D": "Stop all monitoring"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IU-034",
+            "question": "A premature baby develops hypoglycaemia after prolonged cold stress. What explains this?",
+            "options": {
+                "A": "Increased glucose consumption during heat production",
+                "B": "Reduced oxygen consumption",
+                "C": "Increased insulin production alone",
+                "D": "Increased calcium absorption"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IU-035",
+            "question": "A nurse needs to perform a procedure on a newborn requiring easy access. Which equipment may be most appropriate?",
+            "options": {
+                "A": "Radiant warmer",
+                "B": "Closed incubator only",
+                "C": "Feeding tube",
+                "D": "Phototherapy eye shield"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IU-036",
+            "question": "A newborn is being transferred between hospitals. Which equipment should be considered?",
+            "options": {
+                "A": "Transport incubator",
+                "B": "Standard cot without thermal support",
+                "C": "Ordinary blanket alone",
+                "D": "Feeding pump"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IU-037",
+            "question": "The skin probe becomes detached during servo-controlled incubator care. What is the concern?",
+            "options": {
+                "A": "Incorrect heat regulation",
+                "B": "Increased bilirubin conjugation",
+                "C": "Increased milk production",
+                "D": "Increased platelet count"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IU-038",
+            "question": "A premature infant develops dry skin and excessive water loss. Which incubator feature may help?",
+            "options": {
+                "A": "Humidity control",
+                "B": "Increased noise",
+                "C": "Bright lighting",
+                "D": "Reduced temperature monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IU-039",
+            "question": "A nurse notices that a newborn is cold, lethargic and feeding poorly. What is the priority?",
+            "options": {
+                "A": "Assess temperature and stabilise the baby's thermal environment",
+                "B": "Give cold water",
+                "C": "Remove all blankets",
+                "D": "Delay assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IU-040",
+            "question": "A baby is stable and the mother wishes to participate in thermal care. Which intervention may be encouraged when appropriate?",
+            "options": {
+                "A": "Kangaroo Mother Care",
+                "B": "Complete isolation from the mother",
+                "C": "Frequent unnecessary bathing",
+                "D": "Unsupervised cold exposure"
+            },
+            "answer": "A"
+        }
+    ]
+}

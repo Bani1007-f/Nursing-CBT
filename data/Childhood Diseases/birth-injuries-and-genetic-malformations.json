@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Birth Injuries and Genetic Malformations",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "BIAGM-001",
+            "question": "What is a birth injury?",
+            "options": {
+                "A": "An injury sustained by a newborn during pregnancy or delivery",
+                "B": "An infection acquired after birth",
+                "C": "A hereditary disease",
+                "D": "A nutritional deficiency"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIAGM-002",
+            "question": "Which of the following increases the risk of birth injury?",
+            "options": {
+                "A": "Normal labour",
+                "B": "Macrosomia",
+                "C": "Early breastfeeding",
+                "D": "Normal fetal presentation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-003",
+            "question": "Caput succedaneum is caused by:",
+            "options": {
+                "A": "Bleeding beneath the periosteum",
+                "B": "Oedema of the scalp tissues",
+                "C": "Infection of the skull",
+                "D": "Fracture of the skull"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-004",
+            "question": "Which feature distinguishes caput succedaneum?",
+            "options": {
+                "A": "It does not cross suture lines",
+                "B": "It crosses suture lines",
+                "C": "It always causes shock",
+                "D": "It appears several weeks after birth"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-005",
+            "question": "Cephalohaematoma is the collection of blood:",
+            "options": {
+                "A": "Beneath the periosteum",
+                "B": "Within the brain ventricles",
+                "C": "Beneath the skin of the abdomen",
+                "D": "Inside the lungs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIAGM-006",
+            "question": "Which statement about cephalohaematoma is correct?",
+            "options": {
+                "A": "It crosses suture lines",
+                "B": "It does not cross suture lines",
+                "C": "It is always present before delivery",
+                "D": "It disappears within minutes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-007",
+            "question": "Which scalp injury is most likely to cause severe blood loss?",
+            "options": {
+                "A": "Milia",
+                "B": "Caput succedaneum",
+                "C": "Subgaleal haemorrhage",
+                "D": "Nevus simplex"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIAGM-008",
+            "question": "Subgaleal haemorrhage involves bleeding:",
+            "options": {
+                "A": "Beneath the galea aponeurotica",
+                "B": "Beneath the periosteum only",
+                "C": "Inside the mouth",
+                "D": "Within the umbilical cord"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIAGM-009",
+            "question": "Which birth injury is most commonly associated with shoulder dystocia?",
+            "options": {
+                "A": "Clavicle fracture",
+                "B": "Hydrocele",
+                "C": "Cleft palate",
+                "D": "Umbilical hernia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIAGM-010",
+            "question": "A common sign of clavicle fracture in a newborn is:",
+            "options": {
+                "A": "Excessive crying only during feeding",
+                "B": "Reduced movement of the affected arm",
+                "C": "Increased movement of both legs",
+                "D": "Yellow discoloration of the skin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-011",
+            "question": "Erb's palsy usually involves which nerve roots?",
+            "options": {
+                "A": "C1–C2",
+                "B": "C5–C6",
+                "C": "C8–T1",
+                "D": "L1–L2"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-012",
+            "question": "Erb's palsy commonly produces which appearance?",
+            "options": {
+                "A": "Waiter's tip position",
+                "B": "Clubfoot position",
+                "C": "Frog-leg position",
+                "D": "Fixed neck rotation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIAGM-013",
+            "question": "Klumpke's palsy mainly affects the:",
+            "options": {
+                "A": "Shoulder",
+                "B": "Hand and wrist",
+                "C": "Hip",
+                "D": "Lower leg"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-014",
+            "question": "Klumpke's palsy involves which nerve roots?",
+            "options": {
+                "A": "C5–C6",
+                "B": "C3–C4",
+                "C": "C8–T1",
+                "D": "L4–L5"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIAGM-015",
+            "question": "Facial nerve palsy in a newborn may cause:",
+            "options": {
+                "A": "Unequal facial movement during crying",
+                "B": "Bilateral clubfoot",
+                "C": "Enlarged abdomen",
+                "D": "Excessive urination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIAGM-016",
+            "question": "Which finding may suggest intracranial birth injury?",
+            "options": {
+                "A": "Normal sucking",
+                "B": "Seizures",
+                "C": "Normal breathing",
+                "D": "Pink skin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-017",
+            "question": "Which of the following is a warning sign of possible neonatal intracranial injury?",
+            "options": {
+                "A": "Strong rooting reflex",
+                "B": "Bulging fontanelle",
+                "C": "Normal muscle tone",
+                "D": "Regular feeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-018",
+            "question": "A congenital abnormality is one that:",
+            "options": {
+                "A": "Is always inherited from the father",
+                "B": "Is present at birth, although it may be detected later",
+                "C": "Develops only during adolescence",
+                "D": "Is always caused by infection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-019",
+            "question": "A genetic disorder results from abnormalities involving:",
+            "options": {
+                "A": "Genes or chromosomes",
+                "B": "Feeding technique only",
+                "C": "Birth temperature only",
+                "D": "Newborn bathing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIAGM-020",
+            "question": "Down syndrome is usually associated with:",
+            "options": {
+                "A": "Trisomy 13",
+                "B": "Trisomy 18",
+                "C": "Trisomy 21",
+                "D": "Monosomy X"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "BIAGM-021",
+            "question": "Edwards syndrome is caused by:",
+            "options": {
+                "A": "Trisomy 21",
+                "B": "Trisomy 18",
+                "C": "Trisomy 13",
+                "D": "Trisomy 16"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-022",
+            "question": "Patau syndrome is associated with:",
+            "options": {
+                "A": "Trisomy 13",
+                "B": "Trisomy 18",
+                "C": "Trisomy 21",
+                "D": "Turner syndrome"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIAGM-023",
+            "question": "Sickle cell disease is an example of a:",
+            "options": {
+                "A": "Single-gene disorder",
+                "B": "Birth injury",
+                "C": "Skin infection",
+                "D": "Nutritional disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIAGM-024",
+            "question": "Which of the following is a neural tube defect?",
+            "options": {
+                "A": "Spina bifida",
+                "B": "Hydrocele",
+                "C": "Caput succedaneum",
+                "D": "Cephalohaematoma"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIAGM-025",
+            "question": "Myelomeningocele involves protrusion of:",
+            "options": {
+                "A": "Skin and fat only",
+                "B": "Meninges and spinal cord tissue",
+                "C": "The stomach",
+                "D": "The lungs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-026",
+            "question": "Cleft palate is a congenital abnormality involving failure of proper development of the:",
+            "options": {
+                "A": "Palate",
+                "B": "Femur",
+                "C": "Kidney",
+                "D": "Liver"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIAGM-027",
+            "question": "Which maternal factor increases the risk of neural tube defects?",
+            "options": {
+                "A": "Adequate folic acid intake",
+                "B": "Folate deficiency",
+                "C": "Regular antenatal care",
+                "D": "Balanced nutrition"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-028",
+            "question": "Maternal alcohol exposure during pregnancy can cause:",
+            "options": {
+                "A": "Fetal alcohol spectrum disorders",
+                "B": "Cephalohaematoma only",
+                "C": "Caput succedaneum only",
+                "D": "Neonatal hydrocele"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIAGM-029",
+            "question": "Which of the following is an example of a chromosomal disorder?",
+            "options": {
+                "A": "Down syndrome",
+                "B": "Clavicle fracture",
+                "C": "Facial nerve injury",
+                "D": "Caput succedaneum"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIAGM-030",
+            "question": "A major nursing responsibility when caring for a newborn with a birth injury is to:",
+            "options": {
+                "A": "Ignore abnormal findings",
+                "B": "Assess, document and report abnormalities",
+                "C": "Massage all injured areas",
+                "D": "Delay referral until discharge"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-031",
+            "question": "Why is subgaleal haemorrhage considered more dangerous than caput succedaneum?",
+            "options": {
+                "A": "It causes permanent skin pigmentation",
+                "B": "It can involve significant blood loss and hypovolaemic shock",
+                "C": "It always causes bone deformity",
+                "D": "It prevents the baby from passing stool"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-032",
+            "question": "Why should a newborn with cephalohaematoma be monitored for jaundice?",
+            "options": {
+                "A": "Blood breakdown increases bilirubin production",
+                "B": "The injury prevents the liver from developing",
+                "C": "The baby cannot produce urine",
+                "D": "It causes excessive oxygen production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIAGM-033",
+            "question": "Why should an exposed myelomeningocele sac be protected with a sterile, moist dressing?",
+            "options": {
+                "A": "To increase pressure on the spinal cord",
+                "B": "To prevent drying, injury and infection",
+                "C": "To make the sac disappear immediately",
+                "D": "To encourage the baby to crawl"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-034",
+            "question": "Why is it important to distinguish congenital abnormalities from birth injuries?",
+            "options": {
+                "A": "They always require the same treatment",
+                "B": "Their causes, assessment and management may differ",
+                "C": "Congenital abnormalities always heal faster",
+                "D": "Birth injuries are always inherited"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-035",
+            "question": "Why should parents of a newborn with a congenital malformation receive emotional support?",
+            "options": {
+                "A": "To make them responsible for the condition",
+                "B": "To reduce distress and support informed care decisions",
+                "C": "To discourage them from asking questions",
+                "D": "To avoid explaining the baby's condition"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-036",
+            "question": "A newborn has soft swelling over the scalp that crosses the suture lines immediately after delivery. What is the most likely condition?",
+            "options": {
+                "A": "Cephalohaematoma",
+                "B": "Caput succedaneum",
+                "C": "Subgaleal haemorrhage",
+                "D": "Hydrocephalus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-037",
+            "question": "A newborn develops a firm swelling over one parietal bone that does not cross suture lines. What is the likely diagnosis?",
+            "options": {
+                "A": "Caput succedaneum",
+                "B": "Cephalohaematoma",
+                "C": "Subgaleal haemorrhage",
+                "D": "Scalp infection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-038",
+            "question": "Following a difficult delivery, a newborn develops diffuse boggy scalp swelling, pallor and increasing heart rate. What should the nurse suspect?",
+            "options": {
+                "A": "Milia",
+                "B": "Subgaleal haemorrhage",
+                "C": "Nevus simplex",
+                "D": "Simple caput succedaneum"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "BIAGM-039",
+            "question": "After shoulder dystocia, a newborn's right arm hangs limp with the shoulder internally rotated and the elbow extended. Which injury is most likely?",
+            "options": {
+                "A": "Erb's palsy",
+                "B": "Klumpke's palsy",
+                "C": "Facial nerve palsy",
+                "D": "Femoral fracture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "BIAGM-040",
+            "question": "A newborn is delivered with an open spinal sac containing neural tissue. What is the nurse's priority?",
+            "options": {
+                "A": "Apply pressure to the sac",
+                "B": "Protect the sac with a sterile moist dressing and arrange urgent specialist care",
+                "C": "Massage the sac gently",
+                "D": "Place the baby directly on the sac"
+            },
+            "answer": "B"
+        }
+    ]
+}

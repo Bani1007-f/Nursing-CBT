@@ -1,0 +1,229 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Hepatic Adaptation",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "HA-001",
+            "question": "Which of the following is an important function of the liver?",
+            "options": {
+                "A": "Maintenance of blood glucose levels",
+                "B": "Production of surfactant",
+                "C": "Gas exchange",
+                "D": "Urine storage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-002",
+            "question": "Which substance is stored in the liver?",
+            "options": {
+                "A": "Iron",
+                "B": "Oxygen",
+                "C": "Carbon dioxide",
+                "D": "Urine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-003",
+            "question": "Which liver function is important in preventing excessive bleeding?",
+            "options": {
+                "A": "Production of clotting factors",
+                "B": "Production of surfactant",
+                "C": "Production of insulin",
+                "D": "Production of urine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-004",
+            "question": "What is the main source of bilirubin in the newborn?",
+            "options": {
+                "A": "Breakdown of red blood cells",
+                "B": "Breakdown of white blood cells",
+                "C": "Digestion of breast milk",
+                "D": "Breakdown of platelets only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-005",
+            "question": "What is unconjugated bilirubin?",
+            "options": {
+                "A": "Bilirubin before it is conjugated by the liver",
+                "B": "Bilirubin already excreted in stool",
+                "C": "Bilirubin converted into urobilinogen",
+                "D": "Bilirubin found only in urine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-006",
+            "question": "Which characteristic describes unconjugated bilirubin?",
+            "options": {
+                "A": "It is water-insoluble",
+                "B": "It is highly water-soluble",
+                "C": "It is always excreted directly in urine",
+                "D": "It is a clotting factor"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-007",
+            "question": "Which protein transports unconjugated bilirubin in the blood?",
+            "options": {
+                "A": "Albumin",
+                "B": "Insulin",
+                "C": "Fibrinogen",
+                "D": "Haemoglobin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-008",
+            "question": "Which enzyme is responsible for conjugating bilirubin in the liver?",
+            "options": {
+                "A": "UDP-glucuronosyltransferase (UGT1A1)",
+                "B": "Amylase",
+                "C": "Lactase",
+                "D": "Pepsin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-009",
+            "question": "What happens to bilirubin after conjugation?",
+            "options": {
+                "A": "It becomes water-soluble and is excreted into bile",
+                "B": "It becomes insoluble",
+                "C": "It returns to red blood cells",
+                "D": "It becomes haemoglobin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-010",
+            "question": "Which pigment is responsible for the yellow colour of neonatal jaundice?",
+            "options": {
+                "A": "Bilirubin",
+                "B": "Albumin",
+                "C": "Insulin",
+                "D": "Iron"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-011",
+            "question": "What is hyperbilirubinaemia?",
+            "options": {
+                "A": "Increased bilirubin concentration in the blood",
+                "B": "Reduced blood glucose",
+                "C": "Increased haemoglobin",
+                "D": "Reduced albumin only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-012",
+            "question": "Which form of bilirubin can cross into the brain and cause neurotoxicity when present in excessive free concentrations?",
+            "options": {
+                "A": "Unconjugated bilirubin",
+                "B": "Conjugated bilirubin",
+                "C": "Bilirubin already excreted in stool",
+                "D": "Urobilinogen only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-013",
+            "question": "What is kernicterus?",
+            "options": {
+                "A": "Chronic neurological injury resulting from bilirubin toxicity",
+                "B": "A type of respiratory infection",
+                "C": "A kidney disorder",
+                "D": "A congenital heart defect"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-014",
+            "question": "Which condition can reduce bilirubin binding to albumin?",
+            "options": {
+                "A": "Acidosis",
+                "B": "Normal hydration",
+                "C": "Effective feeding",
+                "D": "Normal temperature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-015",
+            "question": "What is enterohepatic circulation of bilirubin?",
+            "options": {
+                "A": "Reabsorption of bilirubin from the intestine back into the portal circulation and liver",
+                "B": "Direct removal of bilirubin through the lungs",
+                "C": "Production of bilirubin by the kidneys",
+                "D": "Storage of bilirubin in the heart"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-016",
+            "question": "Why does delayed passage of meconium increase the risk of jaundice?",
+            "options": {
+                "A": "It allows more bilirubin to remain in the intestine and be reabsorbed",
+                "B": "It increases bilirubin excretion",
+                "C": "It prevents red blood cell breakdown",
+                "D": "It increases albumin production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-017",
+            "question": "Which condition increases bilirubin production through increased red blood cell breakdown?",
+            "options": {
+                "A": "Cephalohaematoma",
+                "B": "Normal breastfeeding",
+                "C": "Normal urination",
+                "D": "Normal temperature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-018",
+            "question": "Why are premature newborns more likely to develop hyperbilirubinaemia?",
+            "options": {
+                "A": "Their liver conjugation system is immature",
+                "B": "Their liver is fully mature",
+                "C": "They produce no bilirubin",
+                "D": "Their red blood cells never break down"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-019",
+            "question": "A newborn develops jaundice within 12 hours of birth. What should the nurse suspect?",
+            "options": {
+                "A": "Possible pathological jaundice requiring urgent assessment",
+                "B": "Normal physiological jaundice",
+                "C": "Normal liver adaptation",
+                "D": "Normal feeding response"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-020",
+            "question": "A newborn with severe jaundice becomes lethargic, feeds poorly and develops an abnormal cry. What is the major concern?",
+            "options": {
+                "A": "Acute bilirubin encephalopathy",
+                "B": "Normal physiological jaundice",
+                "C": "Normal renal adaptation",
+                "D": "Normal gastrointestinal adaptation"
+            },
+            "answer": "A"
+        }
+    ]
+}

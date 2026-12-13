@@ -1,0 +1,1109 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Acyanotic Heart Defect",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "AHD-001",
+            "question": "Ventricular Septal Defect (VSD) is best described as:",
+            "options": {
+                "A": "An abnormal opening between the atria",
+                "B": "An abnormal opening between the ventricles",
+                "C": "Failure of the ductus arteriosus to close",
+                "D": "Narrowing of the pulmonary artery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-002",
+            "question": "VSD accounts for approximately what percentage of all congenital heart diseases according to the lecture?",
+            "options": {
+                "A": "0.1",
+                "B": "0.15",
+                "C": "0.25",
+                "D": "0.4"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AHD-003",
+            "question": "Which type of VSD is the most common?",
+            "options": {
+                "A": "Muscular VSD",
+                "B": "Sinus venosus VSD",
+                "C": "Perimembranous VSD",
+                "D": "Ostium secundum VSD"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AHD-004",
+            "question": "Perimembranous VSDs account for approximately what percentage of all VSDs?",
+            "options": {
+                "A": "0.25",
+                "B": "0.4",
+                "C": "0.5",
+                "D": "0.67"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "AHD-005",
+            "question": "The amount of blood flowing across a VSD primarily depends on:",
+            "options": {
+                "A": "Age and gender of the child",
+                "B": "Size of the defect and pulmonary vascular resistance",
+                "C": "Heart rate and body temperature",
+                "D": "Size of the aorta alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-006",
+            "question": "VSD may vary in size from:",
+            "options": {
+                "A": "A small pinhole to absence of the septum",
+                "B": "A small opening to complete absence of the atria",
+                "C": "Mild narrowing to complete obstruction of the aorta",
+                "D": "A small vessel to a large pulmonary artery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-007",
+            "question": "Absence of the ventricular septum may result in:",
+            "options": {
+                "A": "A common ventricle",
+                "B": "A common atrium",
+                "C": "Pulmonary stenosis",
+                "D": "Aortic coarctation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-008",
+            "question": "Which of the following congenital abnormalities may be associated with VSD?",
+            "options": {
+                "A": "Pulmonary stenosis",
+                "B": "Transposition of great vessels",
+                "C": "Coarctation of the aorta",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "AHD-009",
+            "question": "According to the lecture, approximately what percentage of VSDs may close spontaneously?",
+            "options": {
+                "A": "5%–10%",
+                "B": "10%–15%",
+                "C": "20%–60%",
+                "D": "70%–90%"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AHD-010",
+            "question": "Spontaneous closure of VSD is most likely to occur during:",
+            "options": {
+                "A": "The first year of life",
+                "B": "Adolescence",
+                "C": "Middle adulthood",
+                "D": "Old age"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-011",
+            "question": "Spontaneous closure is particularly likely in children with:",
+            "options": {
+                "A": "Large complex defects",
+                "B": "Small or moderate defects",
+                "C": "Multiple associated defects",
+                "D": "Severe pulmonary hypertension"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-012",
+            "question": "Why does blood flow from the left ventricle through a VSD?",
+            "options": {
+                "A": "The right ventricle has higher pressure",
+                "B": "The left ventricle has higher pressure",
+                "C": "The atria contract more strongly",
+                "D": "The pulmonary artery has no resistance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-013",
+            "question": "The systemic arterial circulation offers what in comparison with the pulmonary circulation?",
+            "options": {
+                "A": "Lower resistance",
+                "B": "Equal resistance",
+                "C": "Greater resistance",
+                "D": "No resistance"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AHD-014",
+            "question": "The left-to-right shunt in VSD results in increased blood volume being pumped into the:",
+            "options": {
+                "A": "Systemic veins",
+                "B": "Pulmonary circulation",
+                "C": "Coronary circulation only",
+                "D": "Hepatic circulation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-015",
+            "question": "Increased pulmonary blood flow in VSD may eventually result in:",
+            "options": {
+                "A": "Decreased pulmonary vascular resistance permanently",
+                "B": "Increased pulmonary vascular resistance",
+                "C": "Complete closure of the aorta",
+                "D": "Decreased systemic resistance only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-016",
+            "question": "Increased right ventricular pressure resulting from left-to-right shunting may cause:",
+            "options": {
+                "A": "Right ventricular hypertrophy",
+                "B": "Left atrial atrophy",
+                "C": "Aortic valve closure",
+                "D": "Pulmonary artery disappearance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-017",
+            "question": "If the right ventricle cannot accommodate the increased workload, which chamber may also enlarge?",
+            "options": {
+                "A": "Left atrium",
+                "B": "Right atrium",
+                "C": "Left ventricle only",
+                "D": "Aorta"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-018",
+            "question": "Large VSDs may be asymptomatic at birth primarily because:",
+            "options": {
+                "A": "The ventricular septum is still developing",
+                "B": "Pulmonary vascular resistance is normally elevated",
+                "C": "The aorta is temporarily closed",
+                "D": "The right ventricle is inactive"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-019",
+            "question": "Pulmonary vascular resistance normally decreases significantly during which period after birth?",
+            "options": {
+                "A": "First 6–8 weeks",
+                "B": "First 24 hours",
+                "C": "First 6 months only",
+                "D": "First 5 years"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-020",
+            "question": "A decrease in pulmonary vascular resistance in an infant with a large VSD causes:",
+            "options": {
+                "A": "Reduction in the shunt",
+                "B": "Increase in the left-to-right shunt",
+                "C": "Immediate closure of the defect",
+                "D": "Complete cessation of pulmonary blood flow"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-021",
+            "question": "Small VSDs with little shunting are often:",
+            "options": {
+                "A": "Associated with severe heart failure",
+                "B": "Asymptomatic but have a loud murmur",
+                "C": "Associated with cyanosis in every case",
+                "D": "Associated with severe pulmonary congestion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-022",
+            "question": "Moderate to large VSDs commonly result in:",
+            "options": {
+                "A": "Pulmonary over-circulation and heart failure",
+                "B": "Reduced pulmonary blood flow",
+                "C": "Complete absence of murmurs",
+                "D": "Decreased blood volume in the lungs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-023",
+            "question": "The typical murmur associated with VSD is:",
+            "options": {
+                "A": "Continuous machinery-like murmur",
+                "B": "Pansystolic murmur",
+                "C": "Fixed splitting of S2",
+                "D": "Early diastolic murmur only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-024",
+            "question": "A VSD pansystolic murmur is usually heard best at the:",
+            "options": {
+                "A": "Right upper sternal border",
+                "B": "Apex of the heart only",
+                "C": "Lower left sternal border",
+                "D": "Left infraclavicular region"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AHD-025",
+            "question": "A thrill in a patient with VSD refers to:",
+            "options": {
+                "A": "A visible skin discoloration",
+                "B": "A palpable vibration caused by turbulent blood flow",
+                "C": "A decrease in respiratory rate",
+                "D": "An abnormal body temperature"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-026",
+            "question": "A large VSD with increased blood flow across the mitral valve may produce which additional murmur?",
+            "options": {
+                "A": "Mid-diastolic murmur at the apex",
+                "B": "Continuous murmur at the neck",
+                "C": "Early systolic murmur at the right upper border",
+                "D": "Pericardial friction rub"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-027",
+            "question": "ECG findings in larger VSDs may demonstrate enlargement of the:",
+            "options": {
+                "A": "Right atrium and left atrium only",
+                "B": "Left atrium and left ventricle",
+                "C": "Right atrium and aorta only",
+                "D": "Pulmonary veins only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-028",
+            "question": "Which of the following may be seen on a chest X-ray in a patient with a large VSD?",
+            "options": {
+                "A": "Cardiomegaly and increased pulmonary blood flow",
+                "B": "Reduced pulmonary vascularity",
+                "C": "A completely normal pulmonary artery silhouette in every case",
+                "D": "Decreased heart size"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-029",
+            "question": "Initial medical treatment for moderate to large VSDs may include:",
+            "options": {
+                "A": "Antibiotics and anticoagulants only",
+                "B": "Diuretics, with or without digoxin, and afterload reduction",
+                "C": "Indomethacin and aspirin",
+                "D": "Insulin and corticosteroids"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-030",
+            "question": "During complete surgical repair of a large VSD, the opening is usually closed using:",
+            "options": {
+                "A": "A knitted Dacron patch",
+                "B": "A pulmonary artery stent",
+                "C": "An Amplatzer ductal coil",
+                "D": "A mitral valve prosthesis in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-031",
+            "question": "Atrial Septal Defect is an abnormal opening between the:",
+            "options": {
+                "A": "Two ventricles",
+                "B": "Aorta and pulmonary artery",
+                "C": "Two atria",
+                "D": "Right ventricle and pulmonary artery"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AHD-032",
+            "question": "ASD represents approximately what percentage of all congenital heart defects?",
+            "options": {
+                "A": "0.05",
+                "B": "0.1",
+                "C": "0.25",
+                "D": "0.4"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-033",
+            "question": "ASD develops during embryological development when:",
+            "options": {
+                "A": "The ductus arteriosus fails to close",
+                "B": "The atrial septum fails to grow properly or excessive tissue is reabsorbed",
+                "C": "The pulmonary artery becomes narrowed",
+                "D": "The ventricular septum becomes thickened"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-034",
+            "question": "Blood flows through an ASD from the:",
+            "options": {
+                "A": "Right atrium to left atrium",
+                "B": "Left atrium to right atrium",
+                "C": "Right ventricle to left ventricle",
+                "D": "Aorta to pulmonary artery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-035",
+            "question": "Which of the following correctly describes the three types of ASD discussed in the lecture?",
+            "options": {
+                "A": "Ostium primum, ostium secundum and sinus venosus",
+                "B": "Muscular, membranous and perimembranous",
+                "C": "Pulmonary, aortic and ventricular",
+                "D": "Complete, partial and ductal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-036",
+            "question": "Ostium primum ASD is located at the:",
+            "options": {
+                "A": "Centre of the atrial septum",
+                "B": "Upper part of the atrial septum near the superior vena cava",
+                "C": "Lower end of the septum near the endocardial cushions",
+                "D": "Junction of the aorta and pulmonary artery"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AHD-037",
+            "question": "Ostium primum ASD may be associated with abnormalities of which valve?",
+            "options": {
+                "A": "Pulmonary valve",
+                "B": "Aortic valve",
+                "C": "Mitral valve",
+                "D": "Tricuspid valve only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AHD-038",
+            "question": "Ostium primum ASD may form part of which congenital abnormality?",
+            "options": {
+                "A": "Complete atrioventricular canal defect",
+                "B": "Patent ductus arteriosus",
+                "C": "Isolated pulmonary stenosis",
+                "D": "Coarctation of the aorta"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-039",
+            "question": "Ostium secundum ASD is located:",
+            "options": {
+                "A": "At the lower end of the septum",
+                "B": "Near the centre of the septum",
+                "C": "Near the junction of the superior vena cava and right atrium",
+                "D": "Between the two ventricles"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-040",
+            "question": "Ostium secundum ASD occurs in the region of the:",
+            "options": {
+                "A": "Ductus arteriosus",
+                "B": "Foramen ovale",
+                "C": "Aortic valve",
+                "D": "Tricuspid valve"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-041",
+            "question": "Which type of ASD is the most common?",
+            "options": {
+                "A": "Ostium primum",
+                "B": "Ostium secundum",
+                "C": "Sinus venosus",
+                "D": "Complete atrioventricular canal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-042",
+            "question": "Sinus venosus defect is located near the junction of the:",
+            "options": {
+                "A": "Inferior vena cava and left atrium",
+                "B": "Aorta and pulmonary artery",
+                "C": "Superior vena cava and right atrium",
+                "D": "Left ventricle and aorta"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AHD-043",
+            "question": "Which type of ASD is the least common?",
+            "options": {
+                "A": "Ostium secundum",
+                "B": "Ostium primum",
+                "C": "Sinus venosus",
+                "D": "Muscular ASD"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AHD-044",
+            "question": "Sinus venosus ASD may be associated with:",
+            "options": {
+                "A": "Partial anomalous pulmonary venous return",
+                "B": "Patent ductus arteriosus in every case",
+                "C": "Ventricular septal absence",
+                "D": "Aortic valve stenosis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-045",
+            "question": "Which statement about the symptoms of ASD is correct?",
+            "options": {
+                "A": "All patients develop severe heart failure at birth",
+                "B": "Patients may remain asymptomatic",
+                "C": "All patients develop cyanosis immediately",
+                "D": "Symptoms are always present during infancy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-046",
+            "question": "A prominent right ventricular impulse in ASD may be palpated at the:",
+            "options": {
+                "A": "Right upper sternal border",
+                "B": "Left lower sternal border",
+                "C": "Left infraclavicular region only",
+                "D": "Right lower abdominal region"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-047",
+            "question": "The systolic murmur commonly associated with ASD is described as:",
+            "options": {
+                "A": "A loud pansystolic murmur",
+                "B": "A continuous machinery-like murmur",
+                "C": "A soft grade I or II systolic ejection murmur",
+                "D": "A pericardial friction rub"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AHD-048",
+            "question": "The systolic ejection murmur in ASD is commonly heard in the region of the:",
+            "options": {
+                "A": "Right ventricular outflow tract",
+                "B": "Left ventricular apex only",
+                "C": "Aortic arch",
+                "D": "Mitral valve only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-049",
+            "question": "Which heart sound abnormality is commonly associated with ASD?",
+            "options": {
+                "A": "Absent S1",
+                "B": "Fixed splitting of S2",
+                "C": "Continuous splitting of S1",
+                "D": "Loud single S2 in all patients"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-050",
+            "question": "Fixed splitting of S2 in ASD is related to:",
+            "options": {
+                "A": "Reduced blood flow through the pulmonary circulation",
+                "B": "Right ventricular volume overload and prolonged ejection into the pulmonary circuit",
+                "C": "Failure of the aortic valve to open",
+                "D": "Decreased right atrial blood volume"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-051",
+            "question": "A larger ASD shunt may produce which additional murmur?",
+            "options": {
+                "A": "Mid-diastolic murmur at the lower left sternal border",
+                "B": "Continuous murmur at the left infraclavicular area",
+                "C": "Pansystolic murmur at the apex",
+                "D": "Early diastolic murmur at the neck"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-052",
+            "question": "The mid-diastolic murmur in a large ASD results from increased blood flow across the:",
+            "options": {
+                "A": "Mitral valve",
+                "B": "Aortic valve",
+                "C": "Tricuspid valve",
+                "D": "Pulmonary valve"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AHD-053",
+            "question": "Patients with ASD are at risk of atrial dysrhythmias because of:",
+            "options": {
+                "A": "Reduced pulmonary blood flow",
+                "B": "Atrial enlargement and stretching of conduction fibres",
+                "C": "Closure of the foramen ovale",
+                "D": "Decreased blood volume in the right atrium"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-054",
+            "question": "Long-standing unrepaired ASD may lead to:",
+            "options": {
+                "A": "Pulmonary vascular obstructive disease",
+                "B": "Permanent reduction in pulmonary vascular resistance",
+                "C": "Complete closure of the pulmonary artery",
+                "D": "Absence of atrial contraction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-055",
+            "question": "The left-to-right shunt in ASD occurs because:",
+            "options": {
+                "A": "Right atrial pressure is much higher than left atrial pressure",
+                "B": "Left atrial pressure slightly exceeds right atrial pressure",
+                "C": "Pulmonary artery pressure exceeds aortic pressure",
+                "D": "Right ventricular pressure exceeds left ventricular pressure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-056",
+            "question": "Why can a relatively high rate of blood flow occur through an ASD despite a small pressure difference?",
+            "options": {
+                "A": "The right atrium has greater distensibility and pulmonary vascular resistance is low",
+                "B": "The left ventricle has no resistance",
+                "C": "The aorta is completely obstructed",
+                "D": "The right atrium has higher pressure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-057",
+            "question": "Heart failure is unusual in uncomplicated ASD because:",
+            "options": {
+                "A": "The defect always closes at birth",
+                "B": "The right ventricle tolerates the extra volume delivered at relatively low pressure",
+                "C": "Blood does not enter the right ventricle",
+                "D": "The pulmonary circulation receives no extra blood"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-058",
+            "question": "ECG findings in ASD may include:",
+            "options": {
+                "A": "Left axis deviation only",
+                "B": "Right axis deviation and right ventricular enlargement",
+                "C": "Complete absence of electrical activity",
+                "D": "Left ventricular atrophy only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-059",
+            "question": "Which chest X-ray findings may be seen in ASD?",
+            "options": {
+                "A": "Cardiomegaly, right atrial enlargement and prominent pulmonary artery",
+                "B": "Reduced pulmonary artery silhouette",
+                "C": "Isolated left ventricular enlargement in every patient",
+                "D": "Reduced pulmonary vascularity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-060",
+            "question": "Which statement about ASD treatment is correct according to the lecture?",
+            "options": {
+                "A": "All ASD defects require immediate surgery at birth",
+                "B": "Significant shunts persisting around 3 years of age usually require closure",
+                "C": "Medical management is always the first-line treatment for every ASD",
+                "D": "All ASD defects close spontaneously"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-061",
+            "question": "Patent Ductus Arteriosus is defined as:",
+            "options": {
+                "A": "Failure of the ventricular septum to develop",
+                "B": "Failure of the fetal ductus arteriosus to close after birth",
+                "C": "An abnormal opening between the atria",
+                "D": "Narrowing of the aorta"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-062",
+            "question": "The ductus arteriosus is a fetal blood vessel connecting the:",
+            "options": {
+                "A": "Aorta and pulmonary artery",
+                "B": "Right and left atria",
+                "C": "Right and left ventricles",
+                "D": "Pulmonary veins and left atrium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-063",
+            "question": "During fetal life, the ductus arteriosus allows blood to flow from the:",
+            "options": {
+                "A": "Aorta to pulmonary artery",
+                "B": "Pulmonary artery to aorta",
+                "C": "Left atrium to right atrium",
+                "D": "Left ventricle to right ventricle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-064",
+            "question": "Failure of the ductus arteriosus to close within the first weeks after birth results in:",
+            "options": {
+                "A": "ASD",
+                "B": "VSD",
+                "C": "PDA",
+                "D": "Coarctation of the aorta"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AHD-065",
+            "question": "After birth, PDA produces a left-to-right shunt because:",
+            "options": {
+                "A": "Pulmonary artery pressure exceeds aortic pressure",
+                "B": "Aortic pressure becomes greater than pulmonary artery pressure",
+                "C": "Right atrial pressure exceeds left atrial pressure",
+                "D": "Ventricular pressure becomes equal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-066",
+            "question": "Excluding premature infants, PDA represents approximately what percentage of congenital heart disease?",
+            "options": {
+                "A": "1%–2%",
+                "B": "5%–10%",
+                "C": "20%–25%",
+                "D": "40%–50%"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-067",
+            "question": "The hemodynamic consequences of PDA depend mainly on:",
+            "options": {
+                "A": "Age and sex only",
+                "B": "Size of the ductus and pulmonary vascular resistance",
+                "C": "Heart rate and body temperature",
+                "D": "Size of the left atrium only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-068",
+            "question": "At birth, the resistance in the pulmonary and systemic circulations is described in the lecture as:",
+            "options": {
+                "A": "Completely absent",
+                "B": "Almost identical",
+                "C": "Extremely different",
+                "D": "Permanently higher in the systemic circulation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-069",
+            "question": "As systemic pressure begins to exceed pulmonary pressure, blood flows through the ductus from the:",
+            "options": {
+                "A": "Pulmonary artery to aorta",
+                "B": "Aorta to pulmonary artery",
+                "C": "Right atrium to left atrium",
+                "D": "Right ventricle to left ventricle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-070",
+            "question": "In PDA, the additional blood entering the pulmonary artery is subsequently returned to the:",
+            "options": {
+                "A": "Right atrium and right ventricle",
+                "B": "Left atrium and left ventricle",
+                "C": "Aorta and systemic veins directly",
+                "D": "Superior vena cava only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-071",
+            "question": "Continued left-to-right shunting in PDA increases the workload of the:",
+            "options": {
+                "A": "Right atrium only",
+                "B": "Left side of the heart",
+                "C": "Coronary arteries only",
+                "D": "Systemic veins"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-072",
+            "question": "Increased pulmonary blood flow in PDA may result in:",
+            "options": {
+                "A": "Pulmonary vascular congestion",
+                "B": "Decreased pulmonary blood volume",
+                "C": "Reduced blood return to the left atrium",
+                "D": "Permanent closure of the ductus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-073",
+            "question": "Which factor determines the magnitude of the shunt in PDA?",
+            "options": {
+                "A": "Diameter, length and tortuosity of the ductus",
+                "B": "Size of the right atrium alone",
+                "C": "Number of pulmonary veins",
+                "D": "Length of the aorta only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-074",
+            "question": "Small PDAs are generally:",
+            "options": {
+                "A": "Associated with severe heart failure",
+                "B": "Asymptomatic",
+                "C": "Associated with severe pulmonary hypertension in every case",
+                "D": "Always cyanotic"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-075",
+            "question": "Moderate to large PDA shunts may produce symptoms of:",
+            "options": {
+                "A": "Heart failure",
+                "B": "Renal failure only",
+                "C": "Liver failure only",
+                "D": "Neurological paralysis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-076",
+            "question": "Symptoms of PDA depend mainly on the amount of:",
+            "options": {
+                "A": "Systemic venous blood flow",
+                "B": "Pulmonary blood flow",
+                "C": "Coronary blood flow",
+                "D": "Blood entering the liver"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-077",
+            "question": "Which blood pressure finding is commonly associated with PDA?",
+            "options": {
+                "A": "Narrowed pulse pressure",
+                "B": "Widened pulse pressure",
+                "C": "Equal systolic and diastolic pressure",
+                "D": "Absent systolic pressure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-078",
+            "question": "Widened pulse pressure in PDA results from:",
+            "options": {
+                "A": "Runoff of blood into the pulmonary circulation during diastole",
+                "B": "Increased blood flow into the coronary arteries only",
+                "C": "Closure of the aortic valve",
+                "D": "Reduced systolic pressure due to ventricular failure only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-079",
+            "question": "The characteristic murmur of PDA is described as:",
+            "options": {
+                "A": "Pansystolic",
+                "B": "Fixed split S2",
+                "C": "Continuous machinery-like murmur",
+                "D": "Mid-diastolic murmur only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AHD-080",
+            "question": "The continuous machinery-like murmur of PDA is commonly heard at the:",
+            "options": {
+                "A": "Right lower sternal border",
+                "B": "Left infraclavicular area",
+                "C": "Cardiac apex only",
+                "D": "Right upper abdominal region"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-081",
+            "question": "The PDA murmur may radiate along the pulmonary arteries and is often well heard over the:",
+            "options": {
+                "A": "Right side of the neck",
+                "B": "Left side of the back",
+                "C": "Right lower abdomen",
+                "D": "Left lower limb"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-082",
+            "question": "Larger PDA shunts with increased blood flow across the mitral valve may produce:",
+            "options": {
+                "A": "Mid-diastolic murmur at the apex",
+                "B": "Fixed splitting of S2",
+                "C": "Pansystolic murmur at the lower left sternal border",
+                "D": "Pericardial friction rub"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-083",
+            "question": "Which of the following may be found on physical examination in PDA?",
+            "options": {
+                "A": "Hyperdynamic precordium",
+                "B": "Absent cardiac impulse",
+                "C": "Fixed splitting of S2 in every patient",
+                "D": "Complete absence of a pulse"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-084",
+            "question": "Which additional physical finding may be present in PDA?",
+            "options": {
+                "A": "A palpable thrill",
+                "B": "Absent heart sounds",
+                "C": "Reduced chest movement only",
+                "D": "Abdominal rigidity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-085",
+            "question": "ECG and chest X-ray findings in small PDAs are usually:",
+            "options": {
+                "A": "Severely abnormal",
+                "B": "Normal",
+                "C": "Always indicative of right ventricular failure",
+                "D": "Indicative of left atrial absence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-086",
+            "question": "Moderate to large PDA shunts may produce which chest X-ray finding?",
+            "options": {
+                "A": "Reduced pulmonary vascularity",
+                "B": "Full pulmonary artery silhouette and increased pulmonary vascularity",
+                "C": "Decreased heart size",
+                "D": "Absence of pulmonary artery markings"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-087",
+            "question": "ECG findings in moderate to large PDA may show:",
+            "options": {
+                "A": "Left ventricular hypertrophy",
+                "B": "Complete heart block in every case",
+                "C": "Left ventricular atrophy",
+                "D": "Absence of P waves in every patient"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-088",
+            "question": "If pulmonary hypertension develops in PDA, the ECG may also demonstrate:",
+            "options": {
+                "A": "Right ventricular hypertrophy",
+                "B": "Left atrial atrophy",
+                "C": "Right atrial absence",
+                "D": "Aortic hypertrophy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-089",
+            "question": "Which medication has proved successful in closing PDA in preterm infants and some newborns?",
+            "options": {
+                "A": "Digoxin",
+                "B": "Indomethacin",
+                "C": "Furosemide",
+                "D": "Aspirin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-090",
+            "question": "Indomethacin promotes closure of PDA by acting as a:",
+            "options": {
+                "A": "Prostaglandin inhibitor",
+                "B": "Beta-adrenergic agonist",
+                "C": "Calcium channel blocker",
+                "D": "Diuretic"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AHD-091",
+            "question": "A 2-month-old infant is brought to the hospital with difficulty feeding, poor weight gain and fast breathing. Examination reveals a pansystolic murmur at the lower left sternal border. Which congenital defect is most likely?",
+            "options": {
+                "A": "ASD",
+                "B": "VSD",
+                "C": "PDA",
+                "D": "Sinus venosus defect"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-092",
+            "question": "A newborn is diagnosed with a large VSD but initially shows no symptoms. At 7 weeks, the infant develops signs of heart failure. Which physiological change best explains this development?",
+            "options": {
+                "A": "Increased systemic vascular resistance",
+                "B": "Decreased pulmonary vascular resistance, increasing the left-to-right shunt",
+                "C": "Increased right atrial pressure preventing blood flow",
+                "D": "Spontaneous closure of the ventricular septum"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-093",
+            "question": "A child with a congenital heart defect has a soft systolic ejection murmur and fixed splitting of the second heart sound. ECG shows right ventricular enlargement. Which condition is most likely?",
+            "options": {
+                "A": "VSD",
+                "B": "PDA",
+                "C": "ASD",
+                "D": "Coarctation of the aorta"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AHD-094",
+            "question": "A patient is diagnosed with an ostium secundum ASD. The cardiologist recommends a nonsurgical procedure using a catheter and a special closure device. Which device is most commonly used according to the lecture?",
+            "options": {
+                "A": "Dacron patch",
+                "B": "Amplatzer Septal Occluder",
+                "C": "PDA coil",
+                "D": "Pulmonary artery band"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-095",
+            "question": "A premature infant is diagnosed with PDA. The physician prescribes a medication that inhibits prostaglandin production to encourage closure of the ductus arteriosus. Which medication should the nurse expect?",
+            "options": {
+                "A": "Digoxin",
+                "B": "Indomethacin",
+                "C": "Furosemide",
+                "D": "Aspirin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-096",
+            "question": "A child presents with a continuous machinery-like murmur at the left infraclavicular region and widened pulse pressure. Which congenital defect should the nurse suspect?",
+            "options": {
+                "A": "ASD",
+                "B": "VSD",
+                "C": "PDA",
+                "D": "Ostium primum defect"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AHD-097",
+            "question": "A child with a large VSD continues to have poor growth and pulmonary hypertension despite treatment with diuretics and afterload-reducing medication. What is the most appropriate next management approach according to the lecture?",
+            "options": {
+                "A": "Continue observation indefinitely",
+                "B": "Close the defect",
+                "C": "Administer indomethacin",
+                "D": "Perform an ASD device closure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-098",
+            "question": "An infant has multiple muscular VSDs and complex cardiac anatomy. The surgeon decides to perform a procedure involving placement of a band around the main pulmonary artery to reduce pulmonary blood flow. What is this procedure called?",
+            "options": {
+                "A": "Complete patch closure",
+                "B": "Pulmonary artery banding",
+                "C": "Coil embolization",
+                "D": "Mitral valve replacement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-099",
+            "question": "A child with a sinus venosus ASD also has partial anomalous pulmonary venous return. Which surgical approach is described in the lecture?",
+            "options": {
+                "A": "Placement of an Amplatzer device in every case",
+                "B": "Patch replacement with a baffle to direct the anomalous right pulmonary venous return to the left atrium",
+                "C": "Pulmonary artery banding",
+                "D": "Indomethacin administration"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AHD-100",
+            "question": "A patient with PDA is scheduled for surgical correction because catheter-based closure is unsuitable. Which surgical procedure involves tying or dividing the patent vessel through a left thoracotomy?",
+            "options": {
+                "A": "Ventricular septal patch repair",
+                "B": "Surgical ligation or division of the ductus arteriosus",
+                "C": "Mitral valve replacement",
+                "D": "Atrial septal device closure"
+            },
+            "answer": "B"
+        }
+    ]
+}

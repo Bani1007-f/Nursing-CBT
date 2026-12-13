@@ -1,0 +1,603 @@
+{
+    "course": "childhood-diseases",
+    "topic": "High Risk Neonates",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "HRN-001",
+            "question": "A high-risk neonate is a newborn who:",
+            "options": {
+                "A": "Has an increased risk of illness, complications or death",
+                "B": "Has no possibility of illness",
+                "C": "Is always born after 42 weeks",
+                "D": "Has normal birth weight in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-002",
+            "question": "The neonatal period covers the first:",
+            "options": {
+                "A": "7 days",
+                "B": "14 days",
+                "C": "28 days",
+                "D": "6 months"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "HRN-003",
+            "question": "A preterm baby is one born before completing:",
+            "options": {
+                "A": "32 weeks",
+                "B": "34 weeks",
+                "C": "37 weeks",
+                "D": "40 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "HRN-004",
+            "question": "An extremely preterm baby is born before:",
+            "options": {
+                "A": "28 weeks",
+                "B": "32 weeks",
+                "C": "34 weeks",
+                "D": "37 weeks"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-005",
+            "question": "A very preterm baby is born between:",
+            "options": {
+                "A": "20 and 24 weeks",
+                "B": "28 and less than 32 weeks",
+                "C": "34 and 37 weeks",
+                "D": "37 and 40 weeks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HRN-006",
+            "question": "Moderate preterm birth occurs between:",
+            "options": {
+                "A": "28 and less than 32 weeks",
+                "B": "32 and less than 34 weeks",
+                "C": "34 and less than 37 weeks",
+                "D": "37 and 40 weeks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HRN-007",
+            "question": "Late preterm birth occurs between:",
+            "options": {
+                "A": "28 and 30 weeks",
+                "B": "30 and 32 weeks",
+                "C": "34 and less than 37 weeks",
+                "D": "38 and 40 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "HRN-008",
+            "question": "Low birth weight is defined as birth weight below:",
+            "options": {
+                "A": "1,000 g",
+                "B": "1,500 g",
+                "C": "2,000 g",
+                "D": "2,500 g"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "HRN-009",
+            "question": "Very low birth weight is defined as birth weight below:",
+            "options": {
+                "A": "1,000 g",
+                "B": "1,500 g",
+                "C": "2,000 g",
+                "D": "2,500 g"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HRN-010",
+            "question": "Extremely low birth weight is defined as birth weight below:",
+            "options": {
+                "A": "500 g",
+                "B": "750 g",
+                "C": "1,000 g",
+                "D": "1,500 g"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "HRN-011",
+            "question": "A small-for-gestational-age baby has a birth weight below the:",
+            "options": {
+                "A": "3rd percentile in every definition",
+                "B": "10th percentile",
+                "C": "50th percentile",
+                "D": "90th percentile"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HRN-012",
+            "question": "A large-for-gestational-age baby has a birth weight above the:",
+            "options": {
+                "A": "10th percentile",
+                "B": "25th percentile",
+                "C": "50th percentile",
+                "D": "90th percentile"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "HRN-013",
+            "question": "Which of the following is a characteristic of premature babies?",
+            "options": {
+                "A": "Immature respiratory system",
+                "B": "Fully mature immune system",
+                "C": "Excessive subcutaneous fat",
+                "D": "Fully developed feeding coordination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-014",
+            "question": "Premature babies are at increased risk of respiratory distress syndrome because of:",
+            "options": {
+                "A": "Insufficient pulmonary surfactant",
+                "B": "Excessive bile production",
+                "C": "Increased haemoglobin",
+                "D": "Excessive calcium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-015",
+            "question": "Pulmonary surfactant helps to:",
+            "options": {
+                "A": "Reduce surface tension in the alveoli",
+                "B": "Increase blood glucose",
+                "C": "Destroy red blood cells",
+                "D": "Increase intestinal obstruction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-016",
+            "question": "Premature babies are particularly vulnerable to hypothermia because they have:",
+            "options": {
+                "A": "Reduced body fat and immature temperature regulation",
+                "B": "Excessive subcutaneous fat",
+                "C": "Fully developed thermoregulation",
+                "D": "Increased muscle mass"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-017",
+            "question": "An infant of a diabetic mother is at risk of hypoglycaemia because:",
+            "options": {
+                "A": "High foetal insulin levels may persist after maternal glucose supply stops",
+                "B": "The baby produces no insulin",
+                "C": "Maternal glucose remains in the baby's blood permanently",
+                "D": "The baby has excessive calcium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-018",
+            "question": "Which maternal condition increases the risk of delivering a high-risk neonate?",
+            "options": {
+                "A": "Preeclampsia",
+                "B": "Normal pregnancy",
+                "C": "Adequate nutrition",
+                "D": "Routine antenatal attendance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-019",
+            "question": "Birth asphyxia may result in:",
+            "options": {
+                "A": "Hypoxic-ischaemic encephalopathy",
+                "B": "Hypospadias",
+                "C": "Imperforate hymen",
+                "D": "Hydrocolpos"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-020",
+            "question": "The main purpose of an incubator is to:",
+            "options": {
+                "A": "Provide a controlled thermal environment",
+                "B": "Increase bacterial growth",
+                "C": "Prevent all congenital abnormalities",
+                "D": "Replace breastfeeding permanently"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-021",
+            "question": "Kangaroo mother care involves:",
+            "options": {
+                "A": "Prolonged skin-to-skin contact and support for breast milk feeding",
+                "B": "Keeping the baby away from the mother",
+                "C": "Routine bottle feeding only",
+                "D": "Avoiding physical contact"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-022",
+            "question": "Which nutritional option is preferred for most premature babies when feasible?",
+            "options": {
+                "A": "Mother's own breast milk",
+                "B": "Sugared water",
+                "C": "Honey",
+                "D": "Unmodified cow's milk"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-023",
+            "question": "A premature baby who cannot coordinate sucking and swallowing may require:",
+            "options": {
+                "A": "Nasogastric or orogastric tube feeding",
+                "B": "Solid food",
+                "C": "Forced oral feeding",
+                "D": "No nutritional support"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-024",
+            "question": "Which condition is associated with intestinal injury in premature babies?",
+            "options": {
+                "A": "Necrotising enterocolitis",
+                "B": "Hypospadias",
+                "C": "Epispadias",
+                "D": "Imperforate hymen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-025",
+            "question": "Intraventricular haemorrhage refers to bleeding into the:",
+            "options": {
+                "A": "Brain's ventricular system",
+                "B": "Urinary bladder",
+                "C": "Stomach",
+                "D": "Lungs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-026",
+            "question": "Retinopathy of prematurity affects the:",
+            "options": {
+                "A": "Retina",
+                "B": "Kidney",
+                "C": "Liver",
+                "D": "Heart valves"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-027",
+            "question": "Which investigation is important for identifying hypoglycaemia in a high-risk newborn?",
+            "options": {
+                "A": "Blood glucose test",
+                "B": "EEG",
+                "C": "Chest X-ray",
+                "D": "Stool culture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-028",
+            "question": "Which intervention is important for preventing hypothermia in a premature baby?",
+            "options": {
+                "A": "Maintaining a neutral thermal environment",
+                "B": "Leaving the baby uncovered",
+                "C": "Giving cold baths",
+                "D": "Placing the baby near an open window"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-029",
+            "question": "Which of the following is a common sign of respiratory distress in a newborn?",
+            "options": {
+                "A": "Grunting",
+                "B": "Normal sneezing",
+                "C": "Normal rooting",
+                "D": "Hiccups"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-030",
+            "question": "What is the purpose of continuous positive airway pressure (CPAP)?",
+            "options": {
+                "A": "Maintain airway and alveolar pressure to support breathing",
+                "B": "Treat imperforate anus",
+                "C": "Correct hypoglycaemia directly",
+                "D": "Increase urine production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-031",
+            "question": "Which of the following is an important indicator of nutritional progress in a high-risk neonate?",
+            "options": {
+                "A": "Weight monitoring",
+                "B": "Hair length",
+                "C": "Nail growth",
+                "D": "Eye colour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-032",
+            "question": "Which of the following is an important risk factor for neonatal hypoglycaemia?",
+            "options": {
+                "A": "Maternal diabetes",
+                "B": "Maternal handwashing",
+                "C": "Normal gestational age",
+                "D": "Appropriate breastfeeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-033",
+            "question": "Why are premature newborns more susceptible to infection?",
+            "options": {
+                "A": "Their immune systems are immature",
+                "B": "They have excessive antibodies",
+                "C": "Their skin is thicker",
+                "D": "They have fully developed immunity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-034",
+            "question": "Which of the following is an appropriate developmental care intervention?",
+            "options": {
+                "A": "Reducing excessive noise and bright light",
+                "B": "Continuous unnecessary handling",
+                "C": "Keeping lights on throughout the night",
+                "D": "Avoiding parent interaction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-035",
+            "question": "Which of the following is an important nursing responsibility when caring for a high-risk neonate?",
+            "options": {
+                "A": "Monitoring vital signs and clinical condition",
+                "B": "Ignoring changes in feeding",
+                "C": "Restricting all parental contact",
+                "D": "Delaying treatment of hypoglycaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-036",
+            "question": "Which of the following is a possible complication of severe neonatal hypoxia?",
+            "options": {
+                "A": "Cerebral palsy",
+                "B": "Hypospadias",
+                "C": "Imperforate hymen",
+                "D": "Hydrocolpos"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-037",
+            "question": "Antenatal corticosteroids may be administered when preterm birth is likely in order to:",
+            "options": {
+                "A": "Accelerate foetal lung maturation",
+                "B": "Increase maternal blood glucose permanently",
+                "C": "Prevent all congenital abnormalities",
+                "D": "Increase foetal body weight immediately"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-038",
+            "question": "Which intervention is particularly important in the care of a low-birth-weight baby?",
+            "options": {
+                "A": "Maintaining warmth and adequate nutrition",
+                "B": "Restricting all feeding",
+                "C": "Avoiding temperature monitoring",
+                "D": "Giving cold baths"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-039",
+            "question": "Which of the following is a major reason for monitoring oxygen saturation in a high-risk neonate?",
+            "options": {
+                "A": "To assess oxygenation",
+                "B": "To measure haemoglobin directly",
+                "C": "To identify blood group",
+                "D": "To measure body weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-040",
+            "question": "Scenario: A baby is delivered at 29 weeks of gestation. How should the baby be classified?",
+            "options": {
+                "A": "Extremely preterm",
+                "B": "Very preterm",
+                "C": "Moderate preterm",
+                "D": "Late preterm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HRN-041",
+            "question": "Scenario: A newborn weighs 1,200 g at birth. Which category best describes the baby's birth weight?",
+            "options": {
+                "A": "Low birth weight only",
+                "B": "Very low birth weight",
+                "C": "Extremely low birth weight",
+                "D": "Normal birth weight"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HRN-042",
+            "question": "Scenario: A premature newborn has grunting, nasal flaring and chest indrawing. What condition should the nurse suspect?",
+            "options": {
+                "A": "Respiratory distress",
+                "B": "Imperforate anus",
+                "C": "Hypospadias",
+                "D": "Hydrocolpos"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-043",
+            "question": "Scenario: A newborn of a diabetic mother develops jitteriness shortly after birth. Which investigation should be performed promptly?",
+            "options": {
+                "A": "Blood glucose",
+                "B": "Hearing test",
+                "C": "Stool culture",
+                "D": "Pelvic ultrasound"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-044",
+            "question": "Scenario: A premature baby has difficulty maintaining body temperature. Which nursing intervention is most appropriate?",
+            "options": {
+                "A": "Provide appropriate thermal care using an incubator or kangaroo mother care when suitable",
+                "B": "Leave the baby uncovered",
+                "C": "Give cold baths",
+                "D": "Reduce all feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-045",
+            "question": "Scenario: A baby born at 35 weeks is unable to coordinate sucking and swallowing. Which feeding method may be appropriate?",
+            "options": {
+                "A": "Nasogastric tube feeding",
+                "B": "Forced oral feeding",
+                "C": "Solid food feeding",
+                "D": "Withholding nutrition"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-046",
+            "question": "Scenario: A premature baby develops abdominal distension, feeding intolerance and bloody stools. Which complication should be suspected?",
+            "options": {
+                "A": "Necrotising enterocolitis",
+                "B": "Hypospadias",
+                "C": "Imperforate hymen",
+                "D": "Neonatal malaria"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-047",
+            "question": "Scenario: A premature baby is being cared for in the NICU. Which intervention helps reduce infection risk?",
+            "options": {
+                "A": "Strict hand hygiene and aseptic techniques",
+                "B": "Sharing contaminated equipment",
+                "C": "Avoiding cleaning of incubators",
+                "D": "Unnecessary catheter insertion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-048",
+            "question": "Scenario: A newborn with severe birth asphyxia develops seizures and abnormal muscle tone. Which condition should be investigated?",
+            "options": {
+                "A": "Hypoxic-ischaemic encephalopathy",
+                "B": "Imperforate anus",
+                "C": "Hypospadias",
+                "D": "Physiological weight loss"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-049",
+            "question": "Scenario: A premature newborn has repeated episodes of apnoea. Which intervention may be required depending on severity?",
+            "options": {
+                "A": "Respiratory monitoring and appropriate respiratory support",
+                "B": "Forced oral feeding",
+                "C": "Routine bathing",
+                "D": "Restricting oxygen monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-050",
+            "question": "Critical thinking: Why can a premature baby develop both hypothermia and hypoglycaemia more easily than a full-term baby?",
+            "options": {
+                "A": "Immature thermoregulation and limited energy reserves",
+                "B": "Excessive body fat and high energy reserves",
+                "C": "Fully developed metabolic systems",
+                "D": "Increased ability to conserve glucose"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-051",
+            "question": "Critical thinking: A premature newborn is stable in an incubator. Why should the nurse still monitor blood glucose and temperature regularly?",
+            "options": {
+                "A": "Clinical stability can change, and premature babies remain vulnerable to metabolic and thermal disturbances",
+                "B": "Incubators permanently prevent all complications",
+                "C": "Premature babies cannot develop hypoglycaemia",
+                "D": "Monitoring is only necessary after discharge"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-052",
+            "question": "Critical thinking: Why is breast milk particularly valuable for premature babies?",
+            "options": {
+                "A": "It provides nutrition and protective immune factors and supports gastrointestinal development",
+                "B": "It always replaces every medical intervention",
+                "C": "It prevents every infection",
+                "D": "It eliminates the need for temperature monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-053",
+            "question": "Critical thinking: A high-risk newborn suddenly develops poor feeding, lethargy and temperature instability. What is the best nursing decision?",
+            "options": {
+                "A": "Promptly assess the baby and escalate for possible serious illness",
+                "B": "Assume the baby is sleeping",
+                "C": "Wait until the next routine assessment",
+                "D": "Discharge the baby"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HRN-054",
+            "question": "Critical thinking: Why is developmental care important in the NICU?",
+            "options": {
+                "A": "It reduces unnecessary stress and supports neurological development and parent–baby bonding",
+                "B": "It prevents all congenital abnormalities",
+                "C": "It replaces medical treatment",
+                "D": "It eliminates the need for feeding support"
+            },
+            "answer": "A"
+        }
+    ]
+}

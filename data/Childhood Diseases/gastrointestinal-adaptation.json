@@ -1,0 +1,559 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Gastrointestinal Adaptation",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "GA-001",
+            "question": "What is the main function of the gastrointestinal system?",
+            "options": {
+                "A": "Digestion and absorption of nutrients",
+                "B": "Production of red blood cells",
+                "C": "Gas exchange",
+                "D": "Regulation of heart rate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-002",
+            "question": "Before birth, the fetus receives nutrients mainly through the:",
+            "options": {
+                "A": "Placenta",
+                "B": "Stomach",
+                "C": "Large intestine",
+                "D": "Pancreas"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-003",
+            "question": "After birth, the newborn obtains nutrients mainly through:",
+            "options": {
+                "A": "Feeding",
+                "B": "Placental circulation",
+                "C": "Umbilical arteries",
+                "D": "Skin absorption"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-004",
+            "question": "Which reflex helps a newborn turn towards a stimulus near the mouth?",
+            "options": {
+                "A": "Rooting reflex",
+                "B": "Moro reflex",
+                "C": "Babinski reflex",
+                "D": "Grasp reflex"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-005",
+            "question": "Which reflex enables the newborn to draw milk from the breast or bottle?",
+            "options": {
+                "A": "Sucking reflex",
+                "B": "Stepping reflex",
+                "C": "Moro reflex",
+                "D": "Tonic neck reflex"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-006",
+            "question": "Which reflex helps coordinate movement of food from the mouth to the stomach?",
+            "options": {
+                "A": "Swallowing reflex",
+                "B": "Grasp reflex",
+                "C": "Rooting reflex only",
+                "D": "Moro reflex"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-007",
+            "question": "Which reflex helps protect the airway during feeding?",
+            "options": {
+                "A": "Gag reflex",
+                "B": "Babinski reflex",
+                "C": "Grasp reflex",
+                "D": "Stepping reflex"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-008",
+            "question": "What is colostrum?",
+            "options": {
+                "A": "The first breast milk produced after birth",
+                "B": "Mature milk produced after one year",
+                "C": "Formula milk",
+                "D": "A type of medicine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-009",
+            "question": "Colostrum is particularly rich in:",
+            "options": {
+                "A": "Antibodies and protective factors",
+                "B": "Starch",
+                "C": "Caffeine",
+                "D": "Bilirubin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-010",
+            "question": "Which immunoglobulin is particularly abundant in breast milk?",
+            "options": {
+                "A": "IgA",
+                "B": "IgE",
+                "C": "IgD",
+                "D": "IgM only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-011",
+            "question": "What is meconium?",
+            "options": {
+                "A": "The first stool passed by a newborn",
+                "B": "The first urine",
+                "C": "A type of breast milk",
+                "D": "A digestive enzyme"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-012",
+            "question": "What is the usual colour of meconium?",
+            "options": {
+                "A": "Dark greenish-black",
+                "B": "Bright red",
+                "C": "White",
+                "D": "Pale yellow"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-013",
+            "question": "Meconium is usually:",
+            "options": {
+                "A": "Thick, sticky and tar-like",
+                "B": "Watery and colourless",
+                "C": "Hard and white",
+                "D": "Foamy and red"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-014",
+            "question": "When should a healthy term newborn usually pass meconium?",
+            "options": {
+                "A": "Within 24–48 hours",
+                "B": "After seven days",
+                "C": "After one month",
+                "D": "Before birth only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-015",
+            "question": "Which stool usually follows meconium?",
+            "options": {
+                "A": "Transitional stool",
+                "B": "Adult stool",
+                "C": "Hard pellet stool",
+                "D": "White stool"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-016",
+            "question": "What is the usual appearance of transitional stool?",
+            "options": {
+                "A": "Greenish-brown or yellowish",
+                "B": "Black and tar-like indefinitely",
+                "C": "White and chalky",
+                "D": "Bright red"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-017",
+            "question": "What is the usual appearance of breastfed newborn stool after transition?",
+            "options": {
+                "A": "Yellow and soft, sometimes seedy",
+                "B": "White and hard",
+                "C": "Black and sticky indefinitely",
+                "D": "Bright red"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-018",
+            "question": "Why is early breastfeeding encouraged?",
+            "options": {
+                "A": "It provides nutrients and immune protection",
+                "B": "It stops all bowel movements",
+                "C": "It prevents all jaundice",
+                "D": "It replaces the need for warmth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-019",
+            "question": "Which hormone is responsible for milk ejection?",
+            "options": {
+                "A": "Oxytocin",
+                "B": "Insulin",
+                "C": "Thyroxine",
+                "D": "Adrenaline"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-020",
+            "question": "Which hormone stimulates milk production?",
+            "options": {
+                "A": "Prolactin",
+                "B": "Oxytocin",
+                "C": "Cortisol",
+                "D": "Glucagon"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-021",
+            "question": "What is the approximate stomach capacity of a newborn at birth?",
+            "options": {
+                "A": "Small, roughly 5–7 mL in the first day",
+                "B": "500 mL",
+                "C": "1 litre",
+                "D": "2 litres"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-022",
+            "question": "Why should newborns receive small, frequent feeds?",
+            "options": {
+                "A": "Their stomach capacity is small",
+                "B": "Their stomach is absent",
+                "C": "They cannot digest milk",
+                "D": "Their kidneys cannot produce urine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-023",
+            "question": "Which enzyme helps digest lactose?",
+            "options": {
+                "A": "Lactase",
+                "B": "Pepsin",
+                "C": "Lipase",
+                "D": "Amylase"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-024",
+            "question": "Which enzyme helps digest proteins in the stomach?",
+            "options": {
+                "A": "Pepsin",
+                "B": "Lactase",
+                "C": "Maltase",
+                "D": "Sucrase"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-025",
+            "question": "Which enzyme helps digest fats?",
+            "options": {
+                "A": "Lipase",
+                "B": "Lactase",
+                "C": "Amylase",
+                "D": "Pepsin only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-026",
+            "question": "Why is digestion in the newborn considered immature?",
+            "options": {
+                "A": "Some digestive functions and enzyme activities are still developing",
+                "B": "The newborn has no intestine",
+                "C": "The newborn cannot absorb any nutrients",
+                "D": "The newborn has no stomach acid"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-027",
+            "question": "Which of the following is a sign of effective breastfeeding?",
+            "options": {
+                "A": "Audible swallowing and effective latch",
+                "B": "Persistent clicking and poor latch",
+                "C": "No swallowing",
+                "D": "Repeated choking"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-028",
+            "question": "Which finding may suggest poor feeding?",
+            "options": {
+                "A": "Weak sucking and inadequate intake",
+                "B": "Effective latch",
+                "C": "Audible swallowing",
+                "D": "Appropriate weight pattern"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-029",
+            "question": "What is regurgitation?",
+            "options": {
+                "A": "Small amounts of stomach contents flowing back into the mouth",
+                "B": "Complete absence of stool",
+                "C": "Passage of urine",
+                "D": "Blood clotting"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-030",
+            "question": "Which finding is more concerning than ordinary small-volume regurgitation?",
+            "options": {
+                "A": "Green bilious vomiting",
+                "B": "Small milk dribble after feeding",
+                "C": "Hiccups",
+                "D": "Occasional burping"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-031",
+            "question": "Green bilious vomiting in a newborn may indicate:",
+            "options": {
+                "A": "Intestinal obstruction until assessed",
+                "B": "Normal feeding",
+                "C": "Normal stool transition",
+                "D": "Adequate digestion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-032",
+            "question": "What may delayed meconium passage suggest?",
+            "options": {
+                "A": "Possible intestinal obstruction or other disorder",
+                "B": "Normal digestion in all cases",
+                "C": "Increased urine output",
+                "D": "Normal renal adaptation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-033",
+            "question": "Which congenital condition may cause failure to pass meconium?",
+            "options": {
+                "A": "Hirschsprung disease",
+                "B": "Cleft lip only",
+                "C": "Patent ductus arteriosus",
+                "D": "Neonatal jaundice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-034",
+            "question": "What is abdominal distension?",
+            "options": {
+                "A": "Abnormal enlargement or swelling of the abdomen",
+                "B": "Normal breathing",
+                "C": "Increased head circumference",
+                "D": "Reduced heart rate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-035",
+            "question": "Which assessment is important before and after feeding?",
+            "options": {
+                "A": "Feeding ability, tolerance and abdominal condition",
+                "B": "Hair length",
+                "C": "Eye colour",
+                "D": "Number of fingers"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-036",
+            "question": "What is the purpose of burping a newborn after feeding?",
+            "options": {
+                "A": "To help release swallowed air",
+                "B": "To increase bilirubin",
+                "C": "To improve kidney filtration",
+                "D": "To stimulate urination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-037",
+            "question": "Which nutrient in breast milk provides an important source of energy?",
+            "options": {
+                "A": "Fat",
+                "B": "Water only",
+                "C": "Iron only",
+                "D": "Vitamin K only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-038",
+            "question": "Which of the following is a benefit of exclusive breastfeeding for the first six months?",
+            "options": {
+                "A": "Provides appropriate nutrition and immune protection",
+                "B": "Prevents every childhood illness",
+                "C": "Eliminates the need for immunisation",
+                "D": "Prevents all congenital disorders"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-039",
+            "question": "What is feeding intolerance?",
+            "options": {
+                "A": "Difficulty tolerating feeds, sometimes with vomiting or abdominal distension",
+                "B": "Normal sucking",
+                "C": "Normal stool passage",
+                "D": "Effective swallowing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-040",
+            "question": "Which nursing action is appropriate when a newborn has repeated bilious vomiting?",
+            "options": {
+                "A": "Withhold oral feeding pending urgent clinical assessment and report immediately",
+                "B": "Continue feeding normally",
+                "C": "Give water only",
+                "D": "Ignore the finding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-041",
+            "question": "Why is delayed passage of meconium clinically important?",
+            "options": {
+                "A": "It may indicate intestinal obstruction or an underlying disorder",
+                "B": "It always indicates normal digestion",
+                "C": "It proves that feeding is adequate",
+                "D": "It indicates normal renal function"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-042",
+            "question": "Why is colostrum valuable to the newborn?",
+            "options": {
+                "A": "It supplies immune protection and concentrated nutrients",
+                "B": "It contains no antibodies",
+                "C": "It prevents the need for all vaccines",
+                "D": "It contains no protein"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-043",
+            "question": "Why should feeding ability be assessed before discharge?",
+            "options": {
+                "A": "Poor feeding can lead to dehydration, hypoglycaemia and inadequate weight gain",
+                "B": "Feeding has no effect on newborn health",
+                "C": "Feeding determines eye colour",
+                "D": "Feeding prevents all infections"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-044",
+            "question": "Why is persistent green vomiting more concerning than ordinary milk regurgitation?",
+            "options": {
+                "A": "It may indicate intestinal obstruction",
+                "B": "It is always caused by hunger",
+                "C": "It indicates normal digestion",
+                "D": "It proves that the stomach is full"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-045",
+            "question": "Why does a newborn need frequent feeding?",
+            "options": {
+                "A": "The stomach is small and milk is required regularly for energy and hydration",
+                "B": "The stomach is larger than an adult's",
+                "C": "Newborns cannot absorb milk",
+                "D": "The kidneys store milk"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-046",
+            "question": "A newborn has not passed meconium by 48 hours and develops abdominal distension. What should the nurse suspect?",
+            "options": {
+                "A": "Possible intestinal obstruction",
+                "B": "Normal stool transition",
+                "C": "Normal feeding pattern",
+                "D": "Normal renal adaptation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-047",
+            "question": "A newborn turns the head towards the nurse's finger when the cheek is touched. Which reflex is demonstrated?",
+            "options": {
+                "A": "Rooting reflex",
+                "B": "Moro reflex",
+                "C": "Babinski reflex",
+                "D": "Grasp reflex"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-048",
+            "question": "A mother notices that her newborn's first stool is dark greenish-black and sticky. What should the nurse explain?",
+            "options": {
+                "A": "This is meconium and is normally the first stool",
+                "B": "This is always intestinal bleeding",
+                "C": "This indicates severe dehydration",
+                "D": "This is abnormal in every newborn"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-049",
+            "question": "A newborn develops green bilious vomiting and abdominal distension. What is the priority?",
+            "options": {
+                "A": "Urgent medical assessment for possible intestinal obstruction",
+                "B": "Continue normal feeding",
+                "C": "Give glucose water",
+                "D": "Wait several days"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "GA-050",
+            "question": "A mother asks why she should breastfeed soon after delivery. Which response is most appropriate?",
+            "options": {
+                "A": "Early breastfeeding provides colostrum, nutrition and immune protection",
+                "B": "It prevents every neonatal disease",
+                "C": "It eliminates the need for medical assessment",
+                "D": "It prevents all congenital conditions"
+            },
+            "answer": "A"
+        }
+    ]
+}

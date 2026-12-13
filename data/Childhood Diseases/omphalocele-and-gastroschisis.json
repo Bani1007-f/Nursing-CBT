@@ -1,0 +1,1549 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Omphalocele and Gastroschisis",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "OAG-001",
+            "question": "What is an omphalocele?",
+            "options": {
+                "A": "A congenital heart defect",
+                "B": "Herniation of abdominal organs through the umbilical ring",
+                "C": "Intestinal obstruction",
+                "D": "Absence of the diaphragm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-002",
+            "question": "Omphalocele is classified as a congenital defect of the:",
+            "options": {
+                "A": "Abdominal wall",
+                "B": "Chest wall",
+                "C": "Pelvic floor",
+                "D": "Spinal column"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-003",
+            "question": "Where does an omphalocele occur?",
+            "options": {
+                "A": "Right side of the abdomen",
+                "B": "Left side of the abdomen",
+                "C": "Umbilical ring",
+                "D": "Lower abdomen"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OAG-004",
+            "question": "What covers the protruding organs in omphalocele?",
+            "options": {
+                "A": "Skin only",
+                "B": "Peritoneal membrane or sac",
+                "C": "Muscle tissue",
+                "D": "Amniotic membrane only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-005",
+            "question": "Which of the following best describes gastroschisis?",
+            "options": {
+                "A": "Herniation of abdominal contents without a protective covering",
+                "B": "Herniation through the umbilical ring with a sac",
+                "C": "Congenital absence of the stomach",
+                "D": "Congenital intestinal obstruction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-006",
+            "question": "Gastroschisis is usually located:",
+            "options": {
+                "A": "Left of the umbilicus",
+                "B": "Above the umbilicus",
+                "C": "Below the umbilicus",
+                "D": "Right of the umbilicus"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "OAG-007",
+            "question": "Which condition has no peritoneal covering?",
+            "options": {
+                "A": "Omphalocele",
+                "B": "Gastroschisis",
+                "C": "Both conditions",
+                "D": "Neither condition"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-008",
+            "question": "Which condition is more frequently associated with other congenital abnormalities?",
+            "options": {
+                "A": "Gastroschisis",
+                "B": "Both equally",
+                "C": "Omphalocele",
+                "D": "Neither"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OAG-009",
+            "question": "What does herniation mean?",
+            "options": {
+                "A": "Inflammation of an organ",
+                "B": "Protrusion of an organ through an abnormal opening",
+                "C": "Death of tissue",
+                "D": "Abnormal enlargement of an organ"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-010",
+            "question": "Which of the following organs may protrude in a giant omphalocele?",
+            "options": {
+                "A": "Liver",
+                "B": "Intestines",
+                "C": "Stomach",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "OAG-011",
+            "question": "Approximately what percentage of omphalocele cases are associated with other anomalies according to the lecture?",
+            "options": {
+                "A": "10–20%",
+                "B": "30–40%",
+                "C": "60–80%",
+                "D": "90–100%"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OAG-012",
+            "question": "Which syndrome is particularly associated with omphalocele?",
+            "options": {
+                "A": "Down syndrome only",
+                "B": "Beckwith-Wiedemann syndrome",
+                "C": "Turner syndrome",
+                "D": "Marfan syndrome"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-013",
+            "question": "Which of the following is a feature of Beckwith-Wiedemann syndrome?",
+            "options": {
+                "A": "Small tongue",
+                "B": "Low birth weight only",
+                "C": "Large tongue",
+                "D": "Absence of the liver"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OAG-014",
+            "question": "Hypoglycaemia refers to:",
+            "options": {
+                "A": "High blood pressure",
+                "B": "Low blood glucose",
+                "C": "High blood glucose",
+                "D": "Low body temperature"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-015",
+            "question": "Which chromosomal abnormality is associated with omphalocele?",
+            "options": {
+                "A": "Trisomy 13",
+                "B": "Trisomy 18",
+                "C": "Trisomy 21",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "OAG-016",
+            "question": "What may happen when an omphalocele sac ruptures before delivery?",
+            "options": {
+                "A": "The organs become covered with skin",
+                "B": "The bowel loops become exposed",
+                "C": "The defect disappears",
+                "D": "The intestines return automatically"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-017",
+            "question": "What can result from bowel loops becoming exposed to amniotic fluid following sac rupture?",
+            "options": {
+                "A": "Matting of bowel loops",
+                "B": "Improved intestinal function",
+                "C": "Increased lung development",
+                "D": "Normal intestinal closure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-018",
+            "question": "The size of an omphalocele sac depends on:",
+            "options": {
+                "A": "Maternal height",
+                "B": "The extent of organ protrusion",
+                "C": "The baby's sex",
+                "D": "The mother's blood group"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-019",
+            "question": "Which condition is more commonly associated with increased maternal age?",
+            "options": {
+                "A": "Gastroschisis",
+                "B": "Omphalocele",
+                "C": "Both equally",
+                "D": "Neither"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-020",
+            "question": "What is the exact cause of omphalocele?",
+            "options": {
+                "A": "Maternal infection",
+                "B": "Folic acid deficiency alone",
+                "C": "It is completely understood",
+                "D": "Unknown"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "OAG-021",
+            "question": "Which of the following is listed as a possible contributing factor to omphalocele?",
+            "options": {
+                "A": "Folic acid deficiency",
+                "B": "Maternal exercise",
+                "C": "Excessive sleep",
+                "D": "Low maternal height"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-022",
+            "question": "Omphalocele may be detected during pregnancy through:",
+            "options": {
+                "A": "ECG",
+                "B": "Prenatal ultrasound",
+                "C": "Chest X-ray",
+                "D": "Urinalysis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-023",
+            "question": "What is the main purpose of ultrasound in diagnosing omphalocele?",
+            "options": {
+                "A": "Determine the mother's blood group",
+                "B": "Determine the size of the defect and affected organs",
+                "C": "Measure maternal blood pressure",
+                "D": "Detect maternal infection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-024",
+            "question": "Which investigation is used to detect chromosomal abnormalities?",
+            "options": {
+                "A": "Amniocentesis",
+                "B": "ECG",
+                "C": "Urinalysis",
+                "D": "Chest X-ray"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-025",
+            "question": "What does MSAFP stand for?",
+            "options": {
+                "A": "Maternal Serum Alpha-Fetoprotein",
+                "B": "Maternal Surgical Abdominal Fluid Protein",
+                "C": "Maternal Serum Acid Phosphate",
+                "D": "Maternal Systemic Alpha-Fibrin Protein"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-026",
+            "question": "Alpha-fetoprotein is mainly produced by the fetal:",
+            "options": {
+                "A": "Heart and lungs",
+                "B": "Liver and gastrointestinal tract",
+                "C": "Kidneys and bladder",
+                "D": "Skin and muscles"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-027",
+            "question": "Elevated maternal serum AFP may indicate:",
+            "options": {
+                "A": "An abdominal wall defect",
+                "B": "Maternal hypertension",
+                "C": "Maternal anaemia",
+                "D": "Normal fetal development only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-028",
+            "question": "Which investigation is used to identify fetal heart defects?",
+            "options": {
+                "A": "Amniocentesis",
+                "B": "Fetal echocardiogram",
+                "C": "Urinalysis",
+                "D": "Abdominal palpation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-029",
+            "question": "What is the purpose of a Level II ultrasound?",
+            "options": {
+                "A": "Measure maternal weight",
+                "B": "Detect other fetal defects and define anatomy",
+                "C": "Determine maternal blood pressure",
+                "D": "Assess maternal kidney function"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-030",
+            "question": "Which of the following is a symptom of omphalocele?",
+            "options": {
+                "A": "Obvious protrusion of abdominal organs",
+                "B": "Persistent coughing",
+                "C": "Excessive urination",
+                "D": "Skin rash"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-031",
+            "question": "What is the main division of omphalocele management?",
+            "options": {
+                "A": "Medical and dental",
+                "B": "Prenatal and postnatal",
+                "C": "Emergency and outpatient",
+                "D": "Surgical and psychiatric"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-032",
+            "question": "Prenatal management refers to care:",
+            "options": {
+                "A": "Before birth",
+                "B": "During childhood",
+                "C": "After surgery",
+                "D": "After discharge"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-033",
+            "question": "Postnatal management refers to care:",
+            "options": {
+                "A": "Before conception",
+                "B": "During pregnancy",
+                "C": "After birth",
+                "D": "Before implantation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OAG-034",
+            "question": "Which specialist is important in the management of omphalocele?",
+            "options": {
+                "A": "Paediatric surgeon",
+                "B": "Dermatologist only",
+                "C": "Ophthalmologist only",
+                "D": "Dentist"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-035",
+            "question": "Why is a multidisciplinary team necessary in omphalocele management?",
+            "options": {
+                "A": "To reduce hospital staff",
+                "B": "To address multiple medical needs",
+                "C": "To avoid investigations",
+                "D": "To eliminate surgery in every case"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-036",
+            "question": "Where should delivery of a baby with diagnosed omphalocele preferably occur?",
+            "options": {
+                "A": "At home",
+                "B": "A facility without neonatal care",
+                "C": "A tertiary hospital with neonatal and surgical expertise",
+                "D": "Any location"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OAG-037",
+            "question": "Which is a major goal of postnatal omphalocele management?",
+            "options": {
+                "A": "Maintaining cardiorespiratory stability",
+                "B": "Increasing body weight immediately",
+                "C": "Starting oral feeding immediately",
+                "D": "Avoiding all investigations"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-038",
+            "question": "What does cardiorespiratory stability involve?",
+            "options": {
+                "A": "Maintaining heart and breathing function",
+                "B": "Maintaining bowel movements only",
+                "C": "Maintaining body weight",
+                "D": "Maintaining skin colour only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-039",
+            "question": "Babies with giant omphaloceles may require:",
+            "options": {
+                "A": "Immediate oral feeding",
+                "B": "Intubation and ventilatory support",
+                "C": "No monitoring",
+                "D": "Early discharge"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-040",
+            "question": "Why should the herniated organs be handled gently?",
+            "options": {
+                "A": "To prevent injury to the organs and sac",
+                "B": "To increase abdominal pressure",
+                "C": "To promote bleeding",
+                "D": "To encourage rupture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-041",
+            "question": "Where should the umbilical cord clamp be placed?",
+            "options": {
+                "A": "Directly on the protruding organs",
+                "B": "Away from the viscera at the distal aspect of the cord",
+                "C": "Inside the abdominal cavity",
+                "D": "On the sac itself"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-042",
+            "question": "What position may be used to avoid vascular compression from the defect?",
+            "options": {
+                "A": "Prone only",
+                "B": "Sitting",
+                "C": "Side-lying",
+                "D": "Standing"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OAG-043",
+            "question": "What should be used to cover an omphalocele defect?",
+            "options": {
+                "A": "Dry cotton wool",
+                "B": "Sterile, warm, saline-soaked gauze",
+                "C": "Ordinary clothing",
+                "D": "Adhesive tape directly on organs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-044",
+            "question": "What is another option for protecting an omphalocele defect?",
+            "options": {
+                "A": "Sterile clear bowel bag",
+                "B": "Paper bag",
+                "C": "Plastic shopping bag",
+                "D": "Dry towel"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-045",
+            "question": "Why is a water-tight dressing applied?",
+            "options": {
+                "A": "To increase fluid loss",
+                "B": "To minimise heat and evaporative losses",
+                "C": "To increase infection",
+                "D": "To cause tissue drying"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-046",
+            "question": "Where is an IV line preferably established?",
+            "options": {
+                "A": "Upper extremity",
+                "B": "Lower extremity only",
+                "C": "Abdomen",
+                "D": "Neck only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-047",
+            "question": "Why are upper extremities preferred for IV access in some cases?",
+            "options": {
+                "A": "They improve intestinal digestion",
+                "B": "Lower limb perfusion may decrease due to increased intra-abdominal pressure",
+                "C": "They prevent all infections",
+                "D": "They increase abdominal capacity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-048",
+            "question": "Why may enteral feeding be delayed in giant omphalocele?",
+            "options": {
+                "A": "Prolonged ileus",
+                "B": "Increased appetite",
+                "C": "Excessive bowel activity",
+                "D": "Increased gastric emptying"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-049",
+            "question": "What does ileus mean?",
+            "options": {
+                "A": "Increased bowel movement",
+                "B": "Temporary reduction or absence of normal bowel movement",
+                "C": "Excessive urination",
+                "D": "Inflammation of the heart"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-050",
+            "question": "Which of the following is a treatment option for omphalocele?",
+            "options": {
+                "A": "Primary closure",
+                "B": "Staged closure using a silo",
+                "C": "Conservative management",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "OAG-051",
+            "question": "Primary closure is usually suitable for omphaloceles measuring:",
+            "options": {
+                "A": "5 cm or less",
+                "B": "15 cm or more",
+                "C": "20 cm or more",
+                "D": "30 cm or more"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-052",
+            "question": "What happens during primary surgical closure?",
+            "options": {
+                "A": "The organs are removed permanently",
+                "B": "The organs are returned into the abdominal cavity and the defect is closed",
+                "C": "The baby is discharged without treatment",
+                "D": "The organs are covered with clothing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-053",
+            "question": "Staged closure is commonly used for:",
+            "options": {
+                "A": "Small defects only",
+                "B": "Giant omphaloceles",
+                "C": "Normal umbilical cords",
+                "D": "Minor skin infections"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-054",
+            "question": "What is a silo pouch used for?",
+            "options": {
+                "A": "Administering oral medication",
+                "B": "Gradually returning protruding organs into the abdominal cavity",
+                "C": "Measuring blood pressure",
+                "D": "Feeding the newborn"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-055",
+            "question": "Why is staged closure preferred for some giant omphaloceles?",
+            "options": {
+                "A": "To avoid respiratory and haemodynamic complications",
+                "B": "To increase bowel exposure",
+                "C": "To prevent all investigations",
+                "D": "To eliminate the need for monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-056",
+            "question": "What does the paint-and-wait approach involve?",
+            "options": {
+                "A": "Immediate removal of the organs",
+                "B": "Applying topical agents to promote protective skin formation",
+                "C": "Starting oral feeding",
+                "D": "Leaving the defect uncovered"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-057",
+            "question": "When may delayed reconstruction be considered?",
+            "options": {
+                "A": "When immediate closure is unsafe",
+                "B": "Only in healthy adults",
+                "C": "When the defect has disappeared",
+                "D": "Before pregnancy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-058",
+            "question": "Pain management is important during which period?",
+            "options": {
+                "A": "Only after discharge",
+                "B": "Preoperative and immediate postoperative periods",
+                "C": "Only during pregnancy",
+                "D": "Only during feeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-059",
+            "question": "Which medications are mentioned in the lecture for opioid pain management?",
+            "options": {
+                "A": "Paracetamol and aspirin",
+                "B": "Morphine and fentanyl",
+                "C": "Insulin and heparin",
+                "D": "Amoxicillin and gentamicin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-060",
+            "question": "During which period are postoperative pain scores highest according to the lecture?",
+            "options": {
+                "A": "First 12 hours only",
+                "B": "First 24 hours only",
+                "C": "First 72 hours",
+                "D": "After six months"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OAG-061",
+            "question": "Which of the following is a complication of omphalocele?",
+            "options": {
+                "A": "Pulmonary insufficiency",
+                "B": "Sepsis",
+                "C": "Bowel ischaemia",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "OAG-062",
+            "question": "What is bowel ischaemia?",
+            "options": {
+                "A": "Increased blood supply to the bowel",
+                "B": "Inadequate blood supply to the bowel",
+                "C": "Increased bowel movement",
+                "D": "Normal intestinal development"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-063",
+            "question": "What is the major factor affecting survival in giant omphalocele?",
+            "options": {
+                "A": "Hair development",
+                "B": "Thoracic cavity size and associated pulmonary hypoplasia",
+                "C": "Eye colour",
+                "D": "Birth order"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-064",
+            "question": "Pulmonary hypoplasia means:",
+            "options": {
+                "A": "Overdevelopment of the lungs",
+                "B": "Underdevelopment of the lungs",
+                "C": "Infection of the lungs",
+                "D": "Fluid accumulation in the lungs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-065",
+            "question": "What is the prognosis of omphalocele mainly dependent on?",
+            "options": {
+                "A": "The baby's sex",
+                "B": "Severity of associated problems",
+                "C": "Mother's height",
+                "D": "Time of day of delivery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-066",
+            "question": "Gastroschisis involves herniation of abdominal contents through:",
+            "options": {
+                "A": "The umbilical ring",
+                "B": "An abdominal wall defect usually right of the umbilicus",
+                "C": "The diaphragm",
+                "D": "The pelvic floor"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-067",
+            "question": "Which organ is most commonly protruding in gastroschisis?",
+            "options": {
+                "A": "Heart",
+                "B": "Brain",
+                "C": "Intestines",
+                "D": "Kidneys"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OAG-068",
+            "question": "What is the protective covering in gastroschisis?",
+            "options": {
+                "A": "Peritoneal sac",
+                "B": "Skin membrane",
+                "C": "No protective covering",
+                "D": "Muscle membrane"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OAG-069",
+            "question": "What happens to the intestines in gastroschisis during pregnancy?",
+            "options": {
+                "A": "They remain inside the abdominal cavity",
+                "B": "They are exposed to the amniotic fluid",
+                "C": "They are covered by skin",
+                "D": "They enter the chest cavity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-070",
+            "question": "Gastroschisis is more commonly associated with:",
+            "options": {
+                "A": "Older mothers",
+                "B": "Younger mothers",
+                "C": "Mothers above 40 only",
+                "D": "Multiparous mothers only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-071",
+            "question": "What is the incidence of gastroschisis stated in the lecture?",
+            "options": {
+                "A": "1 in 500 births",
+                "B": "1 in 1,000 births",
+                "C": "1 in 2,000 live births",
+                "D": "1 in 10,000 births"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OAG-072",
+            "question": "The exact cause of gastroschisis is:",
+            "options": {
+                "A": "Fully established",
+                "B": "Not fully understood",
+                "C": "Always genetic",
+                "D": "Always infectious"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-073",
+            "question": "Which of the following is a proposed contributing factor to gastroschisis?",
+            "options": {
+                "A": "Disruption of embryonic blood supply",
+                "B": "Excessive fetal movement",
+                "C": "Maternal height",
+                "D": "Maternal blood group"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-074",
+            "question": "Which maternal factor is associated with an increased risk of gastroschisis?",
+            "options": {
+                "A": "Maternal smoking",
+                "B": "Maternal exercise",
+                "C": "Drinking water",
+                "D": "Sleeping late"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-075",
+            "question": "Gastroschisis is more common among mothers who are:",
+            "options": {
+                "A": "Above 40 years",
+                "B": "Below 20 years",
+                "C": "Above 50 years",
+                "D": "Between 45 and 50 years"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-076",
+            "question": "Which investigation may suggest gastroschisis through elevated levels of AFP?",
+            "options": {
+                "A": "Maternal serum AFP",
+                "B": "ECG",
+                "C": "Urinalysis",
+                "D": "Chest X-ray"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-077",
+            "question": "When is gastroschisis commonly diagnosed through ultrasound?",
+            "options": {
+                "A": "First trimester only",
+                "B": "Second trimester",
+                "C": "During labour only",
+                "D": "After infancy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-078",
+            "question": "What is seen on ultrasound in gastroschisis?",
+            "options": {
+                "A": "Free-floating intestines",
+                "B": "Enlarged fetal heart only",
+                "C": "Absent kidneys",
+                "D": "Closed abdominal wall"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-079",
+            "question": "What is the main goal of gastroschisis management?",
+            "options": {
+                "A": "Protecting the protruding organs",
+                "B": "Correcting the defect",
+                "C": "Preventing complications",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "OAG-080",
+            "question": "What is the first priority after delivery of a baby with gastroschisis?",
+            "options": {
+                "A": "Start oral feeding",
+                "B": "Protect the exposed abdominal contents",
+                "C": "Give a bath",
+                "D": "Discharge the baby"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-081",
+            "question": "What should be used to cover exposed intestines in gastroschisis?",
+            "options": {
+                "A": "Dry gauze",
+                "B": "Warm, moist, sterile saline-soaked gauze",
+                "C": "Ordinary cloth",
+                "D": "Cotton wool alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-082",
+            "question": "Why should the exposed intestines be kept moist?",
+            "options": {
+                "A": "To prevent drying and injury",
+                "B": "To increase bacterial growth",
+                "C": "To increase heat loss",
+                "D": "To cause inflammation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-083",
+            "question": "Which of the following is included in preoperative management of gastroschisis?",
+            "options": {
+                "A": "Keeping the baby NPO",
+                "B": "Immediate oral feeding",
+                "C": "Avoiding IV fluids",
+                "D": "Removing the exposed intestines"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-084",
+            "question": "What does NPO mean?",
+            "options": {
+                "A": "Nothing by mouth",
+                "B": "Normal patient observation",
+                "C": "No postoperative care",
+                "D": "Nasogastric procedure only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-085",
+            "question": "Why is a nasogastric tube used in gastroschisis?",
+            "options": {
+                "A": "To provide oxygen",
+                "B": "For gastric decompression",
+                "C": "To administer vaccines",
+                "D": "To measure blood pressure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-086",
+            "question": "Which of the following should be administered as prescribed during preoperative care?",
+            "options": {
+                "A": "Prophylactic antibiotics",
+                "B": "Sedatives only",
+                "C": "Antimalarials routinely",
+                "D": "Antihypertensives routinely"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-087",
+            "question": "What is the purpose of maintaining thermoregulation in gastroschisis?",
+            "options": {
+                "A": "To prevent hypothermia",
+                "B": "To increase blood glucose",
+                "C": "To promote bowel obstruction",
+                "D": "To increase intestinal swelling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-088",
+            "question": "What does hypothermia mean?",
+            "options": {
+                "A": "Increased body temperature",
+                "B": "Reduced body temperature",
+                "C": "Increased blood pressure",
+                "D": "Reduced blood glucose"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-089",
+            "question": "What is the purpose of IV fluids in gastroschisis?",
+            "options": {
+                "A": "To maintain fluid balance",
+                "B": "To increase intestinal exposure",
+                "C": "To prevent all congenital defects",
+                "D": "To replace surgical closure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-090",
+            "question": "What is the purpose of a silo in gastroschisis?",
+            "options": {
+                "A": "To gradually return the intestines into the abdominal cavity",
+                "B": "To cover the baby's face",
+                "C": "To provide oral nutrition",
+                "D": "To measure intestinal length"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-091",
+            "question": "When is surgical closure performed after silo placement?",
+            "options": {
+                "A": "When the abdominal cavity can accommodate the intestinal contents",
+                "B": "Immediately after birth in every case",
+                "C": "Only after one year",
+                "D": "When the intestines become infected"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-092",
+            "question": "Which of the following is part of postoperative management of gastroschisis?",
+            "options": {
+                "A": "Monitoring vital signs and blood pressure",
+                "B": "Avoiding pain assessment",
+                "C": "Stopping all IV fluids",
+                "D": "Immediate unrestricted feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-093",
+            "question": "Why is bowel function monitored after gastroschisis surgery?",
+            "options": {
+                "A": "To determine when feeding can safely resume",
+                "B": "To determine the baby's eye colour",
+                "C": "To assess hearing",
+                "D": "To diagnose maternal infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-094",
+            "question": "Which of the following is a complication of gastroschisis?",
+            "options": {
+                "A": "Respiratory distress",
+                "B": "Hypotension",
+                "C": "Bowel ischaemia",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "OAG-095",
+            "question": "What does hypotension mean?",
+            "options": {
+                "A": "High blood pressure",
+                "B": "Low blood pressure",
+                "C": "High blood glucose",
+                "D": "Low body temperature"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-096",
+            "question": "Which condition is usually an isolated abdominal wall defect?",
+            "options": {
+                "A": "Omphalocele",
+                "B": "Gastroschisis",
+                "C": "Both equally",
+                "D": "Neither"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-097",
+            "question": "Which condition is more commonly associated with chromosomal abnormalities?",
+            "options": {
+                "A": "Gastroschisis",
+                "B": "Omphalocele",
+                "C": "Both equally",
+                "D": "Neither"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-098",
+            "question": "Which statement correctly differentiates omphalocele from gastroschisis?",
+            "options": {
+                "A": "Both occur at the umbilical ring",
+                "B": "Omphalocele has a protective sac, while gastroschisis does not",
+                "C": "Gastroschisis always contains the liver",
+                "D": "Omphalocele is always located to the right of the umbilicus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-099",
+            "question": "Which of the following is an important nursing responsibility for both conditions?",
+            "options": {
+                "A": "Preventing infection and maintaining body temperature",
+                "B": "Starting immediate oral feeding",
+                "C": "Avoiding vital-sign monitoring",
+                "D": "Leaving the organs exposed"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-100",
+            "question": "What is the most important factor influencing the outcome of babies with abdominal wall defects?",
+            "options": {
+                "A": "Mother's occupation",
+                "B": "Coexisting congenital abnormalities and severity of the condition",
+                "C": "Baby's sex",
+                "D": "Mother's height"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-101",
+            "question": "Which structure normally forms the opening through which an omphalocele develops?",
+            "options": {
+                "A": "Diaphragm",
+                "B": "Umbilical ring",
+                "C": "Pelvic floor",
+                "D": "Inguinal canal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-102",
+            "question": "Which of the following is a possible consequence of omphalocele sac rupture before delivery?",
+            "options": {
+                "A": "Bowel loop matting",
+                "B": "Increased lung capacity",
+                "C": "Improved bowel function",
+                "D": "Reduced AFP levels"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-103",
+            "question": "What is the main purpose of serial ultrasound during pregnancy in a baby with omphalocele?",
+            "options": {
+                "A": "Determine maternal blood group",
+                "B": "Monitor fetal growth and assess sac integrity",
+                "C": "Assess maternal kidney function",
+                "D": "Determine fetal hearing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-104",
+            "question": "Which professional is particularly responsible for assessing fetal cardiac abnormalities?",
+            "options": {
+                "A": "Geneticist",
+                "B": "Paediatric cardiologist",
+                "C": "Dermatologist",
+                "D": "Physiotherapist"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-105",
+            "question": "Why may babies with giant omphaloceles experience respiratory insufficiency?",
+            "options": {
+                "A": "Excessive lung development",
+                "B": "Pulmonary hypoplasia",
+                "C": "Increased gastric emptying",
+                "D": "Excessive bowel movement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-106",
+            "question": "What is the purpose of gastric decompression in newborns with abdominal wall defects?",
+            "options": {
+                "A": "Increase appetite",
+                "B": "Reduce gastric distension",
+                "C": "Increase blood pressure",
+                "D": "Promote infection prevention directly"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-107",
+            "question": "Which of the following best describes conservative management of giant omphalocele?",
+            "options": {
+                "A": "Immediate closure in every case",
+                "B": "Protecting the sac and allowing skin coverage before reconstruction",
+                "C": "Removing the protruding organs",
+                "D": "Starting oral feeding immediately"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-108",
+            "question": "What is the primary reason for delaying enteral feeding in some newborns with giant omphalocele?",
+            "options": {
+                "A": "Prolonged ileus",
+                "B": "Increased appetite",
+                "C": "Excessive bowel activity",
+                "D": "Increased blood glucose"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-109",
+            "question": "Which of the following is a major concern when returning abdominal organs into a small abdominal cavity?",
+            "options": {
+                "A": "Increased intra-abdominal pressure",
+                "B": "Increased hair growth",
+                "C": "Increased blood glucose",
+                "D": "Reduced body temperature only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-110",
+            "question": "What does thermoregulation mean in neonatal nursing?",
+            "options": {
+                "A": "Maintaining normal body temperature",
+                "B": "Maintaining normal blood pressure",
+                "C": "Maintaining normal blood glucose",
+                "D": "Maintaining normal bowel movements"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-111",
+            "question": "Which of the following best explains why gastroschisis may cause intestinal damage?",
+            "options": {
+                "A": "The bowel is directly exposed to amniotic fluid",
+                "B": "The bowel is covered by a thick membrane",
+                "C": "The bowel remains inside the abdomen",
+                "D": "The liver is always exposed"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-112",
+            "question": "What is the main purpose of monitoring fluid intake and output after surgery?",
+            "options": {
+                "A": "Assess fluid balance and kidney function",
+                "B": "Determine the baby's sex",
+                "C": "Assess hearing ability",
+                "D": "Determine chromosome number"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-113",
+            "question": "Which of the following is a reason for administering antibiotics to a newborn with gastroschisis?",
+            "options": {
+                "A": "To prevent or manage infection risk",
+                "B": "To increase bowel movement",
+                "C": "To promote lung growth",
+                "D": "To reduce maternal AFP"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-114",
+            "question": "What is the importance of parental support in omphalocele management?",
+            "options": {
+                "A": "It replaces surgical treatment",
+                "B": "It addresses emotional needs and concerns",
+                "C": "It prevents congenital abnormalities",
+                "D": "It eliminates hospitalisation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-115",
+            "question": "Which statement about the prognosis of abdominal wall defects is correct?",
+            "options": {
+                "A": "All cases have the same outcome",
+                "B": "Outcome depends partly on associated abnormalities and complications",
+                "C": "Surgery always guarantees complete recovery",
+                "D": "Gastroschisis always causes death"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-116",
+            "question": "A newborn is delivered with intestines protruding through an opening at the umbilicus. The organs are covered by a transparent membrane. What is the most likely diagnosis?",
+            "options": {
+                "A": "Gastroschisis",
+                "B": "Omphalocele",
+                "C": "Intestinal atresia",
+                "D": "Umbilical hernia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-117",
+            "question": "A newborn has exposed intestinal loops protruding through an opening to the right of the umbilicus. There is no protective sac. Which condition does the baby have?",
+            "options": {
+                "A": "Omphalocele",
+                "B": "Diaphragmatic hernia",
+                "C": "Gastroschisis",
+                "D": "Hydrocephalus"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OAG-118",
+            "question": "A pregnant woman undergoes a routine ultrasound, which reveals abdominal organs protruding through the fetal umbilical ring. What is the likely diagnosis?",
+            "options": {
+                "A": "Gastroschisis",
+                "B": "Omphalocele",
+                "C": "Cleft palate",
+                "D": "Spina bifida"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-119",
+            "question": "A newborn with a giant omphalocele is experiencing difficulty breathing immediately after delivery. What complication should the healthcare team suspect?",
+            "options": {
+                "A": "Pulmonary insufficiency",
+                "B": "Hypoglycaemia",
+                "C": "Intestinal obstruction only",
+                "D": "Hyperthermia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-120",
+            "question": "A nurse receives a newborn with an intact omphalocele sac. What is the most appropriate immediate nursing intervention?",
+            "options": {
+                "A": "Apply pressure to the sac",
+                "B": "Protect the sac with sterile, warm, saline-soaked gauze",
+                "C": "Attempt to push the organs inside",
+                "D": "Begin oral feeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-121",
+            "question": "A newborn with gastroschisis is delivered. The intestines are exposed and appear dry. What should the nurse do first?",
+            "options": {
+                "A": "Apply dry cotton wool",
+                "B": "Cover the intestines with warm, moist, sterile saline-soaked gauze",
+                "C": "Give oral fluids",
+                "D": "Massage the intestines"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-122",
+            "question": "A newborn with a giant omphalocele has a small abdominal cavity. The surgeon decides against immediate closure. Which treatment approach is most appropriate?",
+            "options": {
+                "A": "Immediate primary closure",
+                "B": "Staged closure using a silo",
+                "C": "Immediate oral feeding",
+                "D": "No further treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-123",
+            "question": "A newborn with gastroschisis is scheduled for surgery. The nurse is instructed to keep the baby NPO. What does this instruction mean?",
+            "options": {
+                "A": "Give small amounts of milk",
+                "B": "Nothing should be administered by mouth",
+                "C": "Give water only",
+                "D": "Feed every two hours"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-124",
+            "question": "A baby with gastroschisis has a nasogastric tube connected to suction. What is the main purpose of this intervention?",
+            "options": {
+                "A": "Provide nutrition",
+                "B": "Decompress the stomach",
+                "C": "Administer oxygen",
+                "D": "Measure blood glucose"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-125",
+            "question": "A newborn with omphalocele has an associated large tongue and low blood glucose. Which syndrome should be suspected?",
+            "options": {
+                "A": "Turner syndrome",
+                "B": "Beckwith-Wiedemann syndrome",
+                "C": "Marfan syndrome",
+                "D": "Down syndrome"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-126",
+            "question": "A pregnant woman is informed that her fetus has omphalocele. The healthcare team requests a fetal echocardiogram. What are they investigating?",
+            "options": {
+                "A": "Kidney abnormalities",
+                "B": "Congenital heart defects",
+                "C": "Intestinal motility",
+                "D": "Maternal anaemia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-127",
+            "question": "A baby with omphalocele is born with a ruptured protective sac. Which complication may develop from exposure of the bowel loops to amniotic fluid?",
+            "options": {
+                "A": "Bowel loop matting",
+                "B": "Increased lung capacity",
+                "C": "Improved digestion",
+                "D": "Increased bowel length"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-128",
+            "question": "A nurse notices that a newborn with gastroschisis is becoming cold. Which nursing priority should be implemented?",
+            "options": {
+                "A": "Maintain thermoregulation",
+                "B": "Begin oral feeding",
+                "C": "Remove the protective dressing",
+                "D": "Stop IV fluids"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-129",
+            "question": "A newborn with omphalocele has reduced urine output following surgery. Which parameter should the nurse closely monitor?",
+            "options": {
+                "A": "Fluid balance and renal function",
+                "B": "Hair growth",
+                "C": "Visual acuity",
+                "D": "Hearing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-130",
+            "question": "A newborn with gastroschisis develops low blood pressure after surgery. What is this condition called?",
+            "options": {
+                "A": "Hypertension",
+                "B": "Hypotension",
+                "C": "Hyperglycaemia",
+                "D": "Hypothermia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-131",
+            "question": "A baby with a small omphalocele is assessed by the paediatric surgeon. The abdominal cavity can accommodate the protruding organs. Which treatment is most likely?",
+            "options": {
+                "A": "Primary surgical closure",
+                "B": "Delayed reconstruction only",
+                "C": "No treatment",
+                "D": "Permanent silo placement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-132",
+            "question": "A newborn with a giant omphalocele undergoes gradual reduction of the protruding organs over several days. What device is being used?",
+            "options": {
+                "A": "Nasogastric tube",
+                "B": "Silo pouch",
+                "C": "Urinary catheter",
+                "D": "Endotracheal tube"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-133",
+            "question": "A baby with gastroschisis has prolonged absence of normal bowel function following surgery. What condition may explain this?",
+            "options": {
+                "A": "Ileus",
+                "B": "Hypothermia",
+                "C": "Hypertension",
+                "D": "Hypoglycaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-134",
+            "question": "A newborn with omphalocele is found to have an additional chromosomal abnormality on investigation. Which statement best explains this finding?",
+            "options": {
+                "A": "Omphalocele is frequently associated with other congenital abnormalities",
+                "B": "Omphalocele always causes chromosomal abnormalities",
+                "C": "Chromosomal abnormalities occur only in gastroschisis",
+                "D": "The finding is impossible"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-135",
+            "question": "A nurse is preparing a baby with omphalocele for transfer to the neonatal unit. Why should the baby be positioned carefully, often side-lying?",
+            "options": {
+                "A": "To avoid vascular compression from the weight of the defect",
+                "B": "To increase abdominal pressure",
+                "C": "To encourage sac rupture",
+                "D": "To promote oral feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-136",
+            "question": "A newborn with gastroschisis has exposed intestines and requires IV fluid replacement. Why is this necessary?",
+            "options": {
+                "A": "To maintain fluid balance and replace losses",
+                "B": "To increase intestinal exposure",
+                "C": "To prevent pulmonary hypoplasia",
+                "D": "To promote immediate bowel movement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-137",
+            "question": "A newborn with omphalocele has a suspected congenital heart defect. Which investigation is most appropriate?",
+            "options": {
+                "A": "Fetal or neonatal echocardiogram",
+                "B": "Maternal urinalysis",
+                "C": "Abdominal X-ray only",
+                "D": "Blood glucose test only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-138",
+            "question": "Parents of a newborn with giant omphalocele appear anxious about the prolonged hospitalisation and multiple procedures. What should the nurse do?",
+            "options": {
+                "A": "Avoid discussing the condition",
+                "B": "Provide information, emotional support and compassionate care",
+                "C": "Discourage parental involvement",
+                "D": "Tell them to wait until discharge"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OAG-139",
+            "question": "A newborn with gastroschisis develops signs of inadequate intestinal blood supply. Which complication is suspected?",
+            "options": {
+                "A": "Bowel ischaemia",
+                "B": "Pulmonary hypoplasia",
+                "C": "Hypoglycaemia",
+                "D": "Hyperthermia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OAG-140",
+            "question": "A newborn with an abdominal wall defect has undergone surgical repair. Which nursing action is most important for assessing recovery of gastrointestinal function?",
+            "options": {
+                "A": "Monitor bowel function and return of feeding tolerance",
+                "B": "Encourage immediate unrestricted feeding",
+                "C": "Discontinue all observations",
+                "D": "Avoid monitoring abdominal condition"
+            },
+            "answer": "A"
+        }
+    ]
+}

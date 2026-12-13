@@ -1,0 +1,559 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Deviation from Normal physiologic Adaptation",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "DFNPA-001",
+            "question": "What is meant by deviation from normal physiological adaptation?",
+            "options": {
+                "A": "Failure or difficulty in adjusting to extrauterine life",
+                "B": "Normal growth after birth",
+                "C": "Normal feeding behaviour",
+                "D": "Normal passage of urine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-002",
+            "question": "Which of the following is a sign of respiratory distress?",
+            "options": {
+                "A": "Grunting",
+                "B": "Effective sucking",
+                "C": "Normal sleeping",
+                "D": "Normal urination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-003",
+            "question": "What does tachypnoea mean?",
+            "options": {
+                "A": "Rapid breathing",
+                "B": "Slow breathing",
+                "C": "Absence of breathing",
+                "D": "Normal swallowing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-004",
+            "question": "A newborn's respiratory rate persistently above 60 breaths/minute is described as:",
+            "options": {
+                "A": "Tachypnoea",
+                "B": "Bradypnoea",
+                "C": "Apnoea",
+                "D": "Normal breathing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-005",
+            "question": "What is apnoea?",
+            "options": {
+                "A": "Cessation of breathing",
+                "B": "Rapid breathing",
+                "C": "Deep breathing",
+                "D": "Noisy swallowing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-006",
+            "question": "What is central cyanosis?",
+            "options": {
+                "A": "Bluish discoloration of the tongue and mucous membranes",
+                "B": "Blue hands alone",
+                "C": "Yellow skin",
+                "D": "Red skin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-007",
+            "question": "Which condition is associated with surfactant deficiency?",
+            "options": {
+                "A": "Respiratory distress syndrome",
+                "B": "Physiological jaundice",
+                "C": "Hypoglycaemia",
+                "D": "Neonatal constipation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-008",
+            "question": "Which condition may result from delayed clearance of fetal lung fluid?",
+            "options": {
+                "A": "Transient tachypnoea of the newborn",
+                "B": "Kernicterus",
+                "C": "Anaemia",
+                "D": "Renal failure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-009",
+            "question": "What is birth asphyxia associated with?",
+            "options": {
+                "A": "Impaired gas exchange and inadequate oxygen supply around birth",
+                "B": "Excessive feeding",
+                "C": "Normal temperature",
+                "D": "Normal stool passage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-010",
+            "question": "Which system is most directly affected by respiratory distress?",
+            "options": {
+                "A": "Respiratory system",
+                "B": "Gastrointestinal system only",
+                "C": "Musculoskeletal system only",
+                "D": "Integumentary system only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-011",
+            "question": "What is hypothermia?",
+            "options": {
+                "A": "Abnormally low body temperature",
+                "B": "Abnormally high blood glucose",
+                "C": "Increased body weight",
+                "D": "Excessive bilirubin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-012",
+            "question": "A newborn temperature below 36.5°C generally indicates:",
+            "options": {
+                "A": "Hypothermia",
+                "B": "Normal temperature",
+                "C": "Hyperthermia",
+                "D": "Normal fever"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-013",
+            "question": "What is cold stress?",
+            "options": {
+                "A": "Increased energy and oxygen use to generate heat",
+                "B": "Normal sleeping",
+                "C": "Reduced metabolism in every case",
+                "D": "Increased milk production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-014",
+            "question": "Which complication may result from cold stress?",
+            "options": {
+                "A": "Hypoglycaemia",
+                "B": "Hypercalcaemia",
+                "C": "Excessive surfactant",
+                "D": "Improved oxygenation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-015",
+            "question": "What is neonatal hypoglycaemia?",
+            "options": {
+                "A": "Low blood glucose",
+                "B": "High blood glucose",
+                "C": "Low bilirubin",
+                "D": "High haemoglobin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-016",
+            "question": "Which newborn is at increased risk of hypoglycaemia?",
+            "options": {
+                "A": "Infant of a diabetic mother",
+                "B": "Healthy newborn with normal feeding only",
+                "C": "Newborn with normal glucose",
+                "D": "Newborn with no risk factors"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-017",
+            "question": "Which of the following may be a sign of hypoglycaemia?",
+            "options": {
+                "A": "Jitteriness",
+                "B": "Normal feeding",
+                "C": "Normal alertness only",
+                "D": "Normal weight gain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-018",
+            "question": "What is neonatal jaundice?",
+            "options": {
+                "A": "Yellow discoloration due to increased bilirubin",
+                "B": "Blue discoloration due to low oxygen",
+                "C": "Redness caused by heat",
+                "D": "Pallor due to anaemia only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-019",
+            "question": "Jaundice appearing within the first 24 hours should be considered:",
+            "options": {
+                "A": "Potentially pathological",
+                "B": "Always physiological",
+                "C": "Normal in all newborns",
+                "D": "A sign of good feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-020",
+            "question": "What is kernicterus?",
+            "options": {
+                "A": "Chronic neurological injury caused by bilirubin toxicity",
+                "B": "A respiratory infection",
+                "C": "A kidney disorder",
+                "D": "A congenital bone disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-021",
+            "question": "What is neonatal sepsis?",
+            "options": {
+                "A": "A serious systemic infection in a newborn",
+                "B": "Normal physiological adaptation",
+                "C": "A normal feeding response",
+                "D": "A congenital skin mark"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-022",
+            "question": "Which of the following may be a sign of neonatal sepsis?",
+            "options": {
+                "A": "Temperature instability",
+                "B": "Normal feeding only",
+                "C": "Normal alertness",
+                "D": "Normal weight gain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-023",
+            "question": "Which statement about fever in neonatal sepsis is correct?",
+            "options": {
+                "A": "A newborn may have low temperature rather than fever",
+                "B": "Every newborn with sepsis must have a high fever",
+                "C": "Sepsis always causes a rash",
+                "D": "Sepsis never affects temperature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-024",
+            "question": "Which finding may indicate poor perfusion?",
+            "options": {
+                "A": "Prolonged capillary refill",
+                "B": "Strong pulses and warm extremities",
+                "C": "Normal skin colour",
+                "D": "Normal activity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-025",
+            "question": "What is neonatal shock?",
+            "options": {
+                "A": "Failure of circulation to provide adequate tissue perfusion",
+                "B": "Normal heart adaptation",
+                "C": "Normal breathing",
+                "D": "Normal digestion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-026",
+            "question": "Which finding may suggest shock in a newborn?",
+            "options": {
+                "A": "Weak pulses and poor perfusion",
+                "B": "Effective feeding",
+                "C": "Normal capillary refill",
+                "D": "Normal urine output"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-027",
+            "question": "What is feeding intolerance?",
+            "options": {
+                "A": "Difficulty tolerating feeds",
+                "B": "Normal sucking",
+                "C": "Normal swallowing",
+                "D": "Effective breastfeeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-028",
+            "question": "Which finding may suggest intestinal obstruction?",
+            "options": {
+                "A": "Bilious vomiting and abdominal distension",
+                "B": "Normal stool passage",
+                "C": "Effective sucking",
+                "D": "Normal urination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-029",
+            "question": "What may delayed passage of meconium indicate?",
+            "options": {
+                "A": "Possible intestinal obstruction",
+                "B": "Normal renal function",
+                "C": "Normal breathing",
+                "D": "Normal clotting"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-030",
+            "question": "Which condition is associated with absence of ganglion cells in parts of the intestine?",
+            "options": {
+                "A": "Hirschsprung disease",
+                "B": "Respiratory distress syndrome",
+                "C": "Physiological jaundice",
+                "D": "Patent ductus arteriosus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-031",
+            "question": "What is dehydration?",
+            "options": {
+                "A": "Excessive loss of body water",
+                "B": "Excessive fat storage",
+                "C": "Increased blood cells",
+                "D": "Increased bile production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-032",
+            "question": "Which sign may indicate dehydration?",
+            "options": {
+                "A": "Reduced urine output",
+                "B": "Frequent wet nappies",
+                "C": "Moist mucous membranes",
+                "D": "Appropriate weight gain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-033",
+            "question": "Which of the following may cause acute kidney injury in a newborn?",
+            "options": {
+                "A": "Severe hypoxia and poor perfusion",
+                "B": "Normal breastfeeding",
+                "C": "Normal temperature",
+                "D": "Normal stool passage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-034",
+            "question": "Which newborn is more vulnerable to complications of extrauterine adaptation?",
+            "options": {
+                "A": "Premature newborn",
+                "B": "Healthy term newborn without complications",
+                "C": "Newborn with effective feeding",
+                "D": "Newborn with normal temperature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-035",
+            "question": "What is the purpose of the Apgar score?",
+            "options": {
+                "A": "Assess the newborn's immediate condition after birth",
+                "B": "Diagnose all congenital disorders",
+                "C": "Measure intelligence",
+                "D": "Determine future academic ability"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-036",
+            "question": "Which of the following is included in the Apgar score?",
+            "options": {
+                "A": "Heart rate",
+                "B": "Blood glucose",
+                "C": "Birth length",
+                "D": "Head circumference"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-037",
+            "question": "Which action is most important when a newborn shows signs of serious illness?",
+            "options": {
+                "A": "Prompt assessment and escalation of care",
+                "B": "Delay intervention",
+                "C": "Begin routine bathing",
+                "D": "Ignore the signs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-038",
+            "question": "Which practice helps prevent neonatal infection?",
+            "options": {
+                "A": "Hand hygiene and aseptic technique",
+                "B": "Sharing unsterilised equipment",
+                "C": "Poor cord care",
+                "D": "Unnecessary handling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-039",
+            "question": "Which of the following is an important general assessment of a newborn?",
+            "options": {
+                "A": "Breathing, colour, temperature, activity and feeding",
+                "B": "Hair colour alone",
+                "C": "Number of fingers only",
+                "D": "Eye shape only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-040",
+            "question": "Which principle guides nursing care when a newborn shows abnormal adaptation?",
+            "options": {
+                "A": "Early recognition and prompt intervention",
+                "B": "Wait for all symptoms to disappear",
+                "C": "Ignore mild abnormalities",
+                "D": "Discharge immediately"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-041",
+            "question": "Why can neonatal sepsis cause abnormalities in several body systems?",
+            "options": {
+                "A": "Infection can affect circulation, respiration, temperature regulation, feeding and metabolism",
+                "B": "Infection affects only the skin",
+                "C": "Infection improves renal function",
+                "D": "Infection cannot affect glucose"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-042",
+            "question": "Why is a newborn with respiratory distress at risk of hypoglycaemia?",
+            "options": {
+                "A": "Increased work of breathing and illness can increase energy use and reduce feeding",
+                "B": "Respiratory distress increases glucose storage in every case",
+                "C": "The lungs produce glucose",
+                "D": "Breathing problems stop glucose use"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-043",
+            "question": "Why is jaundice in the first 24 hours treated as a warning sign?",
+            "options": {
+                "A": "It may indicate haemolysis, infection or another pathological cause",
+                "B": "It is always harmless",
+                "C": "It is caused by breastfeeding in every case",
+                "D": "It means the liver is fully mature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-044",
+            "question": "Why should temperature instability in a newborn be taken seriously?",
+            "options": {
+                "A": "It may be associated with infection or metabolic instability",
+                "B": "It always indicates normal adaptation",
+                "C": "It proves that feeding is adequate",
+                "D": "It is never clinically important"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-045",
+            "question": "A newborn has poor feeding, lethargy, temperature instability and respiratory distress. Why should sepsis be considered?",
+            "options": {
+                "A": "Neonatal sepsis can present with non-specific signs affecting several systems",
+                "B": "Sepsis always causes skin rash only",
+                "C": "Sepsis never affects breathing",
+                "D": "These signs are normal in every newborn"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-046",
+            "question": "A newborn develops grunting, nasal flaring and chest retractions. What should the nurse suspect?",
+            "options": {
+                "A": "Respiratory distress",
+                "B": "Normal adaptation",
+                "C": "Normal feeding",
+                "D": "Physiological weight loss"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-047",
+            "question": "A newborn is jittery, feeds poorly and has a low blood glucose reading. Which condition is present?",
+            "options": {
+                "A": "Hypoglycaemia",
+                "B": "Hyperglycaemia",
+                "C": "Hyperbilirubinaemia",
+                "D": "Hyperthermia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-048",
+            "question": "A newborn develops jaundice at 10 hours of life. What is the most appropriate action?",
+            "options": {
+                "A": "Arrange urgent assessment and bilirubin investigation",
+                "B": "Reassure the mother that it is always physiological",
+                "C": "Delay assessment for one week",
+                "D": "Stop all observations"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-049",
+            "question": "A newborn has poor feeding, lethargy, low temperature and apnoea. Which serious condition should be considered?",
+            "options": {
+                "A": "Neonatal sepsis",
+                "B": "Normal adaptation",
+                "C": "Normal sleep",
+                "D": "Normal stool transition"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DFNPA-050",
+            "question": "A newborn has bilious vomiting, abdominal distension and failure to pass meconium. What should the nurse suspect?",
+            "options": {
+                "A": "Intestinal obstruction",
+                "B": "Normal gastrointestinal adaptation",
+                "C": "Physiological jaundice",
+                "D": "Normal renal adaptation"
+            },
+            "answer": "A"
+        }
+    ]
+}

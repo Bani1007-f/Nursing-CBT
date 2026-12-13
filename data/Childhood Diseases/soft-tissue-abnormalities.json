@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Soft Tissue Abnormalities",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "STA-001",
+            "question": "Soft tissues include the:",
+            "options": {
+                "A": "Skin, muscles, fat and connective tissues",
+                "B": "Bones only",
+                "C": "Brain and spinal cord only",
+                "D": "Teeth and enamel only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-002",
+            "question": "Milia are best described as:",
+            "options": {
+                "A": "Small white or yellowish spots on the skin",
+                "B": "Large blood-filled swellings",
+                "C": "Open skin wounds",
+                "D": "Fluid-filled abdominal swellings"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-003",
+            "question": "Milia commonly occur on the newborn's:",
+            "options": {
+                "A": "Nose and face",
+                "B": "Feet only",
+                "C": "Abdomen only",
+                "D": "Back of the knees"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-004",
+            "question": "What is the usual management of uncomplicated milia?",
+            "options": {
+                "A": "Surgical removal",
+                "B": "Squeezing the spots",
+                "C": "Reassurance and routine skin care",
+                "D": "Applying strong antiseptics"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "STA-005",
+            "question": "Erythema toxicum neonatorum is commonly characterized by:",
+            "options": {
+                "A": "A benign newborn rash with red patches and small papules or pustules",
+                "B": "Deep ulcers",
+                "C": "Large bruises",
+                "D": "Open wounds"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-006",
+            "question": "Erythema toxicum neonatorum usually:",
+            "options": {
+                "A": "Requires immediate surgery",
+                "B": "Resolves spontaneously",
+                "C": "Causes permanent paralysis",
+                "D": "Requires antibiotics in every case"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "STA-007",
+            "question": "Congenital dermal melanocytosis appears as:",
+            "options": {
+                "A": "Bluish-grey pigmented patches",
+                "B": "White fluid-filled blisters",
+                "C": "Red bleeding ulcers",
+                "D": "Yellow crusts"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-008",
+            "question": "Congenital dermal melanocytosis is commonly found over the:",
+            "options": {
+                "A": "Lower back and buttocks",
+                "B": "Eyelids only",
+                "C": "Palms only",
+                "D": "Tongue only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-009",
+            "question": "Why should congenital dermal melanocytosis be documented at birth?",
+            "options": {
+                "A": "To distinguish it from bruising or injury",
+                "B": "To prevent the baby from crying",
+                "C": "To determine blood group",
+                "D": "To diagnose jaundice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-010",
+            "question": "Nevus simplex is commonly called:",
+            "options": {
+                "A": "Salmon patch",
+                "B": "Strawberry tongue",
+                "C": "Blue nevus",
+                "D": "Mongolian ulcer"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-011",
+            "question": "Nevus simplex commonly appears on the:",
+            "options": {
+                "A": "Eyelids, forehead or nape of the neck",
+                "B": "Soles only",
+                "C": "Abdomen only",
+                "D": "Genital organs only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-012",
+            "question": "A port-wine stain is usually:",
+            "options": {
+                "A": "A flat, pink-to-red or purple vascular birthmark",
+                "B": "A white fungal infection",
+                "C": "A collection of scalp blood",
+                "D": "A type of umbilical hernia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-013",
+            "question": "A haemangioma is a:",
+            "options": {
+                "A": "Benign growth of blood vessels",
+                "B": "Bone fracture",
+                "C": "Bacterial infection of the umbilicus",
+                "D": "Kidney abnormality"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-014",
+            "question": "Which feature of a haemangioma requires further assessment?",
+            "options": {
+                "A": "Rapid growth or interference with vision or breathing",
+                "B": "Stable size without symptoms",
+                "C": "Gradual fading",
+                "D": "No effect on function"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-015",
+            "question": "An umbilical granuloma usually develops:",
+            "options": {
+                "A": "After the umbilical cord separates",
+                "B": "Before the baby is conceived",
+                "C": "Inside the lungs",
+                "D": "In the skull"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-016",
+            "question": "An umbilical granuloma commonly appears as:",
+            "options": {
+                "A": "Moist, pink or red tissue at the umbilicus",
+                "B": "A hard swelling over the skull",
+                "C": "A bluish patch on the back",
+                "D": "A white spot on the nose"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-017",
+            "question": "Which finding is more suggestive of an umbilical infection than a simple granuloma?",
+            "options": {
+                "A": "Pus, spreading redness and fever",
+                "B": "A small moist pink nodule only",
+                "C": "Normal drying of the cord",
+                "D": "A dry umbilical stump"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-018",
+            "question": "An umbilical hernia occurs when:",
+            "options": {
+                "A": "Abdominal contents protrude through an opening in the abdominal wall near the umbilicus",
+                "B": "The umbilical cord becomes infected",
+                "C": "The liver enlarges",
+                "D": "The skin around the navel becomes pigmented"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-019",
+            "question": "A typical uncomplicated umbilical hernia often becomes more noticeable when the baby:",
+            "options": {
+                "A": "Cries or strains",
+                "B": "Sleeps quietly",
+                "C": "Is bathing",
+                "D": "Is breastfeeding calmly"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-020",
+            "question": "Hydrocele is a collection of fluid around the:",
+            "options": {
+                "A": "Testicle",
+                "B": "Kidney",
+                "C": "Liver",
+                "D": "Heart"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-021",
+            "question": "A common feature of an uncomplicated neonatal hydrocele is:",
+            "options": {
+                "A": "Painless scrotal swelling",
+                "B": "Severe abdominal pain",
+                "C": "Bleeding from the penis",
+                "D": "Inability to move the legs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-022",
+            "question": "Which condition must be considered when assessing acute scrotal swelling with pain or distress?",
+            "options": {
+                "A": "Testicular torsion",
+                "B": "Milia",
+                "C": "Nevus simplex",
+                "D": "Erythema toxicum"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-023",
+            "question": "Cystic hygroma is a congenital malformation involving the:",
+            "options": {
+                "A": "Lymphatic system",
+                "B": "Skeletal system only",
+                "C": "Urinary system only",
+                "D": "Digestive system only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-024",
+            "question": "Cystic hygroma commonly presents as:",
+            "options": {
+                "A": "A soft, fluid-filled swelling, often around the neck",
+                "B": "A hard swelling over the clavicle",
+                "C": "A white patch on the nose",
+                "D": "A small umbilical nodule"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-025",
+            "question": "Epstein pearls are commonly found in the newborn's:",
+            "options": {
+                "A": "Mouth",
+                "B": "Scalp",
+                "C": "Umbilicus",
+                "D": "Scrotum"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-026",
+            "question": "Epstein pearls are:",
+            "options": {
+                "A": "Small benign white or yellowish cysts in the mouth",
+                "B": "Malignant oral tumours",
+                "C": "Open ulcers of the tongue",
+                "D": "Signs of neonatal sepsis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-027",
+            "question": "A ranula is a cystic swelling commonly found:",
+            "options": {
+                "A": "In the floor of the mouth",
+                "B": "On the scalp",
+                "C": "Around the umbilicus",
+                "D": "On the back"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-028",
+            "question": "Which nursing action is appropriate when assessing a newborn's skin abnormality?",
+            "options": {
+                "A": "Document its size, colour and location",
+                "B": "Squeeze every lesion",
+                "C": "Apply unprescribed medication",
+                "D": "Ignore changes in appearance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-029",
+            "question": "Which finding in a soft tissue abnormality requires prompt medical assessment?",
+            "options": {
+                "A": "Rapid enlargement, bleeding or functional impairment",
+                "B": "A stable benign birthmark",
+                "C": "Small milia",
+                "D": "A fading salmon patch"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-030",
+            "question": "What should the nurse avoid when caring for an uncomplicated newborn skin lesion?",
+            "options": {
+                "A": "Gentle observation",
+                "B": "Appropriate documentation",
+                "C": "Squeezing or puncturing the lesion",
+                "D": "Parent education"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "STA-031",
+            "question": "Why is it important to document a newborn's birthmarks soon after delivery?",
+            "options": {
+                "A": "To distinguish pre-existing marks from later bruises or injuries",
+                "B": "To prevent the birthmark from spreading",
+                "C": "To determine the baby's intelligence",
+                "D": "To prevent normal skin changes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-032",
+            "question": "Why should a rapidly enlarging haemangioma near the eye be assessed promptly?",
+            "options": {
+                "A": "It may interfere with vision and normal development",
+                "B": "It always causes kidney failure",
+                "C": "It prevents bone growth",
+                "D": "It causes all newborns to develop jaundice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-033",
+            "question": "Why should an apparently simple umbilical granuloma be assessed for discharge and surrounding redness?",
+            "options": {
+                "A": "To identify possible infection or another umbilical abnormality",
+                "B": "To determine the baby's hearing",
+                "C": "To diagnose a skull fracture",
+                "D": "To assess the baby's reflexes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-034",
+            "question": "Why should a nurse avoid assuming that every newborn scrotal swelling is a hydrocele?",
+            "options": {
+                "A": "Other conditions, including hernia and testicular torsion, may require urgent assessment",
+                "B": "All scrotal swellings are harmless",
+                "C": "Hydrocele always causes fever",
+                "D": "Scrotal swelling is always caused by infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-035",
+            "question": "A newborn has a large neck cystic hygroma. What is the most important concern during initial assessment?",
+            "options": {
+                "A": "Whether the swelling affects the airway or breathing",
+                "B": "Whether the baby has milia",
+                "C": "Whether the baby has passed meconium",
+                "D": "Whether the baby's nails are long"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-036",
+            "question": "A newborn has tiny white spots over the nose and cheeks. The baby is otherwise well. What is the most likely finding?",
+            "options": {
+                "A": "Milia",
+                "B": "Cystic hygroma",
+                "C": "Hydrocele",
+                "D": "Port-wine stain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-037",
+            "question": "A newborn has a bluish-grey patch over the buttocks. What should the nurse do?",
+            "options": {
+                "A": "Document its location and appearance",
+                "B": "Scrub it vigorously",
+                "C": "Treat it as an infection",
+                "D": "Apply antibiotics"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-038",
+            "question": "A baby develops a moist, pink-red nodule at the umbilicus after cord separation. What is the most likely condition?",
+            "options": {
+                "A": "Umbilical granuloma",
+                "B": "Cephalohaematoma",
+                "C": "Hydrocele",
+                "D": "Cystic hygroma"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-039",
+            "question": "A newborn has a soft scrotal swelling that is painless and transilluminates. Which condition is most likely?",
+            "options": {
+                "A": "Hydrocele",
+                "B": "Testicular torsion",
+                "C": "Inguinal infection",
+                "D": "Umbilical hernia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "STA-040",
+            "question": "A newborn has a large fluid-filled swelling on the side of the neck and develops noisy breathing. What is the nurse's priority?",
+            "options": {
+                "A": "Assess and urgently support the airway while seeking immediate medical assistance",
+                "B": "Massage the swelling",
+                "C": "Wait until the next routine clinic visit",
+                "D": "Apply a warm compress"
+            },
+            "answer": "A"
+        }
+    ]
+}

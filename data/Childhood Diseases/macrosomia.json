@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Macrosomia",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "MACR-001",
+            "question": "Fetal macrosomia describes a newborn whose weight is:",
+            "options": {
+                "A": "Smaller than average",
+                "B": "Larger than average",
+                "C": "Below the 10th percentile",
+                "D": "Always below 2,500 g"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MACR-002",
+            "question": "The notes describe macrosomia as a birth weight of more than:",
+            "options": {
+                "A": "2,000 g",
+                "B": "2,500 g",
+                "C": "4,000 g",
+                "D": "3,000 g"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MACR-003",
+            "question": "A birth weight of 4,000 g is approximately:",
+            "options": {
+                "A": "6 pounds, 8 ounces",
+                "B": "7 pounds, 5 ounces",
+                "C": "8 pounds, 13 ounces",
+                "D": "10 pounds, 5 ounces"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MACR-004",
+            "question": "Macrosomia may also be described as birth weight above the:",
+            "options": {
+                "A": "10th centile",
+                "B": "25th centile",
+                "C": "50th centile",
+                "D": "90th centile"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MACR-005",
+            "question": "The risk associated with fetal macrosomia increases greatly when birth weight exceeds:",
+            "options": {
+                "A": "3,000 g",
+                "B": "3,500 g",
+                "C": "4,500 g",
+                "D": "2,500 g"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MACR-006",
+            "question": "Large for gestational age (LGA) refers to a birth weight equal to or greater than the:",
+            "options": {
+                "A": "10th percentile",
+                "B": "50th percentile",
+                "C": "75th percentile",
+                "D": "90th percentile"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MACR-007",
+            "question": "Macrosomia is generally based on:",
+            "options": {
+                "A": "An absolute birth weight",
+                "B": "Maternal height only",
+                "C": "Fetal head circumference only",
+                "D": "Gestational age alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-008",
+            "question": "Which of the following is a possible sign of fetal macrosomia during pregnancy?",
+            "options": {
+                "A": "Large fundal height",
+                "B": "Reduced fundal height",
+                "C": "Low maternal weight gain in every case",
+                "D": "Reduced abdominal girth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-009",
+            "question": "Excessive amniotic fluid associated with fetal macrosomia is known as:",
+            "options": {
+                "A": "Oligohydramnios",
+                "B": "Polyhydramnios",
+                "C": "Hydrops fetalis",
+                "D": "Ascites"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MACR-010",
+            "question": "Which investigation may be used in the diagnosis of fetal macrosomia?",
+            "options": {
+                "A": "Ultrasound",
+                "B": "Widal test",
+                "C": "Mantoux test",
+                "D": "ECG only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-011",
+            "question": "Which maternal condition is a risk factor for macrosomia?",
+            "options": {
+                "A": "Pre-existing diabetes",
+                "B": "Maternal anaemia alone",
+                "C": "Maternal asthma alone",
+                "D": "Hypotension alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-012",
+            "question": "Which of the following is another maternal risk factor for macrosomia?",
+            "options": {
+                "A": "Gestational diabetes",
+                "B": "Low maternal age only",
+                "C": "Maternal infection only",
+                "D": "Maternal dehydration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-013",
+            "question": "Maternal obesity is associated with increased risk of:",
+            "options": {
+                "A": "Fetal macrosomia",
+                "B": "IUGR in every case",
+                "C": "TTN in every case",
+                "D": "Haemolytic disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-014",
+            "question": "A previous history of LGA or macrosomia is a:",
+            "options": {
+                "A": "Risk factor",
+                "B": "Protective factor",
+                "C": "Diagnostic test",
+                "D": "Treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-015",
+            "question": "Which maternal age is listed as a risk factor for macrosomia?",
+            "options": {
+                "A": "Below 15 years",
+                "B": "Above 20 years",
+                "C": "Above 30 years",
+                "D": "Below 18 years only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MACR-016",
+            "question": "Which reproductive history may increase the risk of macrosomia?",
+            "options": {
+                "A": "High parity",
+                "B": "Low parity only",
+                "C": "No previous pregnancy",
+                "D": "Previous miscarriage only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-017",
+            "question": "Which fetal factor is listed as a risk factor for macrosomia?",
+            "options": {
+                "A": "Male infant",
+                "B": "Female infant",
+                "C": "Prematurity",
+                "D": "Congenital infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-018",
+            "question": "Excessive maternal weight gain during pregnancy is associated with:",
+            "options": {
+                "A": "Increased risk of macrosomia",
+                "B": "Reduced fetal growth in every case",
+                "C": "Haemolytic disease",
+                "D": "Neonatal jaundice only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-019",
+            "question": "Which maternal complication is associated with macrosomia?",
+            "options": {
+                "A": "Caesarean birth",
+                "B": "Reduced blood loss",
+                "C": "Reduced perineal injury",
+                "D": "Decreased labour complications"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-020",
+            "question": "Macrosomia increases the maternal risk of:",
+            "options": {
+                "A": "Postpartum haemorrhage",
+                "B": "Hypoglycaemia",
+                "C": "Neonatal hypothermia",
+                "D": "Neonatal anaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-021",
+            "question": "Which maternal complication may occur during a difficult birth involving macrosomia?",
+            "options": {
+                "A": "Third- or fourth-degree tears",
+                "B": "Reduced perineal trauma",
+                "C": "Reduced blood loss",
+                "D": "Reduced risk of infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-022",
+            "question": "Shoulder dystocia is a major concern in the delivery of:",
+            "options": {
+                "A": "A macrosomic infant",
+                "B": "An infant with TTN only",
+                "C": "An infant with haemolytic disease only",
+                "D": "A preterm infant in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-023",
+            "question": "Which newborn injury may occur due to shoulder dystocia?",
+            "options": {
+                "A": "Clavicle fracture",
+                "B": "Femoral lengthening",
+                "C": "Increased head circumference",
+                "D": "Renal enlargement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-024",
+            "question": "Damage to the brachial plexus may result in:",
+            "options": {
+                "A": "Erb-Duchenne paralysis",
+                "B": "Cerebral palsy in every case",
+                "C": "Hydrocephalus",
+                "D": "Spina bifida"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-025",
+            "question": "Approximately what percentage of brachial plexus palsy cases resolve by one year according to the notes?",
+            "options": {
+                "A": "10–20%",
+                "B": "30–40%",
+                "C": "50–60%",
+                "D": "80–90%"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MACR-026",
+            "question": "Which neonatal condition is more likely in a baby with macrosomia?",
+            "options": {
+                "A": "Hypoglycaemia",
+                "B": "Hyperglycaemia in every case",
+                "C": "Hypothermia in every case",
+                "D": "Anaemia in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-027",
+            "question": "Macrosomic infants have an increased risk of:",
+            "options": {
+                "A": "NICU admission",
+                "B": "Reduced need for assessment",
+                "C": "Immediate discharge",
+                "D": "Reduced birth injury"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-028",
+            "question": "Which long-term health problem may occur in children born with macrosomia?",
+            "options": {
+                "A": "Overweight and obesity",
+                "B": "Reduced body mass in every case",
+                "C": "Permanent anaemia",
+                "D": "Chronic jaundice in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-029",
+            "question": "Which maternal condition should be controlled to help prevent complications associated with macrosomia?",
+            "options": {
+                "A": "Diabetes",
+                "B": "Rh-negative status",
+                "C": "Asthma alone",
+                "D": "Anaemia alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-030",
+            "question": "Which lifestyle measure may help reduce the risk of macrosomia?",
+            "options": {
+                "A": "Exercise and a low-glycaemic diet",
+                "B": "Complete bed rest in all pregnancies",
+                "C": "Excessive sugar intake",
+                "D": "Avoiding all physical activity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-031",
+            "question": "A pregnant woman with gestational diabetes has an ultrasound suggesting excessive fetal growth. Which condition is suspected?",
+            "options": {
+                "A": "Macrosomia",
+                "B": "IUGR",
+                "C": "TTN",
+                "D": "Haemolytic disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-032",
+            "question": "A newborn weighs 4,300 g at birth. Which condition does this weight suggest according to the notes?",
+            "options": {
+                "A": "Macrosomia",
+                "B": "IUGR",
+                "C": "TTN",
+                "D": "Neonatal asphyxia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-033",
+            "question": "A woman with a macrosomic fetus is in labour. The healthcare team is particularly alert for:",
+            "options": {
+                "A": "Shoulder dystocia",
+                "B": "Neonatal thrush",
+                "C": "Rh incompatibility",
+                "D": "Neonatal diarrhoea"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-034",
+            "question": "A macrosomic infant experiences shoulder dystocia and develops an arm weakness due to brachial plexus injury. Which condition is suggested?",
+            "options": {
+                "A": "Erb-Duchenne paralysis",
+                "B": "TTN",
+                "C": "IUGR",
+                "D": "Haemolytic disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-035",
+            "question": "A newborn with macrosomia is found to have low blood glucose. This is:",
+            "options": {
+                "A": "A recognized neonatal complication",
+                "B": "A sign of normal adaptation",
+                "C": "A protective response",
+                "D": "Unrelated to macrosomia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-036",
+            "question": "A pregnant woman has a large fundal height and excessive amniotic fluid. Which investigation may help assess suspected macrosomia?",
+            "options": {
+                "A": "Ultrasound",
+                "B": "Widal test",
+                "C": "Urinalysis alone",
+                "D": "ECG"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-037",
+            "question": "A woman with diabetes is pregnant with a suspected macrosomic fetus. Which intervention is important?",
+            "options": {
+                "A": "Control blood glucose",
+                "B": "Increase sugar intake",
+                "C": "Avoid all antenatal visits",
+                "D": "Stop monitoring maternal weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-038",
+            "question": "A woman with suspected macrosomia is being considered for vaginal birth. Who should make the decision regarding the mode of delivery?",
+            "options": {
+                "A": "An appropriately skilled and experienced midwife or obstetrician",
+                "B": "The mother alone without assessment",
+                "C": "Any untrained attendant",
+                "D": "The newborn's siblings"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-039",
+            "question": "A woman is obese and planning pregnancy. Which intervention may help reduce the risk of fetal macrosomia?",
+            "options": {
+                "A": "Preconception weight management",
+                "B": "Avoiding exercise",
+                "C": "Increasing intake of sugary foods",
+                "D": "Avoiding preconception care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MACR-040",
+            "question": "A newborn with macrosomia is admitted for observation after birth. Which complication should the nurse particularly monitor for?",
+            "options": {
+                "A": "Hypoglycaemia",
+                "B": "IUGR",
+                "C": "Maternal hypertension",
+                "D": "Placental insufficiency"
+            },
+            "answer": "A"
+        }
+    ]
+}

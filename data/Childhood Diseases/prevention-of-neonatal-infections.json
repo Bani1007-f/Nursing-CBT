@@ -1,0 +1,603 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Prevention of Neonatal Infections",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "PONI-001",
+            "question": "A neonatal infection is an infection occurring during the first:",
+            "options": {
+                "A": "7 days of life",
+                "B": "14 days of life",
+                "C": "28 days of life",
+                "D": "6 months of life"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PONI-002",
+            "question": "Neonatal sepsis is best described as:",
+            "options": {
+                "A": "A systemic response to infection that may cause organ dysfunction",
+                "B": "Normal newborn adaptation",
+                "C": "A congenital genital abnormality",
+                "D": "A feeding disorder only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-003",
+            "question": "Early-onset neonatal infection is commonly defined as infection occurring within the first:",
+            "options": {
+                "A": "24 hours",
+                "B": "72 hours",
+                "C": "14 days",
+                "D": "28 days"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PONI-004",
+            "question": "Late-onset neonatal infection commonly refers to infection occurring:",
+            "options": {
+                "A": "After 72 hours of life",
+                "B": "Only during delivery",
+                "C": "Before birth only",
+                "D": "Within the first hour only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-005",
+            "question": "Early-onset neonatal infection is commonly acquired through:",
+            "options": {
+                "A": "Maternal transmission before or during delivery",
+                "B": "Contact with toys only",
+                "C": "Mosquito bites only",
+                "D": "Contaminated food after weaning"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-006",
+            "question": "Which organism is a common cause of neonatal bacterial infection?",
+            "options": {
+                "A": "Escherichia coli",
+                "B": "Plasmodium only",
+                "C": "Candida albicans only",
+                "D": "Entamoeba histolytica"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-007",
+            "question": "Group B Streptococcus is an important cause of:",
+            "options": {
+                "A": "Early-onset neonatal sepsis",
+                "B": "Imperforate hymen",
+                "C": "Hypospadias",
+                "D": "Congenital cataract"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-008",
+            "question": "Which maternal condition increases the risk of neonatal infection?",
+            "options": {
+                "A": "Chorioamnionitis",
+                "B": "Normal pregnancy",
+                "C": "Adequate nutrition",
+                "D": "Normal antenatal visits"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-009",
+            "question": "Prolonged rupture of membranes increases the risk of neonatal infection because:",
+            "options": {
+                "A": "It increases the opportunity for microorganisms to ascend into the uterus",
+                "B": "It improves the baby's immunity",
+                "C": "It prevents bacterial growth",
+                "D": "It increases foetal weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-010",
+            "question": "Which newborn is at increased risk of neonatal infection?",
+            "options": {
+                "A": "Premature newborn",
+                "B": "Healthy full-term newborn without risk factors",
+                "C": "Newborn with normal birth weight only",
+                "D": "Newborn receiving breast milk"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-011",
+            "question": "Which of the following is a common sign of neonatal sepsis?",
+            "options": {
+                "A": "Poor feeding",
+                "B": "Excessive weight gain",
+                "C": "Increased appetite",
+                "D": "Normal activity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-012",
+            "question": "Hypothermia in a newborn with suspected infection means:",
+            "options": {
+                "A": "Abnormally low body temperature",
+                "B": "Abnormally high blood pressure",
+                "C": "Increased blood glucose",
+                "D": "Increased body weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-013",
+            "question": "Which respiratory manifestation may occur in neonatal sepsis?",
+            "options": {
+                "A": "Apnoea",
+                "B": "Excessive hair growth",
+                "C": "Absent anal opening",
+                "D": "Abnormal penile curvature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-014",
+            "question": "Which investigation is considered the key test for confirming bloodstream bacterial infection?",
+            "options": {
+                "A": "Blood culture",
+                "B": "EEG",
+                "C": "Chest X-ray alone",
+                "D": "Urine dipstick alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-015",
+            "question": "The main purpose of a full blood count in suspected neonatal sepsis is to:",
+            "options": {
+                "A": "Assess white cells, haemoglobin and platelets",
+                "B": "Measure brain activity",
+                "C": "Assess penile development",
+                "D": "Identify the location of the anus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-016",
+            "question": "C-reactive protein is primarily a marker of:",
+            "options": {
+                "A": "Inflammation",
+                "B": "Blood glucose",
+                "C": "Kidney size",
+                "D": "Oxygen saturation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-017",
+            "question": "An increased immature-to-total neutrophil ratio may support suspicion of:",
+            "options": {
+                "A": "Infection",
+                "B": "Hypoglycaemia",
+                "C": "Hypospadias",
+                "D": "Imperforate hymen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-018",
+            "question": "A commonly used concerning I/T neutrophil ratio is greater than:",
+            "options": {
+                "A": "0.05",
+                "B": "0.1",
+                "C": "0.2",
+                "D": "0.8"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PONI-019",
+            "question": "Which of the following is a common site of neonatal infection?",
+            "options": {
+                "A": "Umbilicus",
+                "B": "Hair shaft only",
+                "C": "Fingernail only",
+                "D": "Fontanelle in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-020",
+            "question": "Omphalitis refers to infection of the:",
+            "options": {
+                "A": "Umbilical stump",
+                "B": "Brain",
+                "C": "Lungs",
+                "D": "Kidneys"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-021",
+            "question": "Which finding is suggestive of omphalitis?",
+            "options": {
+                "A": "Redness, swelling and pus around the umbilicus",
+                "B": "Normal drying of the stump",
+                "C": "Normal feeding",
+                "D": "Normal urine output"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-022",
+            "question": "Which investigation is useful when neonatal meningitis is suspected?",
+            "options": {
+                "A": "Lumbar puncture and CSF analysis",
+                "B": "Abdominal X-ray only",
+                "C": "ECG only",
+                "D": "Hearing test only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-023",
+            "question": "Which investigation is commonly used to investigate suspected neonatal pneumonia?",
+            "options": {
+                "A": "Chest X-ray",
+                "B": "Pelvic ultrasound",
+                "C": "EEG",
+                "D": "Stool culture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-024",
+            "question": "Which practice is the single most important routine measure for preventing healthcare-associated neonatal infections?",
+            "options": {
+                "A": "Proper hand hygiene",
+                "B": "Daily bathing alone",
+                "C": "Routine use of antibiotics for every baby",
+                "D": "Restricting breastfeeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-025",
+            "question": "When should a nurse perform hand hygiene?",
+            "options": {
+                "A": "Before and after every patient contact",
+                "B": "Only at the beginning of a shift",
+                "C": "Only after eating",
+                "D": "Only when hands look dirty"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-026",
+            "question": "Aseptic technique is used to:",
+            "options": {
+                "A": "Prevent contamination by microorganisms",
+                "B": "Increase bacterial growth",
+                "C": "Improve blood glucose",
+                "D": "Increase body temperature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-027",
+            "question": "Which practice helps prevent umbilical stump infection?",
+            "options": {
+                "A": "Clean, dry cord care according to local guidelines",
+                "B": "Applying soil to the stump",
+                "C": "Covering it with contaminated cloth",
+                "D": "Applying unprescribed substances"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-028",
+            "question": "Which of the following is an appropriate infection prevention practice in the NICU?",
+            "options": {
+                "A": "Proper cleaning and disinfection of equipment",
+                "B": "Sharing unsterilised equipment",
+                "C": "Avoiding handwashing",
+                "D": "Reusing contaminated gloves"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-029",
+            "question": "Which antibiotic combination is commonly used as empirical treatment for early-onset neonatal sepsis in many settings?",
+            "options": {
+                "A": "Ampicillin and gentamicin",
+                "B": "Paracetamol and vitamin K",
+                "C": "Artesunate and iron",
+                "D": "Phenobarbital and calcium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-030",
+            "question": "Why should blood culture ideally be collected before starting antibiotics?",
+            "options": {
+                "A": "To improve the chance of identifying the causative organism",
+                "B": "To delay treatment",
+                "C": "To increase bacterial growth in the baby",
+                "D": "To prevent breastfeeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-031",
+            "question": "Antibiotic treatment should be delayed in a severely ill newborn until culture results are available.",
+            "options": {
+                "A": "true",
+                "B": "false",
+                "C": "Only during breastfeeding",
+                "D": "Only in premature babies"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PONI-032",
+            "question": "Which of the following is a possible complication of neonatal sepsis?",
+            "options": {
+                "A": "Septic shock",
+                "B": "Increased birth weight",
+                "C": "Normal neurological development in every case",
+                "D": "Improved feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-033",
+            "question": "Septic shock occurs when severe infection causes:",
+            "options": {
+                "A": "Circulatory failure and inadequate tissue perfusion",
+                "B": "Increased appetite",
+                "C": "Normal blood circulation",
+                "D": "Increased urine production in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-034",
+            "question": "Which of the following is an important nursing observation in neonatal sepsis?",
+            "options": {
+                "A": "Urine output",
+                "B": "Hair length",
+                "C": "Nail growth",
+                "D": "Eye colour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-035",
+            "question": "A newborn with sepsis may develop hypoglycaemia because:",
+            "options": {
+                "A": "Infection can increase metabolic demands and disrupt glucose regulation",
+                "B": "The baby receives too much oxygen",
+                "C": "The kidneys always produce excess glucose",
+                "D": "The baby has excessive body fat"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-036",
+            "question": "Which intervention is important in managing a newborn with suspected sepsis?",
+            "options": {
+                "A": "Stabilising airway, breathing and circulation",
+                "B": "Delaying assessment",
+                "C": "Giving unprescribed oral medication",
+                "D": "Stopping all monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-037",
+            "question": "Which organism is responsible for invasive fungal infections in some premature neonates?",
+            "options": {
+                "A": "Candida species",
+                "B": "Plasmodium species",
+                "C": "Anopheles species",
+                "D": "Taenia species"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-038",
+            "question": "Which of the following is a possible route of neonatal infection?",
+            "options": {
+                "A": "Placental transmission",
+                "B": "Normal skin contact only",
+                "C": "Hair growth",
+                "D": "Tooth eruption"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-039",
+            "question": "Which maternal infection can increase the risk of neonatal infection?",
+            "options": {
+                "A": "Urinary tract infection",
+                "B": "Normal pregnancy-related nausea",
+                "C": "Normal appetite",
+                "D": "Physiological weight gain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-040",
+            "question": "Which practice helps reduce the risk of hospital-acquired neonatal infection?",
+            "options": {
+                "A": "Avoiding unnecessary invasive procedures",
+                "B": "Increasing catheter use in every baby",
+                "C": "Sharing needles",
+                "D": "Avoiding equipment cleaning"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-041",
+            "question": "Scenario: A 2-day-old newborn develops poor feeding, temperature instability and lethargy. Which condition should be suspected?",
+            "options": {
+                "A": "Early-onset neonatal sepsis",
+                "B": "Imperforate anus",
+                "C": "Hypospadias",
+                "D": "Physiological weight loss"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-042",
+            "question": "Scenario: A 5-day-old newborn develops infection after prolonged hospitalisation and intravenous catheter use. Which type of infection is most likely?",
+            "options": {
+                "A": "Late-onset neonatal infection",
+                "B": "Congenital hypospadias",
+                "C": "Early-onset infection",
+                "D": "Imperforate hymen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-043",
+            "question": "Scenario: A newborn with suspected sepsis requires blood culture and antibiotics. What should the nurse do first when feasible without delaying urgent treatment?",
+            "options": {
+                "A": "Collect the blood culture using aseptic technique",
+                "B": "Wait until the baby develops shock",
+                "C": "Give antibiotics without assessment",
+                "D": "Discharge the baby"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-044",
+            "question": "Scenario: A nurse is preparing to insert an intravenous cannula in a newborn. Which action is most important for preventing infection?",
+            "options": {
+                "A": "Perform proper hand hygiene and use aseptic technique",
+                "B": "Touch the insertion site with unwashed hands",
+                "C": "Reuse a contaminated cannula",
+                "D": "Avoid cleaning the skin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-045",
+            "question": "Scenario: A newborn with suspected sepsis develops apnoea and cyanosis. What is the immediate nursing priority?",
+            "options": {
+                "A": "Support airway and breathing and obtain urgent assistance",
+                "B": "Continue routine feeding",
+                "C": "Delay assessment until the next shift",
+                "D": "Perform a routine bath"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-046",
+            "question": "Scenario: A newborn has suspected meningitis. Which investigation may help confirm the diagnosis?",
+            "options": {
+                "A": "CSF examination and culture",
+                "B": "Pelvic ultrasound",
+                "C": "Stool examination",
+                "D": "ECG"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-047",
+            "question": "Scenario: A premature baby receiving antibiotics develops reduced urine output. What should the nurse consider?",
+            "options": {
+                "A": "Possible renal impairment and need for urgent assessment",
+                "B": "Normal hair growth",
+                "C": "Normal weight gain",
+                "D": "Improved kidney function"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-048",
+            "question": "Scenario: A mother asks how to prevent infection when caring for her newborn at home. Which advice is most appropriate?",
+            "options": {
+                "A": "Wash hands before handling the baby and maintain clean cord care",
+                "B": "Apply herbs to the cord",
+                "C": "Allow anyone to handle the baby without handwashing",
+                "D": "Avoid breastfeeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-049",
+            "question": "Scenario: A newborn has suspected sepsis, but the initial CRP is normal. What is the best interpretation?",
+            "options": {
+                "A": "A normal early CRP does not exclude neonatal infection",
+                "B": "Sepsis is completely ruled out",
+                "C": "Antibiotics must always be stopped",
+                "D": "The baby has congenital malaria"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-050",
+            "question": "Critical thinking: A premature newborn has poor feeding, hypothermia and reduced activity. Why should the nurse suspect infection even without fever?",
+            "options": {
+                "A": "Neonates may respond to infection with hypothermia rather than fever",
+                "B": "Neonates cannot develop infections",
+                "C": "Hypothermia always means normal adaptation",
+                "D": "Infection always causes high fever"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-051",
+            "question": "Critical thinking: Why is unnecessary use of intravenous catheters discouraged in the NICU?",
+            "options": {
+                "A": "It increases opportunities for microorganisms to enter the bloodstream",
+                "B": "It improves infection resistance",
+                "C": "It prevents all neonatal complications",
+                "D": "It increases the baby's immunity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-052",
+            "question": "Critical thinking: A newborn has clinical signs of sepsis, but blood culture is negative. Which interpretation is most appropriate?",
+            "options": {
+                "A": "Sepsis may still be present because cultures can be falsely negative",
+                "B": "A negative culture always proves the baby is healthy",
+                "C": "The baby must have malaria",
+                "D": "All antibiotics should automatically be discontinued"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-053",
+            "question": "Critical thinking: Why is early recognition of neonatal sepsis particularly important?",
+            "options": {
+                "A": "Newborns can deteriorate rapidly and develop organ dysfunction",
+                "B": "Neonatal infections always resolve without treatment",
+                "C": "Infection cannot affect the brain",
+                "D": "Symptoms always appear gradually over several months"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PONI-054",
+            "question": "Critical thinking: Why should a nurse avoid giving antibiotics to every newborn routinely without indication?",
+            "options": {
+                "A": "Unnecessary antibiotics can cause adverse effects and promote antimicrobial resistance",
+                "B": "Antibiotics improve immunity in every newborn",
+                "C": "Antibiotics prevent all congenital abnormalities",
+                "D": "Antibiotics eliminate the need for hand hygiene"
+            },
+            "answer": "A"
+        }
+    ]
+}

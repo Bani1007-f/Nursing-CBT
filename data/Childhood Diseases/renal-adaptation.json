@@ -1,0 +1,559 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Renal Adaptation",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "RA-001",
+            "question": "What is the major function of the renal system?",
+            "options": {
+                "A": "Excretion of waste and regulation of fluid and electrolytes",
+                "B": "Digestion of food",
+                "C": "Production of surfactant",
+                "D": "Exchange of oxygen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-002",
+            "question": "Before birth, the fetal kidneys produce:",
+            "options": {
+                "A": "Urine",
+                "B": "Bile",
+                "C": "Surfactant",
+                "D": "Red blood cells only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-003",
+            "question": "Before birth, most fetal waste products are removed through the:",
+            "options": {
+                "A": "Placenta",
+                "B": "Stomach",
+                "C": "Lungs",
+                "D": "Skin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-004",
+            "question": "What happens to renal function after birth?",
+            "options": {
+                "A": "The kidneys begin independent regulation of fluids and waste",
+                "B": "The kidneys stop functioning",
+                "C": "The placenta continues to remove all waste",
+                "D": "The kidneys produce bile"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-005",
+            "question": "What is glomerular filtration rate (GFR)?",
+            "options": {
+                "A": "The rate at which the kidneys filter blood",
+                "B": "The rate of breathing",
+                "C": "The rate of bile production",
+                "D": "The rate of milk production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-006",
+            "question": "Newborns generally have a lower GFR than older children and adults because:",
+            "options": {
+                "A": "Their kidneys are immature",
+                "B": "Their kidneys are absent",
+                "C": "They have no blood supply",
+                "D": "Their bladder is too large"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-007",
+            "question": "What is tubular function?",
+            "options": {
+                "A": "Reabsorption and secretion of substances in kidney tubules",
+                "B": "Digestion of proteins",
+                "C": "Exchange of gases",
+                "D": "Production of surfactant"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-008",
+            "question": "Why is a newborn's ability to concentrate urine limited?",
+            "options": {
+                "A": "Renal tubular function is immature",
+                "B": "The bladder cannot fill",
+                "C": "The liver produces too much bile",
+                "D": "The lungs are immature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-009",
+            "question": "When should a healthy newborn usually pass the first urine?",
+            "options": {
+                "A": "Within 24 hours",
+                "B": "After one week",
+                "C": "After one month",
+                "D": "Before birth only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-010",
+            "question": "What is oliguria?",
+            "options": {
+                "A": "Reduced urine output",
+                "B": "Excessive urine output",
+                "C": "Blood in urine",
+                "D": "Absence of stool"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-011",
+            "question": "What is anuria?",
+            "options": {
+                "A": "Absence or near absence of urine output",
+                "B": "Excessive urine output",
+                "C": "Painful urination",
+                "D": "Frequent stool passage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-012",
+            "question": "What is polyuria?",
+            "options": {
+                "A": "Excessive urine production",
+                "B": "Reduced urine production",
+                "C": "Absence of urine",
+                "D": "Blood in urine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-013",
+            "question": "What is the primary role of the kidneys in fluid balance?",
+            "options": {
+                "A": "Regulating water and electrolyte levels",
+                "B": "Producing breast milk",
+                "C": "Producing surfactant",
+                "D": "Digesting carbohydrates"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-014",
+            "question": "Which electrolyte is important in regulating fluid balance and nerve function?",
+            "options": {
+                "A": "Sodium",
+                "B": "Bilirubin",
+                "C": "Haemoglobin",
+                "D": "Albumin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-015",
+            "question": "Which hormone promotes water reabsorption by the kidneys?",
+            "options": {
+                "A": "Antidiuretic hormone",
+                "B": "Insulin",
+                "C": "Prolactin",
+                "D": "Oxytocin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-016",
+            "question": "What is dehydration?",
+            "options": {
+                "A": "Excessive loss of body water",
+                "B": "Excessive body fat",
+                "C": "Increased red blood cell production",
+                "D": "Increased bile production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-017",
+            "question": "Which finding may suggest dehydration in a newborn?",
+            "options": {
+                "A": "Reduced urine output and poor feeding",
+                "B": "Frequent wet nappies",
+                "C": "Moist mucous membranes",
+                "D": "Normal weight gain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-018",
+            "question": "Which assessment helps monitor renal function in a newborn?",
+            "options": {
+                "A": "Urine output",
+                "B": "Hair length",
+                "C": "Eye colour",
+                "D": "Number of fingers"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-019",
+            "question": "Why should the number of wet nappies be monitored?",
+            "options": {
+                "A": "It provides information about urine output and hydration",
+                "B": "It measures respiratory rate",
+                "C": "It determines bilirubin directly",
+                "D": "It measures heart size"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-020",
+            "question": "What is the main function of the bladder?",
+            "options": {
+                "A": "Storage of urine",
+                "B": "Filtration of blood",
+                "C": "Production of urine",
+                "D": "Production of hormones only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-021",
+            "question": "What is the normal route of urine from the kidneys to the bladder?",
+            "options": {
+                "A": "Ureters",
+                "B": "Urethra first",
+                "C": "Renal artery",
+                "D": "Aorta"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-022",
+            "question": "Which structure carries urine from the bladder out of the body?",
+            "options": {
+                "A": "Urethra",
+                "B": "Ureter",
+                "C": "Renal vein",
+                "D": "Renal artery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-023",
+            "question": "Which condition involves infection of the urinary tract?",
+            "options": {
+                "A": "Urinary tract infection",
+                "B": "Respiratory distress syndrome",
+                "C": "Neonatal jaundice",
+                "D": "Meconium aspiration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-024",
+            "question": "Which factor can increase the risk of renal impairment in a newborn?",
+            "options": {
+                "A": "Severe birth asphyxia",
+                "B": "Normal breastfeeding",
+                "C": "Skin-to-skin contact",
+                "D": "Normal temperature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-025",
+            "question": "Why are premature newborns more vulnerable to fluid and electrolyte disturbances?",
+            "options": {
+                "A": "Their renal function is immature",
+                "B": "Their kidneys are fully mature",
+                "C": "They have no need for water",
+                "D": "Their bladder produces surfactant"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-026",
+            "question": "What is creatinine commonly used to assess?",
+            "options": {
+                "A": "Renal filtration function",
+                "B": "Lung expansion",
+                "C": "Blood clotting",
+                "D": "Bilirubin conjugation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-027",
+            "question": "Which waste product is normally removed by the kidneys?",
+            "options": {
+                "A": "Urea",
+                "B": "Surfactant",
+                "C": "Insulin",
+                "D": "Bile salts only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-028",
+            "question": "What is the purpose of electrolyte regulation?",
+            "options": {
+                "A": "Maintaining normal cellular and body functions",
+                "B": "Producing stool colour",
+                "C": "Increasing hair growth",
+                "D": "Preventing all infections"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-029",
+            "question": "Which of the following can occur with severe dehydration?",
+            "options": {
+                "A": "Electrolyte imbalance",
+                "B": "Increased hydration",
+                "C": "Improved renal perfusion",
+                "D": "Excessive urine output in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-030",
+            "question": "What does renal perfusion mean?",
+            "options": {
+                "A": "Blood flow to the kidneys",
+                "B": "Movement of food through the intestine",
+                "C": "Air movement into the lungs",
+                "D": "Blood flow to the skin only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-031",
+            "question": "Reduced renal perfusion may cause:",
+            "options": {
+                "A": "Reduced urine production",
+                "B": "Increased surfactant",
+                "C": "Increased bile production",
+                "D": "Improved filtration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-032",
+            "question": "Which clinical sign may indicate fluid overload?",
+            "options": {
+                "A": "Oedema",
+                "B": "Sunken fontanelle",
+                "C": "Dry mucous membranes",
+                "D": "Reduced skin turgor"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-033",
+            "question": "Why should fluid intake and output be monitored in sick newborns?",
+            "options": {
+                "A": "To assess hydration and renal function",
+                "B": "To determine hair growth",
+                "C": "To assess hearing",
+                "D": "To measure head circumference"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-034",
+            "question": "Which of the following is an important nursing observation after birth?",
+            "options": {
+                "A": "Whether the newborn passes urine",
+                "B": "Whether the newborn has teeth",
+                "C": "Whether the newborn can walk",
+                "D": "Whether the newborn can speak"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-035",
+            "question": "Failure to pass urine within 24 hours should prompt:",
+            "options": {
+                "A": "Further assessment and reporting",
+                "B": "Automatic reassurance",
+                "C": "Immediate discharge",
+                "D": "Routine bathing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-036",
+            "question": "Which condition may cause reduced urine output due to poor circulation?",
+            "options": {
+                "A": "Shock",
+                "B": "Normal feeding",
+                "C": "Physiological jaundice alone",
+                "D": "Normal sleep"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-037",
+            "question": "What is the purpose of the renal tubules?",
+            "options": {
+                "A": "Reabsorption and secretion of water and solutes",
+                "B": "Production of oxygen",
+                "C": "Digestion of milk",
+                "D": "Production of bile"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-038",
+            "question": "Which factor may cause acute kidney injury in a newborn?",
+            "options": {
+                "A": "Severe hypoxia or poor perfusion",
+                "B": "Normal breastfeeding",
+                "C": "Normal skin-to-skin contact",
+                "D": "Normal meconium passage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-039",
+            "question": "Which finding should be reported when monitoring a newborn's renal function?",
+            "options": {
+                "A": "Markedly reduced urine output",
+                "B": "Normal urine passage",
+                "C": "Appropriate hydration",
+                "D": "Normal feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-040",
+            "question": "Which nursing action supports renal assessment?",
+            "options": {
+                "A": "Monitoring urine output, weight and hydration",
+                "B": "Ignoring urine output",
+                "C": "Restricting all feeds",
+                "D": "Avoiding temperature checks"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-041",
+            "question": "Why are newborns more vulnerable to fluid and electrolyte imbalance?",
+            "options": {
+                "A": "Their kidneys have immature filtration and tubular function",
+                "B": "Their kidneys are more mature than adults'",
+                "C": "They do not lose water",
+                "D": "Their bladder produces electrolytes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-042",
+            "question": "Why is failure to pass urine within 24 hours important?",
+            "options": {
+                "A": "It may indicate renal, urinary tract or fluid-related problems",
+                "B": "It always means the newborn is healthy",
+                "C": "It confirms normal renal adaptation",
+                "D": "It proves that the baby has passed meconium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-043",
+            "question": "Why can severe dehydration reduce urine output?",
+            "options": {
+                "A": "Reduced circulating volume can reduce renal perfusion and filtration",
+                "B": "It increases kidney blood flow",
+                "C": "It increases urine formation",
+                "D": "It stops the bladder from existing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-044",
+            "question": "Why should premature newborns receive careful fluid monitoring?",
+            "options": {
+                "A": "Their immature kidneys have limited ability to regulate water and electrolytes",
+                "B": "They do not require fluids",
+                "C": "They cannot develop dehydration",
+                "D": "Their kidneys are fully mature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-045",
+            "question": "Why is daily weight useful in monitoring fluid balance?",
+            "options": {
+                "A": "Sudden weight changes may reflect fluid gain or loss",
+                "B": "Weight measures lung maturity directly",
+                "C": "Weight determines blood group",
+                "D": "Weight replaces all urine monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-046",
+            "question": "A term newborn has not passed urine by 24 hours after birth. What should the nurse do?",
+            "options": {
+                "A": "Report and arrange further assessment",
+                "B": "Assume it is normal for one week",
+                "C": "Restrict all feeding",
+                "D": "Give medication without prescription"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-047",
+            "question": "A newborn has poor feeding, dry mucous membranes and reduced wet nappies. What should the nurse suspect?",
+            "options": {
+                "A": "Dehydration",
+                "B": "Fluid overload",
+                "C": "Normal renal adaptation",
+                "D": "Hyperthermia only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-048",
+            "question": "A newborn develops markedly reduced urine output following severe birth asphyxia. Which complication should be considered?",
+            "options": {
+                "A": "Acute kidney injury",
+                "B": "Normal renal adaptation",
+                "C": "Physiological jaundice",
+                "D": "Normal stool transition"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-049",
+            "question": "A premature newborn develops electrolyte abnormalities. What is a likely contributing factor?",
+            "options": {
+                "A": "Immature renal function",
+                "B": "Fully mature renal tubules",
+                "C": "Excessive lung surfactant",
+                "D": "Normal rooting reflex"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-050",
+            "question": "A nurse is monitoring a newborn receiving intravenous fluids. Which observation is particularly important?",
+            "options": {
+                "A": "Fluid intake, urine output and body weight",
+                "B": "Hair colour",
+                "C": "Number of fingers",
+                "D": "Eye colour"
+            },
+            "answer": "A"
+        }
+    ]
+}

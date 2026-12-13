@@ -321,7 +321,8 @@
                         {
                             "id": "bu-nsc-407",
                             "code": "BU-NSC 407",
-                            "title": "Childhood Diseases"
+                            "title": "Childhood Diseases",
+                            "bankFolder": "Childhood Diseases"
                         },
                         {
                             "id": "nsc-403",

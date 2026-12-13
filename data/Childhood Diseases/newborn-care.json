@@ -1,0 +1,1769 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Newborn Care",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "NC-001",
+            "question": "Newborn care is considered an integral part of the role of the:",
+            "options": {
+                "A": "Pharmacist",
+                "B": "Midwife",
+                "C": "Laboratory scientist",
+                "D": "Hospital administrator"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-002",
+            "question": "According to the document, the International Confederation of Midwives emphasizes the responsibility of the midwife for the health and well-being of:",
+            "options": {
+                "A": "The mother only",
+                "B": "The baby only",
+                "C": "The mother and her baby",
+                "D": "The entire hospital staff"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NC-003",
+            "question": "According to the document, the midwife should provide comprehensive care for the healthy infant from birth to:",
+            "options": {
+                "A": "Two weeks of age",
+                "B": "One month of age",
+                "C": "Two months of age",
+                "D": "Six months of age"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NC-004",
+            "question": "One of the major responsibilities of the midwife in newborn care is:",
+            "options": {
+                "A": "Examination and assessment of the newborn",
+                "B": "Prescribing all maternal medications",
+                "C": "Performing all surgical procedures",
+                "D": "Managing hospital finances"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-005",
+            "question": "Which of the following is included in the essential responsibilities of the midwife towards the newborn?",
+            "options": {
+                "A": "Resuscitation",
+                "B": "General care",
+                "C": "Identification of complications and referral",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-006",
+            "question": "The midwife is responsible for the early establishment and continuation of:",
+            "options": {
+                "A": "Bottle feeding only",
+                "B": "Breastfeeding",
+                "C": "Solid food administration",
+                "D": "Artificial feeding in every newborn"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-007",
+            "question": "Immediately after admission into the neonatal ward, the midwife should:",
+            "options": {
+                "A": "Wait until the next day before assessing the baby",
+                "B": "Carry out a general assessment",
+                "C": "Bathe the newborn immediately",
+                "D": "Discharge the newborn"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-008",
+            "question": "The primary purpose of carrying out a general newborn assessment on admission is to:",
+            "options": {
+                "A": "Determine the baby's future intelligence",
+                "B": "Detect deviations from normal and provide necessary management or referral",
+                "C": "Determine the mother's blood group",
+                "D": "Prevent all physiological weight loss"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-009",
+            "question": "Newborn assessment in the neonatal ward is broadly divided into:",
+            "options": {
+                "A": "Respiratory and cardiac assessment",
+                "B": "Physical and neurological assessment",
+                "C": "Nutritional and psychological assessment",
+                "D": "Maternal and fetal assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-010",
+            "question": "During physical assessment of the newborn, the examination should be conducted in a:",
+            "options": {
+                "A": "Random manner",
+                "B": "Systematic head-to-toe manner",
+                "C": "Feet-to-head manner only",
+                "D": "Manner that excludes documentation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-011",
+            "question": "Which should the midwife assess first before proceeding to specific body areas?",
+            "options": {
+                "A": "The baby's general appearance",
+                "B": "The baby's palmar creases",
+                "C": "The number of toes",
+                "D": "The posterior fontanelle"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-012",
+            "question": "The head of a normal newborn is relatively large compared with the body and is approximately:",
+            "options": {
+                "A": "One-eighth of the body size",
+                "B": "One-quarter of the body size",
+                "C": "One-half of the body size",
+                "D": "Equal to the body size"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-013",
+            "question": "Which of the following is a normal characteristic of the newborn's body?",
+            "options": {
+                "A": "Narrow hips and rounded chest",
+                "B": "Long neck and narrow head",
+                "C": "Small head and long extremities",
+                "D": "Completely straight limbs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-014",
+            "question": "The newborn's hands are commonly:",
+            "options": {
+                "A": "Fully extended at all times",
+                "B": "Tightly clenched",
+                "C": "Permanently paralysed",
+                "D": "Completely rigid"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-015",
+            "question": "The normal newborn's feet may be:",
+            "options": {
+                "A": "Dorsiflexed",
+                "B": "Permanently plantar-flexed",
+                "C": "Completely immobile",
+                "D": "Abnormally enlarged"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-016",
+            "question": "Physiological weight loss in the newborn commonly occurs during the first:",
+            "options": {
+                "A": "3–4 days",
+                "B": "2–3 weeks",
+                "C": "2 months",
+                "D": "6 months"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-017",
+            "question": "Approximately what percentage of the newborn's body weight is water?",
+            "options": {
+                "A": "20–30%",
+                "B": "40–50%",
+                "C": "70–75%",
+                "D": "90–95%"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NC-018",
+            "question": "According to the document, normal physiological weight loss in a term newborn should generally be within:",
+            "options": {
+                "A": "1–2%",
+                "B": "5–10%",
+                "C": "15–20%",
+                "D": "25–30%"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-019",
+            "question": "Physiological weight loss in premature babies may reach approximately:",
+            "options": {
+                "A": "0.02",
+                "B": "0.05",
+                "C": "0.1",
+                "D": "0.15"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-020",
+            "question": "Which of the following contributes to physiological weight loss after birth?",
+            "options": {
+                "A": "Increased meconium excretion",
+                "B": "Increased urine output",
+                "C": "Small fluid intake due to delayed breastfeeding",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-021",
+            "question": "Which factor may influence the birth weight of a newborn?",
+            "options": {
+                "A": "Age and size of the mother",
+                "B": "Maternal health",
+                "C": "Maternal lifestyle",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-022",
+            "question": "Maternal smoking during pregnancy may:",
+            "options": {
+                "A": "Increase the newborn's birth weight",
+                "B": "Decrease the newborn's birth weight",
+                "C": "Have no possible effect on birth weight",
+                "D": "Prevent physiological weight loss"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-023",
+            "question": "Short intervals between pregnancies may result in:",
+            "options": {
+                "A": "Higher birth weight in every case",
+                "B": "Lower birth weight",
+                "C": "Complete absence of neonatal weight loss",
+                "D": "Increased head circumference in every baby"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-024",
+            "question": "Which maternal condition may contribute to decreased birth weight?",
+            "options": {
+                "A": "Maternal malnutrition",
+                "B": "Normal maternal nutrition",
+                "C": "Adequate maternal rest",
+                "D": "Proper antenatal attendance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-025",
+            "question": "The normal newborn length stated in the newborn care section is approximately:",
+            "options": {
+                "A": "30–40 cm",
+                "B": "48–52 cm",
+                "C": "55–65 cm",
+                "D": "70–80 cm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-026",
+            "question": "During measurement of newborn length, the nurse should:",
+            "options": {
+                "A": "Keep the legs tightly flexed",
+                "B": "Place the baby flat on the back and extend the legs as much as possible",
+                "C": "Measure while the baby is sitting",
+                "D": "Measure only from the head to the knee"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-027",
+            "question": "According to the newborn care section, the newborn may grow approximately how much in length per month during the first six months?",
+            "options": {
+                "A": "Half an inch",
+                "B": "One inch",
+                "C": "Three inches",
+                "D": "Five inches"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-028",
+            "question": "At birth, the newborn's head is approximately what fraction of an adult head?",
+            "options": {
+                "A": "One-quarter",
+                "B": "One-third",
+                "C": "One-half",
+                "D": "Three-quarters"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-029",
+            "question": "The head circumference of a newborn is approximately 2 cm greater than the:",
+            "options": {
+                "A": "Abdominal circumference",
+                "B": "Chest circumference",
+                "C": "Thigh circumference",
+                "D": "Arm circumference"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-030",
+            "question": "When significant head moulding is present, when is another head circumference measurement recommended?",
+            "options": {
+                "A": "After the first feeding",
+                "B": "On the second day",
+                "C": "After one month",
+                "D": "At six months"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-031",
+            "question": "The chest circumference of a newborn is measured with the tape passing:",
+            "options": {
+                "A": "Around the neck",
+                "B": "At the lower edge of the scapulas and anteriorly over the nipple line",
+                "C": "Across the forehead",
+                "D": "Around the waist"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-032",
+            "question": "The abdominal circumference of a newborn is measured at the level of the:",
+            "options": {
+                "A": "Xiphoid process",
+                "B": "Umbilicus",
+                "C": "Lower chest",
+                "D": "Pubic symphysis only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-033",
+            "question": "The normal temperature range of a newborn according to the newborn care section is:",
+            "options": {
+                "A": "34.0–35.0°C",
+                "B": "35.0–35.5°C",
+                "C": "36.5–37.0°C",
+                "D": "38.0–39.0°C"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NC-034",
+            "question": "The newborn's temperature should initially be monitored at least every:",
+            "options": {
+                "A": "5 minutes",
+                "B": "15 minutes",
+                "C": "30 minutes",
+                "D": "6 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NC-035",
+            "question": "The newborn's temperature generally stabilizes within approximately:",
+            "options": {
+                "A": "1–2 hours",
+                "B": "8–12 hours",
+                "C": "24–48 hours",
+                "D": "5–7 days"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-036",
+            "question": "After the newborn's temperature has stabilized, it can be monitored every:",
+            "options": {
+                "A": "30 minutes",
+                "B": "1 hour",
+                "C": "4 hours",
+                "D": "8 hours"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-037",
+            "question": "An increase in the newborn's temperature above 37.5°C may indicate:",
+            "options": {
+                "A": "Hypothermia",
+                "B": "Infection or excessive covering",
+                "C": "Normal acrocyanosis",
+                "D": "Physiological weight loss"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-038",
+            "question": "Which method of measuring newborn temperature is suitable for routine assessment according to the document?",
+            "options": {
+                "A": "Axillary measurement",
+                "B": "Continuous rectal measurement",
+                "C": "Oral measurement",
+                "D": "Ear measurement only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-039",
+            "question": "During axillary temperature measurement, the thermometer should remain under the newborn's armpit for approximately:",
+            "options": {
+                "A": "30 seconds",
+                "B": "1 minute",
+                "C": "3 minutes",
+                "D": "10 minutes"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NC-040",
+            "question": "Why is continuous rectal temperature monitoring not recommended for newborns?",
+            "options": {
+                "A": "It causes excessive sweating",
+                "B": "It may irritate the rectal mucosa and increase the risk of perforation",
+                "C": "It always gives a lower reading",
+                "D": "It prevents the newborn from passing urine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-041",
+            "question": "The primary reason for maintaining a neutral thermal environment for newborns is to:",
+            "options": {
+                "A": "Promote excessive sweating",
+                "B": "Prevent heat loss and reduce morbidity and mortality",
+                "C": "Increase physiological weight loss",
+                "D": "Delay breastfeeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-042",
+            "question": "Thermoregulation refers to the ability to:",
+            "options": {
+                "A": "Maintain body temperature within a normal range",
+                "B": "Maintain a constant heart rate",
+                "C": "Regulate the amount of meconium produced",
+                "D": "Control the size of the fontanelle"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-043",
+            "question": "According to the document, the normal temperature range for newborn thermoregulation is approximately:",
+            "options": {
+                "A": "32.0–34.0°C",
+                "B": "34.0–35.0°C",
+                "C": "36.5–37.5°C",
+                "D": "38.5–39.5°C"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NC-044",
+            "question": "What should be done immediately after birth to reduce heat loss through evaporation?",
+            "options": {
+                "A": "Leave the baby wet",
+                "B": "Remove wet towels and dry the newborn thoroughly",
+                "C": "Bathe the baby immediately",
+                "D": "Place the baby near an open window"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-045",
+            "question": "Which of the following is part of the warm chain?",
+            "options": {
+                "A": "Leaving the newborn uncovered",
+                "B": "Drying and wrapping the newborn in a pre-warmed blanket",
+                "C": "Delaying all warmth provision",
+                "D": "Placing the baby on a cold surface"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-046",
+            "question": "In order to minimize heat loss, the newborn's body should be covered:",
+            "options": {
+                "A": "Only below the waist",
+                "B": "From the head to the body, leaving only the chest exposed when appropriate for observation",
+                "C": "Only around the feet",
+                "D": "Only around the abdomen"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-047",
+            "question": "Which equipment may be used to provide warmth to a newborn?",
+            "options": {
+                "A": "Radiant warmer",
+                "B": "Heated mattress",
+                "C": "Incubator",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-048",
+            "question": "When using an incubator or heated mattress, the nurse should:",
+            "options": {
+                "A": "Ignore manufacturer's instructions",
+                "B": "Follow manufacturer's instructions and use the equipment cautiously",
+                "C": "Set the temperature as high as possible",
+                "D": "Leave the newborn unattended"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-049",
+            "question": "Failure to maintain any part of the warm chain may put the newborn at risk of:",
+            "options": {
+                "A": "Hyperglycaemia only",
+                "B": "Cold stress and hypothermia",
+                "C": "Excessive head growth",
+                "D": "Increased birth weight"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-050",
+            "question": "Why is hypothermia particularly dangerous in a newborn?",
+            "options": {
+                "A": "It reduces the baby's need for oxygen",
+                "B": "It increases metabolic and oxygen demands",
+                "C": "It prevents all reflex activity permanently",
+                "D": "It increases the baby's fluid intake"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-051",
+            "question": "When oxygen and glucose are diverted to produce heat during cold stress, the newborn may experience:",
+            "options": {
+                "A": "Reduced oxygen availability to vital centres",
+                "B": "Increased oxygen supply to all organs",
+                "C": "Permanent closure of the fontanelles",
+                "D": "Increased muscle mass"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-052",
+            "question": "Which of the following is an immediate routine care measure for a stable newborn?",
+            "options": {
+                "A": "Separation from the mother",
+                "B": "Keeping the baby with the mother",
+                "C": "Delaying breastfeeding for 24 hours",
+                "D": "Leaving the newborn wet"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-053",
+            "question": "The sniffing position is achieved by placing the newborn's neck in:",
+            "options": {
+                "A": "Extreme flexion",
+                "B": "Slight flexion with the head extended",
+                "C": "Extreme hyperextension",
+                "D": "Complete lateral rotation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-054",
+            "question": "The purpose of positioning the newborn in the sniffing position is to:",
+            "options": {
+                "A": "Promote bowel movement",
+                "B": "Maintain an open airway",
+                "C": "Prevent physiological jaundice",
+                "D": "Increase urine output"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-055",
+            "question": "During routine care, airway secretions should be cleared:",
+            "options": {
+                "A": "In every newborn using deep suction",
+                "B": "If necessary to maintain airway patency",
+                "C": "Only after 24 hours",
+                "D": "Only when the baby is sleeping"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-056",
+            "question": "A stable newborn should receive which feeding intervention?",
+            "options": {
+                "A": "Delayed feeding for 12 hours",
+                "B": "Initiation and continuation of breastfeeding",
+                "C": "Routine administration of solid food",
+                "D": "Restriction of colostrum"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-057",
+            "question": "Which three questions are used for the rapid assessment of a newborn immediately after birth?",
+            "options": {
+                "A": "Is the baby crying, hungry and sleeping?",
+                "B": "Is the baby term, does the baby have good muscle tone, and is the baby crying or breathing?",
+                "C": "Is the baby pink, urinating and passing stool?",
+                "D": "Is the baby heavy, active and feeding?"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-058",
+            "question": "A term newborn has good muscle tone and is crying vigorously. What is the appropriate action?",
+            "options": {
+                "A": "Begin chest compressions immediately",
+                "B": "Provide routine care with the mother",
+                "C": "Administer adrenaline",
+                "D": "Perform endotracheal intubation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-059",
+            "question": "A newborn is term and has good muscle tone but is not crying or breathing. What is the most appropriate interpretation?",
+            "options": {
+                "A": "The newborn automatically qualifies for routine care",
+                "B": "The newborn requires further assessment and possible resuscitation",
+                "C": "The newborn should be discharged",
+                "D": "The newborn should be bathed first"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-060",
+            "question": "If the answer to any of the three rapid assessment questions is no, the newborn may require:",
+            "options": {
+                "A": "Routine discharge",
+                "B": "One or more resuscitation interventions",
+                "C": "Delayed assessment after 24 hours",
+                "D": "Immediate oral feeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-061",
+            "question": "Approximately what percentage of newborns require some assistance to begin breathing at birth according to the document?",
+            "options": {
+                "A": "Less than 1%",
+                "B": "0.1",
+                "C": "0.25",
+                "D": "0.5"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-062",
+            "question": "Less than what percentage of newborns require extensive resuscitative measures according to the document?",
+            "options": {
+                "A": "0.01",
+                "B": "0.05",
+                "C": "0.1",
+                "D": "0.2"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-063",
+            "question": "The first stage of newborn resuscitation involves:",
+            "options": {
+                "A": "Administration of adrenaline",
+                "B": "Warming, drying and stimulation, with airway positioning and clearing if necessary",
+                "C": "Immediate chest compressions",
+                "D": "Routine administration of antibiotics"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-064",
+            "question": "According to the intervention sequence in the document, the first stage should occur within:",
+            "options": {
+                "A": "0–30 seconds",
+                "B": "30–60 seconds",
+                "C": "60–90 seconds",
+                "D": "More than 90 seconds"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-065",
+            "question": "Oxygen and ventilation are included in which intervention time interval in the document?",
+            "options": {
+                "A": "0–30 seconds",
+                "B": "30–60 seconds",
+                "C": "60–90 seconds",
+                "D": "After 5 minutes only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-066",
+            "question": "Chest compressions are listed in the document under which time interval?",
+            "options": {
+                "A": "0–30 seconds",
+                "B": "30–60 seconds",
+                "C": "60–90 seconds",
+                "D": "After 10 minutes"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NC-067",
+            "question": "Administration of epinephrine and volume replacement is listed after approximately:",
+            "options": {
+                "A": "10 seconds",
+                "B": "30 seconds",
+                "C": "60 seconds",
+                "D": "90 seconds"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-068",
+            "question": "Why should resuscitation equipment always be available and in working order?",
+            "options": {
+                "A": "Every newborn requires chest compressions",
+                "B": "Some newborns may be born in poor condition without prior warning",
+                "C": "All newborns require intubation",
+                "D": "It eliminates the need for trained personnel"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-069",
+            "question": "Which of the following is an aim of newborn resuscitation?",
+            "options": {
+                "A": "Establishing and maintaining a clear airway",
+                "B": "Ensuring effective circulation",
+                "C": "Correcting acidosis",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-070",
+            "question": "Another important aim of newborn resuscitation is to prevent:",
+            "options": {
+                "A": "Hypothermia, hypoglycaemia and haemorrhage",
+                "B": "Normal physiological weight loss",
+                "C": "Meconium passage",
+                "D": "Fontanelle closure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-071",
+            "question": "Immediately after birth, the clock timer should be started to ensure accurate:",
+            "options": {
+                "A": "Measurement of the mother's blood pressure",
+                "B": "Timing of newborn assessment and resuscitation",
+                "C": "Measurement of newborn length",
+                "D": "Timing of breastfeeding only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-072",
+            "question": "During resuscitation, the newborn's upper airway should be cleared gently by suctioning the:",
+            "options": {
+                "A": "Stomach and oesophagus",
+                "B": "Oral cavity and nasopharynx",
+                "C": "Bladder and urethra",
+                "D": "External ear canals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-073",
+            "question": "After initial drying, the newborn requiring resuscitation should be transferred to:",
+            "options": {
+                "A": "A cold examination table",
+                "B": "A well-lit resuscitation area",
+                "C": "A separate unheated room",
+                "D": "The bathroom"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-074",
+            "question": "A small towel placed under the newborn's shoulders during resuscitation helps to:",
+            "options": {
+                "A": "Flex the neck completely",
+                "B": "Slightly extend the head and straighten the trachea",
+                "C": "Compress the chest",
+                "D": "Increase abdominal pressure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-075",
+            "question": "Why should excessive hyperextension of the newborn's head be avoided?",
+            "options": {
+                "A": "It causes increased urine production",
+                "B": "It may obstruct the airway",
+                "C": "It prevents the heart from beating",
+                "D": "It causes physiological jaundice"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-076",
+            "question": "Which of the following is an example of gentle stimulation used during newborn resuscitation?",
+            "options": {
+                "A": "Slapping the face",
+                "B": "Gently rubbing the back",
+                "C": "Shaking the newborn",
+                "D": "Pouring cold water over the baby"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-077",
+            "question": "Gentle stimulation during resuscitation may be performed by:",
+            "options": {
+                "A": "Flicking the sole of the foot gently",
+                "B": "Pulling the umbilical cord",
+                "C": "Pressing firmly on the fontanelle",
+                "D": "Compressing the abdomen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-078",
+            "question": "The purpose of gentle stimulation during newborn resuscitation is to:",
+            "options": {
+                "A": "Determine whether the baby responds by initiating breathing",
+                "B": "Produce immediate urine output",
+                "C": "Increase the baby's weight",
+                "D": "Stop the heart rate from increasing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-079",
+            "question": "According to the document, low-flow oxygen of approximately 1–2 L/min may be sufficient to stimulate the newborn's:",
+            "options": {
+                "A": "Rooting reflex",
+                "B": "Gasp reflex",
+                "C": "Palmar grasp reflex",
+                "D": "Babinski reflex"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-080",
+            "question": "The nurse should understand that resuscitation may be needed even when:",
+            "options": {
+                "A": "The pregnancy was previously considered low risk",
+                "B": "The baby has a normal birth weight",
+                "C": "The mother has initiated breastfeeding",
+                "D": "The baby has passed meconium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-081",
+            "question": "Failure of a newborn to spontaneously initiate and maintain respiration at birth is called:",
+            "options": {
+                "A": "Neonatal jaundice",
+                "B": "Asphyxia neonatorum",
+                "C": "Physiological weight loss",
+                "D": "Neonatal hypoglycaemia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-082",
+            "question": "Neonatal asphyxia is primarily associated with inadequate delivery of oxygen, resulting in:",
+            "options": {
+                "A": "Hyperglycaemia",
+                "B": "Hypoxia and inadequate tissue perfusion",
+                "C": "Increased blood volume",
+                "D": "Excessive oxygenation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-083",
+            "question": "Which of the following is a major clinical manifestation of neonatal asphyxia?",
+            "options": {
+                "A": "High Apgar score",
+                "B": "Low Apgar score and metabolic acidosis",
+                "C": "Excessive muscle tone",
+                "D": "Increased feeding ability"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-084",
+            "question": "Which of the following is necessary for the initiation and maintenance of normal respiration in a newborn?",
+            "options": {
+                "A": "Clear airway",
+                "B": "Adequate alveolar area",
+                "C": "Sufficient pulmonary perfusion",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-085",
+            "question": "Surfactant is important for newborn respiration because it helps maintain:",
+            "options": {
+                "A": "Expanded alveoli",
+                "B": "Closed alveoli",
+                "C": "Increased mucus production",
+                "D": "Complete airway obstruction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-086",
+            "question": "Which maternal condition may contribute to neonatal asphyxia by reducing oxygen delivery to the fetus?",
+            "options": {
+                "A": "Maternal respiratory disease",
+                "B": "Maternal cardiac disease",
+                "C": "Maternal anaemia",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-087",
+            "question": "Placental insufficiency may cause neonatal asphyxia through:",
+            "options": {
+                "A": "Increased fetal oxygen supply",
+                "B": "Reduced oxygen delivery to the fetus",
+                "C": "Increased fetal blood glucose",
+                "D": "Increased fetal lung expansion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-088",
+            "question": "Which of the following is an example of a placental factor that may contribute to neonatal asphyxia?",
+            "options": {
+                "A": "Premature placental separation",
+                "B": "Normal placental attachment",
+                "C": "Normal placental circulation",
+                "D": "Normal fetal movement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-089",
+            "question": "Umbilical cord compression may cause neonatal asphyxia because it:",
+            "options": {
+                "A": "Increases oxygen delivery",
+                "B": "Interferes with oxygen delivery to the fetus",
+                "C": "Increases fetal lung surfactant",
+                "D": "Prevents maternal hypertension"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-090",
+            "question": "Which of the following maternal medications may depress the newborn's respiratory centre when administered during labour?",
+            "options": {
+                "A": "Morphine",
+                "B": "Pethidine",
+                "C": "Anaesthetic agents",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-091",
+            "question": "Birth trauma may contribute to neonatal asphyxia when it causes:",
+            "options": {
+                "A": "Increased intracranial tension and cerebral oedema",
+                "B": "Increased surfactant production",
+                "C": "Improved cerebral perfusion",
+                "D": "Increased respiratory stimulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-092",
+            "question": "Which of the following is classified as a postnatal factor contributing to neonatal asphyxia?",
+            "options": {
+                "A": "Maternal hypertension",
+                "B": "Placental insufficiency",
+                "C": "Neonatal pulmonary abnormalities",
+                "D": "Premature placental separation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NC-093",
+            "question": "The pathophysiology of asphyxia involves inadequate oxygen delivery, resulting in:",
+            "options": {
+                "A": "Hypoxia, hypercapnia and metabolic acidosis",
+                "B": "Hyperoxia and alkalosis",
+                "C": "Increased oxygen saturation and alkalosis",
+                "D": "Hypoglycaemia without hypoxia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-094",
+            "question": "During the early stages of asphyxia, the newborn initially compensates through:",
+            "options": {
+                "A": "Tachycardia and vasoconstriction",
+                "B": "Immediate cardiac arrest",
+                "C": "Permanent hypotonia",
+                "D": "Complete cessation of circulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-095",
+            "question": "The initial compensatory mechanisms in neonatal asphyxia are intended to:",
+            "options": {
+                "A": "Direct oxygen towards vital organs",
+                "B": "Increase oxygen delivery to the skin only",
+                "C": "Increase meconium production",
+                "D": "Reduce cerebral circulation immediately"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-096",
+            "question": "If neonatal asphyxia is not corrected, the compensatory mechanisms eventually fail, resulting in:",
+            "options": {
+                "A": "Hypertension and tachycardia permanently",
+                "B": "Hypotension, bradycardia and possible cardiopulmonary arrest",
+                "C": "Increased muscle tone",
+                "D": "Improved respiratory function"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-097",
+            "question": "Which sequence best describes the progression of untreated severe neonatal asphyxia?",
+            "options": {
+                "A": "Hypoxia → bradycardia → cyanosis → hypotonia and unresponsiveness",
+                "B": "Hyperoxia → tachycardia → normal breathing",
+                "C": "Cyanosis → increased feeding → recovery",
+                "D": "Hypothermia → increased weight → recovery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-098",
+            "question": "According to the document, an Apgar score of 8–10 indicates:",
+            "options": {
+                "A": "Severe asphyxia",
+                "B": "Mild asphyxia",
+                "C": "No asphyxia",
+                "D": "Moderate asphyxia"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NC-099",
+            "question": "According to the degree of asphyxia classification, an Apgar score of 5–7 indicates:",
+            "options": {
+                "A": "No asphyxia",
+                "B": "Mild asphyxia",
+                "C": "Severe asphyxia",
+                "D": "Cardiopulmonary arrest"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-100",
+            "question": "An Apgar score below 5 is classified in the degree-of-asphyxia section as:",
+            "options": {
+                "A": "Normal adaptation",
+                "B": "Mild asphyxia",
+                "C": "Severe asphyxia",
+                "D": "Moderate physiological adjustment"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NC-101",
+            "question": "The key to successful treatment of newborn asphyxia is:",
+            "options": {
+                "A": "Delaying assessment until the baby cries",
+                "B": "Early identification and recognition of at-risk newborns",
+                "C": "Routine administration of antibiotics",
+                "D": "Separating all newborns from their mothers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-102",
+            "question": "Which of the following should the nurse assess immediately when evaluating a newborn for possible asphyxia?",
+            "options": {
+                "A": "Colour and presence of pallor or cyanosis",
+                "B": "Hair distribution only",
+                "C": "Number of toes",
+                "D": "Abdominal circumference only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-103",
+            "question": "Which respiratory finding should alert the nurse to possible neonatal respiratory compromise?",
+            "options": {
+                "A": "Regular breathing",
+                "B": "Apnoea and gasping",
+                "C": "Normal chest movement",
+                "D": "Strong cry"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-104",
+            "question": "Which of the following is a sign of increased respiratory effort in a newborn?",
+            "options": {
+                "A": "Nasal flaring",
+                "B": "Normal sucking",
+                "C": "Palmar grasp",
+                "D": "Normal fontanelle pulsation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-105",
+            "question": "A newborn has grunting, tachypnoea and chest retractions. These findings suggest:",
+            "options": {
+                "A": "Normal respiratory adaptation in every case",
+                "B": "Respiratory distress",
+                "C": "Normal physiological weight loss",
+                "D": "Normal neurological maturation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-106",
+            "question": "Which of the following vital signs should be closely monitored in a newborn at risk of asphyxia?",
+            "options": {
+                "A": "Heart rate",
+                "B": "Temperature",
+                "C": "Respiratory rate",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-107",
+            "question": "According to the nursing assessment section, an Apgar score below 7 at either 1 or 5 minutes indicates the need for:",
+            "options": {
+                "A": "No further assessment",
+                "B": "Resuscitation assessment and intervention",
+                "C": "Immediate discharge",
+                "D": "Delayed feeding only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-108",
+            "question": "A history of prolonged or difficult labour is important because it increases the risk of:",
+            "options": {
+                "A": "Birth trauma",
+                "B": "Physiological desquamation",
+                "C": "Normal acrocyanosis",
+                "D": "Increased birth weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-109",
+            "question": "Which of the following is an example of a perinatal trauma risk factor for neonatal asphyxia?",
+            "options": {
+                "A": "Shoulder dystocia",
+                "B": "Normal vaginal delivery",
+                "C": "Normal fetal presentation",
+                "D": "Uncomplicated pregnancy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-110",
+            "question": "Which of the following may cause fetal hypoxia and increase the risk of intrauterine asphyxia?",
+            "options": {
+                "A": "Maternal diabetes",
+                "B": "Maternal hypertension",
+                "C": "Cord compression",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-111",
+            "question": "Neonatal sepsis may develop as a risk factor for asphyxia following exposure to:",
+            "options": {
+                "A": "Infected amniotic fluid",
+                "B": "Sterile maternal blood",
+                "C": "Normal breast milk",
+                "D": "Vernix caseosa"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-112",
+            "question": "Which of the following congenital abnormalities may contribute to neonatal respiratory difficulty?",
+            "options": {
+                "A": "Upper airway deformities",
+                "B": "Renal anomalies",
+                "C": "Pulmonary hypoplasia",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-113",
+            "question": "Hypovolaemic shock in a newborn may result from fetal blood loss associated with:",
+            "options": {
+                "A": "Placenta previa",
+                "B": "Abruptio placentae",
+                "C": "Cord rupture",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-114",
+            "question": "Which maternal medication history should be reviewed when assessing a newborn at risk of respiratory depression?",
+            "options": {
+                "A": "Hypnotics and analgesics",
+                "B": "Anaesthetics and narcotics",
+                "C": "Oxytocin and street drugs",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-115",
+            "question": "Which equipment is essential for newborn resuscitation?",
+            "options": {
+                "A": "Suction apparatus",
+                "B": "Oxygen source",
+                "C": "Newborn ventilation bag",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-116",
+            "question": "Which instrument is used to visualize the newborn's airway during endotracheal intubation?",
+            "options": {
+                "A": "Stethoscope",
+                "B": "Laryngoscope",
+                "C": "Thermometer",
+                "D": "Sphygmomanometer"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-117",
+            "question": "Which of the following is listed as an essential item for newborn resuscitation?",
+            "options": {
+                "A": "Endotracheal tubes measuring 2–3 mm",
+                "B": "Adult-sized endotracheal tubes only",
+                "C": "Feeding tubes only",
+                "D": "Urinary catheters"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-118",
+            "question": "Why should resuscitation equipment be checked before delivery?",
+            "options": {
+                "A": "To ensure that it is available and functioning when required",
+                "B": "To increase the newborn's birth weight",
+                "C": "To prevent physiological jaundice",
+                "D": "To avoid documenting the Apgar score"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-119",
+            "question": "The mnemonic ABCDs is used to remember the major components of newborn resuscitation. What does it represent?",
+            "options": {
+                "A": "Airway, Breathing, Circulation and Drugs",
+                "B": "Assessment, Blood, Crying and Delivery",
+                "C": "Activity, Breathing, Colour and Development",
+                "D": "Airway, Blood pressure, Crying and Digestion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-120",
+            "question": "During newborn resuscitation, the nurse should continue interventions until the newborn demonstrates:",
+            "options": {
+                "A": "A pulse below 60 beats/minute",
+                "B": "A pulse above 100 beats/minute, good cry or breathing efforts and a pink tongue",
+                "C": "Persistent cyanosis and hypotonia",
+                "D": "Absence of spontaneous breathing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-121",
+            "question": "If a newborn fails to respond to initial stimulation, the next appropriate intervention is:",
+            "options": {
+                "A": "Delaying further action",
+                "B": "Assisted ventilation",
+                "C": "Immediate oral feeding",
+                "D": "Routine bathing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-122",
+            "question": "Face-mask ventilation is primarily used to:",
+            "options": {
+                "A": "Inflate the newborn's lungs",
+                "B": "Empty the newborn's stomach",
+                "C": "Increase urine output",
+                "D": "Prevent physiological jaundice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-123",
+            "question": "During positive-pressure ventilation, the newborn's lungs are inflated using:",
+            "options": {
+                "A": "Oxygen, air or both",
+                "B": "Nitrogen only",
+                "C": "Carbon dioxide only",
+                "D": "Water vapour only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-124",
+            "question": "What indicates that face-mask ventilation is effectively inflating the newborn's lungs?",
+            "options": {
+                "A": "Chest movement",
+                "B": "Increased abdominal distension",
+                "C": "Bluish tongue",
+                "D": "Persistent gasping"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-125",
+            "question": "If the newborn fails to respond to intermittent positive-pressure ventilation or has persistent bradycardia, the document recommends considering:",
+            "options": {
+                "A": "Endotracheal intubation",
+                "B": "Immediate breastfeeding",
+                "C": "Routine bathing",
+                "D": "Oral glucose feeding only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-126",
+            "question": "Chest compressions may be considered during newborn resuscitation when the heart rate is:",
+            "options": {
+                "A": "Above 160 beats/minute",
+                "B": "Below 60 beats/minute or between 60 and 100 and falling despite adequate ventilation",
+                "C": "Between 120 and 160 beats/minute",
+                "D": "Above 100 beats/minute and stable"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-127",
+            "question": "Why should adequate ventilation be established before considering chest compressions?",
+            "options": {
+                "A": "Ventilation is essential for correcting inadequate oxygenation",
+                "B": "Ventilation increases physiological weight loss",
+                "C": "Chest compressions are never necessary",
+                "D": "Ventilation prevents the need for temperature monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-128",
+            "question": "Which medication may be considered when the newborn's response remains poor after ventilation?",
+            "options": {
+                "A": "Adrenaline",
+                "B": "Nystatin",
+                "C": "Vitamin K only",
+                "D": "Silver nitrate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-129",
+            "question": "Naloxone hydrochloride is used in newborn resuscitation to:",
+            "options": {
+                "A": "Reverse the effects of maternal opioid medication",
+                "B": "Treat oral thrush",
+                "C": "Prevent physiological jaundice",
+                "D": "Increase surfactant production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-130",
+            "question": "Naloxone may be considered when the mother has received narcotic medication within approximately how many hours before delivery?",
+            "options": {
+                "A": "1 hour",
+                "B": "2 hours",
+                "C": "3 hours",
+                "D": "12 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NC-131",
+            "question": "According to the document, 10% dextrose may be used to correct:",
+            "options": {
+                "A": "Hypoglycaemia",
+                "B": "Hyperglycaemia",
+                "C": "Hypercalcaemia",
+                "D": "Hypernatraemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-132",
+            "question": "Human albumin is mentioned in the resuscitation section as a:",
+            "options": {
+                "A": "Sedative",
+                "B": "Volume expander",
+                "C": "Antibiotic",
+                "D": "Anticonvulsant"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-133",
+            "question": "Which of the following is another medication or fluid listed in the newborn resuscitation section?",
+            "options": {
+                "A": "0.9% normal saline",
+                "B": "Oral antacid",
+                "C": "Nystatin cream",
+                "D": "Insulin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-134",
+            "question": "Vitamin K is included among the items mentioned in the newborn resuscitation and immediate-care section. Its administration is important in newborn care because it helps prevent:",
+            "options": {
+                "A": "Vitamin K deficiency bleeding",
+                "B": "Neonatal hypothermia",
+                "C": "Respiratory obstruction",
+                "D": "Physiological weight loss"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-135",
+            "question": "Following successful resuscitation, the newborn should be transferred to an environment where:",
+            "options": {
+                "A": "The baby can remain unobserved",
+                "B": "Close monitoring and expertise are available",
+                "C": "Routine bathing is prioritized",
+                "D": "The baby is separated from all healthcare personnel"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-136",
+            "question": "Which of the following should be monitored closely after newborn resuscitation?",
+            "options": {
+                "A": "Vital signs",
+                "B": "Oxygen saturation",
+                "C": "Blood glucose",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NC-137",
+            "question": "Why should blood glucose be monitored following resuscitation?",
+            "options": {
+                "A": "To detect and manage hypoglycaemia",
+                "B": "To determine the baby's eye colour",
+                "C": "To assess the size of the fontanelle",
+                "D": "To determine the number of umbilical vessels"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-138",
+            "question": "Which nursing intervention helps prevent increased oxygen demand after newborn resuscitation?",
+            "options": {
+                "A": "Maintaining a neutral thermal environment",
+                "B": "Leaving the baby uncovered",
+                "C": "Delaying temperature assessment",
+                "D": "Exposing the newborn to cold air"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-139",
+            "question": "During newborn resuscitation, parents may become anxious. What should the nurse do?",
+            "options": {
+                "A": "Avoid communicating with them",
+                "B": "Explain the procedures and provide ongoing updates",
+                "C": "Tell them not to ask questions",
+                "D": "Prevent them from receiving any information"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-140",
+            "question": "When the newborn becomes stable following resuscitation, the nurse should encourage:",
+            "options": {
+                "A": "Continued separation from the mother",
+                "B": "Parental contact and bonding",
+                "C": "Delayed contact for several weeks",
+                "D": "Avoidance of breastfeeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-141",
+            "question": "The rooting reflex is elicited when the nurse gently strokes the newborn's:",
+            "options": {
+                "A": "Sole of the foot",
+                "B": "Cheek near the corner of the mouth",
+                "C": "Centre of the palm",
+                "D": "Back of the head"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-142",
+            "question": "What is the normal response to stimulation of the rooting reflex?",
+            "options": {
+                "A": "The newborn turns towards the stimulus and opens the mouth",
+                "B": "The newborn extends both legs",
+                "C": "The newborn closes both eyes",
+                "D": "The newborn spreads the toes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-143",
+            "question": "The rooting reflex is important because it helps the newborn to:",
+            "options": {
+                "A": "Locate the breast or feeding teat",
+                "B": "Maintain body temperature",
+                "C": "Control urination",
+                "D": "Maintain the Moro reflex"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-144",
+            "question": "The sucking reflex is elicited when an appropriate stimulus is placed on the newborn's:",
+            "options": {
+                "A": "Abdomen",
+                "B": "Lips or roof of the mouth",
+                "C": "Back",
+                "D": "Sole of the foot"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-145",
+            "question": "Which response indicates a normal sucking reflex?",
+            "options": {
+                "A": "Strong rhythmic sucking coordinated with swallowing and breathing",
+                "B": "Complete absence of mouth movement",
+                "C": "Extension of the toes",
+                "D": "Turning the head away from the stimulus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-146",
+            "question": "A weak, uncoordinated or absent sucking reflex may indicate:",
+            "options": {
+                "A": "Normal maturity in every newborn",
+                "B": "Neurological dysfunction, infection or jaundice",
+                "C": "Excessive birth weight",
+                "D": "Normal physiological weight loss"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-147",
+            "question": "The sucking reflex normally begins transitioning into voluntary sucking at approximately:",
+            "options": {
+                "A": "Birth to 2 weeks",
+                "B": "2–4 months",
+                "C": "6–8 months",
+                "D": "12–18 months"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-148",
+            "question": "The palmar grasp reflex is assessed by:",
+            "options": {
+                "A": "Stroking the side of the foot",
+                "B": "Placing a finger in the centre of the newborn's open palm",
+                "C": "Touching the cheek",
+                "D": "Making a loud noise"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-149",
+            "question": "What is the normal response to stimulation of the palmar grasp reflex?",
+            "options": {
+                "A": "The fingers extend completely",
+                "B": "The fingers curl and grip the examiner's finger",
+                "C": "The newborn turns towards the stimulus",
+                "D": "The legs make stepping movements"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-150",
+            "question": "The Moro reflex is also known as the:",
+            "options": {
+                "A": "Rooting reflex",
+                "B": "Startle reflex",
+                "C": "Plantar reflex",
+                "D": "Trunk incurvation reflex"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-151",
+            "question": "The Moro reflex is commonly elicited by:",
+            "options": {
+                "A": "Gently touching the cheek",
+                "B": "A sudden sound or a controlled slight change in head and body support",
+                "C": "Stroking the palm",
+                "D": "Pressing the abdomen"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-152",
+            "question": "Which response is expected during a normal Moro reflex?",
+            "options": {
+                "A": "The newborn extends and abducts the arms, followed by flexion towards the body",
+                "B": "The newborn remains completely motionless",
+                "C": "The newborn turns towards the stimulus and sucks",
+                "D": "The newborn curls the toes only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-153",
+            "question": "An absent or markedly asymmetric Moro reflex may suggest:",
+            "options": {
+                "A": "Normal feeding behaviour",
+                "B": "Brachial plexus injury, fractured clavicle or central nervous system depression",
+                "C": "Normal physiological weight loss",
+                "D": "Normal acrocyanosis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-154",
+            "question": "The plantar grasp reflex is elicited by applying pressure to the:",
+            "options": {
+                "A": "Centre of the palm",
+                "B": "Ball of the foot just below the toes",
+                "C": "Cheek",
+                "D": "Back of the neck"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-155",
+            "question": "The normal response to the plantar grasp reflex is:",
+            "options": {
+                "A": "Extension of the fingers",
+                "B": "Downward curling of the toes",
+                "C": "Abduction of the arms",
+                "D": "Turning towards the stimulus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-156",
+            "question": "The stepping reflex is elicited by supporting the newborn upright and allowing the soles of the feet to touch:",
+            "options": {
+                "A": "A soft pillow",
+                "B": "A firm, flat surface",
+                "C": "The mother's abdomen",
+                "D": "A wet towel"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-157",
+            "question": "Which response is expected during the stepping reflex?",
+            "options": {
+                "A": "Alternating stepping or marching movements of the legs",
+                "B": "Persistent extension of the arms",
+                "C": "Turning the head towards a stimulus",
+                "D": "Spreading of the toes only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NC-158",
+            "question": "Which of the following is a neonatal danger sign requiring urgent attention?",
+            "options": {
+                "A": "Normal sleeping pattern",
+                "B": "Weak or absent sucking accompanied by illness",
+                "C": "Normal flexed posture",
+                "D": "Pink skin and regular breathing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-159",
+            "question": "A newborn develops abdominal distension and vomiting of green-coloured contents. What should the nurse suspect?",
+            "options": {
+                "A": "Normal meconium passage",
+                "B": "Abdominal obstruction",
+                "C": "Normal physiological weight loss",
+                "D": "Normal breastfeeding adaptation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NC-160",
+            "question": "A newborn develops convulsions, marked hypotonia, poor responsiveness and a bulging fontanelle. What is the most appropriate nursing priority?",
+            "options": {
+                "A": "Continue routine observation",
+                "B": "Call for urgent neonatal assistance, assess ABC and prevent heat loss",
+                "C": "Give oral feeds immediately",
+                "D": "Complete documentation before seeking assistance"
+            },
+            "answer": "B"
+        }
+    ]
+}

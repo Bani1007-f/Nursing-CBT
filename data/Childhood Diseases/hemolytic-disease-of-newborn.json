@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Hemolytic Disease of Newborn",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "HDON-001",
+            "question": "What is haemolytic disease of the newborn?",
+            "options": {
+                "A": "Increased platelet production",
+                "B": "Maternal antibodies destroy fetal or neonatal red blood cells",
+                "C": "Increased insulin production",
+                "D": "Reduced white blood cell production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HDON-002",
+            "question": "What is another name for HDN?",
+            "options": {
+                "A": "Neonatal respiratory disease",
+                "B": "Haemolytic disease of the fetus and newborn",
+                "C": "Neonatal metabolic syndrome",
+                "D": "Neonatal renal disease"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HDON-003",
+            "question": "Which blood group incompatibility is classically associated with severe HDN?",
+            "options": {
+                "A": "Rh incompatibility",
+                "B": "Platelet incompatibility",
+                "C": "Calcium incompatibility",
+                "D": "Glucose incompatibility"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-004",
+            "question": "Which maternal blood group may be at risk of Rh incompatibility?",
+            "options": {
+                "A": "Rh-positive",
+                "B": "Rh-negative",
+                "C": "Group AB only",
+                "D": "Group B only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HDON-005",
+            "question": "Rh incompatibility classically occurs when an Rh-negative mother carries an:",
+            "options": {
+                "A": "Rh-negative baby",
+                "B": "Rh-positive baby",
+                "C": "Group O baby only",
+                "D": "Premature baby only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HDON-006",
+            "question": "What is maternal sensitisation?",
+            "options": {
+                "A": "Increased maternal haemoglobin",
+                "B": "Development of antibodies against fetal red cell antigens",
+                "C": "Increased maternal glucose",
+                "D": "Reduced maternal immunity to all infections"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HDON-007",
+            "question": "Which immunoglobulin can cross the placenta and cause fetal haemolysis?",
+            "options": {
+                "A": "IgM",
+                "B": "IgG",
+                "C": "IgA",
+                "D": "IgE"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HDON-008",
+            "question": "Which maternal antibody is involved in Rh(D) haemolytic disease?",
+            "options": {
+                "A": "Anti-D",
+                "B": "Anti-A only",
+                "C": "Anti-B only",
+                "D": "Anti-H"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-009",
+            "question": "Which blood group combination is commonly associated with ABO incompatibility?",
+            "options": {
+                "A": "O mother and A or B baby",
+                "B": "AB mother and O baby only",
+                "C": "A mother and A baby",
+                "D": "B mother and B baby"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-010",
+            "question": "ABO incompatibility may occur during:",
+            "options": {
+                "A": "First pregnancy",
+                "B": "Only fifth pregnancy",
+                "C": "Only after ten pregnancies",
+                "D": "No pregnancy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-011",
+            "question": "What is the purpose of anti-D immunoglobulin?",
+            "options": {
+                "A": "Treat established fetal anaemia",
+                "B": "Prevent Rh(D) sensitisation in eligible unsensitised mothers",
+                "C": "Treat neonatal sepsis",
+                "D": "Increase maternal haemoglobin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HDON-012",
+            "question": "When is routine antenatal anti-D prophylaxis commonly administered?",
+            "options": {
+                "A": "Around 28 weeks",
+                "B": "At 5 weeks only",
+                "C": "After 40 weeks only",
+                "D": "Only after delivery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-013",
+            "question": "When should postpartum anti-D generally be administered following delivery of an Rh-positive baby?",
+            "options": {
+                "A": "Within 72 hours",
+                "B": "After 6 months",
+                "C": "After 1 year",
+                "D": "Only during the next pregnancy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-014",
+            "question": "Does anti-D immunoglobulin reverse established maternal sensitisation?",
+            "options": {
+                "A": "Yes",
+                "B": "No",
+                "C": "Always",
+                "D": "Only in the third trimester"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HDON-015",
+            "question": "Which test detects maternal red cell antibodies?",
+            "options": {
+                "A": "Indirect antiglobulin test",
+                "B": "Direct Coombs test on maternal blood only",
+                "C": "Urine microscopy",
+                "D": "Stool culture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-016",
+            "question": "Which test detects antibodies attached to the baby's red blood cells?",
+            "options": {
+                "A": "Direct antiglobulin test",
+                "B": "Indirect antiglobulin test",
+                "C": "Blood glucose",
+                "D": "Serum calcium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-017",
+            "question": "What is the expected direct antiglobulin test result in many cases of immune-mediated HDN?",
+            "options": {
+                "A": "Positive",
+                "B": "Always negative",
+                "C": "Zero haemoglobin",
+                "D": "Increased glucose"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-018",
+            "question": "Which of the following is a common clinical manifestation of HDN?",
+            "options": {
+                "A": "Jaundice",
+                "B": "Cleft palate",
+                "C": "Cataract only",
+                "D": "Umbilical hernia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-019",
+            "question": "Why does severe HDN cause anaemia?",
+            "options": {
+                "A": "Increased RBC production",
+                "B": "Destruction of fetal red blood cells",
+                "C": "Increased platelet production",
+                "D": "Reduced bilirubin production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HDON-020",
+            "question": "What is erythroblastosis?",
+            "options": {
+                "A": "Increased mature platelets",
+                "B": "Presence of immature nucleated red blood cells in circulation",
+                "C": "Reduced white blood cells",
+                "D": "Increased plasma volume"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HDON-021",
+            "question": "Which condition may result from severe fetal anaemia?",
+            "options": {
+                "A": "Hydrops fetalis",
+                "B": "Otitis media",
+                "C": "Conjunctivitis",
+                "D": "Cleft lip"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-022",
+            "question": "What is hydrops fetalis?",
+            "options": {
+                "A": "Excessive urine production",
+                "B": "Abnormal accumulation of fluid in fetal tissues and body cavities",
+                "C": "Increased bone growth",
+                "D": "Reduced amniotic fluid only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HDON-023",
+            "question": "Which investigation helps assess fetal anaemia non-invasively?",
+            "options": {
+                "A": "Middle cerebral artery Doppler",
+                "B": "Stool microscopy",
+                "C": "Urine culture",
+                "D": "ECG only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-024",
+            "question": "Which treatment is used to reduce bilirubin in affected newborns?",
+            "options": {
+                "A": "Phototherapy",
+                "B": "Insulin",
+                "C": "Anticonvulsants for every baby",
+                "D": "Diuretics for every baby"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-025",
+            "question": "Which treatment removes bilirubin and maternal antibodies from the baby's circulation?",
+            "options": {
+                "A": "Exchange transfusion",
+                "B": "Oral feeding",
+                "C": "Oxygen therapy alone",
+                "D": "KMC alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-026",
+            "question": "Which blood product is commonly used to treat significant neonatal anaemia?",
+            "options": {
+                "A": "Packed red blood cells",
+                "B": "Platelets only",
+                "C": "Albumin only",
+                "D": "Cryoprecipitate only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-027",
+            "question": "Which finding may suggest increased haemolysis?",
+            "options": {
+                "A": "Increased reticulocyte count",
+                "B": "Reduced bilirubin production",
+                "C": "Increased platelet count only",
+                "D": "Reduced RBC breakdown"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-028",
+            "question": "Which organ may become enlarged due to increased blood cell destruction and production?",
+            "options": {
+                "A": "Liver and spleen",
+                "B": "Pancreas only",
+                "C": "Thyroid only",
+                "D": "Lungs only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-029",
+            "question": "Which complication may result from severe unconjugated hyperbilirubinaemia?",
+            "options": {
+                "A": "Kernicterus",
+                "B": "Appendicitis",
+                "C": "Otitis media",
+                "D": "Congenital cataract"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-030",
+            "question": "Which statement about ABO incompatibility is correct?",
+            "options": {
+                "A": "It can occur during a first pregnancy",
+                "B": "It only occurs after the fifth pregnancy",
+                "C": "It is prevented by anti-D",
+                "D": "It never causes jaundice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-031",
+            "question": "An Rh-negative mother delivers an Rh-positive baby. Which condition is a concern?",
+            "options": {
+                "A": "Rh haemolytic disease",
+                "B": "Physiological anaemia only",
+                "C": "Neonatal hypoglycaemia only",
+                "D": "Congenital cataract"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-032",
+            "question": "A newborn has jaundice, pallor and a positive DAT. What is the likely diagnosis?",
+            "options": {
+                "A": "Immune-mediated HDN",
+                "B": "Neonatal conjunctivitis",
+                "C": "Cleft palate",
+                "D": "Physiological weight loss"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-033",
+            "question": "A mother has an Rh-negative blood group and is not sensitised. What intervention helps prevent Rh(D) disease?",
+            "options": {
+                "A": "Anti-D immunoglobulin",
+                "B": "Insulin",
+                "C": "Phototherapy",
+                "D": "Vitamin K"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-034",
+            "question": "An Rh-negative mother has already developed anti-D antibodies. What is true about anti-D prophylaxis?",
+            "options": {
+                "A": "It reverses sensitisation",
+                "B": "It does not reverse established sensitisation",
+                "C": "It treats neonatal anaemia",
+                "D": "It eliminates all antibodies"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HDON-035",
+            "question": "A baby with HDN develops severe anaemia and signs of heart failure. Which treatment may be necessary?",
+            "options": {
+                "A": "Compatible packed RBC transfusion",
+                "B": "Plain water",
+                "C": "Routine vitamin C only",
+                "D": "Discharge without monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-036",
+            "question": "A newborn develops rapidly increasing bilirubin due to immune haemolysis despite intensive phototherapy. Which treatment may be considered if exchange threshold is reached?",
+            "options": {
+                "A": "Exchange transfusion",
+                "B": "Oral glucose alone",
+                "C": "KMC alone",
+                "D": "Routine bathing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-037",
+            "question": "A pregnant woman with red cell antibodies has a fetus suspected of severe anaemia. Which test is useful for fetal monitoring?",
+            "options": {
+                "A": "MCA Doppler",
+                "B": "Maternal urine glucose only",
+                "C": "Stool examination",
+                "D": "ECG of the mother"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-038",
+            "question": "A baby with HDN is receiving phototherapy. What should the nurse monitor?",
+            "options": {
+                "A": "Bilirubin, temperature, hydration and feeding",
+                "B": "Hair growth only",
+                "C": "Maternal weight only",
+                "D": "Eye colour only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-039",
+            "question": "A mother asks why her first baby developed ABO-related jaundice despite no previous pregnancy. What is the best explanation?",
+            "options": {
+                "A": "ABO antibodies can be present before the first pregnancy",
+                "B": "HDN only occurs after multiple pregnancies",
+                "C": "The baby must have G6PD deficiency",
+                "D": "ABO incompatibility cannot cause jaundice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDON-040",
+            "question": "A baby treated for HDN is discharged. What follow-up is important?",
+            "options": {
+                "A": "Monitoring for late anaemia and bilirubin-related problems",
+                "B": "Avoiding all feeds",
+                "C": "Stopping weight monitoring",
+                "D": "Avoiding medical appointments"
+            },
+            "answer": "A"
+        }
+    ]
+}

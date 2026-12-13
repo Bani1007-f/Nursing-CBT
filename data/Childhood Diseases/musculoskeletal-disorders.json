@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Musculoskeletal Disorders",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "MD-001",
+            "question": "The musculoskeletal system consists of:",
+            "options": {
+                "A": "Bones, muscles, joints, tendons and ligaments",
+                "B": "Skin and hair only",
+                "C": "Heart and blood vessels",
+                "D": "Liver and kidneys"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-002",
+            "question": "Developmental dysplasia of the hip (DDH) involves abnormal development of the:",
+            "options": {
+                "A": "Hip joint",
+                "B": "Shoulder joint",
+                "C": "Elbow joint",
+                "D": "Ankle joint"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-003",
+            "question": "Which newborn has an increased risk of DDH?",
+            "options": {
+                "A": "A breech-presenting newborn",
+                "B": "A newborn with normal presentation and no risk factors",
+                "C": "A newborn with milia",
+                "D": "A newborn with a hydrocele"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-004",
+            "question": "Which is another risk factor for DDH?",
+            "options": {
+                "A": "Family history of DDH",
+                "B": "Maternal consumption of water",
+                "C": "Early bathing",
+                "D": "Normal breastfeeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-005",
+            "question": "A possible clinical finding in DDH is:",
+            "options": {
+                "A": "Limited hip abduction",
+                "B": "Excessive movement of both hips",
+                "C": "Enlarged fingers",
+                "D": "Fixed elbow extension"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-006",
+            "question": "The Barlow manoeuvre is used to assess whether the hip:",
+            "options": {
+                "A": "Can be displaced from the socket",
+                "B": "Can be reduced into the socket",
+                "C": "Has a fractured femur",
+                "D": "Has an infected joint"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-007",
+            "question": "The Ortolani manoeuvre is used to assess whether a displaced hip:",
+            "options": {
+                "A": "Can be reduced into the socket",
+                "B": "Can be fractured",
+                "C": "Has a muscle infection",
+                "D": "Has a skin lesion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-008",
+            "question": "Which treatment may be used for DDH in young infants?",
+            "options": {
+                "A": "Pavlik harness",
+                "B": "Umbilical bandage",
+                "C": "Nasogastric tube",
+                "D": "Oxygen mask"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-009",
+            "question": "What is an important nursing responsibility when caring for a baby wearing a Pavlik harness?",
+            "options": {
+                "A": "Monitor skin condition and circulation",
+                "B": "Tighten the straps independently",
+                "C": "Remove the harness permanently",
+                "D": "Force the hips into extension"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-010",
+            "question": "Congenital talipes equinovarus is commonly known as:",
+            "options": {
+                "A": "Clubfoot",
+                "B": "Knock-knee",
+                "C": "Bow legs",
+                "D": "Flat chest"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-011",
+            "question": "Which mnemonic describes the deformity in clubfoot?",
+            "options": {
+                "A": "CAVE",
+                "B": "ABCD",
+                "C": "FAST",
+                "D": "SOAP"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-012",
+            "question": "In the CAVE mnemonic, the letter C represents:",
+            "options": {
+                "A": "Cavus",
+                "B": "Clavicle",
+                "C": "Congenital",
+                "D": "Contracture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-013",
+            "question": "In clubfoot, equinus refers to:",
+            "options": {
+                "A": "Downward pointing of the foot",
+                "B": "Inward turning of the forefoot",
+                "C": "High arch of the foot",
+                "D": "Outward turning of the knee"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-014",
+            "question": "The preferred initial treatment method for many cases of congenital clubfoot is:",
+            "options": {
+                "A": "Ponseti method",
+                "B": "Immediate amputation",
+                "C": "Bed rest alone",
+                "D": "Antibiotic therapy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-015",
+            "question": "The Ponseti method involves:",
+            "options": {
+                "A": "Gentle manipulation and serial casting",
+                "B": "Surgical removal of the foot",
+                "C": "Massage only",
+                "D": "Complete immobilisation without correction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-016",
+            "question": "After correction of clubfoot using the Ponseti method, the baby may need:",
+            "options": {
+                "A": "A foot-abduction brace",
+                "B": "An oxygen cylinder",
+                "C": "A feeding tube",
+                "D": "A neck collar"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-017",
+            "question": "Congenital torticollis is characterized by:",
+            "options": {
+                "A": "Head tilting to one side with the chin turned to the opposite side",
+                "B": "Both legs being shortened",
+                "C": "Extra fingers",
+                "D": "Inward turning of both feet"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-018",
+            "question": "Which muscle is commonly involved in congenital muscular torticollis?",
+            "options": {
+                "A": "Sternocleidomastoid",
+                "B": "Biceps brachii",
+                "C": "Gastrocnemius",
+                "D": "Deltoid"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-019",
+            "question": "A common management approach for congenital muscular torticollis is:",
+            "options": {
+                "A": "Physiotherapy and prescribed stretching",
+                "B": "Immediate amputation",
+                "C": "Antibiotics",
+                "D": "Restricting all neck movement permanently"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-020",
+            "question": "Polydactyly means:",
+            "options": {
+                "A": "Presence of extra fingers or toes",
+                "B": "Fusion of fingers",
+                "C": "Absence of the entire arm",
+                "D": "Abnormal curvature of the spine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-021",
+            "question": "Syndactyly means:",
+            "options": {
+                "A": "Fusion or webbing of digits",
+                "B": "Presence of extra digits",
+                "C": "Shortening of the neck",
+                "D": "Dislocation of the hip"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-022",
+            "question": "Arthrogryposis is characterized by:",
+            "options": {
+                "A": "Congenital contractures of multiple joints",
+                "B": "Extra fingers only",
+                "C": "A scalp haemorrhage",
+                "D": "An umbilical infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-023",
+            "question": "Osteogenesis imperfecta is commonly known as:",
+            "options": {
+                "A": "Brittle bone disease",
+                "B": "Clubfoot disease",
+                "C": "Blue skin disease",
+                "D": "Congenital hip disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-024",
+            "question": "Osteogenesis imperfecta is commonly associated with a defect in:",
+            "options": {
+                "A": "Collagen formation",
+                "B": "Insulin production",
+                "C": "Bilirubin conjugation",
+                "D": "Surfactant production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-025",
+            "question": "A characteristic finding that may occur in osteogenesis imperfecta is:",
+            "options": {
+                "A": "Recurrent fractures with minimal trauma",
+                "B": "Excessive hair growth",
+                "C": "Enlarged umbilicus",
+                "D": "Persistent vomiting"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-026",
+            "question": "Which finding may suggest a congenital limb deformity?",
+            "options": {
+                "A": "Abnormal shape, length or position of a limb",
+                "B": "Normal symmetrical limb movement",
+                "C": "Normal joint alignment",
+                "D": "Equal limb length"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-027",
+            "question": "Which action is appropriate when examining a newborn's limbs?",
+            "options": {
+                "A": "Compare both sides for movement, shape and symmetry",
+                "B": "Force all joints through their full range",
+                "C": "Ignore unequal movement",
+                "D": "Apply pressure to every joint"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-028",
+            "question": "Why should a newborn with a suspected fracture be handled gently?",
+            "options": {
+                "A": "To prevent further pain and injury",
+                "B": "To increase bone movement",
+                "C": "To cause the bone to realign forcefully",
+                "D": "To improve feeding reflexes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-029",
+            "question": "What should be monitored in a newborn with a cast or brace?",
+            "options": {
+                "A": "Skin condition and circulation of the affected limb",
+                "B": "Hair growth",
+                "C": "Eye colour",
+                "D": "Umbilical cord length"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-030",
+            "question": "Which healthcare professional commonly assists with the rehabilitation of musculoskeletal abnormalities?",
+            "options": {
+                "A": "Physiotherapist",
+                "B": "Pharmacist only",
+                "C": "Laboratory scientist only",
+                "D": "Dietitian only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-031",
+            "question": "Why is early identification of DDH important?",
+            "options": {
+                "A": "Early treatment can improve hip development and reduce later complications",
+                "B": "It prevents all newborn infections",
+                "C": "It eliminates the need for examination",
+                "D": "It prevents jaundice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-032",
+            "question": "Why should a nurse avoid forcefully manipulating a newborn's suspected dislocated hip?",
+            "options": {
+                "A": "It may cause pain or further injury",
+                "B": "It improves hip stability in every case",
+                "C": "It replaces specialist assessment",
+                "D": "It prevents all future deformities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-033",
+            "question": "Why is continued use of the prescribed foot-abduction brace important after clubfoot correction?",
+            "options": {
+                "A": "It helps maintain correction and reduce recurrence",
+                "B": "It causes the bones to become permanently stiff",
+                "C": "It prevents the baby from growing",
+                "D": "It replaces all follow-up appointments"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-034",
+            "question": "Why should a newborn with suspected osteogenesis imperfecta be handled with particular care?",
+            "options": {
+                "A": "Bones may fracture easily because of their fragility",
+                "B": "The newborn cannot regulate temperature",
+                "C": "The condition causes excessive blood clotting",
+                "D": "The newborn cannot digest milk"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-035",
+            "question": "A newborn has restricted neck movement and a persistent head tilt. Why is early physiotherapy important?",
+            "options": {
+                "A": "It may improve neck movement and reduce the risk of persistent asymmetry",
+                "B": "It immediately cures every genetic disorder",
+                "C": "It prevents all childhood infections",
+                "D": "It increases muscle shortening"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-036",
+            "question": "A newborn delivered by breech presentation has limited abduction of one hip and asymmetrical thigh folds. Which condition should be suspected?",
+            "options": {
+                "A": "Developmental dysplasia of the hip",
+                "B": "Clubfoot",
+                "C": "Torticollis",
+                "D": "Syndactyly"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-037",
+            "question": "During examination, a clinician performs the Barlow manoeuvre on a newborn. What is the clinician assessing?",
+            "options": {
+                "A": "Whether the hip can be displaced from the socket",
+                "B": "Whether a displaced hip can be reduced",
+                "C": "Whether the femur is fractured",
+                "D": "Whether the foot is deformed"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-038",
+            "question": "A newborn's foot is turned inward and downward, with a high medial arch. What is the most likely diagnosis?",
+            "options": {
+                "A": "Congenital talipes equinovarus",
+                "B": "Developmental dysplasia of the hip",
+                "C": "Congenital torticollis",
+                "D": "Polydactyly"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-039",
+            "question": "A newborn consistently tilts the head to the right while the chin turns to the left. Which condition is most likely?",
+            "options": {
+                "A": "Congenital torticollis",
+                "B": "Clubfoot",
+                "C": "Osteogenesis imperfecta",
+                "D": "Syndactyly"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-040",
+            "question": "A newborn develops a fracture after minimal handling. The baby also has unusually fragile bones. Which condition should the nurse suspect?",
+            "options": {
+                "A": "Osteogenesis imperfecta",
+                "B": "Developmental dysplasia of the hip",
+                "C": "Congenital torticollis",
+                "D": "Polydactyly"
+            },
+            "answer": "A"
+        }
+    ]
+}

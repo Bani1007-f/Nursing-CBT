@@ -1,0 +1,559 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Cardiovascualr Adaptation",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "CA-001",
+            "question": "What is the primary function of the cardiovascular system?",
+            "options": {
+                "A": "Digestion",
+                "B": "Transport of blood, oxygen and nutrients",
+                "C": "Production of bile",
+                "D": "Regulation of body temperature only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-002",
+            "question": "Before birth, the placenta performs which function for the fetus?",
+            "options": {
+                "A": "Produces urine",
+                "B": "Exchanges oxygen and carbon dioxide",
+                "C": "Produces surfactant",
+                "D": "Digests food"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-003",
+            "question": "How many major fetal circulatory shunts are there?",
+            "options": {
+                "A": "One",
+                "B": "Two",
+                "C": "Three",
+                "D": "Four"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CA-004",
+            "question": "Which fetal shunt carries blood from the umbilical vein towards the inferior vena cava, bypassing much of the liver?",
+            "options": {
+                "A": "Foramen ovale",
+                "B": "Ductus arteriosus",
+                "C": "Ductus venosus",
+                "D": "Pulmonary vein"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CA-005",
+            "question": "Which fetal shunt allows blood to pass from the right atrium to the left atrium?",
+            "options": {
+                "A": "Ductus venosus",
+                "B": "Foramen ovale",
+                "C": "Ductus arteriosus",
+                "D": "Umbilical artery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-006",
+            "question": "Which fetal shunt connects the pulmonary artery to the aorta?",
+            "options": {
+                "A": "Foramen ovale",
+                "B": "Ductus venosus",
+                "C": "Ductus arteriosus",
+                "D": "Umbilical vein"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CA-007",
+            "question": "What is the main purpose of fetal circulatory shunts?",
+            "options": {
+                "A": "To increase digestion",
+                "B": "To bypass organs that are not fully functioning before birth",
+                "C": "To increase urine production",
+                "D": "To prevent blood circulation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-008",
+            "question": "Before birth, the lungs receive relatively little blood because:",
+            "options": {
+                "A": "Pulmonary vascular resistance is high",
+                "B": "Pulmonary vascular resistance is low",
+                "C": "The heart is inactive",
+                "D": "The lungs are filled with blood"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-009",
+            "question": "What event causes the umbilical circulation to stop after birth?",
+            "options": {
+                "A": "First feeding",
+                "B": "Clamping and cutting the umbilical cord",
+                "C": "First urination",
+                "D": "First stool passage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-010",
+            "question": "What happens to systemic vascular resistance after cord clamping?",
+            "options": {
+                "A": "It decreases greatly",
+                "B": "It increases",
+                "C": "It becomes zero",
+                "D": "It remains unchanged permanently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-011",
+            "question": "What happens to pulmonary vascular resistance when the newborn begins breathing effectively?",
+            "options": {
+                "A": "It increases",
+                "B": "It decreases",
+                "C": "It becomes zero",
+                "D": "It causes the aorta to close"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-012",
+            "question": "Increased pulmonary blood flow causes increased blood return to which heart chamber?",
+            "options": {
+                "A": "Left atrium",
+                "B": "Right atrium only",
+                "C": "Left ventricle only",
+                "D": "Aorta"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-013",
+            "question": "Increased pressure in the left atrium contributes to closure of the:",
+            "options": {
+                "A": "Ductus venosus",
+                "B": "Foramen ovale",
+                "C": "Umbilical artery",
+                "D": "Inferior vena cava"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-014",
+            "question": "Functional closure of the foramen ovale occurs mainly because:",
+            "options": {
+                "A": "Right atrial pressure becomes greater",
+                "B": "Left atrial pressure becomes greater",
+                "C": "Pulmonary blood flow stops",
+                "D": "The placenta begins working"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-015",
+            "question": "Which fetal shunt normally closes after birth due to changes in oxygen tension and blood flow?",
+            "options": {
+                "A": "Ductus arteriosus",
+                "B": "Superior vena cava",
+                "C": "Pulmonary vein",
+                "D": "Aorta"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-016",
+            "question": "The ductus arteriosus connects the:",
+            "options": {
+                "A": "Right and left atria",
+                "B": "Pulmonary artery and aorta",
+                "C": "Umbilical vein and liver",
+                "D": "Two ventricles"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-017",
+            "question": "The ductus venosus connects the:",
+            "options": {
+                "A": "Umbilical vein to the inferior vena cava through the liver circulation",
+                "B": "Aorta to pulmonary artery",
+                "C": "Right atrium to left atrium",
+                "D": "Two ventricles"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-018",
+            "question": "What is the normal heart rate range for a newborn?",
+            "options": {
+                "A": "40–60 beats/minute",
+                "B": "60–80 beats/minute",
+                "C": "100–160 beats/minute",
+                "D": "180–220 beats/minute"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CA-019",
+            "question": "What is bradycardia?",
+            "options": {
+                "A": "Abnormally slow heart rate",
+                "B": "Abnormally fast heart rate",
+                "C": "Normal heart rate",
+                "D": "Irregular breathing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-020",
+            "question": "What is tachycardia?",
+            "options": {
+                "A": "Abnormally slow heart rate",
+                "B": "Abnormally fast heart rate",
+                "C": "Absence of pulse",
+                "D": "Low blood pressure only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-021",
+            "question": "Which assessment helps determine the adequacy of peripheral circulation?",
+            "options": {
+                "A": "Capillary refill time",
+                "B": "Hair length",
+                "C": "Abdominal circumference only",
+                "D": "Number of bowel movements"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-022",
+            "question": "A prolonged capillary refill time may indicate:",
+            "options": {
+                "A": "Poor peripheral perfusion",
+                "B": "Normal circulation in all cases",
+                "C": "Increased digestion",
+                "D": "Excessive urine production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-023",
+            "question": "Which finding may indicate poor circulation in a newborn?",
+            "options": {
+                "A": "Warm extremities and strong pulses",
+                "B": "Weak pulses and cool extremities",
+                "C": "Effective feeding",
+                "D": "Normal pink tongue"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-024",
+            "question": "What is perfusion?",
+            "options": {
+                "A": "Movement of air into the lungs",
+                "B": "Delivery of blood to body tissues",
+                "C": "Production of urine",
+                "D": "Breakdown of food"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-025",
+            "question": "Which organ receives oxygenated blood through the pulmonary veins after birth?",
+            "options": {
+                "A": "Right atrium",
+                "B": "Left atrium",
+                "C": "Right ventricle",
+                "D": "Pulmonary artery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-026",
+            "question": "Which chamber pumps blood into the pulmonary artery?",
+            "options": {
+                "A": "Left atrium",
+                "B": "Left ventricle",
+                "C": "Right ventricle",
+                "D": "Aorta"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CA-027",
+            "question": "Which chamber pumps oxygenated blood into the aorta?",
+            "options": {
+                "A": "Right atrium",
+                "B": "Right ventricle",
+                "C": "Left atrium",
+                "D": "Left ventricle"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CA-028",
+            "question": "What happens to the umbilical arteries after birth?",
+            "options": {
+                "A": "They remain fully open",
+                "B": "They constrict and close",
+                "C": "They become pulmonary veins",
+                "D": "They carry blood to the lungs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-029",
+            "question": "What happens to the umbilical vein after birth?",
+            "options": {
+                "A": "It remains the main oxygen source",
+                "B": "It closes and later forms the ligamentum teres",
+                "C": "It becomes the aorta",
+                "D": "It connects the atria"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-030",
+            "question": "The closed ductus arteriosus forms the:",
+            "options": {
+                "A": "Ligamentum arteriosum",
+                "B": "Ligamentum teres",
+                "C": "Fossa ovalis",
+                "D": "Coronary sinus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-031",
+            "question": "The remnant of the foramen ovale is called the:",
+            "options": {
+                "A": "Ligamentum arteriosum",
+                "B": "Fossa ovalis",
+                "C": "Ductus venosus",
+                "D": "Aortic arch"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CA-032",
+            "question": "What is the remnant of the ductus venosus called?",
+            "options": {
+                "A": "Ligamentum venosum",
+                "B": "Ligamentum teres",
+                "C": "Fossa ovalis",
+                "D": "Coronary ligament"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-033",
+            "question": "Which of the following is a sign of central cyanosis?",
+            "options": {
+                "A": "Blue tongue",
+                "B": "Blue hands alone",
+                "C": "Blue feet alone",
+                "D": "Pale hair"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-034",
+            "question": "Which of the following should be monitored when assessing newborn circulation?",
+            "options": {
+                "A": "Heart rate, pulses and perfusion",
+                "B": "Hair colour only",
+                "C": "Feeding time only",
+                "D": "Stool colour only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-035",
+            "question": "What is the purpose of checking the femoral pulses in a newborn?",
+            "options": {
+                "A": "To assess lower-body arterial circulation",
+                "B": "To assess hearing",
+                "C": "To measure lung capacity",
+                "D": "To check digestion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-036",
+            "question": "Weak or absent femoral pulses may suggest:",
+            "options": {
+                "A": "Coarctation of the aorta",
+                "B": "Normal circulation in every case",
+                "C": "Physiological jaundice",
+                "D": "Normal renal adaptation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-037",
+            "question": "What is the Apgar score used to assess shortly after birth?",
+            "options": {
+                "A": "Immediate clinical condition and response to transition",
+                "B": "Intelligence",
+                "C": "Long-term growth",
+                "D": "Hearing ability"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-038",
+            "question": "Which Apgar component assesses cardiovascular status?",
+            "options": {
+                "A": "Heart rate",
+                "B": "Skin temperature",
+                "C": "Birth weight",
+                "D": "Head circumference"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-039",
+            "question": "Which condition can interfere with normal cardiovascular adaptation?",
+            "options": {
+                "A": "Congenital heart disease",
+                "B": "Normal breastfeeding",
+                "C": "Normal meconium passage",
+                "D": "Normal rooting reflex"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-040",
+            "question": "Which nursing action is appropriate when poor perfusion is observed?",
+            "options": {
+                "A": "Report promptly and assess the newborn's condition",
+                "B": "Ignore it if the baby is asleep",
+                "C": "Begin routine bathing",
+                "D": "Delay observations until the next day"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-041",
+            "question": "Why does pulmonary blood flow increase after the first effective breaths?",
+            "options": {
+                "A": "Lung expansion lowers pulmonary vascular resistance",
+                "B": "The placenta produces more blood",
+                "C": "The ductus venosus opens wider",
+                "D": "The umbilical arteries dilate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-042",
+            "question": "Why does clamping the umbilical cord increase systemic vascular resistance?",
+            "options": {
+                "A": "The low-resistance placental circulation is removed",
+                "B": "The lungs stop functioning",
+                "C": "The heart stops pumping",
+                "D": "The kidneys begin producing surfactant"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-043",
+            "question": "Why is closure of fetal circulatory shunts important after birth?",
+            "options": {
+                "A": "It establishes the normal separate pulmonary and systemic circulation",
+                "B": "It prevents all heart diseases",
+                "C": "It stops blood from reaching the lungs",
+                "D": "It prevents feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-044",
+            "question": "Why should a newborn with weak pulses and prolonged capillary refill be assessed urgently?",
+            "options": {
+                "A": "These findings may indicate inadequate tissue perfusion",
+                "B": "They always indicate normal sleep",
+                "C": "They are signs of effective feeding",
+                "D": "They indicate normal jaundice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-045",
+            "question": "Why is a newborn with congenital heart disease at risk of poor adaptation?",
+            "options": {
+                "A": "The heart may be unable to provide adequate circulation or oxygen delivery",
+                "B": "The placenta continues supplying oxygen",
+                "C": "The kidneys cannot produce bile",
+                "D": "The stomach cannot digest milk"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-046",
+            "question": "A newborn has a heart rate of 80 beats/minute and is not breathing effectively. What is the immediate priority?",
+            "options": {
+                "A": "Begin appropriate neonatal resuscitation, including effective ventilation",
+                "B": "Start breastfeeding",
+                "C": "Bathe the baby",
+                "D": "Wait for spontaneous recovery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-047",
+            "question": "A nurse notices that a newborn has a blue tongue and lips. What should this finding suggest?",
+            "options": {
+                "A": "Central cyanosis requiring urgent assessment",
+                "B": "Normal acrocyanosis",
+                "C": "Normal skin adaptation",
+                "D": "Physiological jaundice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-048",
+            "question": "A newborn has weak femoral pulses and stronger upper-limb pulses. Which condition should be suspected?",
+            "options": {
+                "A": "Coarctation of the aorta",
+                "B": "Normal cardiovascular adaptation",
+                "C": "Neonatal constipation",
+                "D": "Physiological anaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-049",
+            "question": "After cord clamping and the first breaths, pulmonary blood flow increases. What causes this change?",
+            "options": {
+                "A": "Decreased pulmonary vascular resistance",
+                "B": "Increased pulmonary vascular resistance",
+                "C": "Closure of the aorta",
+                "D": "Increased placental circulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CA-050",
+            "question": "A newborn has cool extremities, weak pulses and prolonged capillary refill. What should the nurse suspect?",
+            "options": {
+                "A": "Poor peripheral perfusion",
+                "B": "Normal cardiovascular adaptation",
+                "C": "Normal feeding response",
+                "D": "Normal renal function"
+            },
+            "answer": "A"
+        }
+    ]
+}

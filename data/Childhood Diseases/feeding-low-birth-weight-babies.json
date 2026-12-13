@@ -1,0 +1,438 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Feeding Low Birth Weight Babies",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "FLBWB-001",
+            "question": "What is the definition of low birth weight?",
+            "options": {
+                "A": "Below 1,000 g",
+                "B": "Below 1,500 g",
+                "C": "Below 2,500 g",
+                "D": "Below 3,500 g"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FLBWB-002",
+            "question": "What is the definition of very low birth weight?",
+            "options": {
+                "A": "Below 1,500 g",
+                "B": "Below 2,500 g",
+                "C": "Below 3,000 g",
+                "D": "Below 4,000 g"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-003",
+            "question": "What is the definition of extremely low birth weight?",
+            "options": {
+                "A": "Below 2,500 g",
+                "B": "Below 2,000 g",
+                "C": "Below 1,500 g",
+                "D": "Below 1,000 g"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FLBWB-004",
+            "question": "A baby weighing 2,300 g at birth is classified as:",
+            "options": {
+                "A": "Normal birth weight",
+                "B": "Low birth weight",
+                "C": "Very low birth weight",
+                "D": "Extremely low birth weight"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FLBWB-005",
+            "question": "A baby weighing 1,200 g is classified as:",
+            "options": {
+                "A": "Normal birth weight",
+                "B": "Low birth weight only",
+                "C": "Very low birth weight",
+                "D": "Extremely low birth weight"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FLBWB-006",
+            "question": "Which of the following is the preferred food for LBW babies?",
+            "options": {
+                "A": "Plain water",
+                "B": "Mother's breast milk",
+                "C": "Fruit juice",
+                "D": "Sweetened water"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FLBWB-007",
+            "question": "Why is breast milk particularly beneficial for LBW babies?",
+            "options": {
+                "A": "It contains no nutrients",
+                "B": "It provides nutrients and protective immune factors",
+                "C": "It causes dehydration",
+                "D": "It prevents all metabolic disorders"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FLBWB-008",
+            "question": "Which is a major feeding challenge in premature LBW babies?",
+            "options": {
+                "A": "Excessive sucking strength",
+                "B": "Immature sucking and swallowing coordination",
+                "C": "Excessive saliva production",
+                "D": "Increased appetite only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FLBWB-009",
+            "question": "Which feeding method may be used when an LBW baby cannot suck effectively?",
+            "options": {
+                "A": "Nasogastric feeding",
+                "B": "Fruit juice",
+                "C": "Plain water",
+                "D": "Unsupervised spoon feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-010",
+            "question": "Which feeding method is appropriate for an LBW baby who can safely swallow expressed milk but cannot latch?",
+            "options": {
+                "A": "Expressed milk using a suitable alternative method",
+                "B": "Intravenous milk",
+                "C": "Rectal feeding",
+                "D": "No feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-011",
+            "question": "What is the main purpose of feeding LBW babies adequately?",
+            "options": {
+                "A": "To increase bilirubin",
+                "B": "To support growth and development",
+                "C": "To reduce brain development",
+                "D": "To cause weight loss"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FLBWB-012",
+            "question": "Which of the following is a possible complication of inadequate feeding?",
+            "options": {
+                "A": "Hypoglycaemia",
+                "B": "Polycythaemia",
+                "C": "Increased bone density",
+                "D": "Hyperactivity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-013",
+            "question": "Which condition increases the risk of poor feeding in premature babies?",
+            "options": {
+                "A": "Respiratory distress",
+                "B": "Normal temperature",
+                "C": "Normal swallowing",
+                "D": "Mature sucking reflex"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-014",
+            "question": "Which of the following should be monitored regularly in an LBW baby?",
+            "options": {
+                "A": "Weight",
+                "B": "Hair length",
+                "C": "Eye colour",
+                "D": "Nail length"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-015",
+            "question": "Which is a possible sign of dehydration in an LBW baby?",
+            "options": {
+                "A": "Adequate urine output",
+                "B": "Reduced urine output",
+                "C": "Excessive weight gain",
+                "D": "Moist mucous membranes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FLBWB-016",
+            "question": "Which condition can result from insufficient milk intake?",
+            "options": {
+                "A": "Hypoglycaemia",
+                "B": "Polycythaemia",
+                "C": "Hypervitaminosis",
+                "D": "Increased haemoglobin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-017",
+            "question": "Which nutritional supplement may be prescribed to selected preterm babies?",
+            "options": {
+                "A": "Iron",
+                "B": "Alcohol",
+                "C": "Unprescribed herbal mixtures",
+                "D": "Excessive salt"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-018",
+            "question": "Which supplement is commonly considered for preterm babies according to neonatal protocols?",
+            "options": {
+                "A": "Vitamin D",
+                "B": "Nicotine",
+                "C": "Excessive sodium",
+                "D": "Unprescribed steroids"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-019",
+            "question": "What is human milk fortifier used for in selected premature babies?",
+            "options": {
+                "A": "To reduce all milk nutrients",
+                "B": "To increase the nutrient content of breast milk",
+                "C": "To replace breast milk with water",
+                "D": "To cause weight loss"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FLBWB-020",
+            "question": "Which condition is associated with serious intestinal inflammation in vulnerable premature babies?",
+            "options": {
+                "A": "NEC",
+                "B": "Otitis media",
+                "C": "Conjunctivitis",
+                "D": "Rhinitis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-021",
+            "question": "What is the importance of daily weight monitoring in hospitalised LBW babies?",
+            "options": {
+                "A": "It assesses growth and nutritional progress",
+                "B": "It determines blood group",
+                "C": "It measures bilirubin",
+                "D": "It replaces feeding assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-022",
+            "question": "Which of the following is an appropriate feeding practice?",
+            "options": {
+                "A": "Feeding according to an individualised prescription",
+                "B": "Giving unrestricted volumes",
+                "C": "Feeding only when the baby cries",
+                "D": "Avoiding breast milk"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-023",
+            "question": "What does 150 mL/kg/day represent in feeding calculations?",
+            "options": {
+                "A": "Volume per single feed",
+                "B": "Total daily feeding volume per kilogram",
+                "C": "Total weekly volume",
+                "D": "Volume per hour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FLBWB-024",
+            "question": "If feeding is prescribed every 3 hours, how many feeds are given in 24 hours?",
+            "options": {
+                "A": "4",
+                "B": "6",
+                "C": "8",
+                "D": "12"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FLBWB-025",
+            "question": "Which intervention supports both thermal care and nutrition in LBW babies?",
+            "options": {
+                "A": "KMC",
+                "B": "Prolonged cold exposure",
+                "C": "Unnecessary bathing",
+                "D": "Separation from caregivers"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-026",
+            "question": "A baby weighs 1 kg. Using 150 mL/kg/day and 3-hourly feeds, what is the volume per feed?",
+            "options": {
+                "A": "12.5 mL",
+                "B": "18.75 mL",
+                "C": "25 mL",
+                "D": "37.5 mL"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FLBWB-027",
+            "question": "A baby weighs 1.2 kg. Using 150 mL/kg/day and 3-hourly feeds, what is the volume per feed?",
+            "options": {
+                "A": "15 mL",
+                "B": "20 mL",
+                "C": "22.5 mL",
+                "D": "30 mL"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FLBWB-028",
+            "question": "A baby weighs 1.5 kg. Using 150 mL/kg/day and 3-hourly feeds, what is the volume per feed?",
+            "options": {
+                "A": "18.75 mL",
+                "B": "25 mL",
+                "C": "28.125 mL",
+                "D": "37.5 mL"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FLBWB-029",
+            "question": "A baby weighs 1.6 kg. Using 150 mL/kg/day and 3-hourly feeds, what is the volume per feed?",
+            "options": {
+                "A": "20 mL",
+                "B": "25 mL",
+                "C": "30 mL",
+                "D": "35 mL"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "FLBWB-030",
+            "question": "A baby weighs 2 kg. Using 150 mL/kg/day and 3-hourly feeds, what is the volume per feed?",
+            "options": {
+                "A": "18.75 mL",
+                "B": "25 mL",
+                "C": "30 mL",
+                "D": "37.5 mL"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "FLBWB-031",
+            "question": "A newborn weighs 1.4 kg and cannot coordinate sucking and swallowing. Which feeding method is most appropriate if enteral feeding is clinically suitable?",
+            "options": {
+                "A": "Nasogastric or orogastric feeding",
+                "B": "Plain water by mouth",
+                "C": "Fruit juice",
+                "D": "No feeding for 24 hours"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-032",
+            "question": "A low-birth-weight baby develops poor weight gain and reduced urine output. What should the nurse assess?",
+            "options": {
+                "A": "Feeding adequacy and hydration",
+                "B": "Hair growth",
+                "C": "Eye colour",
+                "D": "Nail length"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-033",
+            "question": "A premature baby becomes lethargic and develops a low blood glucose level after inadequate feeding. Which complication has occurred?",
+            "options": {
+                "A": "Hypoglycaemia",
+                "B": "Hypercalcaemia",
+                "C": "Polycythaemia",
+                "D": "Hypernatraemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-034",
+            "question": "A mother cannot directly breastfeed her 1.3 kg baby because of immature sucking. What should the nurse encourage?",
+            "options": {
+                "A": "Expression of breast milk",
+                "B": "Complete avoidance of breast milk",
+                "C": "Plain water feeding",
+                "D": "Immediate introduction of solid foods"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-035",
+            "question": "A low-birth-weight baby prescribed 3-hourly feeding develops repeated vomiting and abdominal distension. What is the best nursing action?",
+            "options": {
+                "A": "Double the next feed",
+                "B": "Assess feeding intolerance and report promptly",
+                "C": "Continue feeding rapidly",
+                "D": "Give additional water"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FLBWB-036",
+            "question": "What is the main reason prolonged fasting is dangerous in LBW babies?",
+            "options": {
+                "A": "They have limited energy reserves",
+                "B": "They have excessive fat stores",
+                "C": "They produce unlimited glucose",
+                "D": "They cannot lose heat"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-037",
+            "question": "Which of the following is an important indicator of adequate feeding?",
+            "options": {
+                "A": "Appropriate weight gain and urine output",
+                "B": "Persistent vomiting",
+                "C": "Progressive weight loss",
+                "D": "Reduced activity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "FLBWB-038",
+            "question": "When should feeding volumes be adjusted?",
+            "options": {
+                "A": "Whenever the baby cries",
+                "B": "According to clinical assessment and the prescribed nutritional plan",
+                "C": "Whenever the mother requests it",
+                "D": "Only after discharge"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "FLBWB-039",
+            "question": "Which is an important responsibility of the nurse caring for an LBW baby?",
+            "options": {
+                "A": "Discourage breast milk expression",
+                "B": "Monitor intake, output, temperature and weight",
+                "C": "Avoid documenting feeds",
+                "D": "Stop all follow-up"
+            },
+            "answer": "B"
+        }
+    ]
+}

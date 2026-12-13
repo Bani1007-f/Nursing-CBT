@@ -1,0 +1,559 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Respiratory Adaptation",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "RA-001",
+            "question": "What is the primary function of the respiratory system after birth?",
+            "options": {
+                "A": "Digestion of food",
+                "B": "Exchange of oxygen and carbon dioxide",
+                "C": "Production of blood cells",
+                "D": "Regulation of urine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-002",
+            "question": "Before birth, the fetus receives oxygen primarily through the:",
+            "options": {
+                "A": "Lungs",
+                "B": "Placenta",
+                "C": "Stomach",
+                "D": "Kidneys"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-003",
+            "question": "Before birth, the removal of carbon dioxide from fetal blood occurs mainly through the:",
+            "options": {
+                "A": "Liver",
+                "B": "Lungs",
+                "C": "Placenta",
+                "D": "Skin"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "RA-004",
+            "question": "What fills the fetal lungs before birth?",
+            "options": {
+                "A": "Air",
+                "B": "Amniotic fluid only",
+                "C": "Fetal lung fluid",
+                "D": "Blood"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "RA-005",
+            "question": "Which cells produce pulmonary surfactant?",
+            "options": {
+                "A": "Type I alveolar cells",
+                "B": "Type II alveolar cells",
+                "C": "Red blood cells",
+                "D": "Goblet cells"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-006",
+            "question": "What is the major function of surfactant?",
+            "options": {
+                "A": "Increase mucus production",
+                "B": "Reduce surface tension in the alveoli",
+                "C": "Increase blood viscosity",
+                "D": "Prevent swallowing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-007",
+            "question": "Surfactant helps prevent which condition?",
+            "options": {
+                "A": "Alveolar collapse",
+                "B": "Hypoglycaemia",
+                "C": "Jaundice",
+                "D": "Dehydration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-008",
+            "question": "Which substance is essential for effective alveolar expansion?",
+            "options": {
+                "A": "Bilirubin",
+                "B": "Surfactant",
+                "C": "Haemoglobin",
+                "D": "Insulin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-009",
+            "question": "Which newborn is at increased risk of respiratory distress syndrome due to surfactant deficiency?",
+            "options": {
+                "A": "Full-term newborn",
+                "B": "Post-term newborn",
+                "C": "Premature newborn",
+                "D": "Newborn with normal birth weight"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "RA-010",
+            "question": "What is the normal respiratory rate of a healthy newborn at rest?",
+            "options": {
+                "A": "10–20 breaths/minute",
+                "B": "20–30 breaths/minute",
+                "C": "30–60 breaths/minute",
+                "D": "70–90 breaths/minute"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "RA-011",
+            "question": "The first breath of a newborn helps to:",
+            "options": {
+                "A": "Collapse the alveoli",
+                "B": "Expand the lungs",
+                "C": "Stop pulmonary circulation",
+                "D": "Close the trachea"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-012",
+            "question": "Which of the following can stimulate the newborn's first breath?",
+            "options": {
+                "A": "Changes in temperature and sensory stimulation",
+                "B": "Complete absence of stimulation",
+                "C": "Reduced need for oxygen",
+                "D": "Closure of the stomach"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-013",
+            "question": "What happens to the pulmonary blood vessels when the newborn takes the first effective breaths?",
+            "options": {
+                "A": "They constrict permanently",
+                "B": "They dilate",
+                "C": "They disappear",
+                "D": "They become blocked"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-014",
+            "question": "What happens to pulmonary vascular resistance after lung expansion?",
+            "options": {
+                "A": "It increases greatly",
+                "B": "It decreases",
+                "C": "It remains permanently high",
+                "D": "It stops blood flow"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-015",
+            "question": "The fluid present in the fetal lungs is gradually:",
+            "options": {
+                "A": "Replaced by blood",
+                "B": "Cleared or absorbed after birth",
+                "C": "Converted into surfactant",
+                "D": "Stored in the stomach"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-016",
+            "question": "Which structure helps remove fetal lung fluid during birth?",
+            "options": {
+                "A": "Kidneys",
+                "B": "Lymphatic vessels and pulmonary circulation",
+                "C": "Liver ducts",
+                "D": "Intestinal villi"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-017",
+            "question": "What is the meaning of tachypnoea?",
+            "options": {
+                "A": "Slow breathing",
+                "B": "Fast breathing",
+                "C": "Absence of breathing",
+                "D": "Noisy swallowing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-018",
+            "question": "A newborn with a persistent respiratory rate of 72 breaths/minute is described as having:",
+            "options": {
+                "A": "Bradypnoea",
+                "B": "Tachypnoea",
+                "C": "Apnoea",
+                "D": "Normal respiration"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-019",
+            "question": "What is apnoea?",
+            "options": {
+                "A": "Rapid breathing",
+                "B": "Temporary cessation of breathing",
+                "C": "Deep breathing",
+                "D": "Noisy breathing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-020",
+            "question": "What is grunting in a newborn?",
+            "options": {
+                "A": "A sound produced during expiration",
+                "B": "A normal feeding sound",
+                "C": "A type of crying",
+                "D": "A sound produced during urination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-021",
+            "question": "Nasal flaring in a newborn is commonly associated with:",
+            "options": {
+                "A": "Respiratory distress",
+                "B": "Normal sleep",
+                "C": "Normal digestion",
+                "D": "Adequate feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-022",
+            "question": "What are chest retractions?",
+            "options": {
+                "A": "Outward movement of the abdomen",
+                "B": "Inward pulling of the chest wall during inspiration",
+                "C": "Normal chest expansion",
+                "D": "Movement of the head during breathing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-023",
+            "question": "Central cyanosis is best observed in the:",
+            "options": {
+                "A": "Palms and soles only",
+                "B": "Tongue and mucous membranes",
+                "C": "Fingernails only",
+                "D": "Hair"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-024",
+            "question": "Central cyanosis may indicate:",
+            "options": {
+                "A": "Inadequate oxygenation",
+                "B": "Excessive glucose",
+                "C": "Normal digestion",
+                "D": "Increased urine production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-025",
+            "question": "Which of the following is a possible cause of respiratory distress in a newborn?",
+            "options": {
+                "A": "Surfactant deficiency",
+                "B": "Increased intestinal flora",
+                "C": "Normal stool passage",
+                "D": "Increased sucking reflex"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-026",
+            "question": "Respiratory distress syndrome is especially associated with:",
+            "options": {
+                "A": "Excess surfactant",
+                "B": "Surfactant deficiency",
+                "C": "Excessive bile production",
+                "D": "Increased renal filtration"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-027",
+            "question": "Transient tachypnoea of the newborn is commonly associated with:",
+            "options": {
+                "A": "Delayed clearance of lung fluid",
+                "B": "Excessive red blood cell production",
+                "C": "Failure of meconium passage",
+                "D": "Excessive bilirubin conjugation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-028",
+            "question": "Meconium aspiration syndrome occurs when the newborn:",
+            "options": {
+                "A": "Swallows breast milk",
+                "B": "Inhales meconium-stained fluid into the lungs",
+                "C": "Passes meconium normally",
+                "D": "Produces excessive surfactant"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-029",
+            "question": "Which condition may cause respiratory distress through infection of the lungs?",
+            "options": {
+                "A": "Neonatal pneumonia",
+                "B": "Physiological weight loss",
+                "C": "Normal jaundice",
+                "D": "Normal urination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-030",
+            "question": "Which of the following is an important respiratory assessment in a newborn?",
+            "options": {
+                "A": "Respiratory rate and effort",
+                "B": "Hair colour",
+                "C": "Length of fingernails",
+                "D": "Number of toes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-031",
+            "question": "When assessing newborn respiration, the nurse should observe for:",
+            "options": {
+                "A": "Grunting and retractions",
+                "B": "Increased hair growth",
+                "C": "Tooth eruption",
+                "D": "Umbilical cord length"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-032",
+            "question": "Why should a newborn be kept warm?",
+            "options": {
+                "A": "Cold stress increases oxygen consumption",
+                "B": "Warmth prevents all infections",
+                "C": "Warmth stops bilirubin production",
+                "D": "Warmth prevents all congenital abnormalities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-033",
+            "question": "Which position may help maintain airway patency during newborn assessment?",
+            "options": {
+                "A": "Appropriate neutral head position",
+                "B": "Extreme neck flexion",
+                "C": "Extreme neck extension",
+                "D": "Face pressed into the mattress"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-034",
+            "question": "What is the primary purpose of monitoring oxygen saturation?",
+            "options": {
+                "A": "To assess oxygenation",
+                "B": "To assess bowel movement",
+                "C": "To measure blood glucose",
+                "D": "To assess hearing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-035",
+            "question": "Which device may be used to monitor a newborn's oxygen saturation?",
+            "options": {
+                "A": "Pulse oximeter",
+                "B": "Thermometer",
+                "C": "Stethoscope alone",
+                "D": "Glucometer"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-036",
+            "question": "What is the most important immediate concern in a newborn who is not breathing effectively after birth?",
+            "options": {
+                "A": "Establishing effective ventilation",
+                "B": "Measuring birth weight",
+                "C": "Initiating oral feeding",
+                "D": "Bathing the newborn"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-037",
+            "question": "Which factor increases the risk of respiratory distress syndrome?",
+            "options": {
+                "A": "Prematurity",
+                "B": "Normal gestational age",
+                "C": "Early breastfeeding",
+                "D": "Normal temperature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-038",
+            "question": "Which of the following is a possible consequence of severe respiratory distress?",
+            "options": {
+                "A": "Hypoxaemia",
+                "B": "Improved oxygen delivery",
+                "C": "Increased feeding ability",
+                "D": "Reduced need for monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-039",
+            "question": "What does hypoxaemia mean?",
+            "options": {
+                "A": "Low oxygen level in the blood",
+                "B": "High blood glucose",
+                "C": "Low bilirubin",
+                "D": "Increased urine output"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-040",
+            "question": "Which nursing action is appropriate when respiratory distress is observed?",
+            "options": {
+                "A": "Ignore the signs until the next feeding",
+                "B": "Report promptly and support airway and breathing",
+                "C": "Give oral fluids immediately",
+                "D": "Place the newborn in a cold environment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-041",
+            "question": "Why is surfactant particularly important in premature newborns?",
+            "options": {
+                "A": "Their alveoli are always fully developed",
+                "B": "They may have insufficient surfactant, making alveolar collapse more likely",
+                "C": "Their lungs do not contain blood vessels",
+                "D": "They produce too much mucus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-042",
+            "question": "Why can delayed clearance of fetal lung fluid cause rapid breathing after birth?",
+            "options": {
+                "A": "Fluid interferes with normal gas exchange and lung expansion",
+                "B": "It increases the baby's blood glucose",
+                "C": "It causes excessive urine production",
+                "D": "It prevents red blood cell breakdown"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-043",
+            "question": "A newborn has grunting, nasal flaring and chest retractions. What should the nurse conclude?",
+            "options": {
+                "A": "These are normal signs of sleep",
+                "B": "The newborn may be experiencing respiratory distress and needs urgent assessment",
+                "C": "The newborn is hungry only",
+                "D": "The newborn is ready for bathing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-044",
+            "question": "Why is effective ventilation more important than simply providing oxygen to a newborn who is apnoeic?",
+            "options": {
+                "A": "Oxygen cannot enter the lungs effectively without ventilation",
+                "B": "Oxygen always causes lung collapse",
+                "C": "Ventilation stops the heartbeat",
+                "D": "Oxygen is unnecessary after birth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-045",
+            "question": "Why should feeding generally be withheld temporarily in a newborn with significant respiratory distress until assessed and stabilised?",
+            "options": {
+                "A": "Feeding may increase the risk of aspiration and worsen respiratory compromise",
+                "B": "Feeding permanently damages the lungs",
+                "C": "Breast milk increases respiratory rate in every newborn",
+                "D": "Feeding causes congenital heart disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-046",
+            "question": "A premature newborn develops rapid breathing, grunting and chest retractions shortly after birth. Which condition is most likely?",
+            "options": {
+                "A": "Respiratory distress syndrome",
+                "B": "Physiological jaundice",
+                "C": "Neonatal constipation",
+                "D": "Normal respiratory adaptation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-047",
+            "question": "A newborn has a respiratory rate of 76 breaths/minute while resting. What is the most appropriate interpretation?",
+            "options": {
+                "A": "Normal newborn breathing",
+                "B": "Tachypnoea requiring assessment",
+                "C": "Bradypnoea",
+                "D": "Normal apnoea"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "RA-048",
+            "question": "During assessment, a nurse notices that a newborn's tongue and lips are bluish. What should the nurse suspect?",
+            "options": {
+                "A": "Central cyanosis",
+                "B": "Normal acrocyanosis",
+                "C": "Physiological jaundice",
+                "D": "Normal skin pigmentation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-049",
+            "question": "A newborn born through meconium-stained amniotic fluid develops respiratory distress. Which complication should the nurse suspect?",
+            "options": {
+                "A": "Meconium aspiration syndrome",
+                "B": "Hypoglycaemia only",
+                "C": "Physiological anaemia",
+                "D": "Renal failure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "RA-050",
+            "question": "A newborn is not breathing effectively after birth. What should the healthcare team prioritise?",
+            "options": {
+                "A": "Immediate neonatal assessment and resuscitation, including effective ventilation when indicated",
+                "B": "Routine bathing",
+                "C": "Oral feeding",
+                "D": "Delaying intervention until the Apgar score is calculated"
+            },
+            "answer": "A"
+        }
+    ]
+}

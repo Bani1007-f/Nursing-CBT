@@ -1,0 +1,559 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Haematological Adaptation",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "HA-001",
+            "question": "What is the main function of the haematological system?",
+            "options": {
+                "A": "Blood production, transport and clotting",
+                "B": "Digestion",
+                "C": "Urine formation",
+                "D": "Gas exchange only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-002",
+            "question": "What is the main function of red blood cells?",
+            "options": {
+                "A": "Transport oxygen",
+                "B": "Fight infection only",
+                "C": "Produce antibodies",
+                "D": "Digest food"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-003",
+            "question": "Which substance in red blood cells binds oxygen?",
+            "options": {
+                "A": "Haemoglobin",
+                "B": "Albumin",
+                "C": "Bilirubin",
+                "D": "Insulin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-004",
+            "question": "Which type of haemoglobin is predominant in fetal life?",
+            "options": {
+                "A": "Haemoglobin A",
+                "B": "Haemoglobin F",
+                "C": "Haemoglobin S",
+                "D": "Haemoglobin C"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HA-005",
+            "question": "What does HbF stand for?",
+            "options": {
+                "A": "Fetal haemoglobin",
+                "B": "Functional haemoglobin",
+                "C": "Free haemoglobin",
+                "D": "Adult haemoglobin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-006",
+            "question": "Which type of haemoglobin becomes predominant after infancy?",
+            "options": {
+                "A": "HbF",
+                "B": "HbA",
+                "C": "HbS",
+                "D": "HbC"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HA-007",
+            "question": "What does HbA stand for?",
+            "options": {
+                "A": "Adult haemoglobin",
+                "B": "Fetal haemoglobin",
+                "C": "Abnormal haemoglobin",
+                "D": "Free haemoglobin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-008",
+            "question": "Why does fetal haemoglobin have a higher affinity for oxygen than adult haemoglobin?",
+            "options": {
+                "A": "To obtain oxygen from maternal blood across the placenta",
+                "B": "To increase bilirubin",
+                "C": "To prevent clotting",
+                "D": "To produce antibodies"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-009",
+            "question": "What happens to excess fetal red blood cells after birth?",
+            "options": {
+                "A": "They are broken down",
+                "B": "They become white blood cells",
+                "C": "They turn into platelets",
+                "D": "They become plasma proteins"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-010",
+            "question": "Which pigment is produced during haem breakdown?",
+            "options": {
+                "A": "Bilirubin",
+                "B": "Insulin",
+                "C": "Albumin",
+                "D": "Fibrinogen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-011",
+            "question": "What is physiological anaemia of infancy?",
+            "options": {
+                "A": "A normal fall in haemoglobin during early infancy",
+                "B": "Severe blood loss at birth",
+                "C": "Infection of red blood cells",
+                "D": "Excessive platelet production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-012",
+            "question": "Which factor contributes to physiological anaemia of infancy?",
+            "options": {
+                "A": "Reduced erythropoietin stimulation after birth",
+                "B": "Increased placental circulation",
+                "C": "Increased fetal oxygen demand",
+                "D": "Excessive iron absorption"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-013",
+            "question": "What is erythropoietin?",
+            "options": {
+                "A": "A hormone that stimulates red blood cell production",
+                "B": "A clotting factor",
+                "C": "A digestive enzyme",
+                "D": "A bile pigment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-014",
+            "question": "Which organ produces most erythropoietin in later life?",
+            "options": {
+                "A": "Kidney",
+                "B": "Stomach",
+                "C": "Lung",
+                "D": "Pancreas"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-015",
+            "question": "What is haemolysis?",
+            "options": {
+                "A": "Breakdown of red blood cells",
+                "B": "Formation of platelets",
+                "C": "Production of antibodies",
+                "D": "Formation of plasma"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-016",
+            "question": "What is bilirubin?",
+            "options": {
+                "A": "A yellow pigment produced from haem breakdown",
+                "B": "A clotting protein",
+                "C": "A white blood cell",
+                "D": "A digestive enzyme"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-017",
+            "question": "Which organ is mainly responsible for conjugating bilirubin?",
+            "options": {
+                "A": "Liver",
+                "B": "Kidney",
+                "C": "Heart",
+                "D": "Lung"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-018",
+            "question": "What is unconjugated bilirubin?",
+            "options": {
+                "A": "Bilirubin before conjugation by the liver",
+                "B": "Bilirubin already excreted in stool",
+                "C": "Bilirubin in urine only",
+                "D": "A clotting factor"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-019",
+            "question": "Which form of bilirubin is water-soluble?",
+            "options": {
+                "A": "Conjugated bilirubin",
+                "B": "Unconjugated bilirubin",
+                "C": "Free haemoglobin",
+                "D": "Albumin-bound iron"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-020",
+            "question": "What is neonatal jaundice?",
+            "options": {
+                "A": "Yellow discoloration caused by increased bilirubin",
+                "B": "Blue discoloration caused by low oxygen",
+                "C": "Redness caused by infection",
+                "D": "Pale skin caused by dehydration only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-021",
+            "question": "Which part of the newborn's body may show jaundice?",
+            "options": {
+                "A": "Skin and sclera",
+                "B": "Hair only",
+                "C": "Fingernails only",
+                "D": "Umbilical cord only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-022",
+            "question": "Which immunoglobulin crosses the placenta and provides passive immunity?",
+            "options": {
+                "A": "IgG",
+                "B": "IgA",
+                "C": "IgM",
+                "D": "IgE"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-023",
+            "question": "Which immunoglobulin is particularly important in breast milk?",
+            "options": {
+                "A": "IgA",
+                "B": "IgD",
+                "C": "IgE",
+                "D": "IgM only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-024",
+            "question": "Which immunoglobulin is generally too large to cross the placenta in significant amounts?",
+            "options": {
+                "A": "IgM",
+                "B": "IgG",
+                "C": "None of them",
+                "D": "All immunoglobulins equally"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-025",
+            "question": "What is passive immunity?",
+            "options": {
+                "A": "Protection received through antibodies produced by another individual",
+                "B": "Immunity produced only by infection",
+                "C": "Immunity from exercise",
+                "D": "Immunity caused by dehydration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-026",
+            "question": "What is the primary purpose of platelets?",
+            "options": {
+                "A": "Help blood clot",
+                "B": "Carry oxygen",
+                "C": "Carry bilirubin",
+                "D": "Produce antibodies"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-027",
+            "question": "What is coagulation?",
+            "options": {
+                "A": "The process of blood clot formation",
+                "B": "Breakdown of food",
+                "C": "Production of urine",
+                "D": "Exchange of oxygen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-028",
+            "question": "Which vitamin is essential for the production of several clotting factors?",
+            "options": {
+                "A": "Vitamin K",
+                "B": "Vitamin C",
+                "C": "Vitamin D",
+                "D": "Vitamin B12"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-029",
+            "question": "Why are newborns given vitamin K after birth?",
+            "options": {
+                "A": "To prevent vitamin K deficiency bleeding",
+                "B": "To prevent all infections",
+                "C": "To increase bilirubin",
+                "D": "To improve breathing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-030",
+            "question": "Newborns are at risk of vitamin K deficiency because:",
+            "options": {
+                "A": "They have low stores and limited intestinal bacterial production",
+                "B": "They produce too much vitamin K",
+                "C": "They have excessive clotting factors",
+                "D": "Their liver produces no blood"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-031",
+            "question": "Which route is commonly used for routine vitamin K prophylaxis in newborns?",
+            "options": {
+                "A": "Intramuscular injection",
+                "B": "Oral inhalation",
+                "C": "Intravenous infusion in every newborn",
+                "D": "Skin application"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-032",
+            "question": "Which of the following may indicate abnormal bleeding in a newborn?",
+            "options": {
+                "A": "Persistent bleeding from the umbilical stump",
+                "B": "Normal skin colour",
+                "C": "Effective feeding",
+                "D": "Normal urine output"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-033",
+            "question": "Which condition results from inadequate vitamin K-dependent clotting?",
+            "options": {
+                "A": "Vitamin K deficiency bleeding",
+                "B": "Respiratory distress syndrome",
+                "C": "Physiological jaundice",
+                "D": "Hypothermia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-034",
+            "question": "What is the function of white blood cells?",
+            "options": {
+                "A": "Defence against infection",
+                "B": "Oxygen transport",
+                "C": "Blood clotting only",
+                "D": "Bilirubin conjugation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-035",
+            "question": "Which white blood cell is important in fighting bacterial infections?",
+            "options": {
+                "A": "Neutrophil",
+                "B": "Red blood cell",
+                "C": "Platelet",
+                "D": "Erythrocyte"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-036",
+            "question": "What is anaemia?",
+            "options": {
+                "A": "Reduced haemoglobin or red blood cell mass",
+                "B": "Increased platelet count",
+                "C": "Increased bilirubin conjugation",
+                "D": "Excessive white blood cells"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-037",
+            "question": "Which condition can cause haemolytic disease of the newborn?",
+            "options": {
+                "A": "Maternal-fetal blood group incompatibility",
+                "B": "Normal breastfeeding",
+                "C": "Normal temperature regulation",
+                "D": "Delayed bathing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-038",
+            "question": "Rh incompatibility may occur when:",
+            "options": {
+                "A": "An Rh-negative mother carries an Rh-positive fetus and becomes sensitised",
+                "B": "Both mother and fetus are always Rh-negative",
+                "C": "The mother has low glucose",
+                "D": "The newborn has low body temperature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-039",
+            "question": "Which test helps assess the level of bilirubin in a newborn?",
+            "options": {
+                "A": "Serum bilirubin measurement",
+                "B": "Urine culture only",
+                "C": "Blood glucose test only",
+                "D": "Hearing test"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-040",
+            "question": "Which nursing observation is important in a newborn with suspected jaundice?",
+            "options": {
+                "A": "Skin colour, sclera, feeding and activity",
+                "B": "Hair length",
+                "C": "Number of fingers",
+                "D": "Eye shape"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-041",
+            "question": "Why does bilirubin production increase after birth?",
+            "options": {
+                "A": "Fetal red blood cells are broken down as the newborn adapts to extrauterine life",
+                "B": "The kidneys produce excess bilirubin",
+                "C": "The lungs produce bilirubin",
+                "D": "Breast milk contains large amounts of bilirubin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-042",
+            "question": "Why can severe unconjugated hyperbilirubinaemia damage the brain?",
+            "options": {
+                "A": "Unconjugated bilirubin can enter brain tissue and cause neurotoxicity",
+                "B": "Conjugated bilirubin always destroys neurons",
+                "C": "Bilirubin prevents blood clotting",
+                "D": "Bilirubin increases oxygen delivery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-043",
+            "question": "Why is vitamin K prophylaxis important even in a healthy newborn?",
+            "options": {
+                "A": "Newborns have limited vitamin K stores and may develop serious bleeding",
+                "B": "All newborns are born with excessive clotting factors",
+                "C": "Vitamin K prevents all infections",
+                "D": "It prevents respiratory distress"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-044",
+            "question": "Why does maternal IgG provide protection to a newborn?",
+            "options": {
+                "A": "It crosses the placenta before birth and provides passive immunity",
+                "B": "It is produced by the newborn's kidneys",
+                "C": "It replaces all vaccines",
+                "D": "It prevents every infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-045",
+            "question": "Why can blood group incompatibility cause neonatal jaundice?",
+            "options": {
+                "A": "Maternal antibodies may destroy fetal red blood cells, increasing bilirubin production",
+                "B": "It prevents red blood cell breakdown",
+                "C": "It increases bilirubin excretion",
+                "D": "It stops the liver from producing glucose only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-046",
+            "question": "A newborn develops yellow discoloration of the skin and sclera. Which substance is responsible?",
+            "options": {
+                "A": "Bilirubin",
+                "B": "Insulin",
+                "C": "Albumin",
+                "D": "Fibrinogen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-047",
+            "question": "A newborn develops jaundice within the first 24 hours after birth. What should the nurse suspect?",
+            "options": {
+                "A": "Possible pathological jaundice requiring urgent assessment",
+                "B": "Normal physiological jaundice",
+                "C": "Normal stool transition",
+                "D": "Normal renal adaptation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-048",
+            "question": "A newborn develops bleeding from the umbilical stump. Which deficiency should be considered?",
+            "options": {
+                "A": "Vitamin K deficiency",
+                "B": "Vitamin C excess",
+                "C": "Insulin deficiency",
+                "D": "Surfactant deficiency"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-049",
+            "question": "An Rh-negative mother gives birth to an Rh-positive baby after maternal sensitisation. What complication may occur?",
+            "options": {
+                "A": "Haemolytic disease of the newborn",
+                "B": "Respiratory distress syndrome only",
+                "C": "Renal adaptation",
+                "D": "Normal physiological anaemia only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HA-050",
+            "question": "A newborn with severe jaundice becomes lethargic and feeds poorly. What is the priority?",
+            "options": {
+                "A": "Urgent assessment for severe hyperbilirubinaemia and possible acute bilirubin encephalopathy",
+                "B": "Reassure the mother that all jaundice is harmless",
+                "C": "Delay assessment until the next week",
+                "D": "Stop monitoring the newborn"
+            },
+            "answer": "A"
+        }
+    ]
+}

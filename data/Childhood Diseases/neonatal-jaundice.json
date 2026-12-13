@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Neonatal Jaundice",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "NJ-001",
+            "question": "What is neonatal jaundice?",
+            "options": {
+                "A": "Blue discolouration of the skin",
+                "B": "Yellow discolouration due to increased bilirubin",
+                "C": "Redness of the skin",
+                "D": "Pale skin due to dehydration"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-002",
+            "question": "Which substance causes the yellow discolouration in jaundice?",
+            "options": {
+                "A": "Haemoglobin",
+                "B": "Bilirubin",
+                "C": "Albumin",
+                "D": "Insulin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-003",
+            "question": "Bilirubin is mainly produced from the breakdown of:",
+            "options": {
+                "A": "Platelets",
+                "B": "Red blood cells",
+                "C": "White blood cells",
+                "D": "Plasma proteins"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-004",
+            "question": "Which organ is primarily responsible for bilirubin conjugation?",
+            "options": {
+                "A": "Kidney",
+                "B": "Liver",
+                "C": "Heart",
+                "D": "Pancreas"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-005",
+            "question": "Which enzyme is responsible for bilirubin conjugation?",
+            "options": {
+                "A": "Amylase",
+                "B": "UGT1A1",
+                "C": "Lipase",
+                "D": "Pepsin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-006",
+            "question": "Physiological jaundice usually appears:",
+            "options": {
+                "A": "Within the first hour",
+                "B": "Within the first 12 hours",
+                "C": "After the first 24 hours",
+                "D": "Only after one month"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NJ-007",
+            "question": "Jaundice occurring within the first 24 hours of life should be considered:",
+            "options": {
+                "A": "Always physiological",
+                "B": "Potentially pathological",
+                "C": "Normal in all newborns",
+                "D": "A sign of teething"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-008",
+            "question": "Which type of bilirubin is not water-soluble?",
+            "options": {
+                "A": "Conjugated bilirubin",
+                "B": "Unconjugated bilirubin",
+                "C": "Direct bilirubin",
+                "D": "Urinary bilirubin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-009",
+            "question": "Unconjugated bilirubin is transported in the blood attached to:",
+            "options": {
+                "A": "Albumin",
+                "B": "Insulin",
+                "C": "Fibrinogen",
+                "D": "Calcium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-010",
+            "question": "What is the main danger of excessively high unconjugated bilirubin?",
+            "options": {
+                "A": "Kidney stones",
+                "B": "Neurological damage",
+                "C": "Bone fractures",
+                "D": "Hypertension"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-011",
+            "question": "What is kernicterus?",
+            "options": {
+                "A": "Infection of the liver",
+                "B": "Chronic bilirubin-induced neurological injury",
+                "C": "Anaemia caused by iron deficiency",
+                "D": "Congenital heart disease"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-012",
+            "question": "Which condition can cause pathological jaundice?",
+            "options": {
+                "A": "Rh incompatibility",
+                "B": "Normal sleep",
+                "C": "Umbilical hernia",
+                "D": "Teething"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-013",
+            "question": "Which of the following is associated with conjugated hyperbilirubinaemia?",
+            "options": {
+                "A": "Biliary atresia",
+                "B": "Physiological jaundice",
+                "C": "Normal newborn adaptation",
+                "D": "Breastfeeding alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-014",
+            "question": "Pale or clay-coloured stools in a jaundiced baby may indicate:",
+            "options": {
+                "A": "Normal digestion",
+                "B": "Cholestasis",
+                "C": "Excessive RBC production",
+                "D": "Hypoglycaemia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-015",
+            "question": "Which type of jaundice is associated with an immature neonatal liver?",
+            "options": {
+                "A": "Physiological jaundice",
+                "B": "Obstructive jaundice",
+                "C": "Haemolytic jaundice only",
+                "D": "Conjugated jaundice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-016",
+            "question": "Which investigation is used to measure the baby's serum bilirubin?",
+            "options": {
+                "A": "TSB",
+                "B": "FBC alone",
+                "C": "Urinalysis",
+                "D": "ESR"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-017",
+            "question": "TcB stands for:",
+            "options": {
+                "A": "Total conjugated bilirubin",
+                "B": "Transcutaneous bilirubin",
+                "C": "Transferred blood bilirubin",
+                "D": "Total cellular bilirubin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-018",
+            "question": "Phototherapy works mainly by:",
+            "options": {
+                "A": "Increasing RBC destruction",
+                "B": "Converting bilirubin into forms that can be eliminated",
+                "C": "Increasing bilirubin production",
+                "D": "Blocking the liver"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-019",
+            "question": "Which type of light is commonly used in neonatal phototherapy?",
+            "options": {
+                "A": "Blue-spectrum light",
+                "B": "Red light",
+                "C": "Infrared heat alone",
+                "D": "Green light"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-020",
+            "question": "What is the purpose of eye protection during conventional phototherapy?",
+            "options": {
+                "A": "Prevent dehydration",
+                "B": "Protect the baby's eyes from light exposure",
+                "C": "Increase bilirubin production",
+                "D": "Prevent hypoglycaemia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-021",
+            "question": "Which of the following can increase the risk of neonatal jaundice?",
+            "options": {
+                "A": "Prematurity",
+                "B": "Excessive sleep alone",
+                "C": "Normal cord clamping",
+                "D": "Increased birth weight alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-022",
+            "question": "Cephalohaematoma can contribute to jaundice because of:",
+            "options": {
+                "A": "Increased RBC breakdown",
+                "B": "Reduced feeding only",
+                "C": "Increased liver enzymes",
+                "D": "Reduced urine production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-023",
+            "question": "Which condition can cause increased unconjugated bilirubin due to haemolysis?",
+            "options": {
+                "A": "G6PD deficiency",
+                "B": "Biliary atresia",
+                "C": "Congenital cataract",
+                "D": "Cleft palate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-024",
+            "question": "Which test helps detect antibodies attached to newborn RBCs?",
+            "options": {
+                "A": "Direct Coombs test",
+                "B": "Blood glucose",
+                "C": "Urine dipstick",
+                "D": "ECG"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-025",
+            "question": "Which treatment may be required for severe hyperbilirubinaemia?",
+            "options": {
+                "A": "Exchange transfusion",
+                "B": "Routine antibiotics for every baby",
+                "C": "Insulin",
+                "D": "Diuretics for every baby"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-026",
+            "question": "Which statement about sunlight is correct?",
+            "options": {
+                "A": "Direct sunlight replaces phototherapy",
+                "B": "Sunlight is the preferred hospital treatment",
+                "C": "Sunlight is not a substitute for supervised phototherapy",
+                "D": "Sunlight always prevents kernicterus"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NJ-027",
+            "question": "Why is adequate breastfeeding important in neonatal jaundice?",
+            "options": {
+                "A": "It reduces milk production",
+                "B": "It supports bilirubin elimination through adequate intake and stooling",
+                "C": "It increases bilirubin production",
+                "D": "It prevents all haemolysis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-028",
+            "question": "What is the most reliable routine blood test for guiding jaundice treatment?",
+            "options": {
+                "A": "Total serum bilirubin",
+                "B": "Haemoglobin alone",
+                "C": "Platelet count",
+                "D": "Serum sodium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-029",
+            "question": "Which finding may suggest acute bilirubin encephalopathy?",
+            "options": {
+                "A": "High-pitched cry",
+                "B": "Normal sucking",
+                "C": "Regular sleep",
+                "D": "Normal muscle tone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-030",
+            "question": "What is an important feature of physiological jaundice?",
+            "options": {
+                "A": "Usually appears within 12 hours",
+                "B": "Usually appears after 24 hours",
+                "C": "Always causes seizures",
+                "D": "Always requires exchange transfusion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-031",
+            "question": "A 10-hour-old newborn develops yellow discolouration. What should the nurse suspect?",
+            "options": {
+                "A": "Physiological jaundice",
+                "B": "Pathological jaundice requiring urgent assessment",
+                "C": "Normal skin adaptation",
+                "D": "Teething"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-032",
+            "question": "A 3-day-old term baby has mild jaundice, feeds well and is clinically stable. Which type is more likely?",
+            "options": {
+                "A": "Physiological jaundice",
+                "B": "Biliary atresia",
+                "C": "Kernicterus",
+                "D": "Severe haemolytic disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-033",
+            "question": "A newborn under phototherapy has eye shields in place. The nurse notices the baby is overheated. What is the priority?",
+            "options": {
+                "A": "Ignore the temperature",
+                "B": "Assess the baby and correct thermal care according to protocol",
+                "C": "Stop all feeding permanently",
+                "D": "Cover the entire body with thick blankets"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-034",
+            "question": "A jaundiced newborn has dark urine and pale stools. Which condition should be investigated?",
+            "options": {
+                "A": "Cholestasis",
+                "B": "Physiological jaundice only",
+                "C": "Neonatal anaemia alone",
+                "D": "Hypothermia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-035",
+            "question": "A baby with jaundice becomes lethargic and develops a high-pitched cry. What is the major concern?",
+            "options": {
+                "A": "Bilirubin encephalopathy",
+                "B": "Normal newborn behaviour",
+                "C": "Umbilical infection",
+                "D": "Mild dehydration only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-036",
+            "question": "A baby has rapidly increasing bilirubin and a positive DAT. Which mechanism is likely?",
+            "options": {
+                "A": "Immune-mediated haemolysis",
+                "B": "Reduced feeding alone",
+                "C": "Increased bilirubin excretion",
+                "D": "Excessive calcium absorption"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-037",
+            "question": "A mother reports that her jaundiced baby is feeding poorly. What should the nurse do?",
+            "options": {
+                "A": "Advise stopping breastfeeding",
+                "B": "Assess feeding, hydration and bilirubin risk promptly",
+                "C": "Give plain water",
+                "D": "Delay assessment for a week"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NJ-038",
+            "question": "A premature baby develops jaundice on day two. Why is close monitoring necessary?",
+            "options": {
+                "A": "Premature babies have increased vulnerability to bilirubin toxicity",
+                "B": "Premature babies cannot develop jaundice",
+                "C": "Prematurity prevents bilirubin accumulation",
+                "D": "Jaundice is always harmless in premature babies"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-039",
+            "question": "A baby's bilirubin reaches the age-specific exchange-transfusion threshold. Which intervention may be indicated?",
+            "options": {
+                "A": "Exchange transfusion",
+                "B": "Routine oral water",
+                "C": "Discharge home",
+                "D": "Delayed feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NJ-040",
+            "question": "A baby continues to have jaundice beyond the expected period. What is the appropriate action?",
+            "options": {
+                "A": "Assume it is physiological",
+                "B": "Investigate prolonged jaundice, including conjugated bilirubin",
+                "C": "Stop all milk feeds",
+                "D": "Give sunlight alone"
+            },
+            "answer": "B"
+        }
+    ]
+}

@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "IUGR",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "IUGR-001",
+            "question": "IUGR refers to:",
+            "options": {
+                "A": "Excessive fetal growth",
+                "B": "Failure of the fetus to reach its full genetic growth potential",
+                "C": "Increased fetal fluid production",
+                "D": "Increased fetal oxygen storage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IUGR-002",
+            "question": "IUGR is usually associated with a birth weight:",
+            "options": {
+                "A": "Above the 90th percentile",
+                "B": "Below the 10th percentile for gestational age",
+                "C": "Above 4,500 g in every case",
+                "D": "Equal to the average for gestational age"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IUGR-003",
+            "question": "IUGR may occur in:",
+            "options": {
+                "A": "Preterm babies only",
+                "B": "Term babies only",
+                "C": "Post-term babies only",
+                "D": "Preterm, term or post-term babies"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "IUGR-004",
+            "question": "IUGR affects approximately what percentage of pregnancies according to the notes?",
+            "options": {
+                "A": "1–2%",
+                "B": "3–10%",
+                "C": "15–20%",
+                "D": "30–40%"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IUGR-005",
+            "question": "Perinatal mortality rates are how many times higher for growth-retarded infants according to the notes?",
+            "options": {
+                "A": "1–2 times",
+                "B": "2–3 times",
+                "C": "4–8 times",
+                "D": "10–15 times"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IUGR-006",
+            "question": "Which statement about small-for-gestational-age babies is correct?",
+            "options": {
+                "A": "All SGA babies have IUGR",
+                "B": "Not all SGA babies are growth-retarded",
+                "C": "All SGA babies have congenital infections",
+                "D": "All SGA babies require surgery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IUGR-007",
+            "question": "Some babies are naturally small because of:",
+            "options": {
+                "A": "Small parents or grandparents",
+                "B": "Maternal infection in every case",
+                "C": "Placental abruption in every case",
+                "D": "Fetal hypoxia in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-008",
+            "question": "IUGR is classified into:",
+            "options": {
+                "A": "Acute and chronic",
+                "B": "Symmetrical and asymmetrical",
+                "C": "Mild and severe only",
+                "D": "Early and late neonatal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IUGR-009",
+            "question": "Symmetrical IUGR usually occurs:",
+            "options": {
+                "A": "Early in pregnancy",
+                "B": "Only during labour",
+                "C": "After birth",
+                "D": "During adolescence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-010",
+            "question": "Symmetrical IUGR mainly affects:",
+            "options": {
+                "A": "Cell division",
+                "B": "Cell size alone",
+                "C": "Maternal blood pressure",
+                "D": "Neonatal respiration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-011",
+            "question": "Symmetrical IUGR is associated with:",
+            "options": {
+                "A": "Reduced number of cells",
+                "B": "Normal total cell number",
+                "C": "Increased cell size",
+                "D": "Increased fetal length"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-012",
+            "question": "In symmetrical IUGR, the reduction in growth affects the fetal:",
+            "options": {
+                "A": "Head circumference, length and weight proportionally",
+                "B": "Abdomen alone",
+                "C": "Weight alone",
+                "D": "Head circumference alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-013",
+            "question": "Which of the following is a cause of symmetrical IUGR?",
+            "options": {
+                "A": "Chromosomal abnormalities",
+                "B": "Maternal obesity alone",
+                "C": "Post-term pregnancy",
+                "D": "Excessive fetal nutrition"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-014",
+            "question": "Symmetrical IUGR constitutes approximately what percentage of IUGR babies according to the notes?",
+            "options": {
+                "A": "0.05",
+                "B": "0.1",
+                "C": "0.2",
+                "D": "0.5"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IUGR-015",
+            "question": "A baby with symmetrical IUGR is usually:",
+            "options": {
+                "A": "Uniformly small",
+                "B": "Large-headed with a normal body",
+                "C": "Large-bodied with a small head",
+                "D": "Normal in all measurements"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-016",
+            "question": "In symmetrical IUGR, cell size is usually:",
+            "options": {
+                "A": "Normal",
+                "B": "Increased",
+                "C": "Absent",
+                "D": "Doubled"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-017",
+            "question": "The aetiology of symmetrical IUGR is generally:",
+            "options": {
+                "A": "Intrinsic to the fetus",
+                "B": "Extrinsic to the fetus",
+                "C": "Related only to maternal nutrition",
+                "D": "Related only to placental size"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-018",
+            "question": "Symmetrical IUGR is associated with:",
+            "options": {
+                "A": "Poor prognosis",
+                "B": "Always excellent prognosis",
+                "C": "No neurological consequences",
+                "D": "Normal growth in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-019",
+            "question": "Asymmetrical IUGR usually occurs:",
+            "options": {
+                "A": "Early in pregnancy",
+                "B": "Towards the last trimester",
+                "C": "Before fertilization",
+                "D": "After birth"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IUGR-020",
+            "question": "Asymmetrical IUGR mainly affects:",
+            "options": {
+                "A": "Cell hypertrophy",
+                "B": "Cell division only",
+                "C": "Total cell number only",
+                "D": "Chromosome number only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-021",
+            "question": "In asymmetrical IUGR, the total number of cells:",
+            "options": {
+                "A": "Remains the same",
+                "B": "Is always reduced",
+                "C": "Doubles",
+                "D": "Is absent"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-022",
+            "question": "In asymmetrical IUGR, cell size is:",
+            "options": {
+                "A": "Smaller than normal",
+                "B": "Larger than normal",
+                "C": "Always normal",
+                "D": "Absent"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-023",
+            "question": "The pathological process in asymmetrical IUGR is generally:",
+            "options": {
+                "A": "Extrinsic to the fetus",
+                "B": "Intrinsic to the fetus",
+                "C": "Genetic in every case",
+                "D": "Chromosomal in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-024",
+            "question": "A common mechanism contributing to asymmetrical IUGR is reduced:",
+            "options": {
+                "A": "Uteroplacental blood flow",
+                "B": "Maternal appetite only",
+                "C": "Fetal movement",
+                "D": "Maternal respiratory rate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-025",
+            "question": "Which feature is typical of an asymmetrically restricted baby?",
+            "options": {
+                "A": "Head larger than abdomen",
+                "B": "Abdomen larger than head",
+                "C": "Uniformly large body",
+                "D": "Increased abdominal fat"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-026",
+            "question": "The prognosis of asymmetrical IUGR is generally:",
+            "options": {
+                "A": "Good and usually uncomplicated",
+                "B": "Always fatal",
+                "C": "Always associated with permanent disability",
+                "D": "Worse than all symmetrical cases"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-027",
+            "question": "Causes of IUGR are classified into how many main groups in the notes?",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Five"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IUGR-028",
+            "question": "Which of the following is NOT one of the four main groups of IUGR causes?",
+            "options": {
+                "A": "Maternal",
+                "B": "Fetal",
+                "C": "Placental",
+                "D": "Neonatal feeding"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "IUGR-029",
+            "question": "Which maternal disease may contribute to IUGR?",
+            "options": {
+                "A": "Anaemia",
+                "B": "Common cold only",
+                "C": "Acne",
+                "D": "Dental caries"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-030",
+            "question": "Which of the following is a placental cause of IUGR?",
+            "options": {
+                "A": "Placental insufficiency",
+                "B": "Maternal obesity",
+                "C": "Fetal chromosomal abnormality",
+                "D": "Multiple gestation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-031",
+            "question": "A fetus is found to be uniformly small, with reduced head circumference, length and weight. Which type of IUGR is most likely?",
+            "options": {
+                "A": "Symmetrical",
+                "B": "Asymmetrical",
+                "C": "Macrosomia",
+                "D": "TTN"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-032",
+            "question": "A fetus has a relatively preserved head size but a small abdomen. Which type of IUGR is most likely?",
+            "options": {
+                "A": "Symmetrical",
+                "B": "Asymmetrical",
+                "C": "Congenital macrosomia",
+                "D": "Haemolytic disease"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IUGR-033",
+            "question": "A pregnant woman has severe anaemia and poor nutrition. These are classified as which causes of IUGR?",
+            "options": {
+                "A": "Maternal",
+                "B": "Fetal",
+                "C": "Placental",
+                "D": "Unknown"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-034",
+            "question": "A fetus has a chromosomal abnormality and reduced growth. This is classified as a:",
+            "options": {
+                "A": "Fetal cause",
+                "B": "Maternal cause",
+                "C": "Placental cause",
+                "D": "Unknown cause"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-035",
+            "question": "A pregnant woman has chronic placental insufficiency. Which fetal problem may result?",
+            "options": {
+                "A": "IUGR",
+                "B": "Macrosomia",
+                "C": "TTN",
+                "D": "ABO incompatibility"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-036",
+            "question": "During antenatal assessment, symphysis-fundal height is lagging by 4 cm or more after 24 weeks. What should the nurse suspect?",
+            "options": {
+                "A": "Growth restriction",
+                "B": "Macrosomia",
+                "C": "Normal fetal growth",
+                "D": "Haemolytic disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-037",
+            "question": "A pregnant woman's weight gain remains stationary during the later half of pregnancy. This may suggest:",
+            "options": {
+                "A": "IUGR",
+                "B": "Macrosomia",
+                "C": "Normal fetal growth in every case",
+                "D": "Neonatal TTN"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-038",
+            "question": "A newborn has a thin umbilical cord, dry wrinkled skin and a scaphoid abdomen. Which condition is suggested?",
+            "options": {
+                "A": "IUGR",
+                "B": "Macrosomia",
+                "C": "TTN",
+                "D": "Haemolytic disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-039",
+            "question": "A newborn with IUGR develops hypoglycaemia and hypothermia. These are:",
+            "options": {
+                "A": "Possible complications",
+                "B": "Normal findings",
+                "C": "Causes of macrosomia",
+                "D": "Signs of recovery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IUGR-040",
+            "question": "The management of IUGR is aimed at:",
+            "options": {
+                "A": "Correcting malnutrition and treating associated complications",
+                "B": "Increasing fetal cell number after birth",
+                "C": "Treating only respiratory distress",
+                "D": "Preventing all breastfeeding"
+            },
+            "answer": "A"
+        }
+    ]
+}

@@ -1,0 +1,1549 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Cyanotic Heart Defects",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "CHD-001",
+            "question": "Congenital heart defects are best described as:",
+            "options": {
+                "A": "Acquired infections affecting the heart",
+                "B": "Structural abnormalities present at birth that affect normal heart function",
+                "C": "Diseases affecting only the heart valves in adulthood",
+                "D": "Inflammation of the heart muscle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-002",
+            "question": "Congenital heart defects are broadly divided into how many major categories in the lecture?",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Five"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-003",
+            "question": "Which of the following is NOT one of the three broad categories of congenital heart defects listed in the lecture?",
+            "options": {
+                "A": "Left-to-right shunting",
+                "B": "Right-to-left shunting",
+                "C": "Obstructive defects",
+                "D": "Infectious defects"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CHD-004",
+            "question": "In a left-to-right shunt, what happens to the deoxygenated blood?",
+            "options": {
+                "A": "It crosses directly into the left side",
+                "B": "It flows into the aorta",
+                "C": "It does not cross to the left side",
+                "D": "It bypasses the lungs completely"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CHD-005",
+            "question": "A right-to-left shunt is classified as:",
+            "options": {
+                "A": "Acyanotic",
+                "B": "Cyanotic",
+                "C": "Obstructive only",
+                "D": "Acquired"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-006",
+            "question": "The bluish discoloration associated with cyanotic heart disease results from increased amounts of:",
+            "options": {
+                "A": "Oxygenated haemoglobin",
+                "B": "Deoxygenated haemoglobin in arterial blood",
+                "C": "Platelets in the blood",
+                "D": "Carbon dioxide in venous blood only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-007",
+            "question": "Which sequence correctly describes normal blood flow through the heart?",
+            "options": {
+                "A": "Vena cava → Right atrium → Right ventricle → Pulmonary artery → Lungs → Pulmonary veins → Left atrium → Left ventricle → Aorta",
+                "B": "Vena cava → Left atrium → Left ventricle → Lungs → Aorta",
+                "C": "Pulmonary artery → Right atrium → Left ventricle → Aorta",
+                "D": "Vena cava → Right ventricle → Aorta → Lungs → Left atrium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-008",
+            "question": "According to the lecture, pressure on which side of the normal heart is higher?",
+            "options": {
+                "A": "Right side",
+                "B": "Left side",
+                "C": "Both sides are always equal",
+                "D": "Neither side"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-009",
+            "question": "Cyanotic congenital heart disease is associated with peripheral arterial oxygen saturation of:",
+            "options": {
+                "A": "95% or above",
+                "B": "90–95%",
+                "C": "85% or less",
+                "D": "1"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CHD-010",
+            "question": "The major mechanism responsible for cyanosis in cyanotic congenital heart disease is:",
+            "options": {
+                "A": "Left-to-right shunting",
+                "B": "Right-to-left shunting",
+                "C": "Increased pulmonary oxygen absorption",
+                "D": "Increased haemoglobin production alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-011",
+            "question": "Right-to-left shunting may occur at which levels of the heart?",
+            "options": {
+                "A": "Atrial, ventricular or aortic level",
+                "B": "Only at the atrial level",
+                "C": "Only at the ventricular level",
+                "D": "Only at the pulmonary valve"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-012",
+            "question": "Which of the following is a common cyanotic congenital heart defect?",
+            "options": {
+                "A": "Atrial septal defect",
+                "B": "Tetralogy of Fallot",
+                "C": "Patent ductus arteriosus",
+                "D": "Isolated ventricular septal defect"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-013",
+            "question": "Which group contains only cyanotic congenital heart defects listed in the lecture?",
+            "options": {
+                "A": "Tetralogy of Fallot, univentricular heart and transposition of great arteries",
+                "B": "ASD, VSD and PDA",
+                "C": "ASD, pulmonary stenosis and PDA",
+                "D": "VSD, coarctation and ASD"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-014",
+            "question": "Tetralogy of Fallot accounts for approximately what percentage of cyanotic congenital heart diseases?",
+            "options": {
+                "A": "5–10%",
+                "B": "10–20%",
+                "C": "50–70%",
+                "D": "80–90%"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CHD-015",
+            "question": "The term 'tetralogy' refers to:",
+            "options": {
+                "A": "Two abnormal conditions",
+                "B": "Three abnormal conditions",
+                "C": "Four abnormal conditions",
+                "D": "Five abnormal conditions"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CHD-016",
+            "question": "Which of the following is NOT one of the four defects in Tetralogy of Fallot?",
+            "options": {
+                "A": "Pulmonary stenosis",
+                "B": "Ventricular septal defect",
+                "C": "Overriding aorta",
+                "D": "Atrial septal defect"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CHD-017",
+            "question": "Which of the following correctly lists the four abnormalities of Tetralogy of Fallot?",
+            "options": {
+                "A": "Pulmonary stenosis, VSD, overriding aorta and right ventricular hypertrophy",
+                "B": "ASD, PDA, pulmonary hypertension and left ventricular hypertrophy",
+                "C": "Pulmonary atresia, ASD, mitral stenosis and left ventricular hypertrophy",
+                "D": "VSD, ASD, coarctation and aortic stenosis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-018",
+            "question": "Pulmonary stenosis in Tetralogy of Fallot involves:",
+            "options": {
+                "A": "Narrowing of the upper portion of the left ventricle",
+                "B": "Narrowing of the pulmonary valve and outflow tract",
+                "C": "Enlargement of the pulmonary veins",
+                "D": "Narrowing of the aorta"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-019",
+            "question": "Pulmonary stenosis causes obstruction of blood flow from the:",
+            "options": {
+                "A": "Left ventricle to the aorta",
+                "B": "Right ventricle to the pulmonary artery",
+                "C": "Left atrium to the left ventricle",
+                "D": "Right atrium to the vena cava"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-020",
+            "question": "According to the lecture, pulmonary stenosis occurs in approximately what percentage of all cases of cardiac heart diseases?",
+            "options": {
+                "A": "0.05",
+                "B": "0.12",
+                "C": "0.25",
+                "D": "0.5"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-021",
+            "question": "A ventricular septal defect is characterised by:",
+            "options": {
+                "A": "An abnormal opening between the two atria",
+                "B": "An abnormal opening between the right and left ventricles",
+                "C": "Narrowing of the pulmonary artery",
+                "D": "Failure of the aortic valve to close"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-022",
+            "question": "What is meant by an overriding aorta?",
+            "options": {
+                "A": "The aorta arises entirely from the right atrium",
+                "B": "The aortic opening overrides the septum and receives blood from both ventricles",
+                "C": "The pulmonary artery arises from both ventricles",
+                "D": "The aorta is narrower than normal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-023",
+            "question": "In Tetralogy of Fallot, the aorta appears to arise from:",
+            "options": {
+                "A": "Only the left ventricle",
+                "B": "Only the right atrium",
+                "C": "Both the right and left ventricles",
+                "D": "Only the pulmonary artery"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CHD-024",
+            "question": "Right ventricular hypertrophy in Tetralogy of Fallot occurs because:",
+            "options": {
+                "A": "The right ventricle becomes inactive",
+                "B": "The right ventricle works excessively to overcome increased resistance",
+                "C": "The left ventricle stops pumping",
+                "D": "The pulmonary veins become enlarged"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-025",
+            "question": "The increase in the muscular wall of the right ventricle is known as:",
+            "options": {
+                "A": "Ventricular atrophy",
+                "B": "Right ventricular hypertrophy",
+                "C": "Atrial hypertrophy",
+                "D": "Myocardial infarction"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-026",
+            "question": "Which of the following is a possible early presentation of Tetralogy of Fallot?",
+            "options": {
+                "A": "Severe cyanosis must always be present immediately at birth",
+                "B": "The child may be pre-cyanotic during early infancy",
+                "C": "Cyanosis occurs only in adulthood",
+                "D": "The child never develops cyanosis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-027",
+            "question": "According to the lecture, the cyanotic phase of Tetralogy of Fallot may begin at approximately:",
+            "options": {
+                "A": "1–2 weeks",
+                "B": "2–3 months",
+                "C": "4–6 months",
+                "D": "2–3 years"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CHD-028",
+            "question": "Which of the following is a clinical manifestation of Tetralogy of Fallot?",
+            "options": {
+                "A": "Progressive cyanosis",
+                "B": "Excessive weight gain",
+                "C": "Persistent hypertension without hypoxia",
+                "D": "Increased feeding ability"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-029",
+            "question": "Feeding difficulties in infants with Tetralogy of Fallot are associated with:",
+            "options": {
+                "A": "Increased oxygen supply",
+                "B": "Difficulty meeting the energy demands of feeding due to cardiopulmonary compromise",
+                "C": "Excessive digestion",
+                "D": "Increased intestinal absorption"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-030",
+            "question": "Poor growth and poor weight gain in Tetralogy of Fallot are mainly associated with:",
+            "options": {
+                "A": "Chronic hypoxia and increased energy demands",
+                "B": "Excessive oxygen delivery",
+                "C": "Increased appetite alone",
+                "D": "Increased renal function"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-031",
+            "question": "Erythrocytosis in Tetralogy of Fallot develops primarily as a response to:",
+            "options": {
+                "A": "Chronic hypoxaemia",
+                "B": "Increased blood glucose",
+                "C": "Reduced platelet production",
+                "D": "Excessive hydration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-032",
+            "question": "What is a 'tet spell'?",
+            "options": {
+                "A": "An episode of severe hypoglycaemia",
+                "B": "An episode of worsening cyanosis, agitation and rapid shallow breathing",
+                "C": "A period of excessive feeding",
+                "D": "An episode of normal oxygen saturation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-033",
+            "question": "Which of the following may trigger a tet spell?",
+            "options": {
+                "A": "Exertion",
+                "B": "Sleeping quietly",
+                "C": "Drinking water",
+                "D": "Resting comfortably"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-034",
+            "question": "During a tet spell, the child commonly experiences:",
+            "options": {
+                "A": "Decreased cyanosis and slow deep breathing",
+                "B": "Increased cyanosis, agitation and rapid shallow breathing",
+                "C": "Increased appetite and weight gain",
+                "D": "Increased oxygen saturation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-035",
+            "question": "During a tet spell, increased carbon dioxide may cause:",
+            "options": {
+                "A": "Vasoconstriction",
+                "B": "Vasodilation",
+                "C": "Complete closure of the aorta",
+                "D": "Increased oxygen production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-036",
+            "question": "Why does vasodilation during a tet spell worsen hypoxaemia?",
+            "options": {
+                "A": "It increases blood flow to the lungs only",
+                "B": "It makes blood more likely to pass into the aorta rather than the pulmonary vasculature",
+                "C": "It increases oxygen absorption in the lungs",
+                "D": "It prevents blood from entering the right ventricle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-037",
+            "question": "Older children experiencing Tetralogy of Fallot may squat because squatting helps to:",
+            "options": {
+                "A": "Decrease systemic vascular resistance",
+                "B": "Increase systemic vascular resistance and improve oxygenation",
+                "C": "Reduce venous return to the heart completely",
+                "D": "Increase pulmonary obstruction"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-038",
+            "question": "An untreated severe tet spell may result in:",
+            "options": {
+                "A": "Improved growth",
+                "B": "Seizures and death",
+                "C": "Increased appetite",
+                "D": "Complete spontaneous correction"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-039",
+            "question": "The typical systolic murmur of Tetralogy of Fallot is best heard at the:",
+            "options": {
+                "A": "Right lower abdominal region",
+                "B": "Left upper sternal border",
+                "C": "Left lower abdominal region",
+                "D": "Apex of the left ventricle only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-040",
+            "question": "In Tetralogy of Fallot, the systolic murmur may radiate towards the:",
+            "options": {
+                "A": "Both axillae",
+                "B": "Abdomen only",
+                "C": "Neck only",
+                "D": "Lower limbs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-041",
+            "question": "Which chest X-ray finding is classically associated with Tetralogy of Fallot?",
+            "options": {
+                "A": "Egg-on-a-string appearance",
+                "B": "Boot-shaped heart",
+                "C": "Water-bottle-shaped heart",
+                "D": "Snowman appearance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-042",
+            "question": "The boot-shaped appearance of the heart in Tetralogy of Fallot results from:",
+            "options": {
+                "A": "Left atrial enlargement",
+                "B": "Upturned apex caused by right ventricular hypertrophy",
+                "C": "Enlargement of the pulmonary veins",
+                "D": "Aortic dissection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-043",
+            "question": "Which condition is specifically contrasted with Tetralogy of Fallot in the lecture regarding the chest X-ray appearance?",
+            "options": {
+                "A": "PDA",
+                "B": "ASD",
+                "C": "VSD",
+                "D": "Tricuspid atresia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-044",
+            "question": "In severe Tetralogy of Fallot, prostaglandins may be administered to:",
+            "options": {
+                "A": "Close the ductus arteriosus",
+                "B": "Maintain the ductus arteriosus and increase pulmonary blood flow",
+                "C": "Stop blood flow to the lungs",
+                "D": "Reduce the size of the aorta"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-045",
+            "question": "What is the definitive treatment for Tetralogy of Fallot?",
+            "options": {
+                "A": "Antibiotic therapy",
+                "B": "Lifelong oxygen therapy alone",
+                "C": "Surgical repair",
+                "D": "Fluid restriction alone"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CHD-046",
+            "question": "A six-month-old infant develops progressive cyanosis and becomes breathless during feeding. Which condition should the nurse suspect?",
+            "options": {
+                "A": "Tetralogy of Fallot",
+                "B": "Gastroenteritis",
+                "C": "Iron-deficiency anaemia alone",
+                "D": "Nephrotic syndrome"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-047",
+            "question": "A child with Tetralogy of Fallot suddenly becomes agitated, cyanosed and breathes rapidly after playing. This episode is best described as:",
+            "options": {
+                "A": "Asthmatic attack",
+                "B": "Tet spell",
+                "C": "Febrile convulsion",
+                "D": "Hypoglycaemic episode"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-048",
+            "question": "An older child with Tetralogy of Fallot instinctively squats after running. What is the most likely physiological benefit?",
+            "options": {
+                "A": "Reduced systemic vascular resistance",
+                "B": "Increased systemic vascular resistance, helping reduce right-to-left shunting",
+                "C": "Complete closure of the VSD",
+                "D": "Increased obstruction of pulmonary blood flow"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-049",
+            "question": "A child with Tetralogy of Fallot has a boot-shaped heart on chest X-ray. Which structural abnormality explains this appearance?",
+            "options": {
+                "A": "Right ventricular hypertrophy",
+                "B": "Left atrial hypertrophy",
+                "C": "Right atrial atrophy",
+                "D": "Pulmonary vein enlargement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-050",
+            "question": "Which combination is most suggestive of Tetralogy of Fallot?",
+            "options": {
+                "A": "Cyanosis, feeding difficulty, tet spells and systolic murmur",
+                "B": "Jaundice, diarrhoea and abdominal pain",
+                "C": "Hypertension, oedema and haematuria",
+                "D": "Fever, rash and joint pain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-051",
+            "question": "A nurse is caring for a child with Tetralogy of Fallot. Which observation is particularly important?",
+            "options": {
+                "A": "Changes in cyanosis and respiratory pattern",
+                "B": "Hair growth",
+                "C": "Visual acuity only",
+                "D": "Bowel sounds alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-052",
+            "question": "Why should severe cyanotic episodes in Tetralogy of Fallot be treated promptly?",
+            "options": {
+                "A": "They may progress to seizures and death",
+                "B": "They always resolve without consequences",
+                "C": "They cause excessive weight gain",
+                "D": "They improve cardiac output permanently"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-053",
+            "question": "Which of the following is the most appropriate interpretation of erythrocytosis in a child with chronic cyanotic heart disease?",
+            "options": {
+                "A": "It is a compensatory response to low oxygen levels",
+                "B": "It indicates excessive fluid intake",
+                "C": "It proves the child has an infection",
+                "D": "It means oxygen saturation is normal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-054",
+            "question": "What is the main effect of pulmonary stenosis in Tetralogy of Fallot?",
+            "options": {
+                "A": "Increased blood flow from the right ventricle to the lungs",
+                "B": "Restricted blood flow from the right ventricle to the pulmonary artery",
+                "C": "Increased blood flow from the lungs to the left atrium",
+                "D": "Increased blood flow from the aorta to the left ventricle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-055",
+            "question": "The four defects of Tetralogy of Fallot occur together as:",
+            "options": {
+                "A": "Four unrelated acquired diseases",
+                "B": "A grouping of congenital structural abnormalities",
+                "C": "A single infectious disease",
+                "D": "A complication of childhood malnutrition"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-056",
+            "question": "Univentricular heart refers to a group of congenital malformations characterised by:",
+            "options": {
+                "A": "Three fully developed ventricles",
+                "B": "Predominantly one functional pumping ventricle",
+                "C": "Absence of both atria",
+                "D": "Enlargement of both ventricles"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-057",
+            "question": "The major structural feature of univentricular heart is the absence of:",
+            "options": {
+                "A": "Two fully developed pumping chambers",
+                "B": "Both atria",
+                "C": "The vena cava",
+                "D": "All heart valves"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-058",
+            "question": "Which of the following is a common form of univentricular heart?",
+            "options": {
+                "A": "Hypoplastic left heart syndrome",
+                "B": "Atrial septal defect",
+                "C": "Patent ductus arteriosus",
+                "D": "Isolated pulmonary stenosis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-059",
+            "question": "Another common form of univentricular heart is:",
+            "options": {
+                "A": "Tricuspid atresia",
+                "B": "Mitral valve prolapse",
+                "C": "Aortic aneurysm",
+                "D": "Pericarditis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-060",
+            "question": "Hypoplastic left heart syndrome is characterised by:",
+            "options": {
+                "A": "Excessive development of the left ventricle",
+                "B": "Underdevelopment of the left heart structures and a smaller-than-usual left ventricle",
+                "C": "Absence of the right atrium",
+                "D": "Enlargement of the pulmonary artery only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-061",
+            "question": "According to the lecture, hypoplastic left heart syndrome affects approximately:",
+            "options": {
+                "A": "1 in 500 newborns",
+                "B": "1 in 5,000 newborns",
+                "C": "1 in 50,000 newborns",
+                "D": "1 in 100 newborns"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-062",
+            "question": "Hypoplastic left heart syndrome accounts for approximately what percentage of infants according to the lecture?",
+            "options": {
+                "A": "1–2%",
+                "B": "1.4–3.8%",
+                "C": "10–15%",
+                "D": "20–30%"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-063",
+            "question": "The central anatomical element in hypoplastic left heart syndrome is:",
+            "options": {
+                "A": "Enlargement of the mitral valve",
+                "B": "Atresia or critical stenosis of the mitral or aortic valve",
+                "C": "Absence of the tricuspid valve",
+                "D": "Enlargement of the right ventricle only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-064",
+            "question": "Which of the following structures may be hypoplastic in hypoplastic left heart syndrome?",
+            "options": {
+                "A": "Left ventricle, ascending aorta and aortic arch",
+                "B": "Right atrium and vena cava only",
+                "C": "Pulmonary veins only",
+                "D": "Tricuspid valve and right ventricle only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-065",
+            "question": "Which of the following is a clinical manifestation of hypoplastic left heart syndrome?",
+            "options": {
+                "A": "Mild cyanosis",
+                "B": "Excessive oxygen saturation",
+                "C": "Persistent polyuria",
+                "D": "Severe hypertension as the only symptom"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-066",
+            "question": "Hypoplastic left heart syndrome may produce signs of:",
+            "options": {
+                "A": "Congestive heart failure",
+                "B": "Acute appendicitis",
+                "C": "Renal calculi",
+                "D": "Intestinal obstruction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-067",
+            "question": "A baby with hypoplastic left heart syndrome may have decreased:",
+            "options": {
+                "A": "Cardiac output",
+                "B": "Hair growth",
+                "C": "Intestinal motility only",
+                "D": "Body temperature exclusively"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-068",
+            "question": "Tricuspid atresia occurs when the valve between the right atrium and right ventricle:",
+            "options": {
+                "A": "Is excessively enlarged",
+                "B": "Fails to develop",
+                "C": "Becomes infected after birth",
+                "D": "Opens abnormally wide"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-069",
+            "question": "What is the immediate consequence of tricuspid atresia?",
+            "options": {
+                "A": "Free flow of blood from the right atrium into the right ventricle",
+                "B": "No direct opening for blood to flow from the right atrium into the right ventricle",
+                "C": "Increased blood flow through the tricuspid valve",
+                "D": "Complete absence of the left atrium"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-070",
+            "question": "In tricuspid atresia, normal blood flow from the right atrium into the right ventricle is:",
+            "options": {
+                "A": "Increased",
+                "B": "Obstructed because the valve is absent",
+                "C": "Unaffected",
+                "D": "Reversed through the vena cava"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-071",
+            "question": "Which of the following is a sign of tricuspid atresia?",
+            "options": {
+                "A": "Cyanosis",
+                "B": "Excessive weight gain",
+                "C": "Bradycardia as the only sign",
+                "D": "Increased appetite"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-072",
+            "question": "Which cardiovascular sign may accompany tricuspid atresia?",
+            "options": {
+                "A": "Tachycardia",
+                "B": "Persistent hypothermia",
+                "C": "Severe bradycardia in every case",
+                "D": "Hypertension only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-073",
+            "question": "A baby with tricuspid atresia may experience:",
+            "options": {
+                "A": "Dyspnoea and poor feeding",
+                "B": "Increased feeding and rapid weight gain",
+                "C": "Excessive urination only",
+                "D": "Constipation without respiratory symptoms"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-074",
+            "question": "Clubbing in older children with tricuspid atresia is associated with:",
+            "options": {
+                "A": "Chronic hypoxaemia",
+                "B": "Excessive oxygenation",
+                "C": "Acute dehydration",
+                "D": "Increased blood glucose"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-075",
+            "question": "Which combination best describes the common symptoms of univentricular heart?",
+            "options": {
+                "A": "Cyanosis, dyspnoea, hypoxaemia, feeding difficulty and failure to thrive",
+                "B": "Fever, diarrhoea and vomiting only",
+                "C": "Hypertension, obesity and polyuria",
+                "D": "Rash, itching and joint swelling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-076",
+            "question": "Transposition of the great arteries is described as the:",
+            "options": {
+                "A": "Most common acyanotic heart defect",
+                "B": "Second most common cyanotic congenital heart disease",
+                "C": "Least common congenital heart defect",
+                "D": "Most common acquired heart disease"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-077",
+            "question": "According to the lecture, transposition of the great arteries accounts for approximately what percentage of congenital heart disease cases?",
+            "options": {
+                "A": "0.01",
+                "B": "0.05",
+                "C": "0.15",
+                "D": "0.25"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-078",
+            "question": "Transposition of the great arteries involves abnormal positioning of the:",
+            "options": {
+                "A": "Pulmonary veins and vena cava",
+                "B": "Pulmonary artery and aorta",
+                "C": "Mitral and tricuspid valves",
+                "D": "Right and left atria"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-079",
+            "question": "In transposition of the great arteries, the aorta arises from the:",
+            "options": {
+                "A": "Left ventricle",
+                "B": "Right ventricle",
+                "C": "Left atrium",
+                "D": "Pulmonary artery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-080",
+            "question": "In transposition of the great arteries, the pulmonary artery arises from the:",
+            "options": {
+                "A": "Right ventricle",
+                "B": "Left ventricle",
+                "C": "Right atrium",
+                "D": "Aorta"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-081",
+            "question": "Which statement correctly describes the abnormal circulation in transposition of the great arteries?",
+            "options": {
+                "A": "The aorta and pulmonary artery arise from their normal ventricles",
+                "B": "The aorta arises from the right ventricle while the pulmonary artery arises from the left ventricle",
+                "C": "Both arteries arise from the left atrium",
+                "D": "Both arteries arise from the right atrium"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-082",
+            "question": "Why is transposition of the great arteries incompatible with life without adequate mixing of blood?",
+            "options": {
+                "A": "The lungs stop producing oxygen",
+                "B": "The systemic and pulmonary circulations function in parallel rather than in series",
+                "C": "The heart stops producing red blood cells",
+                "D": "The vena cava becomes obstructed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-083",
+            "question": "Which of the following may allow mixing of blood in transposition of the great arteries?",
+            "options": {
+                "A": "ASD, VSD or PDA",
+                "B": "Pulmonary stenosis alone",
+                "C": "Mitral valve prolapse",
+                "D": "Aortic aneurysm"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-084",
+            "question": "Which of the following is a clinical manifestation of transposition of the great arteries?",
+            "options": {
+                "A": "Cyanosis from birth",
+                "B": "Cyanosis only after five years",
+                "C": "Excessive weight gain",
+                "D": "Absence of respiratory symptoms"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-085",
+            "question": "Heart failure in an infant with transposition of the great arteries may develop:",
+            "options": {
+                "A": "Within weeks",
+                "B": "Only after adolescence",
+                "C": "Only in adulthood",
+                "D": "After ten years"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-086",
+            "question": "Which of the following may be observed in a child with transposition of the great arteries?",
+            "options": {
+                "A": "Cardiac murmur",
+                "B": "Increased appetite",
+                "C": "Excessive growth",
+                "D": "Complete absence of cyanosis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-087",
+            "question": "Retarded growth in transposition of the great arteries may result from:",
+            "options": {
+                "A": "Poor oxygenation and impaired cardiac function",
+                "B": "Excessive oxygen supply",
+                "C": "Increased intestinal absorption",
+                "D": "Excessive fluid intake"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-088",
+            "question": "Which chest X-ray appearance is associated with transposition of the great arteries?",
+            "options": {
+                "A": "Boot-shaped heart",
+                "B": "Egg-on-a-string appearance",
+                "C": "Water-bottle appearance",
+                "D": "Snowman appearance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-089",
+            "question": "Which investigation confirms the diagnosis of transposition of the great arteries according to the lecture?",
+            "options": {
+                "A": "Urinalysis",
+                "B": "Echocardiogram",
+                "C": "Stool examination",
+                "D": "Electroencephalogram"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-090",
+            "question": "What is the main purpose of administering prostaglandin E1 to a newborn with transposition of the great arteries?",
+            "options": {
+                "A": "To close the ductus arteriosus",
+                "B": "To maintain ductus arteriosus patency and allow blood mixing",
+                "C": "To stop pulmonary circulation",
+                "D": "To reduce the heart rate permanently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-091",
+            "question": "Prostaglandin E1 acts primarily as a:",
+            "options": {
+                "A": "Vasoconstrictor",
+                "B": "Vasodilator",
+                "C": "Diuretic",
+                "D": "Cardiac suppressant"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-092",
+            "question": "Maintaining the ductus arteriosus in transposition of the great arteries helps to:",
+            "options": {
+                "A": "Allow adequate blood mixing until corrective intervention",
+                "B": "Prevent all blood from entering the lungs",
+                "C": "Eliminate the need for surgery in every patient",
+                "D": "Stop blood flow into the aorta"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-093",
+            "question": "The corrective management of transposition of the great arteries involves:",
+            "options": {
+                "A": "Open-heart surgery",
+                "B": "Antibiotic therapy alone",
+                "C": "Fluid restriction only",
+                "D": "Long-term nutritional therapy alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-094",
+            "question": "Which surgical procedure is mentioned in the lecture for transposition of the great arteries?",
+            "options": {
+                "A": "Atrial switch",
+                "B": "Appendectomy",
+                "C": "Mitral valve replacement",
+                "D": "Coronary bypass"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-095",
+            "question": "A newborn presents with marked cyanosis shortly after delivery. Echocardiography confirms that the aorta arises from the right ventricle. Which defect is most likely?",
+            "options": {
+                "A": "Tetralogy of Fallot",
+                "B": "Transposition of the great arteries",
+                "C": "Hypoplastic left heart syndrome",
+                "D": "Tricuspid atresia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-096",
+            "question": "A newborn with transposition of the great arteries has inadequate blood mixing. Which medication may be administered to maintain the ductus arteriosus?",
+            "options": {
+                "A": "Prostaglandin E1",
+                "B": "Insulin",
+                "C": "Atropine",
+                "D": "Furosemide alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-097",
+            "question": "A baby with transposition of the great arteries has an associated VSD. What is the significance of this finding?",
+            "options": {
+                "A": "It prevents all circulation",
+                "B": "It may permit mixing between oxygenated and deoxygenated blood",
+                "C": "It causes the aorta to return to its normal position",
+                "D": "It eliminates cyanosis permanently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-098",
+            "question": "Which condition is most likely to cause cyanosis from birth due to parallel systemic and pulmonary circulations?",
+            "options": {
+                "A": "Transposition of the great arteries",
+                "B": "Isolated ASD",
+                "C": "Isolated PDA",
+                "D": "Uncomplicated VSD"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-099",
+            "question": "A child with congenital heart disease has oxygen saturation of 82%. Which interpretation is most appropriate according to the lecture's definition?",
+            "options": {
+                "A": "Normal oxygen saturation",
+                "B": "Cyanotic congenital heart disease is possible",
+                "C": "The child definitely has an acquired infection",
+                "D": "The child has no cardiac problem"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-100",
+            "question": "Which statement best differentiates cyanotic from acyanotic congenital heart defects?",
+            "options": {
+                "A": "Cyanotic defects involve right-to-left shunting and deoxygenated blood entering systemic circulation",
+                "B": "Acyanotic defects always cause severe cyanosis",
+                "C": "Cyanotic defects affect only the left atrium",
+                "D": "Acyanotic defects always involve absent ventricles"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-101",
+            "question": "Which of the following is an example of a defect involving four combined structural abnormalities?",
+            "options": {
+                "A": "Tetralogy of Fallot",
+                "B": "Tricuspid atresia",
+                "C": "Transposition of great arteries",
+                "D": "Hypoplastic left heart syndrome"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-102",
+            "question": "Which abnormality in Tetralogy of Fallot allows blood from both ventricles to enter the aorta?",
+            "options": {
+                "A": "Pulmonary stenosis",
+                "B": "Overriding aorta",
+                "C": "Right ventricular hypertrophy",
+                "D": "Tricuspid atresia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-103",
+            "question": "Which of the four abnormalities in Tetralogy of Fallot is responsible for the muscular enlargement of the right ventricle?",
+            "options": {
+                "A": "Ventricular septal defect",
+                "B": "Overriding aorta",
+                "C": "Pulmonary stenosis",
+                "D": "Right ventricular hypertrophy"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CHD-104",
+            "question": "A child has an abnormal opening between the ventricles. Which component of Tetralogy of Fallot does this represent?",
+            "options": {
+                "A": "Ventricular septal defect",
+                "B": "Overriding aorta",
+                "C": "Pulmonary stenosis",
+                "D": "Right ventricular hypertrophy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-105",
+            "question": "A child has narrowing of the pulmonary valve and outflow tract. Which Tetralogy of Fallot abnormality is present?",
+            "options": {
+                "A": "Overriding aorta",
+                "B": "Pulmonary stenosis",
+                "C": "Ventricular septal defect",
+                "D": "Right ventricular hypertrophy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-106",
+            "question": "A newborn has underdeveloped left-sided cardiac structures, a small left ventricle and hypoplasia of the aortic arch. Which condition is suspected?",
+            "options": {
+                "A": "Tricuspid atresia",
+                "B": "Hypoplastic left heart syndrome",
+                "C": "Tetralogy of Fallot",
+                "D": "Transposition of great arteries"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-107",
+            "question": "An infant presents with cyanosis, tachycardia, dyspnoea and poor feeding. Examination suggests that the tricuspid valve has failed to develop. What is the diagnosis?",
+            "options": {
+                "A": "Hypoplastic left heart syndrome",
+                "B": "Tricuspid atresia",
+                "C": "Tetralogy of Fallot",
+                "D": "Transposition of great arteries"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CHD-108",
+            "question": "A newborn has cyanosis, reduced cardiac output and signs of congestive heart failure. Which condition is most consistent with these findings?",
+            "options": {
+                "A": "Hypoplastic left heart syndrome",
+                "B": "Isolated ASD",
+                "C": "Isolated PDA",
+                "D": "Uncomplicated VSD"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-109",
+            "question": "A child with a cyanotic heart defect has developed clubbing of the fingers. This finding most strongly suggests:",
+            "options": {
+                "A": "Chronic hypoxaemia",
+                "B": "Acute hyperglycaemia",
+                "C": "Excessive oxygenation",
+                "D": "Normal cardiovascular function"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-110",
+            "question": "Which of the following conditions may present with mild cyanosis and decreased cardiac output?",
+            "options": {
+                "A": "Hypoplastic left heart syndrome",
+                "B": "Isolated ASD",
+                "C": "Isolated PDA",
+                "D": "Uncomplicated VSD"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-111",
+            "question": "Which finding is particularly characteristic of Tetralogy of Fallot rather than transposition of the great arteries?",
+            "options": {
+                "A": "Boot-shaped heart on chest X-ray",
+                "B": "Egg-on-a-string appearance",
+                "C": "Cyanosis from birth in every case",
+                "D": "Parallel circulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-112",
+            "question": "A baby with cyanotic congenital heart disease requires a medication to maintain ductal patency before surgery. Which medication should the nurse expect?",
+            "options": {
+                "A": "Prostaglandin E1",
+                "B": "Oral iron alone",
+                "C": "Vitamin C",
+                "D": "Antacid"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-113",
+            "question": "Why is surgical repair considered definitive treatment for severe Tetralogy of Fallot?",
+            "options": {
+                "A": "It corrects the underlying structural abnormalities",
+                "B": "It permanently increases red blood cell production",
+                "C": "It prevents all future respiratory infections",
+                "D": "It replaces the pulmonary circulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-114",
+            "question": "Which finding is most consistent with a tet spell rather than the usual stable presentation of Tetralogy of Fallot?",
+            "options": {
+                "A": "Sudden worsening cyanosis and agitation",
+                "B": "Gradual weight gain",
+                "C": "Improved oxygen saturation",
+                "D": "Reduced respiratory rate without symptoms"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-115",
+            "question": "A nurse observes an older child with Tetralogy of Fallot squatting after physical activity. Which explanation is correct?",
+            "options": {
+                "A": "The child is attempting to improve systemic vascular resistance and oxygenation",
+                "B": "The child is trying to reduce blood volume",
+                "C": "The child is preventing ventricular hypertrophy",
+                "D": "The child is attempting to close the VSD"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-116",
+            "question": "A baby with transposition of the great arteries is not receiving adequate mixing of blood. Which associated defect could help permit mixing?",
+            "options": {
+                "A": "ASD",
+                "B": "Pulmonary stenosis alone",
+                "C": "Right ventricular hypertrophy",
+                "D": "Aortic narrowing alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-117",
+            "question": "Which investigation is particularly useful in confirming transposition of the great arteries?",
+            "options": {
+                "A": "Echocardiography",
+                "B": "Stool microscopy",
+                "C": "Blood glucose testing",
+                "D": "Abdominal ultrasound"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-118",
+            "question": "The egg-on-a-string appearance is associated with which congenital heart defect?",
+            "options": {
+                "A": "Transposition of the great arteries",
+                "B": "Tetralogy of Fallot",
+                "C": "Tricuspid atresia",
+                "D": "Hypoplastic left heart syndrome"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-119",
+            "question": "A newborn with transposition of the great arteries develops heart failure within the first few weeks. This is:",
+            "options": {
+                "A": "Consistent with a possible clinical manifestation of the defect",
+                "B": "Proof of an acquired kidney disease",
+                "C": "Unrelated to the heart defect",
+                "D": "Evidence of normal circulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-120",
+            "question": "Which of the following statements about univentricular heart is correct?",
+            "options": {
+                "A": "It describes congenital malformations with one predominantly functional ventricle",
+                "B": "It means the heart has no atria",
+                "C": "It always involves four fully developed ventricles",
+                "D": "It is an acquired inflammatory disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-121",
+            "question": "A child with a cyanotic congenital heart defect has poor feeding and failure to thrive. These findings are most likely related to:",
+            "options": {
+                "A": "Increased cardiopulmonary workload and inadequate oxygenation",
+                "B": "Excessive energy storage",
+                "C": "Increased intestinal absorption",
+                "D": "Excessive oxygen supply"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-122",
+            "question": "Which of the following is a common clinical feature shared by several cyanotic congenital heart defects?",
+            "options": {
+                "A": "Cyanosis",
+                "B": "Excessive weight gain",
+                "C": "Persistent hyperglycaemia",
+                "D": "Skin depigmentation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-123",
+            "question": "A nurse explains that the left side of the normal heart has higher pressure than the right. This pressure difference helps explain why:",
+            "options": {
+                "A": "Left-to-right shunting may occur in some defects",
+                "B": "All blood flows from the aorta to the vena cava",
+                "C": "The pulmonary artery carries oxygenated blood",
+                "D": "The right ventricle normally pumps at a higher pressure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-124",
+            "question": "A child has chronic hypoxaemia caused by a cyanotic congenital heart defect. Which blood change may develop as compensation?",
+            "options": {
+                "A": "Erythrocytosis",
+                "B": "Thrombocytopenia in every case",
+                "C": "Reduced red blood cell production",
+                "D": "Complete absence of haemoglobin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-125",
+            "question": "Which clinical finding in Tetralogy of Fallot may be triggered by exertion and lead to a medical emergency?",
+            "options": {
+                "A": "Tet spell",
+                "B": "Mild constipation",
+                "C": "Increased appetite",
+                "D": "Temporary hair loss"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-126",
+            "question": "Which combination of clinical and diagnostic findings most strongly suggests Tetralogy of Fallot?",
+            "options": {
+                "A": "Cyanosis, systolic murmur and boot-shaped heart",
+                "B": "Cyanosis, egg-on-a-string heart and parallel circulation",
+                "C": "Oedema, ascites and enlarged liver only",
+                "D": "Fever, cough and wheezing only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-127",
+            "question": "A child with Tetralogy of Fallot experiences repeated episodes of severe hypoxaemia. Which serious outcome may occur if the episodes remain untreated?",
+            "options": {
+                "A": "Seizures and death",
+                "B": "Permanent improvement in oxygenation",
+                "C": "Increased growth rate",
+                "D": "Spontaneous closure of the VSD"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-128",
+            "question": "Which condition is associated with a failure of the tricuspid valve to develop?",
+            "options": {
+                "A": "Tricuspid atresia",
+                "B": "Hypoplastic left heart syndrome",
+                "C": "Transposition of great arteries",
+                "D": "Tetralogy of Fallot"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-129",
+            "question": "Which congenital heart defect involves underdevelopment of the left ventricle and ascending aorta?",
+            "options": {
+                "A": "Hypoplastic left heart syndrome",
+                "B": "Tricuspid atresia",
+                "C": "Tetralogy of Fallot",
+                "D": "Transposition of great arteries"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-130",
+            "question": "A newborn with transposition of the great arteries is given prostaglandin E1. The nurse understands that the immediate aim is to:",
+            "options": {
+                "A": "Keep the ductus arteriosus open",
+                "B": "Close the VSD",
+                "C": "Stop blood from entering the lungs",
+                "D": "Reduce haemoglobin concentration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-131",
+            "question": "A nurse assesses a child with suspected Tetralogy of Fallot. Which cardiac sound finding would support the diagnosis?",
+            "options": {
+                "A": "Typical systolic murmur at the left upper sternal border",
+                "B": "Diastolic murmur at the abdominal region only",
+                "C": "Complete absence of all heart sounds",
+                "D": "Murmur heard only over the lower limbs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-132",
+            "question": "Which of the following best explains why children with Tetralogy of Fallot may have poor weight gain?",
+            "options": {
+                "A": "Feeding difficulties and increased energy requirements",
+                "B": "Excessive nutritional absorption",
+                "C": "Increased oxygen supply to tissues",
+                "D": "Reduced cardiac workload"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-133",
+            "question": "A baby has severe cyanosis, tachycardia and dyspnoea. Echocardiography reveals an absent opening between the right atrium and right ventricle. Which diagnosis is most likely?",
+            "options": {
+                "A": "Tricuspid atresia",
+                "B": "Tetralogy of Fallot",
+                "C": "Transposition of great arteries",
+                "D": "Hypoplastic left heart syndrome"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-134",
+            "question": "A child has a functional single ventricle and presents with hypoxaemia, dyspnoea and failure to thrive. Which broad category best describes the condition?",
+            "options": {
+                "A": "Univentricular heart",
+                "B": "Isolated ASD",
+                "C": "Isolated PDA",
+                "D": "Acquired valvular disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-135",
+            "question": "Which of the following is the most appropriate interpretation of the term 'cyanosis'?",
+            "options": {
+                "A": "Bluish discoloration of the skin and mucous membranes associated with increased deoxygenated haemoglobin",
+                "B": "Yellow discoloration caused by bilirubin",
+                "C": "Redness caused by increased blood flow",
+                "D": "Pallor caused by reduced skin pigmentation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-136",
+            "question": "Which congenital defect is associated with an aorta arising from the right ventricle and pulmonary artery arising from the left ventricle?",
+            "options": {
+                "A": "Transposition of the great arteries",
+                "B": "Tetralogy of Fallot",
+                "C": "Tricuspid atresia",
+                "D": "Hypoplastic left heart syndrome"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-137",
+            "question": "A nurse is teaching parents about their infant's Tetralogy of Fallot. Which explanation correctly describes the four abnormalities?",
+            "options": {
+                "A": "Pulmonary stenosis, VSD, overriding aorta and right ventricular hypertrophy",
+                "B": "ASD, PDA, mitral stenosis and left ventricular hypertrophy",
+                "C": "Tricuspid atresia, VSD, aortic atresia and pulmonary hypertension",
+                "D": "Aortic stenosis, ASD, PDA and left ventricular hypertrophy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-138",
+            "question": "A newborn has a severe congenital heart defect and requires adequate pulmonary blood flow until surgery. Prostaglandin therapy may help by:",
+            "options": {
+                "A": "Maintaining ductus arteriosus patency",
+                "B": "Permanently correcting the ventricular septum",
+                "C": "Stopping the circulation to the lungs",
+                "D": "Replacing the aortic valve"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-139",
+            "question": "Which statement correctly compares Tetralogy of Fallot and transposition of the great arteries?",
+            "options": {
+                "A": "Tetralogy of Fallot has four structural abnormalities, while transposition involves abnormal origins of the great arteries",
+                "B": "Both conditions involve only an absent tricuspid valve",
+                "C": "Transposition has four defects, while Tetralogy involves parallel circulation",
+                "D": "Both are always acyanotic"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CHD-140",
+            "question": "A newborn presents with cyanosis, and echocardiography confirms abnormal origins of the aorta and pulmonary artery. The nurse anticipates that treatment may include prostaglandin E1 followed by:",
+            "options": {
+                "A": "Corrective cardiac surgery",
+                "B": "Antibiotics as definitive treatment",
+                "C": "Fluid restriction alone",
+                "D": "Nutritional therapy only"
+            },
+            "answer": "A"
+        }
+    ]
+}

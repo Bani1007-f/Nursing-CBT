@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Asphyxia neonatorum",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "AN-001",
+            "question": "Failure to spontaneously initiate and maintain respiration at birth is known as:",
+            "options": {
+                "A": "Neonatal sepsis",
+                "B": "Asphyxia neonatorum",
+                "C": "Transient tachypnea",
+                "D": "Respiratory distress syndrome"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AN-002",
+            "question": "Asphyxia neonatorum occurs when the newborn is deprived of:",
+            "options": {
+                "A": "Glucose",
+                "B": "Calcium",
+                "C": "Oxygen",
+                "D": "Iron"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AN-003",
+            "question": "Asphyxia results in decreased oxygen delivery, which is medically described as:",
+            "options": {
+                "A": "Hyperglycaemia",
+                "B": "Hypoxia",
+                "C": "Hyperthermia",
+                "D": "Hypervolaemia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AN-004",
+            "question": "Which of the following is a manifestation of asphyxia neonatorum?",
+            "options": {
+                "A": "High Apgar score",
+                "B": "Metabolic alkalosis",
+                "C": "Low Apgar score",
+                "D": "Increased muscle tone"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AN-005",
+            "question": "Asphyxia neonatorum is often a continuation of:",
+            "options": {
+                "A": "Antepartum or intrapartum events",
+                "B": "Postnatal feeding problems",
+                "C": "Childhood infections",
+                "D": "Maternal lactation problems"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-006",
+            "question": "Which of the following is NOT a basic requirement for initiation and maintenance of respiration?",
+            "options": {
+                "A": "Clear airway",
+                "B": "Adequate alveolar area",
+                "C": "Sufficient pulmonary perfusion",
+                "D": "Excessive pulmonary fluid"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "AN-007",
+            "question": "The presence of surfactant is important because it helps maintain:",
+            "options": {
+                "A": "Expanded alveoli",
+                "B": "Increased blood glucose",
+                "C": "Reduced heart rate",
+                "D": "Increased intracranial pressure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-008",
+            "question": "Which system must be functioning adequately for normal respiration to occur?",
+            "options": {
+                "A": "Gastrointestinal and renal systems",
+                "B": "Neurological and respiratory systems",
+                "C": "Endocrine and reproductive systems",
+                "D": "Musculoskeletal and digestive systems"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AN-009",
+            "question": "Which of the following is a cause of asphyxia related to placental problems?",
+            "options": {
+                "A": "Placental insufficiency",
+                "B": "Maternal breastfeeding",
+                "C": "Neonatal hypoglycaemia",
+                "D": "Excessive fetal growth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-010",
+            "question": "Premature separation of the placenta can cause asphyxia by reducing:",
+            "options": {
+                "A": "Fetal oxygen supply",
+                "B": "Maternal appetite",
+                "C": "Neonatal temperature",
+                "D": "Fetal urine production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-011",
+            "question": "Compression of the umbilical cord can result in:",
+            "options": {
+                "A": "Increased fetal oxygen delivery",
+                "B": "Reduced oxygen delivery to the fetus",
+                "C": "Increased surfactant production",
+                "D": "Increased fetal glucose storage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AN-012",
+            "question": "Which medication administered to the mother may depress the newborn's respiratory centre?",
+            "options": {
+                "A": "Morphine",
+                "B": "Vitamin K",
+                "C": "Folic acid",
+                "D": "Iron supplement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-013",
+            "question": "Which of the following medications is also mentioned as a possible contributor to neonatal asphyxia?",
+            "options": {
+                "A": "Pethidine",
+                "B": "Paracetamol",
+                "C": "Amoxicillin",
+                "D": "Folic acid"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-014",
+            "question": "Birth trauma may cause asphyxia through increased intracranial tension, resulting in:",
+            "options": {
+                "A": "Cerebral oedema and congestion",
+                "B": "Increased lung expansion",
+                "C": "Increased blood glucose",
+                "D": "Improved cerebral perfusion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-015",
+            "question": "Which of the following is a postnatal cause of asphyxia?",
+            "options": {
+                "A": "Maternal hypertension",
+                "B": "Placenta previa",
+                "C": "Neonatal pulmonary abnormality",
+                "D": "Maternal anaemia"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AN-016",
+            "question": "The pathophysiology of asphyxia involves hypoxia, hypercapnia and:",
+            "options": {
+                "A": "Metabolic acidosis",
+                "B": "Metabolic alkalosis",
+                "C": "Respiratory alkalosis",
+                "D": "Hypoglycaemia alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-017",
+            "question": "During the initial compensatory response to asphyxia, the newborn develops:",
+            "options": {
+                "A": "Tachycardia and vasoconstriction",
+                "B": "Bradycardia and vasodilation",
+                "C": "Hypotension and hypothermia",
+                "D": "Apnoea and immediate cardiac arrest"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-018",
+            "question": "The initial compensatory mechanisms in asphyxia help direct oxygen towards the:",
+            "options": {
+                "A": "Less important peripheral tissues",
+                "B": "Vital organs",
+                "C": "Skin and muscles only",
+                "D": "Gastrointestinal tract only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AN-019",
+            "question": "When compensatory mechanisms fail, which condition may develop?",
+            "options": {
+                "A": "Hypotension",
+                "B": "Hypertension",
+                "C": "Hyperactivity",
+                "D": "Hyperthermia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-020",
+            "question": "Which sequence best describes the progression of untreated asphyxia?",
+            "options": {
+                "A": "Tachycardia, hypertension, hyperactivity",
+                "B": "Hypotension, bradycardia, cardiopulmonary arrest",
+                "C": "Hyperglycaemia, tachypnoea, recovery",
+                "D": "Increased oxygenation, cyanosis, recovery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AN-021",
+            "question": "According to the notes, an Apgar score between 7 and 10 indicates:",
+            "options": {
+                "A": "Severe asphyxia",
+                "B": "Mild asphyxia",
+                "C": "No asphyxia",
+                "D": "Moderate asphyxia"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AN-022",
+            "question": "An Apgar score between 5 and 6 indicates:",
+            "options": {
+                "A": "No asphyxia",
+                "B": "Mild asphyxia",
+                "C": "Severe asphyxia",
+                "D": "Normal respiratory function"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AN-023",
+            "question": "An Apgar score below 5 indicates:",
+            "options": {
+                "A": "Mild asphyxia",
+                "B": "No asphyxia",
+                "C": "Severe asphyxia",
+                "D": "Normal adaptation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AN-024",
+            "question": "The Apgar score should be determined at:",
+            "options": {
+                "A": "Birth and 30 minutes",
+                "B": "1 and 5 minutes",
+                "C": "5 and 10 hours",
+                "D": "12 and 24 hours"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AN-025",
+            "question": "According to the notes, an Apgar score below which value at either assessment indicates the need for resuscitation?",
+            "options": {
+                "A": "5",
+                "B": "6",
+                "C": "7",
+                "D": "10"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AN-026",
+            "question": "Which of the following should be assessed immediately after birth?",
+            "options": {
+                "A": "Colour, breathing, heart rate and temperature",
+                "B": "Appetite, stool and urine output",
+                "C": "Head circumference and length only",
+                "D": "Maternal blood pressure only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-027",
+            "question": "Which respiratory sign should alert the nurse to possible neonatal asphyxia?",
+            "options": {
+                "A": "Regular breathing",
+                "B": "Gasping respirations",
+                "C": "Normal crying",
+                "D": "Pink tongue"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AN-028",
+            "question": "Which of the following is included in the perinatal risk factors reviewed during assessment?",
+            "options": {
+                "A": "Trauma",
+                "B": "Normal breastfeeding",
+                "C": "Maternal bonding",
+                "D": "Normal birth weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-029",
+            "question": "The essential equipment for neonatal resuscitation includes:",
+            "options": {
+                "A": "Suction apparatus and oxygen source",
+                "B": "Feeding bottle and weighing scale",
+                "C": "Phototherapy unit and incubator only",
+                "D": "Thermometer and stethoscope only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-030",
+            "question": "In the ABCDs of newborn resuscitation, the letters represent:",
+            "options": {
+                "A": "Airway, breathing, circulation and drugs",
+                "B": "Assessment, blood pressure, circulation and delivery",
+                "C": "Airway, blood glucose, cardiac rate and diet",
+                "D": "Assessment, breathing, colour and drugs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-031",
+            "question": "A newborn is delivered following a prolonged and difficult labour. The baby is gasping and has a low Apgar score. Which condition should the nurse suspect?",
+            "options": {
+                "A": "Neonatal asphyxia",
+                "B": "Macrosomia",
+                "C": "TTN only",
+                "D": "Physiological jaundice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-032",
+            "question": "Immediately after birth, a newborn is pale and has difficulty breathing. What should the nurse assess next as part of the immediate assessment?",
+            "options": {
+                "A": "Heart rate",
+                "B": "Maternal appetite",
+                "C": "Mother's urine output",
+                "D": "Infant's feeding preference"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-033",
+            "question": "A newborn has an Apgar score of 5 at the first assessment. According to the notes, this indicates:",
+            "options": {
+                "A": "No asphyxia",
+                "B": "Mild asphyxia",
+                "C": "Severe asphyxia",
+                "D": "Normal adaptation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AN-034",
+            "question": "A newborn develops tachycardia and vasoconstriction following inadequate oxygen delivery. These changes represent:",
+            "options": {
+                "A": "Initial compensatory mechanisms",
+                "B": "Signs of complete recovery",
+                "C": "Late neurological complications",
+                "D": "Normal feeding adaptation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-035",
+            "question": "A mother with severe anaemia gives birth to a newborn who develops signs of oxygen deprivation. Which maternal condition may have contributed to the problem?",
+            "options": {
+                "A": "Maternal hypoxia",
+                "B": "Maternal obesity",
+                "C": "Maternal constipation",
+                "D": "Maternal dehydration alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-036",
+            "question": "During resuscitation, the nurse dries the newborn with a warm towel and places the baby under a radiant warmer. The main purpose is to:",
+            "options": {
+                "A": "Prevent rapid heat loss",
+                "B": "Increase blood glucose directly",
+                "C": "Prevent jaundice",
+                "D": "Reduce pulmonary perfusion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-037",
+            "question": "A newborn fails to respond to drying and stimulation. What should the nurse anticipate?",
+            "options": {
+                "A": "Active resuscitation",
+                "B": "Immediate oral feeding",
+                "C": "Routine discharge",
+                "D": "Delayed assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-038",
+            "question": "A newborn has been successfully resuscitated. Which nursing action is most appropriate?",
+            "options": {
+                "A": "Stop monitoring once breathing starts",
+                "B": "Continue observing vital signs and oxygen saturation",
+                "C": "Immediately begin unrestricted oral feeding",
+                "D": "Avoid checking blood glucose"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AN-039",
+            "question": "Following resuscitation, a newborn develops hypoglycaemia. Why is this concerning?",
+            "options": {
+                "A": "It can further stress the newborn",
+                "B": "It prevents all respiratory movements",
+                "C": "It causes immediate weight gain",
+                "D": "It increases surfactant production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AN-040",
+            "question": "Parents become distressed while their newborn undergoes resuscitation. Which nursing action is most appropriate?",
+            "options": {
+                "A": "Avoid discussing the procedures",
+                "B": "Explain the procedures and provide emotional support",
+                "C": "Prevent the parents from receiving updates",
+                "D": "Tell them to wait until discharge for information"
+            },
+            "answer": "B"
+        }
+    ]
+}

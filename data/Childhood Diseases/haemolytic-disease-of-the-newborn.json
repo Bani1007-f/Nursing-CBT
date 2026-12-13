@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Haemolytic disease of the newborn",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "HDOTN-001",
+            "question": "Haemolytic disease of the newborn occurs when there is increased destruction of the newborn's:",
+            "options": {
+                "A": "White blood cells",
+                "B": "Red blood cells",
+                "C": "Platelets",
+                "D": "Plasma proteins"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HDOTN-002",
+            "question": "Which of the following is a major cause of haemolytic disease of the newborn?",
+            "options": {
+                "A": "Rhesus isoimmunization",
+                "B": "Maternal hypertension",
+                "C": "Prolonged labour",
+                "D": "Caesarean birth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-003",
+            "question": "Another cause of haemolytic disease of the newborn is:",
+            "options": {
+                "A": "ABO incompatibility",
+                "B": "Maternal obesity",
+                "C": "Fetal macrosomia",
+                "D": "Maternal asthma"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-004",
+            "question": "Rhesus isoimmunization is associated with incompatibility between:",
+            "options": {
+                "A": "Maternal and fetal Rh blood groups",
+                "B": "Maternal and fetal body temperatures",
+                "C": "Maternal and fetal glucose levels",
+                "D": "Maternal and fetal respiratory rates"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-005",
+            "question": "Which of the following is a manifestation of haemolytic disease?",
+            "options": {
+                "A": "Yellow discoloration of the skin",
+                "B": "Blue discoloration of the nails only",
+                "C": "Excessive weight gain",
+                "D": "Increased muscle tone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-006",
+            "question": "Yellow discoloration may be observed in the newborn's:",
+            "options": {
+                "A": "Conjunctiva, mouth and skin",
+                "B": "Hair and nails only",
+                "C": "Palms only",
+                "D": "Umbilical cord only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-007",
+            "question": "Which blood parameter may be reduced in haemolytic disease?",
+            "options": {
+                "A": "PCV",
+                "B": "Sodium",
+                "C": "Calcium",
+                "D": "Platelet count only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-008",
+            "question": "Which of the following may accompany haemolytic disease?",
+            "options": {
+                "A": "Fast breathing",
+                "B": "Slow hair growth",
+                "C": "Excessive urination",
+                "D": "Increased appetite"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-009",
+            "question": "A newborn with haemolytic disease may appear:",
+            "options": {
+                "A": "Pale",
+                "B": "Ruddy and excessively flushed only",
+                "C": "Green",
+                "D": "Completely normal in all cases"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-010",
+            "question": "Lethargy in a newborn with haemolytic disease is:",
+            "options": {
+                "A": "A possible manifestation",
+                "B": "A sign of normal adaptation",
+                "C": "A sign of macrosomia only",
+                "D": "Unrelated to the condition"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-011",
+            "question": "At the booking visit, the nurse should determine the mother's:",
+            "options": {
+                "A": "Blood group and Rhesus factor",
+                "B": "Height and eye colour only",
+                "C": "Dietary preference only",
+                "D": "Respiratory rate only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-012",
+            "question": "If the mother is Rh-negative, which test is mentioned in the notes to detect Rh-positive antibodies?",
+            "options": {
+                "A": "Coombs' test",
+                "B": "Mantoux test",
+                "C": "Widal test",
+                "D": "Blood glucose test"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-013",
+            "question": "Anti-D immunoglobulin is mentioned for administration at:",
+            "options": {
+                "A": "12 and 16 weeks",
+                "B": "20 and 24 weeks",
+                "C": "28 and 34 weeks",
+                "D": "36 and 40 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "HDOTN-014",
+            "question": "The dose of Anti-D immunoglobulin listed in the notes at 28 and 34 weeks is:",
+            "options": {
+                "A": "50 IU",
+                "B": "100 IU",
+                "C": "500 IU",
+                "D": "1000 IU"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "HDOTN-015",
+            "question": "After birth, Anti-D immunoglobulin should be administered within:",
+            "options": {
+                "A": "12 hours",
+                "B": "24 hours",
+                "C": "72 hours",
+                "D": "7 days"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "HDOTN-016",
+            "question": "Severe haemolytic disease may require:",
+            "options": {
+                "A": "Admission",
+                "B": "Immediate discharge",
+                "C": "No monitoring",
+                "D": "Routine home care only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-017",
+            "question": "Which parameter should be monitored in a newborn with haemolytic disease?",
+            "options": {
+                "A": "Level of anaemia",
+                "B": "Hair growth",
+                "C": "Head circumference only",
+                "D": "Maternal pulse rate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-018",
+            "question": "Which supportive intervention is included in the management of haemolytic disease?",
+            "options": {
+                "A": "Hydration",
+                "B": "Fluid restriction in every case",
+                "C": "Increased physical activity",
+                "D": "Delayed assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-019",
+            "question": "Phototherapy is used in haemolytic disease to treat:",
+            "options": {
+                "A": "Jaundice",
+                "B": "Anaemia",
+                "C": "Hypothermia",
+                "D": "Hypoglycaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-020",
+            "question": "Which intervention may be required in severe haemolytic disease?",
+            "options": {
+                "A": "Exchange blood transfusion",
+                "B": "Gavage feeding only",
+                "C": "Kangaroo care alone",
+                "D": "Routine immunization"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-021",
+            "question": "Which of the following is a complication of haemolytic disease?",
+            "options": {
+                "A": "Jaundice",
+                "B": "Macrosomia",
+                "C": "TTN",
+                "D": "IUGR"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-022",
+            "question": "Haemolytic disease may lead to:",
+            "options": {
+                "A": "Anaemia",
+                "B": "Polycythaemia in every case",
+                "C": "Increased PCV",
+                "D": "Increased platelet production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-023",
+            "question": "Severe haemolytic disease may cause:",
+            "options": {
+                "A": "Brain damage",
+                "B": "Improved neurological development",
+                "C": "Increased birth weight",
+                "D": "Increased lung fluid clearance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-024",
+            "question": "Which of the following is a possible outcome of severe haemolytic disease?",
+            "options": {
+                "A": "Death",
+                "B": "Improved immunity",
+                "C": "Permanent protection against jaundice",
+                "D": "Increased oxygen storage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-025",
+            "question": "The destruction of red blood cells can contribute to:",
+            "options": {
+                "A": "Anaemia",
+                "B": "Increased haemoglobin",
+                "C": "Increased PCV",
+                "D": "Increased red cell survival"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-026",
+            "question": "ABO incompatibility is associated with differences in:",
+            "options": {
+                "A": "ABO blood groups",
+                "B": "Respiratory rates",
+                "C": "Body weights",
+                "D": "Maternal ages"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-027",
+            "question": "Which of the following should be assessed in a newborn suspected of haemolytic disease?",
+            "options": {
+                "A": "Skin and conjunctival colour",
+                "B": "Hair texture",
+                "C": "Nail length",
+                "D": "Feeding preference only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-028",
+            "question": "A low PCV in a newborn with jaundice may suggest:",
+            "options": {
+                "A": "Anaemia associated with haemolysis",
+                "B": "Normal blood volume",
+                "C": "Macrosomia",
+                "D": "TTN"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-029",
+            "question": "The purpose of determining maternal Rh status during antenatal booking is to:",
+            "options": {
+                "A": "Identify the risk of Rh incompatibility",
+                "B": "Determine fetal sex",
+                "C": "Predict the newborn's birth weight",
+                "D": "Diagnose TTN"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-030",
+            "question": "Which treatment is specifically directed at severe jaundice in haemolytic disease?",
+            "options": {
+                "A": "Phototherapy",
+                "B": "Antibiotic therapy alone",
+                "C": "Oxygen therapy alone",
+                "D": "Oral rehydration therapy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-031",
+            "question": "A newborn develops yellow discoloration of the skin and conjunctiva, with a low PCV. Which condition should the nurse suspect?",
+            "options": {
+                "A": "Haemolytic disease of the newborn",
+                "B": "TTN",
+                "C": "Macrosomia",
+                "D": "IUGR"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-032",
+            "question": "A pregnant woman is found to be Rh-negative during antenatal booking. What should the nurse ensure is considered?",
+            "options": {
+                "A": "Assessment for Rh-positive antibodies",
+                "B": "Assessment for fetal macrosomia only",
+                "C": "Immediate neonatal phototherapy",
+                "D": "Routine treatment for TTN"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-033",
+            "question": "A newborn develops severe jaundice associated with haemolytic disease. Which treatment may be required?",
+            "options": {
+                "A": "Phototherapy",
+                "B": "Gavage feeding only",
+                "C": "Fluid restriction",
+                "D": "Immediate discharge"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-034",
+            "question": "A newborn with haemolytic disease has severe anaemia. Which intervention may be considered?",
+            "options": {
+                "A": "Exchange blood transfusion",
+                "B": "Routine vitamin A supplementation",
+                "C": "Oral rehydration solution",
+                "D": "Chest physiotherapy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-035",
+            "question": "A mother is Rh-negative. The notes recommend Anti-D immunoglobulin during pregnancy at which gestational weeks?",
+            "options": {
+                "A": "10 and 12 weeks",
+                "B": "16 and 20 weeks",
+                "C": "28 and 34 weeks",
+                "D": "38 and 40 weeks"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "HDOTN-036",
+            "question": "A newborn is delivered by an Rh-negative mother. According to the notes, Anti-D should be administered within what period after birth?",
+            "options": {
+                "A": "24 hours",
+                "B": "48 hours",
+                "C": "72 hours",
+                "D": "14 days"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "HDOTN-037",
+            "question": "A newborn with haemolytic disease becomes pale and lethargic. Which problem should the nurse assess for?",
+            "options": {
+                "A": "Anaemia",
+                "B": "Macrosomia",
+                "C": "Excessive lung fluid",
+                "D": "Normal adaptation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-038",
+            "question": "A nurse is caring for a newborn with haemolytic disease. Which parameter is particularly important to monitor?",
+            "options": {
+                "A": "Level of anaemia",
+                "B": "Hair length",
+                "C": "Maternal weight",
+                "D": "Infant's eye colour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-039",
+            "question": "A newborn with haemolytic disease develops signs of brain damage. This is best recognized as:",
+            "options": {
+                "A": "A complication of the condition",
+                "B": "A normal finding",
+                "C": "A predisposing factor for TTN",
+                "D": "A feature of macrosomia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HDOTN-040",
+            "question": "A mother asks why her newborn is receiving phototherapy. What is the most appropriate explanation?",
+            "options": {
+                "A": "It is being used to treat the newborn's jaundice",
+                "B": "It increases the newborn's birth weight",
+                "C": "It treats respiratory distress",
+                "D": "It prevents all forms of anaemia"
+            },
+            "answer": "A"
+        }
+    ]
+}

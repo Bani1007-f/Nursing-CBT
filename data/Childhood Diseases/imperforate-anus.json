@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Imperforate Anus",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "IA-001",
+            "question": "Imperforate anus is best described as:",
+            "options": {
+                "A": "Congenital absence or abnormal formation of the anal opening",
+                "B": "Inflammation of the anus",
+                "C": "Excessive stool production",
+                "D": "Infection of the rectum"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-002",
+            "question": "Another name for imperforate anus is:",
+            "options": {
+                "A": "Anal atresia",
+                "B": "Hydrocolpos",
+                "C": "Omphalitis",
+                "D": "Hirschsprung disease in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-003",
+            "question": "Imperforate anus develops due to:",
+            "options": {
+                "A": "Abnormal embryological development of anorectal structures",
+                "B": "Bacterial infection after birth",
+                "C": "Poor breastfeeding",
+                "D": "Excessive maternal calcium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-004",
+            "question": "A major clinical manifestation of imperforate anus is:",
+            "options": {
+                "A": "Absence of a normal anal opening",
+                "B": "Excessive urination",
+                "C": "Jaundice",
+                "D": "Nasal flaring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-005",
+            "question": "Meconium is best described as:",
+            "options": {
+                "A": "The first stool passed by a newborn",
+                "B": "The first urine passed by a newborn",
+                "C": "A type of neonatal infection",
+                "D": "A respiratory secretion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-006",
+            "question": "Failure to pass meconium may indicate:",
+            "options": {
+                "A": "Intestinal obstruction or anorectal abnormality",
+                "B": "Normal hearing",
+                "C": "Physiological breathing",
+                "D": "Normal skin adaptation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-007",
+            "question": "A fistula is:",
+            "options": {
+                "A": "An abnormal passage connecting two body structures",
+                "B": "A normal intestinal opening",
+                "C": "A type of blood cell",
+                "D": "A surgical dressing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-008",
+            "question": "In male babies with anorectal malformations, a fistula may connect the rectum to the:",
+            "options": {
+                "A": "Urethra",
+                "B": "Lung",
+                "C": "Stomach",
+                "D": "Heart"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-009",
+            "question": "Which congenital association includes anal atresia?",
+            "options": {
+                "A": "VACTERL",
+                "B": "Down syndrome only",
+                "C": "Turner syndrome only",
+                "D": "Marfan syndrome"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-010",
+            "question": "In VACTERL, the letter V represents:",
+            "options": {
+                "A": "Vertebral abnormalities",
+                "B": "Vascular obstruction",
+                "C": "Vaginal abnormalities",
+                "D": "Visual impairment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-011",
+            "question": "Which of the following is a possible complication of untreated imperforate anus?",
+            "options": {
+                "A": "Intestinal obstruction",
+                "B": "Cataract",
+                "C": "Hypoglycaemia in every case",
+                "D": "Epispadias"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-012",
+            "question": "Which imaging investigation helps assess the level of the rectal pouch?",
+            "options": {
+                "A": "Cross-table lateral radiograph",
+                "B": "Chest X-ray only",
+                "C": "Skull X-ray",
+                "D": "Dental X-ray"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-013",
+            "question": "The main purpose of a colostomy is to:",
+            "options": {
+                "A": "Divert faeces through an abdominal opening",
+                "B": "Increase urine production",
+                "C": "Improve oxygenation",
+                "D": "Drain cerebrospinal fluid"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-014",
+            "question": "Anorectoplasty is a surgical procedure used to:",
+            "options": {
+                "A": "Reconstruct the anal opening",
+                "B": "Remove the kidneys",
+                "C": "Repair the urethra",
+                "D": "Remove the spleen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-015",
+            "question": "Which of the following is an important preoperative nursing intervention?",
+            "options": {
+                "A": "Maintain prescribed nil-by-mouth status",
+                "B": "Give solid food",
+                "C": "Administer rectal suppositories",
+                "D": "Encourage oral feeding against instructions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-016",
+            "question": "Why may a nasogastric tube be inserted in a baby with intestinal obstruction?",
+            "options": {
+                "A": "To decompress the stomach and reduce vomiting",
+                "B": "To improve hearing",
+                "C": "To administer oxygen",
+                "D": "To measure blood pressure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-017",
+            "question": "Which of the following should be avoided when imperforate anus is suspected?",
+            "options": {
+                "A": "Inserting a rectal thermometer",
+                "B": "Monitoring vital signs",
+                "C": "Inspecting the perineum",
+                "D": "Measuring abdominal girth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-018",
+            "question": "A baby with imperforate anus may pass meconium through an abnormal opening called a:",
+            "options": {
+                "A": "Fistula",
+                "B": "Fontanelle",
+                "C": "Meatus",
+                "D": "Suture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-019",
+            "question": "Which organ should be assessed for associated congenital abnormalities in a baby with imperforate anus?",
+            "options": {
+                "A": "Kidneys",
+                "B": "Hair follicles",
+                "C": "Teeth only",
+                "D": "Sweat glands"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-020",
+            "question": "Which investigation is useful for detecting associated cardiac abnormalities?",
+            "options": {
+                "A": "Echocardiography",
+                "B": "Stool microscopy",
+                "C": "Urinalysis only",
+                "D": "Skin biopsy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-021",
+            "question": "Which of the following may develop from untreated intestinal obstruction?",
+            "options": {
+                "A": "Intestinal perforation",
+                "B": "Improved digestion",
+                "C": "Increased appetite",
+                "D": "Normal stool passage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-022",
+            "question": "Peritonitis refers to inflammation of the:",
+            "options": {
+                "A": "Peritoneum",
+                "B": "Meninges",
+                "C": "Skin",
+                "D": "Pleura"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-023",
+            "question": "Which laboratory parameter is particularly important when assessing dehydration?",
+            "options": {
+                "A": "Serum sodium",
+                "B": "Eye colour",
+                "C": "Head circumference",
+                "D": "Skin pigmentation alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-024",
+            "question": "A temporary colostomy may be required in:",
+            "options": {
+                "A": "Complex anorectal malformations",
+                "B": "Every newborn",
+                "C": "Mild neonatal jaundice",
+                "D": "Hypospadias"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-025",
+            "question": "Which assessment is most important immediately after birth when imperforate anus is suspected?",
+            "options": {
+                "A": "Inspection of the perineum",
+                "B": "Hearing screening only",
+                "C": "Visual acuity",
+                "D": "Dental examination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-026",
+            "question": "Which symptom may suggest intestinal obstruction?",
+            "options": {
+                "A": "Bilious vomiting",
+                "B": "Normal crying",
+                "C": "Normal sneezing",
+                "D": "Normal rooting reflex"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-027",
+            "question": "Which of the following is a long-term complication of anorectal malformation?",
+            "options": {
+                "A": "Faecal incontinence",
+                "B": "Increased birth weight",
+                "C": "Neonatal hypoglycaemia in every case",
+                "D": "Epispadias in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-028",
+            "question": "The rectum is part of the:",
+            "options": {
+                "A": "Large intestine",
+                "B": "Respiratory tract",
+                "C": "Urinary tract",
+                "D": "Cardiovascular system"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-029",
+            "question": "Which specialist is involved in surgical correction of imperforate anus?",
+            "options": {
+                "A": "Paediatric surgeon",
+                "B": "Dermatologist",
+                "C": "Ophthalmologist",
+                "D": "Cardiologist"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-030",
+            "question": "Which finding may indicate infection following anorectal surgery?",
+            "options": {
+                "A": "Fever and wound discharge",
+                "B": "Normal feeding",
+                "C": "Normal urine output",
+                "D": "Normal skin colour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-031",
+            "question": "Scenario: A newborn has no visible anal opening after delivery. What should the nurse suspect?",
+            "options": {
+                "A": "Imperforate anus",
+                "B": "Neonatal malaria",
+                "C": "Hypospadias",
+                "D": "Physiological jaundice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-032",
+            "question": "Scenario: A baby with imperforate anus develops abdominal distension and bilious vomiting. What is the most likely problem?",
+            "options": {
+                "A": "Intestinal obstruction",
+                "B": "Normal feeding adaptation",
+                "C": "Physiological weight loss",
+                "D": "Hypothermia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-033",
+            "question": "Scenario: A male newborn passes meconium through the urethra. What does this suggest?",
+            "options": {
+                "A": "Rectourinary fistula",
+                "B": "Normal defecation",
+                "C": "Hypospadias alone",
+                "D": "Imperforate hymen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-034",
+            "question": "Scenario: A baby with a complex anorectal malformation undergoes colostomy. What is the purpose?",
+            "options": {
+                "A": "To divert stool away from the affected anorectal region",
+                "B": "To increase stomach acid",
+                "C": "To correct jaundice",
+                "D": "To improve lung expansion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-035",
+            "question": "Scenario: A nurse suspects imperforate anus in a newborn. Which action is inappropriate?",
+            "options": {
+                "A": "Inserting a rectal thermometer",
+                "B": "Inspecting the perineum",
+                "C": "Assessing abdominal distension",
+                "D": "Informing the paediatric team"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-036",
+            "question": "Scenario: A newborn with imperforate anus has an associated renal abnormality. Which syndrome association should the nurse remember?",
+            "options": {
+                "A": "VACTERL",
+                "B": "Turner syndrome",
+                "C": "Marfan syndrome",
+                "D": "Klinefelter syndrome"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-037",
+            "question": "Scenario: Following surgery, a baby with colostomy develops reduced output and abdominal distension. What should the nurse suspect?",
+            "options": {
+                "A": "Possible bowel obstruction or stoma complication",
+                "B": "Normal recovery in every case",
+                "C": "Improved bowel function",
+                "D": "Normal physiological weight loss"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-038",
+            "question": "Scenario: A baby with imperforate anus develops fever, abdominal tenderness and signs of shock. Which complication is a major concern?",
+            "options": {
+                "A": "Peritonitis and sepsis",
+                "B": "Physiological jaundice",
+                "C": "Normal neonatal transition",
+                "D": "Hypospadias"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-039",
+            "question": "Scenario: A nurse is preparing a baby with imperforate anus for surgery. Which intervention is appropriate?",
+            "options": {
+                "A": "Maintain NPO status and prescribed IV fluids",
+                "B": "Give a large oral feed",
+                "C": "Administer a rectal enema",
+                "D": "Encourage solid food"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IA-040",
+            "question": "Scenario: Parents ask why their baby requires further investigations after diagnosis of imperforate anus. What is the best explanation?",
+            "options": {
+                "A": "Other congenital abnormalities may coexist",
+                "B": "The condition always causes malaria",
+                "C": "Surgery always damages the kidneys",
+                "D": "The baby must have meningitis"
+            },
+            "answer": "A"
+        }
+    ]
+}

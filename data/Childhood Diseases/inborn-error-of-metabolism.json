@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Inborn error of metabolism",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "IEOM-001",
+            "question": "What are inborn errors of metabolism?",
+            "options": {
+                "A": "Acquired respiratory diseases",
+                "B": "Genetic disorders affecting normal metabolic processes",
+                "C": "Congenital skin infections",
+                "D": "Disorders caused only by malnutrition"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IEOM-002",
+            "question": "What is the most common underlying cause of many IEMs?",
+            "options": {
+                "A": "Genetic mutations",
+                "B": "Excessive breastfeeding",
+                "C": "Lack of sunlight",
+                "D": "Physical injury"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-003",
+            "question": "Which component is commonly defective in an IEM?",
+            "options": {
+                "A": "Enzyme",
+                "B": "Hair follicle",
+                "C": "Tooth enamel",
+                "D": "Nail bed"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-004",
+            "question": "What happens when a metabolic pathway is blocked?",
+            "options": {
+                "A": "Substances may accumulate or essential products may become deficient",
+                "B": "All substances are eliminated",
+                "C": "Metabolism becomes faster in every case",
+                "D": "The body stops requiring nutrients"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-005",
+            "question": "Which inheritance pattern is common among IEMs?",
+            "options": {
+                "A": "Autosomal recessive",
+                "B": "Y-linked only",
+                "C": "Mitochondrial only",
+                "D": "X-linked dominant only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-006",
+            "question": "Which disorder results from impaired phenylalanine metabolism?",
+            "options": {
+                "A": "Phenylketonuria",
+                "B": "Galactosaemia",
+                "C": "MCAD deficiency",
+                "D": "Haemophilia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-007",
+            "question": "Which enzyme is deficient in classic phenylketonuria?",
+            "options": {
+                "A": "Phenylalanine hydroxylase",
+                "B": "Amylase",
+                "C": "Lipase",
+                "D": "Lactase"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-008",
+            "question": "Which amino acid accumulates in PKU?",
+            "options": {
+                "A": "Phenylalanine",
+                "B": "Glycine",
+                "C": "Alanine",
+                "D": "Glutamine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-009",
+            "question": "Which metabolic disorder is associated with a sweet maple-syrup-like odour?",
+            "options": {
+                "A": "MSUD",
+                "B": "PKU",
+                "C": "MCAD deficiency",
+                "D": "Galactosaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-010",
+            "question": "Which amino acids accumulate in MSUD?",
+            "options": {
+                "A": "Leucine, isoleucine and valine",
+                "B": "Lysine, glycine and alanine",
+                "C": "Tyrosine and glycine only",
+                "D": "Histidine and arginine only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-011",
+            "question": "Which enzyme complex is deficient in classic MSUD?",
+            "options": {
+                "A": "Branched-chain alpha-ketoacid dehydrogenase",
+                "B": "Phenylalanine hydroxylase",
+                "C": "Lactase",
+                "D": "Amylase"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-012",
+            "question": "Which disorder involves impaired galactose metabolism?",
+            "options": {
+                "A": "Galactosaemia",
+                "B": "PKU",
+                "C": "MSUD",
+                "D": "MCAD deficiency"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-013",
+            "question": "Which enzyme is deficient in classic galactosaemia?",
+            "options": {
+                "A": "Galactose-1-phosphate uridylyltransferase",
+                "B": "Lipase",
+                "C": "Pepsin",
+                "D": "Lactase"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-014",
+            "question": "Which infection is a serious concern in classic galactosaemia?",
+            "options": {
+                "A": "E. coli sepsis",
+                "B": "Malaria",
+                "C": "Tuberculosis",
+                "D": "Measles"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-015",
+            "question": "Which metabolic disorder is associated with impaired fatty acid oxidation?",
+            "options": {
+                "A": "MCAD deficiency",
+                "B": "PKU",
+                "C": "Galactosaemia",
+                "D": "MSUD"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-016",
+            "question": "What is a major risk in MCAD deficiency during prolonged fasting?",
+            "options": {
+                "A": "Hypoketotic hypoglycaemia",
+                "B": "Hypercalcaemia",
+                "C": "Polycythaemia",
+                "D": "Hyperbilirubinaemia only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-017",
+            "question": "Which investigation measures blood ammonia?",
+            "options": {
+                "A": "Serum ammonia test",
+                "B": "FBC",
+                "C": "Urine microscopy",
+                "D": "ESR"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-018",
+            "question": "Which investigation helps detect metabolic acidosis?",
+            "options": {
+                "A": "Blood gas analysis",
+                "B": "Eye examination",
+                "C": "Hearing test",
+                "D": "ECG alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-019",
+            "question": "What does tandem mass spectrometry detect in newborn screening?",
+            "options": {
+                "A": "Abnormal amino acids and acylcarnitines",
+                "B": "Bone fractures",
+                "C": "Skin infections",
+                "D": "Hearing impairment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-020",
+            "question": "What is the purpose of newborn blood spot screening?",
+            "options": {
+                "A": "Early detection of selected disorders",
+                "B": "Treatment of all genetic diseases",
+                "C": "Prevention of all congenital abnormalities",
+                "D": "Measurement of birth weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-021",
+            "question": "Which sample is commonly collected for newborn blood spot screening?",
+            "options": {
+                "A": "Heel-prick blood",
+                "B": "Hair sample",
+                "C": "Nail clipping",
+                "D": "Saliva only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-022",
+            "question": "Which test helps identify abnormal amino acid concentrations?",
+            "options": {
+                "A": "Plasma amino acid analysis",
+                "B": "ECG",
+                "C": "Chest X-ray",
+                "D": "Stool culture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-023",
+            "question": "Which test is useful for identifying organic acidemias?",
+            "options": {
+                "A": "Urine organic acid analysis",
+                "B": "Hearing assessment",
+                "C": "Eye examination",
+                "D": "Skin biopsy alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-024",
+            "question": "Which disorder may produce increased C8 acylcarnitine?",
+            "options": {
+                "A": "MCAD deficiency",
+                "B": "PKU",
+                "C": "Galactosaemia",
+                "D": "MSUD"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-025",
+            "question": "Which disorder is associated with increased phenylalanine?",
+            "options": {
+                "A": "PKU",
+                "B": "MSUD",
+                "C": "MCAD deficiency",
+                "D": "Propionic acidemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-026",
+            "question": "What is a common early manifestation of IEM?",
+            "options": {
+                "A": "Poor feeding",
+                "B": "Increased hair growth",
+                "C": "Normal feeding only",
+                "D": "Excessive weight gain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-027",
+            "question": "Why may an affected newborn appear normal immediately after birth?",
+            "options": {
+                "A": "Harmful metabolites may accumulate after feeding begins",
+                "B": "The disease is always acquired later",
+                "C": "Genetic mutations disappear at birth",
+                "D": "The baby has no metabolic pathways"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-028",
+            "question": "What is an important treatment approach for PKU?",
+            "options": {
+                "A": "Phenylalanine-restricted diet",
+                "B": "High-phenylalanine diet",
+                "C": "Excessive protein feeding",
+                "D": "Unrestricted ordinary formula"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-029",
+            "question": "What is an important general treatment principle during metabolic crisis?",
+            "options": {
+                "A": "Prevent catabolism and correct metabolic abnormalities",
+                "B": "Prolonged fasting",
+                "C": "Stop all monitoring",
+                "D": "Give unrestricted protein to every baby"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-030",
+            "question": "Why is genetic counselling important in IEM?",
+            "options": {
+                "A": "It helps families understand inheritance and recurrence risk",
+                "B": "It cures every metabolic disorder",
+                "C": "It prevents all infections",
+                "D": "It replaces laboratory testing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-031",
+            "question": "A newborn appears normal at birth but develops vomiting, poor feeding and lethargy after feeding begins. What should be suspected?",
+            "options": {
+                "A": "Inborn error of metabolism",
+                "B": "Normal physiological adaptation",
+                "C": "Teething",
+                "D": "Umbilical hernia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-032",
+            "question": "A baby has a characteristic sweet urine odour, poor feeding and neurological deterioration. Which condition is likely?",
+            "options": {
+                "A": "MSUD",
+                "B": "PKU",
+                "C": "MCAD deficiency",
+                "D": "Galactosaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-033",
+            "question": "A newborn develops jaundice, hepatomegaly and vomiting after milk feeding. Which metabolic disorder should be investigated?",
+            "options": {
+                "A": "Galactosaemia",
+                "B": "MSUD",
+                "C": "MCAD deficiency",
+                "D": "PKU"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-034",
+            "question": "A baby becomes lethargic and hypoglycaemic after prolonged fasting during illness. Which disorder may be responsible?",
+            "options": {
+                "A": "MCAD deficiency",
+                "B": "Galactosaemia",
+                "C": "PKU",
+                "D": "Haemophilia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-035",
+            "question": "A newborn presents with severe metabolic acidosis and raised ammonia. What should the medical team suspect?",
+            "options": {
+                "A": "Organic acidemia or another metabolic disorder",
+                "B": "Normal neonatal adaptation",
+                "C": "Simple constipation",
+                "D": "Physiological jaundice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-036",
+            "question": "A baby has an abnormal newborn screening result for phenylalanine. What is the next appropriate step?",
+            "options": {
+                "A": "Confirmatory metabolic testing",
+                "B": "Ignore the result",
+                "C": "Immediately discharge the baby",
+                "D": "Stop all feeding permanently"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-037",
+            "question": "A baby with confirmed PKU is prescribed a special low-phenylalanine diet. What is the main purpose?",
+            "options": {
+                "A": "Prevent accumulation of toxic phenylalanine",
+                "B": "Increase phenylalanine",
+                "C": "Increase bilirubin",
+                "D": "Cause weight loss"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-038",
+            "question": "A newborn with suspected metabolic crisis has severe hyperammonaemia. What is the priority?",
+            "options": {
+                "A": "Urgent specialist treatment and stabilisation",
+                "B": "Delay treatment until discharge",
+                "C": "Give unrestricted protein",
+                "D": "Stop monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-039",
+            "question": "Parents have previously had a child with an inherited metabolic disorder. What is an important intervention for a future pregnancy?",
+            "options": {
+                "A": "Genetic counselling and appropriate screening",
+                "B": "Avoid antenatal care",
+                "C": "Avoid all vaccinations",
+                "D": "Give anti-D regardless of blood group"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IEOM-040",
+            "question": "A baby with an IEM is discharged on specialised formula. What is the most important nursing education?",
+            "options": {
+                "A": "Follow the prescribed diet and attend metabolic follow-up",
+                "B": "Replace the formula with ordinary milk without advice",
+                "C": "Stop laboratory monitoring",
+                "D": "Allow prolonged fasting"
+            },
+            "answer": "A"
+        }
+    ]
+}

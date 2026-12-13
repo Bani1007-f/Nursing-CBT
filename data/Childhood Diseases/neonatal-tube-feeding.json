@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Neonatal Tube Feeding",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "NTF-001",
+            "question": "What is neonatal tube feeding?",
+            "options": {
+                "A": "Giving milk through the skin",
+                "B": "Giving milk directly into the stomach through a feeding tube",
+                "C": "Giving intravenous antibiotics",
+                "D": "Feeding through the umbilical cord"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-002",
+            "question": "What does NGT stand for?",
+            "options": {
+                "A": "Neonatal Gastric Treatment",
+                "B": "Nasogastric Tube",
+                "C": "Nasal Glucose Test",
+                "D": "Newborn Gastric Temperature"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-003",
+            "question": "What does OGT stand for?",
+            "options": {
+                "A": "Orogastric Tube",
+                "B": "Oral Glucose Test",
+                "C": "Oxygen Gastric Therapy",
+                "D": "Oesophageal Growth Test"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NTF-004",
+            "question": "Where does an NGT terminate when correctly placed?",
+            "options": {
+                "A": "Trachea",
+                "B": "Stomach",
+                "C": "Lung",
+                "D": "Mouth"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-005",
+            "question": "Which route does an OGT use?",
+            "options": {
+                "A": "Nose",
+                "B": "Mouth",
+                "C": "Skin",
+                "D": "Umbilical cord"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-006",
+            "question": "Which babies commonly require tube feeding?",
+            "options": {
+                "A": "Babies with mature sucking reflexes",
+                "B": "Premature babies with immature feeding coordination",
+                "C": "All healthy term babies",
+                "D": "Babies with normal breastfeeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-007",
+            "question": "Which three functions must be coordinated during oral feeding?",
+            "options": {
+                "A": "Hearing, seeing and crying",
+                "B": "Sucking, swallowing and breathing",
+                "C": "Sleeping, crying and urinating",
+                "D": "Coughing, sneezing and sleeping"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-008",
+            "question": "Which is a common indication for neonatal tube feeding?",
+            "options": {
+                "A": "Strong sucking reflex",
+                "B": "Inability to feed safely by mouth",
+                "C": "Normal feeding ability",
+                "D": "Excessive weight gain"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-009",
+            "question": "Which milk is preferred for neonatal enteral feeding when available?",
+            "options": {
+                "A": "Plain water",
+                "B": "Mother's own breast milk",
+                "C": "Fruit juice",
+                "D": "Sweetened water"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-010",
+            "question": "What is gavage feeding?",
+            "options": {
+                "A": "Intravenous feeding",
+                "B": "Feeding through a tube into the stomach",
+                "C": "Feeding through the skin",
+                "D": "Feeding through the rectum"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-011",
+            "question": "What is intermittent bolus feeding?",
+            "options": {
+                "A": "Continuous feeding over 24 hours",
+                "B": "Giving prescribed milk at scheduled intervals",
+                "C": "Giving milk once a week",
+                "D": "Feeding through an IV line"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-012",
+            "question": "What is continuous tube feeding?",
+            "options": {
+                "A": "Giving milk once daily",
+                "B": "Delivering milk slowly over an extended period",
+                "C": "Giving milk by mouth only",
+                "D": "Stopping all enteral feeds"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-013",
+            "question": "Which device may be used to deliver continuous enteral feeds?",
+            "options": {
+                "A": "Syringe pump or enteral feeding pump",
+                "B": "Blood pressure cuff",
+                "C": "Phototherapy unit",
+                "D": "Incubator probe"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NTF-014",
+            "question": "Which is a major complication of misplaced feeding tubes?",
+            "options": {
+                "A": "Aspiration",
+                "B": "Increased RBC production",
+                "C": "Hypercalcaemia",
+                "D": "Polycythaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NTF-015",
+            "question": "What is aspiration?",
+            "options": {
+                "A": "Milk entering the respiratory tract",
+                "B": "Milk entering the stomach",
+                "C": "Normal digestion",
+                "D": "Increased urine production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NTF-016",
+            "question": "Which clinical finding may suggest aspiration during feeding?",
+            "options": {
+                "A": "Coughing and desaturation",
+                "B": "Improved sucking",
+                "C": "Normal breathing",
+                "D": "Increased weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NTF-017",
+            "question": "What should be confirmed before administering milk through a newly inserted tube?",
+            "options": {
+                "A": "The baby's hair colour",
+                "B": "Correct tube placement",
+                "C": "The mother's blood pressure only",
+                "D": "The baby's eye colour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-018",
+            "question": "Which method should NOT be relied on to confirm feeding tube placement?",
+            "options": {
+                "A": "Appropriate pH testing",
+                "B": "Radiographic confirmation when indicated",
+                "C": "Air-bolus auscultation or whoosh test",
+                "D": "Approved initial placement protocol"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NTF-019",
+            "question": "What is the purpose of measuring tube insertion length?",
+            "options": {
+                "A": "To determine feeding temperature",
+                "B": "To guide correct tube placement",
+                "C": "To increase milk production",
+                "D": "To measure body weight"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-020",
+            "question": "What should the nurse do if resistance occurs during tube insertion?",
+            "options": {
+                "A": "Force the tube forward",
+                "B": "Stop and reassess",
+                "C": "Push harder",
+                "D": "Continue until the baby cries"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-021",
+            "question": "Which of the following is a possible complication of tube feeding?",
+            "options": {
+                "A": "Tube blockage",
+                "B": "Improved immunity only",
+                "C": "Increased haemoglobin",
+                "D": "Increased bone density"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NTF-022",
+            "question": "Which of the following may indicate feeding intolerance?",
+            "options": {
+                "A": "Vomiting and abdominal distension",
+                "B": "Normal stooling",
+                "C": "Comfortable feeding",
+                "D": "Appropriate weight gain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NTF-023",
+            "question": "Why is hand hygiene important during tube feeding?",
+            "options": {
+                "A": "To increase milk volume",
+                "B": "To prevent infection",
+                "C": "To increase bilirubin",
+                "D": "To improve swallowing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-024",
+            "question": "What is the purpose of documenting feeding volume?",
+            "options": {
+                "A": "To increase medication use",
+                "B": "To monitor nutritional intake",
+                "C": "To prevent all infections",
+                "D": "To measure oxygen saturation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-025",
+            "question": "Which feeding route may be preferred in a very premature baby receiving respiratory support?",
+            "options": {
+                "A": "Orogastric route",
+                "B": "Oral spoon feeding in every case",
+                "C": "Rectal route",
+                "D": "Intravenous milk"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NTF-026",
+            "question": "Which condition may interfere with safe oral feeding?",
+            "options": {
+                "A": "Neurological impairment",
+                "B": "Normal sucking",
+                "C": "Normal swallowing",
+                "D": "Appropriate muscle tone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NTF-027",
+            "question": "What is a major advantage of enteral feeding?",
+            "options": {
+                "A": "It bypasses the need for effective oral sucking",
+                "B": "It prevents all gastrointestinal diseases",
+                "C": "It eliminates the need for monitoring",
+                "D": "It prevents all aspiration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NTF-028",
+            "question": "Which observation is important after tube feeding?",
+            "options": {
+                "A": "Abdominal distension",
+                "B": "Hair growth",
+                "C": "Nail colour only",
+                "D": "Tooth eruption"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NTF-029",
+            "question": "Which condition is a serious intestinal complication in premature babies?",
+            "options": {
+                "A": "Necrotising enterocolitis",
+                "B": "Conjunctivitis",
+                "C": "Otitis media",
+                "D": "Cleft palate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NTF-030",
+            "question": "What should guide the volume of milk administered through a feeding tube?",
+            "options": {
+                "A": "The nurse's guess",
+                "B": "The prescribed feeding plan",
+                "C": "The mother's preferred quantity alone",
+                "D": "The baby's cry alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-031",
+            "question": "A 30-week premature baby cannot coordinate sucking and swallowing. Which feeding method may be required?",
+            "options": {
+                "A": "Nasogastric feeding",
+                "B": "Unsupervised oral feeding",
+                "C": "Fruit juice",
+                "D": "Plain water"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NTF-032",
+            "question": "A nurse inserts an NGT but is uncertain about its position. What should happen before feeding?",
+            "options": {
+                "A": "Administer milk immediately",
+                "B": "Confirm placement using the approved protocol",
+                "C": "Inject air and listen for a sound",
+                "D": "Assume it is correctly positioned"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-033",
+            "question": "A baby develops coughing, cyanosis and oxygen desaturation during tube feeding. What complication should be suspected?",
+            "options": {
+                "A": "Aspiration",
+                "B": "Constipation",
+                "C": "Anaemia",
+                "D": "Physiological jaundice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NTF-034",
+            "question": "A feeding tube becomes blocked. What should the nurse do?",
+            "options": {
+                "A": "Force milk through it",
+                "B": "Follow the approved blockage-management protocol and seek assistance",
+                "C": "Use a sharp object",
+                "D": "Increase feeding pressure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-035",
+            "question": "A newborn vomits repeatedly and develops abdominal distension during enteral feeding. What is the priority?",
+            "options": {
+                "A": "Increase the feeding volume",
+                "B": "Stop and assess the baby, then report suspected feeding intolerance",
+                "C": "Continue feeding rapidly",
+                "D": "Give plain water"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-036",
+            "question": "A premature baby requires feeding but has a small nasal passage and respiratory support. Which route may be appropriate?",
+            "options": {
+                "A": "Orogastric tube",
+                "B": "Nasogastric tube in every case",
+                "C": "Oral spoon only",
+                "D": "Intravenous milk"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NTF-037",
+            "question": "A nurse is about to feed a newborn but discovers that the tube's external length has changed. What should be done?",
+            "options": {
+                "A": "Feed immediately",
+                "B": "Reassess tube position before feeding",
+                "C": "Ignore the change",
+                "D": "Push the tube further without assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-038",
+            "question": "A baby receiving continuous tube feeding develops respiratory distress. What should the nurse do?",
+            "options": {
+                "A": "Continue feeding without assessment",
+                "B": "Stop the feed and urgently assess the baby",
+                "C": "Increase the pump rate",
+                "D": "Give additional milk orally"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-039",
+            "question": "A mother has difficulty breastfeeding her premature baby. What should the nurse encourage?",
+            "options": {
+                "A": "Stopping breast milk",
+                "B": "Expression and safe storage of breast milk",
+                "C": "Giving plain water",
+                "D": "Delaying all feeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NTF-040",
+            "question": "A newborn is transitioning from tube feeding to oral feeding. What should determine readiness?",
+            "options": {
+                "A": "The baby's weight alone",
+                "B": "Developmental feeding skills and clinical stability",
+                "C": "Mother's preference alone",
+                "D": "The number of hospital days only"
+            },
+            "answer": "B"
+        }
+    ]
+}

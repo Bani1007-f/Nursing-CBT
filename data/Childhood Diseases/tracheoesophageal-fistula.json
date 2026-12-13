@@ -1,0 +1,1109 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Tracheoesophageal Fistula",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "TF-001",
+            "question": "Tracheoesophageal fistula (TEF) is defined as:",
+            "options": {
+                "A": "An abnormal opening between the trachea and oesophagus",
+                "B": "Narrowing of the stomach",
+                "C": "Inflammation of the small intestine",
+                "D": "An abnormal opening between the lungs and heart"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-002",
+            "question": "TEF may be classified as:",
+            "options": {
+                "A": "Congenital or acquired",
+                "B": "Infectious or non-infectious only",
+                "C": "Acute or chronic only",
+                "D": "Benign or malignant only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-003",
+            "question": "The trachea is commonly known as the:",
+            "options": {
+                "A": "Food pipe",
+                "B": "Windpipe",
+                "C": "Stomach",
+                "D": "Voice box"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-004",
+            "question": "The oesophagus is the tube that carries food and saliva from the:",
+            "options": {
+                "A": "Stomach to the lungs",
+                "B": "Throat to the stomach",
+                "C": "Lungs to the throat",
+                "D": "Heart to the stomach"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-005",
+            "question": "What is the primary function of the trachea?",
+            "options": {
+                "A": "Carry food to the stomach",
+                "B": "Carry air to the lungs",
+                "C": "Transport blood to the heart",
+                "D": "Absorb nutrients"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-006",
+            "question": "What is the primary function of the oesophagus?",
+            "options": {
+                "A": "Carry food and saliva to the stomach",
+                "B": "Carry air to the lungs",
+                "C": "Produce oxygen",
+                "D": "Transport blood to the lungs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-007",
+            "question": "A fistula is best described as:",
+            "options": {
+                "A": "A normal anatomical passage",
+                "B": "An abnormal opening connecting two or more organs",
+                "C": "Narrowing of a blood vessel",
+                "D": "Inflammation of a muscle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-008",
+            "question": "Why is congenital TEF considered potentially life-threatening in newborns?",
+            "options": {
+                "A": "It causes excessive urine production",
+                "B": "Swallowed liquid may enter the lungs through the abnormal connection",
+                "C": "It prevents the heart from developing",
+                "D": "It causes excessive stomach acid production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-009",
+            "question": "In a baby with TEF, aspiration may occur when:",
+            "options": {
+                "A": "The baby swallows milk",
+                "B": "The baby sleeps",
+                "C": "The baby urinates",
+                "D": "The baby cries without feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-010",
+            "question": "Most patients with congenital TEF are diagnosed:",
+            "options": {
+                "A": "Only in adulthood",
+                "B": "Immediately after birth or during infancy",
+                "C": "During adolescence only",
+                "D": "After the age of 60"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-011",
+            "question": "In rare cases, congenital TEF may present during:",
+            "options": {
+                "A": "Childhood or adulthood",
+                "B": "Only the first hour after birth",
+                "C": "The fetal period only",
+                "D": "Old age exclusively"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-012",
+            "question": "Acquired TEF may occur secondary to:",
+            "options": {
+                "A": "Malignant disease",
+                "B": "Normal digestion",
+                "C": "Routine exercise",
+                "D": "Childhood immunisation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-013",
+            "question": "Which infection is particularly associated with acquired TEF in the lecture?",
+            "options": {
+                "A": "Tuberculosis",
+                "B": "Malaria",
+                "C": "Measles",
+                "D": "Chickenpox"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-014",
+            "question": "Which of the following may cause acquired TEF?",
+            "options": {
+                "A": "Ruptured diverticula",
+                "B": "Normal swallowing",
+                "C": "Breastfeeding",
+                "D": "Normal lung development"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-015",
+            "question": "Trauma causing acquired TEF may particularly involve the:",
+            "options": {
+                "A": "Chest or neck",
+                "B": "Lower limbs",
+                "C": "Fingers",
+                "D": "Abdomen only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-016",
+            "question": "Post-intubation TEF may occur following:",
+            "options": {
+                "A": "Short-term oral feeding",
+                "B": "Prolonged mechanical ventilation using an endotracheal or tracheostomy tube",
+                "C": "Routine immunisation",
+                "D": "Normal delivery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-017",
+            "question": "Which of the following is a possible cause of acquired TEF in adults?",
+            "options": {
+                "A": "Impacted denture",
+                "B": "Breastfeeding",
+                "C": "Normal coughing",
+                "D": "Exercise"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-018",
+            "question": "According to the lecture, approximately what percentage of children with TEF have associated developmental anomalies?",
+            "options": {
+                "A": "1–5%",
+                "B": "17–70%",
+                "C": "80–90%",
+                "D": "95–100%"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-019",
+            "question": "Which of the following is an associated anomaly reported in children with TEF?",
+            "options": {
+                "A": "Down syndrome",
+                "B": "Malaria",
+                "C": "Sickle cell anaemia",
+                "D": "Tuberculosis in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-020",
+            "question": "Which gastrointestinal anomaly may be associated with TEF?",
+            "options": {
+                "A": "Duodenal atresia",
+                "B": "Appendicitis",
+                "C": "Gastritis",
+                "D": "Peptic ulcer disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-021",
+            "question": "Which other major category of developmental abnormality may accompany TEF?",
+            "options": {
+                "A": "Cardiovascular defects",
+                "B": "Skin pigmentation disorders",
+                "C": "Hair abnormalities",
+                "D": "Dental caries"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-022",
+            "question": "According to the lecture, TEF may be classified based on:",
+            "options": {
+                "A": "The location of the fistula",
+                "B": "The colour of the baby's skin",
+                "C": "The baby's birth weight alone",
+                "D": "The mother's age only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-023",
+            "question": "Which two types of TEF are listed in the lecture?",
+            "options": {
+                "A": "Proximal and distal TEF",
+                "B": "Upper and lower gastric TEF",
+                "C": "Left and right cardiac TEF",
+                "D": "Acute and chronic oesophageal TEF"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-024",
+            "question": "The prognosis of congenital TEF has improved mainly because of:",
+            "options": {
+                "A": "Advances in surgical techniques",
+                "B": "Avoidance of breastfeeding",
+                "C": "Routine use of laxatives",
+                "D": "Increased sugar intake"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-025",
+            "question": "According to the lecture, survival rates following surgical repair in healthy infants may approach:",
+            "options": {
+                "A": "0.2",
+                "B": "0.4",
+                "C": "0.7",
+                "D": "1"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "TF-026",
+            "question": "The prognosis of TEF may be worse in babies with:",
+            "options": {
+                "A": "Associated comorbidities",
+                "B": "Normal development",
+                "C": "No other medical conditions",
+                "D": "Normal feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-027",
+            "question": "Which statement about the cause of congenital TEF is correct?",
+            "options": {
+                "A": "A single definite cause has been established",
+                "B": "No definite cause exists, but associations have been reported",
+                "C": "It is always caused by infection",
+                "D": "It is always caused by trauma during delivery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-028",
+            "question": "Congenital TEF has been associated with which chromosomal conditions?",
+            "options": {
+                "A": "Trisomies 18, 21 and 13",
+                "B": "Trisomies 1, 2 and 3",
+                "C": "Monosomy X only",
+                "D": "Trisomies 5 and 6 only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-029",
+            "question": "According to the lecture, the use of decongestants containing which compounds during the first trimester has been linked to increased TEF risk?",
+            "options": {
+                "A": "Imidazoline derivatives",
+                "B": "Penicillin derivatives",
+                "C": "Insulin derivatives",
+                "D": "Calcium derivatives"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-030",
+            "question": "Which of the following is an iatrogenic cause of acquired TEF?",
+            "options": {
+                "A": "Injury resulting from medical intervention",
+                "B": "Normal fetal development",
+                "C": "Breastfeeding",
+                "D": "Genetic inheritance alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-031",
+            "question": "Prolonged mechanical ventilation may contribute to TEF through:",
+            "options": {
+                "A": "Pressure-related injury from the airway tube and cuff",
+                "B": "Increased stomach absorption",
+                "C": "Excessive oxygen production",
+                "D": "Increased intestinal motility"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-032",
+            "question": "Excessive endotracheal tube cuff pressure may cause:",
+            "options": {
+                "A": "Damage to tissues between the trachea and oesophagus",
+                "B": "Increased lung capacity",
+                "C": "Improved swallowing",
+                "D": "Closure of the fistula"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-033",
+            "question": "The trachea is a continuation of the:",
+            "options": {
+                "A": "Oesophagus",
+                "B": "Larynx",
+                "C": "Stomach",
+                "D": "Bronchioles"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-034",
+            "question": "The trachea extends downwards to approximately the level of the:",
+            "options": {
+                "A": "Fifth thoracic vertebra",
+                "B": "First cervical vertebra",
+                "C": "Twelfth thoracic vertebra",
+                "D": "Fifth lumbar vertebra"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-035",
+            "question": "At the carina, the trachea divides into the:",
+            "options": {
+                "A": "Right and left bronchi",
+                "B": "Right and left atria",
+                "C": "Oesophagus and stomach",
+                "D": "Pulmonary veins"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-036",
+            "question": "Approximately how long is the trachea in an adult?",
+            "options": {
+                "A": "2–3 cm",
+                "B": "5–6 cm",
+                "C": "10–11 cm",
+                "D": "20–25 cm"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TF-037",
+            "question": "The trachea lies mainly in which anatomical plane?",
+            "options": {
+                "A": "Lateral plane",
+                "B": "Median plane",
+                "C": "Sagittal plane only",
+                "D": "Posterior abdominal plane"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-038",
+            "question": "Which structure lies superior to the trachea?",
+            "options": {
+                "A": "Stomach",
+                "B": "Larynx",
+                "C": "Right bronchus",
+                "D": "Diaphragm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-039",
+            "question": "Which structures lie inferior to the trachea?",
+            "options": {
+                "A": "Right and left bronchi",
+                "B": "Oesophagus and stomach",
+                "C": "Larynx and pharynx",
+                "D": "Thyroid gland only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-040",
+            "question": "Which structure is located anteriorly to the upper part of the trachea?",
+            "options": {
+                "A": "Isthmus of the thyroid gland",
+                "B": "Vertebral column",
+                "C": "Oesophagus",
+                "D": "Spinal cord"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-041",
+            "question": "Which structure lies posteriorly to the trachea?",
+            "options": {
+                "A": "Heart",
+                "B": "Oesophagus",
+                "C": "Sternum",
+                "D": "Thyroid cartilage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-042",
+            "question": "Which structures are located laterally to the trachea?",
+            "options": {
+                "A": "Lungs and lobes of the thyroid glands",
+                "B": "Stomach and liver",
+                "C": "Kidneys and spleen",
+                "D": "Heart and diaphragm only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-043",
+            "question": "During intrauterine development, the trachea and oesophagus initially develop as:",
+            "options": {
+                "A": "Two completely separate organs",
+                "B": "One single tube",
+                "C": "Three separate tubes",
+                "D": "A solid bone structure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-044",
+            "question": "At approximately what period after conception does the wall begin to separate the developing trachea and oesophagus?",
+            "options": {
+                "A": "1–2 weeks",
+                "B": "4–8 weeks",
+                "C": "12–16 weeks",
+                "D": "20–24 weeks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-045",
+            "question": "The wall that develops between the primitive trachea and oesophagus serves to:",
+            "options": {
+                "A": "Separate them into two distinct tubes",
+                "B": "Join them permanently",
+                "C": "Close the stomach",
+                "D": "Form the diaphragm"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-046",
+            "question": "What may happen if the separating wall between the trachea and oesophagus does not form properly?",
+            "options": {
+                "A": "TEF and/or oesophageal atresia",
+                "B": "Congenital kidney failure only",
+                "C": "Congenital cataract",
+                "D": "Cleft palate only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-047",
+            "question": "Which of the following is a common sign of TEF in a newborn?",
+            "options": {
+                "A": "Frothy white bubbles in the mouth",
+                "B": "Excessive urination",
+                "C": "Yellow stool",
+                "D": "Increased appetite"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-048",
+            "question": "A baby with TEF may cough or choke particularly when:",
+            "options": {
+                "A": "Sleeping",
+                "B": "Feeding",
+                "C": "Urinating",
+                "D": "Being dressed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-049",
+            "question": "Which respiratory-related manifestation may occur during feeding in an infant with TEF?",
+            "options": {
+                "A": "Cyanosis",
+                "B": "Improved oxygenation",
+                "C": "Reduced respiratory effort",
+                "D": "Increased lung capacity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-050",
+            "question": "Which of the following may occur in a baby with TEF?",
+            "options": {
+                "A": "Vomiting",
+                "B": "Excessive hair growth",
+                "C": "Hypertension only",
+                "D": "Increased urine output"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-051",
+            "question": "A baby with TEF may develop difficulty breathing because:",
+            "options": {
+                "A": "Food and saliva may enter the respiratory tract",
+                "B": "The stomach produces excessive oxygen",
+                "C": "The kidneys stop functioning",
+                "D": "The heart becomes enlarged in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-052",
+            "question": "Which abdominal finding may be observed in some babies with TEF?",
+            "options": {
+                "A": "Very round, full abdomen",
+                "B": "Sunken abdomen in every case",
+                "C": "Completely flat abdomen",
+                "D": "Abdominal rigidity as the only sign"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-053",
+            "question": "Why may the abdomen become distended in an infant with a distal TEF?",
+            "options": {
+                "A": "Air may pass from the trachea into the oesophagus and stomach",
+                "B": "Food is completely digested in the lungs",
+                "C": "The kidneys produce excess gas",
+                "D": "The liver stops producing bile"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-054",
+            "question": "Which group contains common signs and symptoms of TEF?",
+            "options": {
+                "A": "Frothy oral secretions, coughing, choking, vomiting and cyanosis during feeding",
+                "B": "Fever, joint pain and skin rash",
+                "C": "Polyuria, excessive thirst and weight gain",
+                "D": "Headache, blurred vision and seizures only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-055",
+            "question": "A newborn develops coughing, choking and cyanosis whenever milk is offered. Which condition should the nurse suspect?",
+            "options": {
+                "A": "Tracheoesophageal fistula",
+                "B": "Diabetes mellitus",
+                "C": "Nephrotic syndrome",
+                "D": "Pyloric stenosis alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-056",
+            "question": "Which of the following is included in the diagnosis of TEF?",
+            "options": {
+                "A": "Physical examination and medical history",
+                "B": "Hair analysis only",
+                "C": "Stool colour assessment only",
+                "D": "Electrocardiography alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-057",
+            "question": "Which investigation may be used to diagnose TEF?",
+            "options": {
+                "A": "Imaging studies",
+                "B": "Skin biopsy only",
+                "C": "Urinalysis alone",
+                "D": "Liver function test only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-058",
+            "question": "During assessment for oesophageal atresia, a small tube may be inserted through the:",
+            "options": {
+                "A": "Mouth or nose",
+                "B": "Ear",
+                "C": "Rectum",
+                "D": "Umbilicus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-059",
+            "question": "In a baby with oesophageal atresia, the feeding tube usually:",
+            "options": {
+                "A": "Passes easily into the stomach",
+                "B": "Cannot be inserted very far into the oesophagus",
+                "C": "Enters the lungs normally",
+                "D": "Passes through the urinary bladder"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TF-060",
+            "question": "The position of the tube in the oesophagus can be confirmed using:",
+            "options": {
+                "A": "X-ray",
+                "B": "Electroencephalography",
+                "C": "Stool culture",
+                "D": "Skin testing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-061",
+            "question": "Failure to advance a tube into the stomach in a newborn should raise suspicion of:",
+            "options": {
+                "A": "Oesophageal atresia",
+                "B": "Normal oesophageal development",
+                "C": "Gastroenteritis",
+                "D": "Intestinal parasites"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-062",
+            "question": "What is the relationship between TEF and oesophageal atresia?",
+            "options": {
+                "A": "They may occur together due to abnormal separation during embryonic development",
+                "B": "They are always unrelated",
+                "C": "TEF prevents oesophageal atresia",
+                "D": "Oesophageal atresia always occurs after adulthood"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-063",
+            "question": "Why is feeding a baby with suspected TEF dangerous before proper assessment?",
+            "options": {
+                "A": "It may cause aspiration of milk into the lungs",
+                "B": "It causes excessive urine production",
+                "C": "It prevents the heart from beating",
+                "D": "It causes immediate closure of the fistula"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-064",
+            "question": "A newborn has persistent frothy secretions in the mouth and repeatedly chokes during feeding. What should the nurse suspect?",
+            "options": {
+                "A": "TEF with possible oesophageal atresia",
+                "B": "Normal newborn behaviour",
+                "C": "Isolated skin infection",
+                "D": "Congenital hip dislocation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-065",
+            "question": "Which finding is particularly suggestive of an abnormal communication between the respiratory and digestive systems?",
+            "options": {
+                "A": "Coughing and cyanosis during feeding",
+                "B": "Increased appetite during feeding",
+                "C": "Normal swallowing without symptoms",
+                "D": "Increased urine output after feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-066",
+            "question": "Which measure is recommended in the lecture to reduce the risk of congenital TEF?",
+            "options": {
+                "A": "Avoiding decongestants containing imidazoline derivatives during the first trimester",
+                "B": "Increasing the use of all decongestants during pregnancy",
+                "C": "Avoiding all physical activity during pregnancy",
+                "D": "Increasing maternal sugar intake"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-067",
+            "question": "Which practice may help prevent acquired TEF associated with mechanical ventilation?",
+            "options": {
+                "A": "Avoiding prolonged mechanical ventilation where possible",
+                "B": "Increasing endotracheal tube cuff pressure",
+                "C": "Leaving airway tubes in place unnecessarily",
+                "D": "Avoiding respiratory monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-068",
+            "question": "Excessive cuff pressure in ventilated patients should be avoided because it may:",
+            "options": {
+                "A": "Cause tissue injury leading to fistula formation",
+                "B": "Improve oesophageal development",
+                "C": "Prevent aspiration completely",
+                "D": "Increase the diameter of the oesophagus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-069",
+            "question": "Prompt intervention is recommended in patients with:",
+            "options": {
+                "A": "Impacted dentures",
+                "B": "Normal swallowing",
+                "C": "Normal breathing",
+                "D": "Normal feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-070",
+            "question": "Which of the following is a respiratory complication of TEF?",
+            "options": {
+                "A": "Recurrent pneumonia",
+                "B": "Appendicitis",
+                "C": "Renal stones",
+                "D": "Otitis externa"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-071",
+            "question": "Which serious pulmonary complication may occur in patients with TEF?",
+            "options": {
+                "A": "Acute lung injury",
+                "B": "Cataract",
+                "C": "Arthritis",
+                "D": "Liver cirrhosis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-072",
+            "question": "TEF may lead to which severe respiratory condition?",
+            "options": {
+                "A": "Acute respiratory distress syndrome",
+                "B": "Chronic kidney disease",
+                "C": "Peptic ulcer disease",
+                "D": "Diabetes insipidus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-073",
+            "question": "Which of the following is a possible pulmonary complication of TEF?",
+            "options": {
+                "A": "Lung abscess",
+                "B": "Gastric ulcer",
+                "C": "Gallstones",
+                "D": "Intestinal worms"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-074",
+            "question": "Poor nutrition in a child with TEF may result from:",
+            "options": {
+                "A": "Feeding difficulties and recurrent aspiration",
+                "B": "Excessive nutrient absorption",
+                "C": "Increased appetite",
+                "D": "Increased digestive efficiency"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-075",
+            "question": "Bronchiectasis associated with TEF may result from:",
+            "options": {
+                "A": "Recurrent aspiration",
+                "B": "Excessive hydration",
+                "C": "Normal lung development",
+                "D": "Increased oxygen saturation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-076",
+            "question": "Which of the following is a serious possible complication of TEF?",
+            "options": {
+                "A": "Respiratory failure",
+                "B": "Improved pulmonary function",
+                "C": "Increased nutritional status",
+                "D": "Normal swallowing without treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-077",
+            "question": "Which oesophageal inflammatory complication may occur in patients with TEF?",
+            "options": {
+                "A": "Oesophagitis",
+                "B": "Appendicitis",
+                "C": "Nephritis",
+                "D": "Pancreatitis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-078",
+            "question": "Barrett oesophagus is listed in the lecture as a possible:",
+            "options": {
+                "A": "Complication of TEF",
+                "B": "Cause of congenital heart disease",
+                "C": "Type of pneumonia",
+                "D": "Normal developmental stage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-079",
+            "question": "Which anatomical complication may be associated with TEF?",
+            "options": {
+                "A": "Hiatal hernia",
+                "B": "Umbilical hernia only",
+                "C": "Inguinal hernia only",
+                "D": "Congenital hip dislocation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-080",
+            "question": "Which of the following is a major postoperative complication of TEF repair?",
+            "options": {
+                "A": "Tracheal stenosis",
+                "B": "Increased appetite",
+                "C": "Excessive hair growth",
+                "D": "Improved swallowing without monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-081",
+            "question": "Another major postoperative complication of TEF repair is:",
+            "options": {
+                "A": "Recurrent fistula",
+                "B": "Normal lung growth",
+                "C": "Increased oxygen saturation",
+                "D": "Improved nutritional absorption"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-082",
+            "question": "Which of the following may occur as the most severe outcome of TEF complications?",
+            "options": {
+                "A": "Death",
+                "B": "Increased growth",
+                "C": "Spontaneous nutritional recovery",
+                "D": "Improved respiratory function"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-083",
+            "question": "What is the major management approach for correcting TEF or oesophageal atresia?",
+            "options": {
+                "A": "Surgery",
+                "B": "Antibiotics alone",
+                "C": "Nutritional supplements alone",
+                "D": "Oxygen therapy alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-084",
+            "question": "The type of surgery selected for a baby with TEF depends partly on:",
+            "options": {
+                "A": "The type of abnormality",
+                "B": "The baby's hair colour",
+                "C": "The mother's occupation",
+                "D": "The baby's feeding preference alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-085",
+            "question": "Which other factor influences the type of surgical management for TEF?",
+            "options": {
+                "A": "Overall health of the baby and medical history",
+                "B": "The baby's favourite feeding position",
+                "C": "The mother's height alone",
+                "D": "The time of day the baby was born"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-086",
+            "question": "The opinion of which professional is important in determining the surgical approach?",
+            "options": {
+                "A": "Surgeon and other healthcare providers involved in the baby's care",
+                "B": "School teacher only",
+                "C": "Pharmacist alone",
+                "D": "Hospital receptionist"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-087",
+            "question": "According to the lecture, which additional factor may be considered when deciding on surgery?",
+            "options": {
+                "A": "Parents' opinion and preference",
+                "B": "The baby's clothing",
+                "C": "The hospital's visiting hours",
+                "D": "The number of siblings alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-088",
+            "question": "An important nursing responsibility when caring for the mother of a baby with TEF is to:",
+            "options": {
+                "A": "Reassure the mother",
+                "B": "Blame the mother for the condition",
+                "C": "Discourage communication",
+                "D": "Withhold information about treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-089",
+            "question": "Health education for the mother should include information about:",
+            "options": {
+                "A": "The cause and management of the condition",
+                "B": "Only the cost of treatment",
+                "C": "Unrelated adult diseases",
+                "D": "Avoiding all future pregnancies"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-090",
+            "question": "Before corrective surgery, the nurse should:",
+            "options": {
+                "A": "Prepare the patient for surgery",
+                "B": "Encourage oral feeding",
+                "C": "Discontinue all monitoring",
+                "D": "Place the baby in a flat position during feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-091",
+            "question": "Before surgery, the baby with TEF should preferably be positioned:",
+            "options": {
+                "A": "Sitting upright",
+                "B": "Completely flat on the back",
+                "C": "Head-down position",
+                "D": "Prone with the head below the abdomen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-092",
+            "question": "Why should the baby with TEF be positioned upright?",
+            "options": {
+                "A": "To reduce the risk of aspiration of upper oesophageal pouch secretions",
+                "B": "To increase the amount of milk entering the lungs",
+                "C": "To promote air entry into the stomach",
+                "D": "To increase abdominal distension"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-093",
+            "question": "Which tube may be positioned in the upper oesophageal pouch to remove secretions?",
+            "options": {
+                "A": "Sump catheter",
+                "B": "Urinary catheter",
+                "C": "Nasogastric feeding tube for oral feeding",
+                "D": "Rectal tube"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-094",
+            "question": "The sump catheter in the upper oesophageal pouch is used for:",
+            "options": {
+                "A": "Continuous aspiration of saliva under low-pressure suction",
+                "B": "Feeding milk directly into the lungs",
+                "C": "Administering oral medication",
+                "D": "Increasing air entry into the stomach"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-095",
+            "question": "What is the main purpose of continuously aspirating saliva from the upper oesophageal pouch?",
+            "options": {
+                "A": "To decrease the risk of aspiration pneumonia",
+                "B": "To increase gastric distension",
+                "C": "To promote oral feeding before surgery",
+                "D": "To increase saliva production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-096",
+            "question": "Which antibiotics are specifically mentioned in the lecture for administration in the nursing management of TEF?",
+            "options": {
+                "A": "Ampicillin and gentamicin",
+                "B": "Amoxicillin and metronidazole only",
+                "C": "Ciprofloxacin and doxycycline",
+                "D": "Erythromycin and tetracycline"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-097",
+            "question": "In addition to broad-spectrum antibiotics, which medication is mentioned in the lecture?",
+            "options": {
+                "A": "Vitamin K analogue",
+                "B": "Insulin",
+                "C": "Antacid",
+                "D": "Antimalarial"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-098",
+            "question": "Why should routine endotracheal intubation be avoided in a baby with TEF according to the lecture?",
+            "options": {
+                "A": "Risk of iatrogenic gastric perforation and worsening respiratory distress from abdominal distension",
+                "B": "It causes immediate closure of the fistula",
+                "C": "It prevents all respiratory infections",
+                "D": "It improves gastric emptying excessively"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-099",
+            "question": "In a baby with TEF who develops abdominal distension, what intervention is mentioned in the lecture?",
+            "options": {
+                "A": "Insert a rectal probe to facilitate evacuation of air",
+                "B": "Encourage oral feeding",
+                "C": "Increase endotracheal tube cuff pressure",
+                "D": "Restrict all respiratory monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TF-100",
+            "question": "Following surgical repair of TEF, the nurse should provide:",
+            "options": {
+                "A": "Appropriate postoperative nursing care",
+                "B": "Immediate unrestricted oral feeding without assessment",
+                "C": "No further respiratory monitoring",
+                "D": "Routine removal of all prescribed medication"
+            },
+            "answer": "A"
+        }
+    ]
+}

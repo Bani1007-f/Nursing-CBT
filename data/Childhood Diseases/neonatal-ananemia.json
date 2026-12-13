@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Neonatal Ananemia",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "NA-001",
+            "question": "What is neonatal anaemia?",
+            "options": {
+                "A": "Increased RBC production",
+                "B": "Reduced haemoglobin or red cell concentration for age",
+                "C": "Increased blood volume",
+                "D": "Increased platelet count"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-002",
+            "question": "What is the primary function of haemoglobin?",
+            "options": {
+                "A": "Blood clotting",
+                "B": "Fighting infection",
+                "C": "Transporting oxygen",
+                "D": "Producing antibodies"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-003",
+            "question": "Which measurement represents the percentage of blood volume occupied by red blood cells?",
+            "options": {
+                "A": "PCV",
+                "B": "WBC",
+                "C": "ESR",
+                "D": "Platelet count"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-004",
+            "question": "Which of the following is a major cause of neonatal anaemia?",
+            "options": {
+                "A": "Excessive vitamin intake",
+                "B": "Blood loss",
+                "C": "Increased calcium",
+                "D": "Excessive feeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-005",
+            "question": "Anaemia caused by destruction of red blood cells is known as:",
+            "options": {
+                "A": "Aplastic anaemia",
+                "B": "Haemolytic anaemia",
+                "C": "Iron overload",
+                "D": "Polycythaemia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-006",
+            "question": "Which condition can cause haemolytic anaemia in newborns?",
+            "options": {
+                "A": "Rh incompatibility",
+                "B": "Hypothermia",
+                "C": "Cleft palate",
+                "D": "Respiratory distress"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-007",
+            "question": "Which type of neonatal anaemia results from reduced bone marrow production?",
+            "options": {
+                "A": "Haemolytic anaemia",
+                "B": "Blood loss anaemia",
+                "C": "Hyporegenerative anaemia",
+                "D": "Acute haemorrhagic anaemia"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-008",
+            "question": "Anaemia of prematurity is mainly associated with:",
+            "options": {
+                "A": "Increased RBC lifespan",
+                "B": "Reduced erythropoietin production",
+                "C": "Excessive haemoglobin production",
+                "D": "Increased iron absorption"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-009",
+            "question": "Which hormone stimulates red blood cell production?",
+            "options": {
+                "A": "Insulin",
+                "B": "Erythropoietin",
+                "C": "Thyroxine",
+                "D": "Cortisol"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-010",
+            "question": "Which organ primarily produces erythropoietin after birth?",
+            "options": {
+                "A": "Liver",
+                "B": "Kidney",
+                "C": "Pancreas",
+                "D": "Spleen"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-011",
+            "question": "Which investigation measures haemoglobin concentration?",
+            "options": {
+                "A": "FBC",
+                "B": "Urinalysis",
+                "C": "Stool microscopy",
+                "D": "Blood culture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-012",
+            "question": "What is the normal approximate haemoglobin range at birth in a term newborn?",
+            "options": {
+                "A": "5–10 g/dL",
+                "B": "8–12 g/dL",
+                "C": "14–24 g/dL",
+                "D": "25–30 g/dL"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-013",
+            "question": "What does a low PCV generally indicate?",
+            "options": {
+                "A": "Anaemia",
+                "B": "Polycythaemia",
+                "C": "Leukaemia",
+                "D": "Dehydration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-014",
+            "question": "What are reticulocytes?",
+            "options": {
+                "A": "Mature white blood cells",
+                "B": "Immature red blood cells",
+                "C": "Platelets",
+                "D": "Plasma proteins"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-015",
+            "question": "An increased reticulocyte count in neonatal anaemia may indicate:",
+            "options": {
+                "A": "Reduced RBC destruction",
+                "B": "Increased RBC production in response to blood loss or haemolysis",
+                "C": "Complete bone marrow failure",
+                "D": "Reduced bilirubin production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-016",
+            "question": "Which test examines the shape and appearance of red blood cells?",
+            "options": {
+                "A": "Blood culture",
+                "B": "Peripheral blood film",
+                "C": "Serum electrolytes",
+                "D": "Urinalysis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-017",
+            "question": "Which of the following can cause neonatal blood loss?",
+            "options": {
+                "A": "Placental abruption",
+                "B": "Excessive breastfeeding",
+                "C": "Mild jaundice",
+                "D": "Umbilical hernia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-018",
+            "question": "Fetomaternal haemorrhage refers to:",
+            "options": {
+                "A": "Maternal blood entering the baby's lungs",
+                "B": "Fetal blood entering maternal circulation",
+                "C": "Blood entering the intestine",
+                "D": "Blood entering the amniotic fluid from the mother"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-019",
+            "question": "Which newborn is at increased risk of anaemia of prematurity?",
+            "options": {
+                "A": "A term baby",
+                "B": "A premature baby",
+                "C": "A post-term baby",
+                "D": "A macrosomic baby"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-020",
+            "question": "Which clinical finding is commonly associated with neonatal anaemia?",
+            "options": {
+                "A": "Pallor",
+                "B": "Cyanosis of the tongue only",
+                "C": "Excessive urination",
+                "D": "Yellow stools"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-021",
+            "question": "Which cardiovascular response may occur in anaemia?",
+            "options": {
+                "A": "Bradycardia in every case",
+                "B": "Tachycardia",
+                "C": "Reduced cardiac workload",
+                "D": "Complete absence of pulse"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-022",
+            "question": "Severe neonatal anaemia may lead to:",
+            "options": {
+                "A": "Heart failure",
+                "B": "Increased bone density",
+                "C": "Hyperactivity",
+                "D": "Excessive weight gain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-023",
+            "question": "What is the main purpose of a blood crossmatch?",
+            "options": {
+                "A": "Determine blood glucose",
+                "B": "Ensure donor and recipient blood compatibility",
+                "C": "Measure bilirubin",
+                "D": "Identify infection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-024",
+            "question": "Which condition involves reduced RBC production due to bone marrow failure?",
+            "options": {
+                "A": "Aplastic anaemia",
+                "B": "Haemolytic anaemia",
+                "C": "Physiological jaundice",
+                "D": "Polycythaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-025",
+            "question": "Which investigation is useful in detecting immune-mediated red cell destruction?",
+            "options": {
+                "A": "Direct antiglobulin test",
+                "B": "Urine culture",
+                "C": "ECG",
+                "D": "Chest X-ray"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-026",
+            "question": "Which of the following is an important nursing observation in neonatal anaemia?",
+            "options": {
+                "A": "Hair growth",
+                "B": "Skin pallor and activity level",
+                "C": "Tooth eruption",
+                "D": "Nail length"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-027",
+            "question": "Why should unnecessary blood sampling be avoided in premature babies?",
+            "options": {
+                "A": "It increases bilirubin conjugation",
+                "B": "It can contribute to iatrogenic blood loss",
+                "C": "It increases RBC production",
+                "D": "It prevents feeding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-028",
+            "question": "Which blood component is commonly administered for severe symptomatic anaemia?",
+            "options": {
+                "A": "Platelet concentrate",
+                "B": "Packed red blood cells",
+                "C": "Fresh frozen plasma alone",
+                "D": "Albumin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-029",
+            "question": "Which of the following is a possible complication of severe neonatal anaemia?",
+            "options": {
+                "A": "Tissue hypoxia",
+                "B": "Hypercalcaemia",
+                "C": "Excessive oxygen delivery",
+                "D": "Polycythaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-030",
+            "question": "What is an important preventive measure against neonatal anaemia?",
+            "options": {
+                "A": "Avoiding antenatal visits",
+                "B": "Adequate antenatal care and management of maternal anaemia",
+                "C": "Delaying all newborn feeding",
+                "D": "Avoiding weight monitoring"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-031",
+            "question": "A newborn presents with pallor, tachycardia and poor feeding. Which condition should be suspected?",
+            "options": {
+                "A": "Neonatal anaemia",
+                "B": "Cleft lip",
+                "C": "Neonatal conjunctivitis",
+                "D": "Umbilical granuloma"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-032",
+            "question": "A premature baby has low haemoglobin and a low reticulocyte count. Which mechanism is most likely?",
+            "options": {
+                "A": "Increased blood loss",
+                "B": "Reduced RBC production",
+                "C": "Increased RBC destruction",
+                "D": "Excessive platelet production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-033",
+            "question": "A newborn develops anaemia following significant placental bleeding during delivery. What is the likely cause?",
+            "options": {
+                "A": "Reduced iron absorption",
+                "B": "Acute blood loss",
+                "C": "Congenital hypothyroidism",
+                "D": "Increased RBC production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-034",
+            "question": "A newborn with suspected Rh disease has anaemia and increased reticulocytes. What is the likely explanation?",
+            "options": {
+                "A": "Reduced oxygen consumption",
+                "B": "Increased destruction of RBCs",
+                "C": "Increased platelet destruction",
+                "D": "Reduced blood volume from dehydration"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-035",
+            "question": "A nurse notices that a newborn with anaemia is breathing rapidly and feeding poorly. What should be done first?",
+            "options": {
+                "A": "Ignore the findings",
+                "B": "Assess vital signs and promptly report the deterioration",
+                "C": "Give water orally",
+                "D": "Stop monitoring"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-036",
+            "question": "A baby with severe anaemia develops tachycardia and respiratory distress. Which complication is a concern?",
+            "options": {
+                "A": "Congestive cardiac failure",
+                "B": "Constipation",
+                "C": "Otitis media",
+                "D": "Cataract"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-037",
+            "question": "A premature infant undergoes frequent blood investigations and develops anaemia. Which cause is likely?",
+            "options": {
+                "A": "Iatrogenic blood loss",
+                "B": "Excessive RBC production",
+                "C": "Hypercalcaemia",
+                "D": "Increased oxygen storage"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-038",
+            "question": "A baby has a low haemoglobin level and abnormal red cell shapes on a blood film. Which investigation helps assess the marrow response?",
+            "options": {
+                "A": "Reticulocyte count",
+                "B": "Urine microscopy",
+                "C": "Stool culture",
+                "D": "Serum sodium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-039",
+            "question": "A newborn receives a packed RBC transfusion. What is an important nursing responsibility?",
+            "options": {
+                "A": "Avoid checking vital signs",
+                "B": "Monitor for transfusion reactions",
+                "C": "Encourage unrestricted feeding during transfusion",
+                "D": "Remove all monitoring equipment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-040",
+            "question": "A newborn with anaemia is discharged after treatment. Which instruction is most important for the mother?",
+            "options": {
+                "A": "Stop breastfeeding",
+                "B": "Attend follow-up appointments for growth and blood monitoring",
+                "C": "Avoid all immunisations",
+                "D": "Restrict skin-to-skin contact"
+            },
+            "answer": "B"
+        }
+    ]
+}

@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Neonatal Malaria",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "NM-001",
+            "question": "Neonatal malaria refers to malaria infection occurring during the first:",
+            "options": {
+                "A": "7 days of life only",
+                "B": "14 days of life",
+                "C": "28 days of life",
+                "D": "6 months of life"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NM-002",
+            "question": "Malaria is caused by a parasite belonging to the genus:",
+            "options": {
+                "A": "Plasmodium",
+                "B": "Candida",
+                "C": "Staphylococcus",
+                "D": "Escherichia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-003",
+            "question": "The mosquito responsible for transmitting malaria is the infected female:",
+            "options": {
+                "A": "Aedes",
+                "B": "Anopheles",
+                "C": "Culex",
+                "D": "Mansonia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NM-004",
+            "question": "Which Plasmodium species is particularly important in Nigeria?",
+            "options": {
+                "A": "P. falciparum",
+                "B": "P. vivax only",
+                "C": "P. ovale only",
+                "D": "P. malariae only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-005",
+            "question": "Congenital malaria is acquired mainly through:",
+            "options": {
+                "A": "Transmission from an infected mother through the placenta or around delivery",
+                "B": "Breastfeeding in every case",
+                "C": "Contaminated feeding bottles only",
+                "D": "Direct skin contact"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-006",
+            "question": "Neonatal malaria may also be acquired through:",
+            "options": {
+                "A": "Bite of an infected female Anopheles mosquito",
+                "B": "Contact with clean water",
+                "C": "Normal breastfeeding",
+                "D": "Routine immunisation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-007",
+            "question": "Which of the following is a common manifestation of neonatal malaria?",
+            "options": {
+                "A": "Fever",
+                "B": "Increased birth weight",
+                "C": "Excessive hair growth",
+                "D": "Delayed tooth eruption"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-008",
+            "question": "Malaria may cause neonatal anaemia because:",
+            "options": {
+                "A": "Infected red blood cells are destroyed",
+                "B": "Platelets increase",
+                "C": "White blood cells produce excess haemoglobin",
+                "D": "The kidneys produce excess red cells"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-009",
+            "question": "Jaundice may develop in neonatal malaria due to:",
+            "options": {
+                "A": "Increased breakdown of red blood cells",
+                "B": "Increased calcium production",
+                "C": "Increased insulin production",
+                "D": "Reduced intestinal absorption"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-010",
+            "question": "Which of the following is a risk factor for congenital malaria?",
+            "options": {
+                "A": "Maternal malaria during pregnancy",
+                "B": "Maternal handwashing",
+                "C": "Exclusive breastfeeding",
+                "D": "Routine newborn examination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-011",
+            "question": "Which laboratory investigation is used to identify malaria parasites in the blood?",
+            "options": {
+                "A": "Blood film microscopy",
+                "B": "EEG",
+                "C": "ECG",
+                "D": "Urinalysis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-012",
+            "question": "The thick blood film is particularly useful for:",
+            "options": {
+                "A": "Detecting malaria parasites",
+                "B": "Measuring blood pressure",
+                "C": "Assessing brain activity",
+                "D": "Measuring urine output"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-013",
+            "question": "The thin blood film helps to:",
+            "options": {
+                "A": "Identify parasite species and estimate parasitaemia",
+                "B": "Measure oxygen saturation",
+                "C": "Diagnose imperforate anus",
+                "D": "Assess kidney size"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-014",
+            "question": "A malaria rapid diagnostic test detects:",
+            "options": {
+                "A": "Malaria parasite antigens",
+                "B": "Blood calcium",
+                "C": "Haemoglobin concentration",
+                "D": "Urinary protein"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-015",
+            "question": "Which blood investigation is useful for identifying malaria-associated anaemia?",
+            "options": {
+                "A": "Full blood count",
+                "B": "EEG",
+                "C": "Chest X-ray",
+                "D": "Stool culture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-016",
+            "question": "Which of the following is a possible complication of severe neonatal malaria?",
+            "options": {
+                "A": "Cerebral malaria",
+                "B": "Hypospadias",
+                "C": "Imperforate hymen",
+                "D": "Cleft palate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-017",
+            "question": "Which of the following may indicate severe malaria?",
+            "options": {
+                "A": "Convulsions",
+                "B": "Normal feeding",
+                "C": "Normal activity",
+                "D": "Normal urine output"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-018",
+            "question": "Which of the following is an important investigation in a newborn with suspected malaria?",
+            "options": {
+                "A": "Blood glucose",
+                "B": "Dental X-ray",
+                "C": "Hearing test only",
+                "D": "Skin biopsy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-019",
+            "question": "Which medication is recommended by WHO for severe malaria?",
+            "options": {
+                "A": "Parenteral artesunate",
+                "B": "Oral paracetamol alone",
+                "C": "Vitamin K",
+                "D": "Oral iron alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-020",
+            "question": "The purpose of measuring bilirubin in neonatal malaria is to assess:",
+            "options": {
+                "A": "Jaundice",
+                "B": "Renal obstruction",
+                "C": "Hypospadias",
+                "D": "Respiratory distress"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-021",
+            "question": "Which preventive measure is most effective in reducing mosquito bites?",
+            "options": {
+                "A": "Insecticide-treated mosquito nets",
+                "B": "Giving antibiotics daily",
+                "C": "Avoiding breastfeeding",
+                "D": "Restricting water intake"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-022",
+            "question": "IPTp refers to:",
+            "options": {
+                "A": "Intermittent preventive treatment in pregnancy",
+                "B": "Intensive paediatric treatment",
+                "C": "Immediate postnatal therapy",
+                "D": "Intravenous parasite treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-023",
+            "question": "Which of the following is a possible clinical manifestation of neonatal malaria?",
+            "options": {
+                "A": "Splenomegaly",
+                "B": "Absent anal opening",
+                "C": "Bulging hymen",
+                "D": "Abnormal penile opening"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-024",
+            "question": "Hepatomegaly means:",
+            "options": {
+                "A": "Enlargement of the liver",
+                "B": "Enlargement of the spleen",
+                "C": "Enlargement of the kidney",
+                "D": "Enlargement of the heart"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-025",
+            "question": "Splenomegaly means:",
+            "options": {
+                "A": "Enlargement of the spleen",
+                "B": "Enlargement of the liver",
+                "C": "Enlargement of the bladder",
+                "D": "Enlargement of the lungs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-026",
+            "question": "Which of the following conditions can resemble neonatal malaria?",
+            "options": {
+                "A": "Neonatal sepsis",
+                "B": "Hypospadias",
+                "C": "Imperforate hymen",
+                "D": "Physiological tooth eruption"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-027",
+            "question": "Why is blood culture important in a newborn suspected of having malaria?",
+            "options": {
+                "A": "To investigate possible bacterial coinfection",
+                "B": "To identify penile curvature",
+                "C": "To diagnose imperforate anus",
+                "D": "To measure bilirubin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-028",
+            "question": "Which blood parameter is most directly reduced in malaria-associated haemolytic anaemia?",
+            "options": {
+                "A": "Haemoglobin",
+                "B": "Sodium",
+                "C": "Calcium",
+                "D": "Chloride"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-029",
+            "question": "Which of the following is a possible effect of severe malaria on the newborn's brain?",
+            "options": {
+                "A": "Neurological injury",
+                "B": "Increased intelligence in every case",
+                "C": "Improved reflexes",
+                "D": "Increased muscle growth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-030",
+            "question": "Which nursing observation is important in a newborn receiving antimalarial treatment?",
+            "options": {
+                "A": "Monitoring temperature, glucose and clinical response",
+                "B": "Measuring hair length",
+                "C": "Assessing tooth eruption",
+                "D": "Measuring nail growth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-031",
+            "question": "Scenario: A 12-day-old baby presents with fever, poor feeding and pallor. Which condition should be considered among the possible diagnoses?",
+            "options": {
+                "A": "Neonatal malaria",
+                "B": "Hypospadias",
+                "C": "Imperforate hymen",
+                "D": "Congenital chordee"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-032",
+            "question": "Scenario: A newborn has fever and a positive malaria blood film. Which organism is responsible?",
+            "options": {
+                "A": "Plasmodium",
+                "B": "Candida",
+                "C": "Staphylococcus",
+                "D": "Streptococcus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-033",
+            "question": "Scenario: A newborn with malaria has a low haemoglobin level. What is the most likely explanation?",
+            "options": {
+                "A": "Destruction of infected red blood cells",
+                "B": "Excessive platelet production",
+                "C": "Increased calcium absorption",
+                "D": "Excessive insulin production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-034",
+            "question": "Scenario: A newborn with suspected malaria develops jaundice. Which laboratory investigation is important?",
+            "options": {
+                "A": "Serum bilirubin",
+                "B": "Serum sodium alone",
+                "C": "Urine culture alone",
+                "D": "EEG"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-035",
+            "question": "Scenario: A baby with severe malaria develops convulsions and reduced consciousness. What should the nurse suspect?",
+            "options": {
+                "A": "Severe malaria with possible cerebral involvement",
+                "B": "Mild physiological jaundice",
+                "C": "Normal neonatal adaptation",
+                "D": "Imperforate anus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-036",
+            "question": "Scenario: A newborn has a positive malaria RDT but microscopy is requested. What additional information can microscopy provide?",
+            "options": {
+                "A": "Parasite identification and parasite density",
+                "B": "Exact birth weight",
+                "C": "Gestational age",
+                "D": "Maternal blood group"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-037",
+            "question": "Scenario: A mother had malaria during pregnancy, and her newborn develops signs of malaria. Which transmission route is suspected?",
+            "options": {
+                "A": "Congenital transmission",
+                "B": "Airborne transmission",
+                "C": "Breastfeeding transmission in every case",
+                "D": "Contact transmission"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-038",
+            "question": "Scenario: A newborn with severe malaria is admitted to hospital. Which treatment is recommended for severe malaria?",
+            "options": {
+                "A": "Parenteral artesunate under neonatal protocol",
+                "B": "Oral iron alone",
+                "C": "Vitamin K alone",
+                "D": "Topical antibiotics"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-039",
+            "question": "Scenario: A nurse is educating a mother about malaria prevention after delivery. Which advice is most appropriate?",
+            "options": {
+                "A": "Ensure appropriate use of insecticide-treated mosquito nets",
+                "B": "Keep stagnant water around the house",
+                "C": "Avoid all breastfeeding",
+                "D": "Give antibiotics every day"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NM-040",
+            "question": "Scenario: A newborn with suspected malaria has fever, lethargy and poor feeding. Why must sepsis also be investigated?",
+            "options": {
+                "A": "Neonatal sepsis can present with similar symptoms and may coexist",
+                "B": "Malaria always prevents bacterial infection",
+                "C": "Sepsis cannot occur in newborns",
+                "D": "Sepsis only occurs after 28 days"
+            },
+            "answer": "A"
+        }
+    ]
+}

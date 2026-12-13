@@ -1,0 +1,1989 @@
+{
+    "course": "childhood-diseases",
+    "topic": "IMCI",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "IMCI-001",
+            "question": "IMCI stands for:",
+            "options": {
+                "A": "Integrated Management of Childhood Illness",
+                "B": "International Management of Child Infection",
+                "C": "Integrated Medical Care Initiative",
+                "D": "Infant Management and Child Immunization"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-002",
+            "question": "IMCI is primarily a strategy for improving:",
+            "options": {
+                "A": "Child health",
+                "B": "Adult surgical care",
+                "C": "Maternal fertility",
+                "D": "Geriatric care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-003",
+            "question": "IMCI was initiated by which organizations?",
+            "options": {
+                "A": "WHO and UNICEF",
+                "B": "WHO and UNESCO",
+                "C": "UNICEF and the World Bank",
+                "D": "Red Cross and WHO"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-004",
+            "question": "IMCI was initiated in:",
+            "options": {
+                "A": "1982",
+                "B": "1988",
+                "C": "1992",
+                "D": "2000"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IMCI-005",
+            "question": "IMCI was developed partly in response to:",
+            "options": {
+                "A": "High rates of childhood mortality",
+                "B": "Increasing adult obesity",
+                "C": "Rising surgical complications",
+                "D": "Increased infertility"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-006",
+            "question": "The main aim of IMCI is to reduce morbidity and mortality and promote:",
+            "options": {
+                "A": "Growth and development in under-five children",
+                "B": "Adult employment",
+                "C": "Maternal fertility",
+                "D": "Hospital construction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-007",
+            "question": "IMCI uses techniques that are described as:",
+            "options": {
+                "A": "Expensive and specialized",
+                "B": "Inexpensive, effective and affordable",
+                "C": "Available only in tertiary hospitals",
+                "D": "Dependent on surgery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IMCI-008",
+            "question": "One objective of IMCI is to reduce morbidity and mortality among:",
+            "options": {
+                "A": "Under-five children",
+                "B": "Adults above 60 years",
+                "C": "Pregnant women only",
+                "D": "Adolescents only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-009",
+            "question": "IMCI aims to reduce the frequency and severity of childhood:",
+            "options": {
+                "A": "Illness and disability",
+                "B": "Employment and poverty only",
+                "C": "Surgical procedures",
+                "D": "Birth complications only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-010",
+            "question": "IMCI promotes healthy growth and development in:",
+            "options": {
+                "A": "Children",
+                "B": "Adults only",
+                "C": "Healthcare workers",
+                "D": "Pregnant women only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-011",
+            "question": "Which of the following is part of the rationale for IMCI?",
+            "options": {
+                "A": "Global commitment to child health",
+                "B": "Reduction of adult literacy",
+                "C": "Promotion of cosmetic surgery",
+                "D": "Reduction of hospital staffing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-012",
+            "question": "Which international organization is associated with the child-health commitment underlying IMCI?",
+            "options": {
+                "A": "WHO",
+                "B": "OPEC",
+                "C": "NATO",
+                "D": "WTO"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-013",
+            "question": "The World Health Report mentioned in the notes was published in:",
+            "options": {
+                "A": "1992",
+                "B": "2000",
+                "C": "2005",
+                "D": "2015"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IMCI-014",
+            "question": "The African regional strategy mentioned in the rationale for IMCI focuses on:",
+            "options": {
+                "A": "Child survival",
+                "B": "Adult employment",
+                "C": "Industrial development",
+                "D": "Road construction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-015",
+            "question": "Which Millennium Development Goals are mentioned in relation to child health?",
+            "options": {
+                "A": "MDGs 4 and 5",
+                "B": "MDGs 1 and 2 only",
+                "C": "MDGs 6 and 7 only",
+                "D": "MDGs 3 and 8 only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-016",
+            "question": "Which of the following Sustainable Development Goals is mentioned in the notes?",
+            "options": {
+                "A": "SDG 2: Zero hunger",
+                "B": "SDG 9: Industry only",
+                "C": "SDG 11: Cities only",
+                "D": "SDG 14: Life below water only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-017",
+            "question": "Which SDG relates to good health in the notes?",
+            "options": {
+                "A": "SDG 2",
+                "B": "SDG 3",
+                "C": "SDG 5",
+                "D": "SDG 7"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IMCI-018",
+            "question": "Which SDG relates to quality education?",
+            "options": {
+                "A": "SDG 4",
+                "B": "SDG 6",
+                "C": "SDG 8",
+                "D": "SDG 10"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-019",
+            "question": "Which SDG relates to clean water?",
+            "options": {
+                "A": "SDG 1",
+                "B": "SDG 3",
+                "C": "SDG 6",
+                "D": "SDG 9"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IMCI-020",
+            "question": "How many major components of IMCI are identified in the notes?",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Six"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IMCI-021",
+            "question": "One component of IMCI is improvement in the case-management skills of:",
+            "options": {
+                "A": "Healthcare professionals",
+                "B": "School administrators",
+                "C": "Police officers",
+                "D": "Agricultural workers"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-022",
+            "question": "The first component improves case-management skills through:",
+            "options": {
+                "A": "Locally adapted guidelines",
+                "B": "Expensive surgical equipment",
+                "C": "Adult vaccination campaigns",
+                "D": "Hospital construction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-023",
+            "question": "The second component of IMCI focuses on improvements in the:",
+            "options": {
+                "A": "Health system",
+                "B": "Transport system only",
+                "C": "Agricultural system",
+                "D": "Banking system"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-024",
+            "question": "The third component of IMCI focuses on improving:",
+            "options": {
+                "A": "Family and community practices",
+                "B": "Hospital accounting",
+                "C": "Adult surgical care",
+                "D": "Medical school admissions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-025",
+            "question": "Which of the following is a benefit of IMCI?",
+            "options": {
+                "A": "Early detection and management of diseases",
+                "B": "Increased unnecessary referrals",
+                "C": "Increased drug wastage",
+                "D": "Delayed diagnosis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-026",
+            "question": "IMCI uses classification of individual signs to guide:",
+            "options": {
+                "A": "Appropriate management",
+                "B": "Identification of the child's exact disease organism in every case",
+                "C": "Surgical treatment only",
+                "D": "Laboratory diagnosis only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-027",
+            "question": "IMCI classification helps the healthcare provider determine whether a child should be:",
+            "options": {
+                "A": "Referred urgently, treated at the first-level facility or managed at home",
+                "B": "Admitted permanently",
+                "C": "Given surgery in every case",
+                "D": "Discharged without assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-028",
+            "question": "The colour-coded IMCI classification system uses:",
+            "options": {
+                "A": "Pink, yellow and green",
+                "B": "Red, blue and black",
+                "C": "White, purple and orange",
+                "D": "Brown, grey and white"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-029",
+            "question": "Pink classification indicates:",
+            "options": {
+                "A": "Urgent pre-referral treatment or referral",
+                "B": "Routine home advice",
+                "C": "No treatment needed",
+                "D": "Routine immunization only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-030",
+            "question": "Yellow classification indicates:",
+            "options": {
+                "A": "Specific medical treatment",
+                "B": "Immediate discharge",
+                "C": "No intervention",
+                "D": "Home advice only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-031",
+            "question": "Green classification indicates:",
+            "options": {
+                "A": "Advice",
+                "B": "Emergency surgery",
+                "C": "Urgent referral",
+                "D": "Intramuscular antibiotics in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-032",
+            "question": "Which of the following is a targeted disease in IMCI?",
+            "options": {
+                "A": "Malaria",
+                "B": "Hypertension",
+                "C": "Osteoarthritis",
+                "D": "Peptic ulcer disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-033",
+            "question": "Which of the following is another IMCI targeted disease?",
+            "options": {
+                "A": "Diarrhoea",
+                "B": "Cataract",
+                "C": "Glaucoma",
+                "D": "Arthritis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-034",
+            "question": "Which respiratory disease is targeted by IMCI?",
+            "options": {
+                "A": "Pneumonia",
+                "B": "Asthma in adults only",
+                "C": "Pulmonary fibrosis",
+                "D": "Lung cancer"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-035",
+            "question": "Which of the following is included among the IMCI targeted diseases?",
+            "options": {
+                "A": "Measles",
+                "B": "Diabetes mellitus",
+                "C": "Epilepsy",
+                "D": "Sickle cell disease only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-036",
+            "question": "Which nutritional condition is targeted by IMCI?",
+            "options": {
+                "A": "Malnutrition",
+                "B": "Obesity alone",
+                "C": "Hyperthyroidism",
+                "D": "Gout"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-037",
+            "question": "Which infection is included among the IMCI targeted diseases?",
+            "options": {
+                "A": "HIV/AIDS",
+                "B": "Hepatitis B only",
+                "C": "Tuberculosis only",
+                "D": "Tetanus only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-038",
+            "question": "The notes identify how many major targeted disease groups in IMCI?",
+            "options": {
+                "A": "Four",
+                "B": "Five",
+                "C": "Six",
+                "D": "Eight"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IMCI-039",
+            "question": "IMCI is not limited to the six target diseases; it also includes nutrition, health education and:",
+            "options": {
+                "A": "Immunization",
+                "B": "Cosmetic treatment",
+                "C": "Adult rehabilitation",
+                "D": "Surgical training"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-040",
+            "question": "IMCI is considered cost-effective because:",
+            "options": {
+                "A": "It provides good value for money",
+                "B": "It requires expensive treatment for every child",
+                "C": "It eliminates the need for healthcare workers",
+                "D": "It uses laboratory tests for every illness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-041",
+            "question": "A child has several symptoms that match more than one IMCI classification. What should the healthcare provider do?",
+            "options": {
+                "A": "Use all boxes that match the child's signs and symptoms",
+                "B": "Select only the first symptom",
+                "C": "Ignore the other symptoms",
+                "D": "Classify the child as healthy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-042",
+            "question": "Why does IMCI use a syndrome-based approach?",
+            "options": {
+                "A": "To support rational, effective and affordable management",
+                "B": "To replace all clinical assessment",
+                "C": "To avoid examining children",
+                "D": "To make every child receive the same treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-043",
+            "question": "A healthcare worker identifies a danger sign in a child. Which IMCI principle is most important?",
+            "options": {
+                "A": "Determine the need for urgent referral and treatment",
+                "B": "Give only routine home advice",
+                "C": "Delay treatment until the next visit",
+                "D": "Ignore the danger sign if the child is eating"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-044",
+            "question": "Why does IMCI include family and community practices?",
+            "options": {
+                "A": "Child survival is also influenced by care and practices at home and in the community",
+                "B": "All childhood illnesses begin at home",
+                "C": "Hospitals are unnecessary",
+                "D": "Community practices replace clinical assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-045",
+            "question": "Which statement best describes the relationship between the three IMCI components?",
+            "options": {
+                "A": "They work together to reduce deaths from target diseases",
+                "B": "They are unrelated programmes",
+                "C": "Only the health-system component is necessary",
+                "D": "They focus exclusively on immunization"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-046",
+            "question": "Why does IMCI emphasize adequate supplies of drugs and equipment?",
+            "options": {
+                "A": "To support effective management of childhood illnesses",
+                "B": "To increase hospital expenses",
+                "C": "To reduce the role of healthcare workers",
+                "D": "To encourage unnecessary treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-047",
+            "question": "Which outcome is expected when healthcare workers use IMCI appropriately?",
+            "options": {
+                "A": "Improved quality of care",
+                "B": "Increased childhood mortality",
+                "C": "Delayed identification of danger signs",
+                "D": "Increased irrational drug use"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-048",
+            "question": "A child can be safely managed at home according to IMCI classification. What does this indicate?",
+            "options": {
+                "A": "The child does not currently require urgent referral based on the classification",
+                "B": "The child does not need any advice",
+                "C": "The child has no illness",
+                "D": "The child should never return for care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-049",
+            "question": "Why does IMCI include health education and immunization in addition to treatment?",
+            "options": {
+                "A": "To promote prevention, growth and development",
+                "B": "To replace disease assessment",
+                "C": "To focus only on hospital treatment",
+                "D": "To avoid follow-up care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-050",
+            "question": "Which statement best reflects the overall purpose of IMCI?",
+            "options": {
+                "A": "Holistic improvement of child health through assessment, classification, treatment and prevention",
+                "B": "Treatment of malaria alone",
+                "C": "Treatment of children only after hospitalization",
+                "D": "Management of childhood surgery alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-051",
+            "question": "A health facility experiences high under-five mortality due to common childhood illnesses. Which strategy was developed to address this type of challenge?",
+            "options": {
+                "A": "IMCI",
+                "B": "DOTS",
+                "C": "Family planning",
+                "D": "Emergency obstetric care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-052",
+            "question": "A healthcare worker uses IMCI guidelines to identify a child who needs urgent referral. Which benefit is being demonstrated?",
+            "options": {
+                "A": "Classification guides appropriate level of care",
+                "B": "Classification replaces all assessment",
+                "C": "Classification prevents all illness",
+                "D": "Classification eliminates follow-up"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-053",
+            "question": "A child with a mild illness is classified green. What should the healthcare worker primarily provide?",
+            "options": {
+                "A": "Advice",
+                "B": "Emergency referral",
+                "C": "Urgent pre-referral antibiotics",
+                "D": "Immediate admission"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-054",
+            "question": "A child is classified yellow. What does this classification generally indicate?",
+            "options": {
+                "A": "Specific medical treatment",
+                "B": "Urgent referral in every case",
+                "C": "Home advice only",
+                "D": "No treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-055",
+            "question": "A child is classified pink. What is the appropriate response?",
+            "options": {
+                "A": "Give urgent pre-referral treatment and arrange referral",
+                "B": "Give routine home advice only",
+                "C": "Schedule a routine visit in one month",
+                "D": "Provide no intervention"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-056",
+            "question": "A health facility introduces locally adapted IMCI guidelines and trains its healthcare workers. Which component is being implemented?",
+            "options": {
+                "A": "Improving case-management skills",
+                "B": "Improving family practices only",
+                "C": "Improving the health system only",
+                "D": "Improving hospital financing only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-057",
+            "question": "A community programme teaches caregivers about feeding, hygiene and when to seek care. Which IMCI component does this represent?",
+            "options": {
+                "A": "Improvement in family and community practices",
+                "B": "Improvement in surgical services",
+                "C": "Improvement in laboratory equipment",
+                "D": "Improvement in hospital administration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-058",
+            "question": "A facility ensures that essential drugs and equipment are consistently available for childhood illness management. Which component is being strengthened?",
+            "options": {
+                "A": "Health system",
+                "B": "Family planning",
+                "C": "Community sanitation alone",
+                "D": "Case recording only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-059",
+            "question": "A nurse uses IMCI to assess a child and identifies malaria, diarrhoea and malnutrition. What should the nurse do?",
+            "options": {
+                "A": "Address all applicable classifications",
+                "B": "Treat only malaria",
+                "C": "Ignore malnutrition",
+                "D": "Refer every child regardless of classification"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-060",
+            "question": "A health programme wants to improve child survival using affordable and effective methods. Which strategy best fits this objective?",
+            "options": {
+                "A": "IMCI",
+                "B": "Adult intensive care",
+                "C": "Cosmetic health screening",
+                "D": "Surgical outreach alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-061",
+            "question": "The older-child IMCI chart covers children aged:",
+            "options": {
+                "A": "Birth to 2 months",
+                "B": "2 months up to 5 years",
+                "C": "5–10 years",
+                "D": "10–15 years"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IMCI-062",
+            "question": "During the initial assessment, the healthcare worker should first:",
+            "options": {
+                "A": "Ask what the child's problems are",
+                "B": "Give antibiotics",
+                "C": "Refer every child",
+                "D": "Start immunization"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-063",
+            "question": "If the child is attending a follow-up visit, the healthcare worker should:",
+            "options": {
+                "A": "Use the follow-up instructions on the Treat the Child chart",
+                "B": "Repeat treatment without assessment",
+                "C": "Ignore the previous classification",
+                "D": "Discharge the child immediately"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-064",
+            "question": "Which of the following is a general danger sign?",
+            "options": {
+                "A": "Unable to drink or breastfeed",
+                "B": "Mild cough",
+                "C": "Runny nose",
+                "D": "Mild ear pain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-065",
+            "question": "Which question helps identify a general danger sign?",
+            "options": {
+                "A": "Does the child vomit everything?",
+                "B": "Does the child like vegetables?",
+                "C": "Does the child sleep early?",
+                "D": "Does the child play outside?"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-066",
+            "question": "Which of the following is also a general danger sign?",
+            "options": {
+                "A": "History of convulsions",
+                "B": "Mild diarrhoea",
+                "C": "Ear discharge for one day",
+                "D": "Poor appetite alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-067",
+            "question": "Which sign should the healthcare worker look for when assessing general danger signs?",
+            "options": {
+                "A": "Lethargy or unconsciousness",
+                "B": "Hair loss",
+                "C": "Abdominal fat",
+                "D": "Skin dryness only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-068",
+            "question": "A child who is convulsing during assessment should receive immediate treatment with:",
+            "options": {
+                "A": "Intramuscular paraldehyde",
+                "B": "Oral vitamin A",
+                "C": "Oral iron",
+                "D": "ORS only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-069",
+            "question": "A child with any general danger sign requires:",
+            "options": {
+                "A": "Urgent attention",
+                "B": "Routine follow-up only",
+                "C": "Home advice only",
+                "D": "No treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-070",
+            "question": "During assessment for cough or difficult breathing, the healthcare worker should ask about:",
+            "options": {
+                "A": "Duration of the cough",
+                "B": "The child's favourite food",
+                "C": "The mother's occupation",
+                "D": "The child's birth order only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-071",
+            "question": "When assessing cough or difficult breathing, the healthcare worker should count:",
+            "options": {
+                "A": "Respirations for one minute",
+                "B": "Pulse for 10 seconds",
+                "C": "Temperature every 5 minutes",
+                "D": "Blood pressure for one minute"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-072",
+            "question": "The child must be calm when assessing:",
+            "options": {
+                "A": "Respiratory rate and respiratory signs",
+                "B": "Hair colour",
+                "C": "Appetite",
+                "D": "Urine colour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-073",
+            "question": "Which of the following should be observed during respiratory assessment?",
+            "options": {
+                "A": "Chest indrawing",
+                "B": "Nail growth",
+                "C": "Abdominal fat",
+                "D": "Ear wax"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-074",
+            "question": "Stridor should be assessed when the child is:",
+            "options": {
+                "A": "Calm",
+                "B": "Crying vigorously",
+                "C": "Feeding",
+                "D": "Sleeping only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-075",
+            "question": "Fast breathing in a child aged 2 months up to 12 months is:",
+            "options": {
+                "A": "40 breaths/minute or more",
+                "B": "45 breaths/minute or more",
+                "C": "50 breaths/minute or more",
+                "D": "60 breaths/minute or more"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IMCI-076",
+            "question": "Fast breathing in a child aged 12 months up to 5 years is:",
+            "options": {
+                "A": "30 breaths/minute or more",
+                "B": "35 breaths/minute or more",
+                "C": "40 breaths/minute or more",
+                "D": "50 breaths/minute or more"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IMCI-077",
+            "question": "Which sign may classify a child as having severe pneumonia or very severe disease?",
+            "options": {
+                "A": "Chest indrawing",
+                "B": "Mild cough",
+                "C": "Runny nose",
+                "D": "Sneezing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-078",
+            "question": "Which respiratory finding is associated with severe pneumonia or very severe disease?",
+            "options": {
+                "A": "Stridor in a calm child",
+                "B": "Mild nasal congestion",
+                "C": "Occasional cough",
+                "D": "Normal breathing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-079",
+            "question": "A child with fast breathing but without the severe signs may be classified as having:",
+            "options": {
+                "A": "Pneumonia",
+                "B": "Severe dehydration",
+                "C": "Severe malnutrition",
+                "D": "Dysentery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-080",
+            "question": "A child with cough or cold but no signs of pneumonia or very severe disease is classified as:",
+            "options": {
+                "A": "No pneumonia: cough or cold",
+                "B": "Severe pneumonia",
+                "C": "Very severe disease",
+                "D": "Severe dehydration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-081",
+            "question": "During assessment of diarrhoea, which condition should the healthcare worker classify?",
+            "options": {
+                "A": "Dehydration",
+                "B": "Macrosomia",
+                "C": "Haemolytic disease",
+                "D": "TTN"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-082",
+            "question": "Severe dehydration is classified using the presence of at least:",
+            "options": {
+                "A": "One sign",
+                "B": "Two signs",
+                "C": "Three signs",
+                "D": "Four signs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IMCI-083",
+            "question": "Which of the following is a sign used in dehydration classification?",
+            "options": {
+                "A": "Sunken eyes",
+                "B": "Nasal flaring",
+                "C": "Ear discharge",
+                "D": "Conjunctival pallor"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-084",
+            "question": "Which finding may indicate severe dehydration?",
+            "options": {
+                "A": "Skin pinch goes back very slowly",
+                "B": "Skin pinch returns immediately",
+                "C": "Child drinks normally",
+                "D": "Child is alert and active"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-085",
+            "question": "A child with some dehydration is treated using:",
+            "options": {
+                "A": "Plan B",
+                "B": "Plan A",
+                "C": "Plan C",
+                "D": "No fluid plan"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-086",
+            "question": "Plan A is used to:",
+            "options": {
+                "A": "Treat diarrhoea at home",
+                "B": "Treat severe dehydration quickly",
+                "C": "Treat shock only",
+                "D": "Treat severe pneumonia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-087",
+            "question": "Plan C is used to:",
+            "options": {
+                "A": "Treat severe dehydration quickly",
+                "B": "Treat mild cough",
+                "C": "Treat ear infection",
+                "D": "Treat malnutrition only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-088",
+            "question": "Persistent diarrhoea is diarrhoea lasting:",
+            "options": {
+                "A": "3 days or more",
+                "B": "7 days or more",
+                "C": "14 days or more",
+                "D": "30 days or more"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IMCI-089",
+            "question": "Dysentery is characterized by:",
+            "options": {
+                "A": "Blood in the stool",
+                "B": "Clear urine",
+                "C": "Yellow skin",
+                "D": "Persistent cough"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-090",
+            "question": "Which of the following is assessed during fever classification?",
+            "options": {
+                "A": "Malaria and measles",
+                "B": "Macrosomia and IUGR",
+                "C": "TTN and asphyxia",
+                "D": "Anaemia and haemolysis only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-091",
+            "question": "During ear assessment, the healthcare worker should check for:",
+            "options": {
+                "A": "Ear pain and ear discharge",
+                "B": "Nasal flaring",
+                "C": "Chest indrawing",
+                "D": "Sunken eyes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-092",
+            "question": "Which additional assessment is performed after the main symptoms?",
+            "options": {
+                "A": "Malnutrition",
+                "B": "Maternal blood group only",
+                "C": "Fetal heart rate",
+                "D": "Placental position"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-093",
+            "question": "Which of the following is assessed when checking for malnutrition?",
+            "options": {
+                "A": "Weight and nutritional status",
+                "B": "Maternal blood pressure",
+                "C": "Maternal fundal height",
+                "D": "Infant's respiratory rate only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-094",
+            "question": "Which condition is assessed separately during the IMCI child assessment?",
+            "options": {
+                "A": "Anaemia",
+                "B": "Macrosomia",
+                "C": "TTN",
+                "D": "Rh incompatibility"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-095",
+            "question": "Which infection is included in the older-child IMCI assessment?",
+            "options": {
+                "A": "HIV infection",
+                "B": "Tetanus only",
+                "C": "Tuberculosis only",
+                "D": "Hepatitis C only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-096",
+            "question": "The child's immunization assessment includes checking:",
+            "options": {
+                "A": "Vitamin A supplementation status",
+                "B": "Maternal Rh status",
+                "C": "Maternal haemoglobin only",
+                "D": "Birth presentation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-097",
+            "question": "After assessing the child, the healthcare worker should also:",
+            "options": {
+                "A": "Assess other problems",
+                "B": "Ignore unrelated symptoms",
+                "C": "Stop the assessment",
+                "D": "Give the same treatment to every child"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-098",
+            "question": "The IMCI child assessment includes asking about:",
+            "options": {
+                "A": "The mother's own health",
+                "B": "The mother's childhood illnesses only",
+                "C": "The father's blood group",
+                "D": "The mother's occupation only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-099",
+            "question": "Which of the following is a treatment included in the older-child chart?",
+            "options": {
+                "A": "Oral antibiotics when indicated",
+                "B": "Exchange transfusion for every child",
+                "C": "Phototherapy for all children",
+                "D": "Routine oxygen for every child"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-100",
+            "question": "The older-child chart includes treatment for diarrhoea using:",
+            "options": {
+                "A": "Plans A, B and C",
+                "B": "Plans D and E",
+                "C": "Plan F only",
+                "D": "No treatment plans"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-101",
+            "question": "Why must the healthcare worker assess all general danger signs before routine treatment?",
+            "options": {
+                "A": "A danger sign may require urgent attention and referral",
+                "B": "Danger signs are always harmless",
+                "C": "Routine treatment eliminates all danger signs",
+                "D": "Danger signs only occur in adults"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-102",
+            "question": "A child has fast breathing and chest indrawing. Why should the nurse not classify the child as simple cough or cold?",
+            "options": {
+                "A": "Chest indrawing is a severe respiratory sign",
+                "B": "Cough always indicates severe disease",
+                "C": "Chest indrawing is unrelated to pneumonia",
+                "D": "Fast breathing is normal in all children"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-103",
+            "question": "Why should the respiratory rate be counted for a full minute?",
+            "options": {
+                "A": "To assess breathing accurately against the age-specific threshold",
+                "B": "To determine the child's weight",
+                "C": "To identify anaemia",
+                "D": "To assess hydration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-104",
+            "question": "Why must the child be calm during respiratory assessment?",
+            "options": {
+                "A": "Crying or agitation may affect the respiratory rate and assessment",
+                "B": "Crying prevents dehydration",
+                "C": "Calmness determines the child's age",
+                "D": "It improves the child's weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-105",
+            "question": "Why are different fast-breathing cutoffs used for different age groups?",
+            "options": {
+                "A": "Respiratory rates vary with age",
+                "B": "Older children never develop pneumonia",
+                "C": "Infants cannot develop respiratory disease",
+                "D": "Age has no effect on breathing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-106",
+            "question": "A child has several signs that match different IMCI classifications. What is the correct approach?",
+            "options": {
+                "A": "Use all matching classification boxes",
+                "B": "Select only the mildest classification",
+                "C": "Ignore the additional signs",
+                "D": "Classify according to age alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-107",
+            "question": "Why should dehydration be classified before selecting a diarrhoea treatment plan?",
+            "options": {
+                "A": "The severity of dehydration determines the appropriate fluid plan",
+                "B": "All diarrhoea requires Plan C",
+                "C": "The fluid plan depends only on age",
+                "D": "Dehydration classification is optional"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-108",
+            "question": "Why is checking immunization and vitamin A status part of IMCI?",
+            "options": {
+                "A": "IMCI includes preventive care as well as treatment",
+                "B": "Immunization treats all acute illnesses",
+                "C": "Vitamin A replaces assessment",
+                "D": "Prevention is unrelated to child health"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-109",
+            "question": "Why should a healthcare worker assess the mother's own health?",
+            "options": {
+                "A": "Maternal health can affect the care and wellbeing of the child",
+                "B": "The mother is always the cause of illness",
+                "C": "Maternal health replaces child assessment",
+                "D": "It is only required for adult patients"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-110",
+            "question": "Why does IMCI include follow-up instructions?",
+            "options": {
+                "A": "To reassess the child's response and identify persistent or new problems",
+                "B": "To avoid further assessment",
+                "C": "To prevent the mother from returning early",
+                "D": "To replace initial treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-111",
+            "question": "A 7-month-old child has a respiratory rate of 52 breaths/minute while calm. Which finding is present?",
+            "options": {
+                "A": "Fast breathing",
+                "B": "Normal breathing",
+                "C": "Bradypnoea",
+                "D": "Apnoea"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-112",
+            "question": "A 3-year-old child has a respiratory rate of 42 breaths/minute. How should this be interpreted?",
+            "options": {
+                "A": "Fast breathing",
+                "B": "Normal breathing",
+                "C": "Slow breathing",
+                "D": "Apnoea"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-113",
+            "question": "A child is lethargic, unable to drink and has chest indrawing. What should the healthcare worker do?",
+            "options": {
+                "A": "Give urgent attention, appropriate pre-referral treatment and refer",
+                "B": "Provide home advice only",
+                "C": "Schedule follow-up in five days",
+                "D": "Give vitamin A and discharge"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-114",
+            "question": "A child has diarrhoea, sunken eyes and a skin pinch that returns very slowly. Which classification should be considered if the required signs are present?",
+            "options": {
+                "A": "Severe dehydration",
+                "B": "No dehydration",
+                "C": "Mild cough",
+                "D": "Pneumonia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-115",
+            "question": "A child has diarrhoea with some dehydration but no signs of severe dehydration. Which plan is indicated?",
+            "options": {
+                "A": "Plan B",
+                "B": "Plan A",
+                "C": "Plan C",
+                "D": "No fluid treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-116",
+            "question": "A child has had diarrhoea for 16 days. How should the duration be classified?",
+            "options": {
+                "A": "Persistent diarrhoea",
+                "B": "Acute diarrhoea only",
+                "C": "Dysentery automatically",
+                "D": "No diarrhoea"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-117",
+            "question": "A mother reports that her child has blood in the stool. Which condition should the nurse consider?",
+            "options": {
+                "A": "Dysentery",
+                "B": "TTN",
+                "C": "IUGR",
+                "D": "Macrosomia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-118",
+            "question": "A child with fever also has signs suggesting measles. Which action is appropriate?",
+            "options": {
+                "A": "Assess and classify for measles as part of the fever assessment",
+                "B": "Ignore the rash",
+                "C": "Assess only for pneumonia",
+                "D": "Discharge without classification"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-119",
+            "question": "A child has ear pain and discharge. Which part of the IMCI assessment should be completed?",
+            "options": {
+                "A": "Ear problem assessment",
+                "B": "Malnutrition assessment only",
+                "C": "Respiratory assessment only",
+                "D": "Maternal health assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-120",
+            "question": "A child is classified green after assessment and has no danger signs. What should the healthcare worker provide?",
+            "options": {
+                "A": "Appropriate home-care advice and instructions on when to return",
+                "B": "Immediate exchange transfusion",
+                "C": "Urgent referral in every case",
+                "D": "No counselling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-121",
+            "question": "The young-infant IMCI chart covers the age group:",
+            "options": {
+                "A": "Birth up to 2 months",
+                "B": "2 months up to 5 years",
+                "C": "5–10 years",
+                "D": "10–15 years"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-122",
+            "question": "The first major assessment in a sick young infant is checking for:",
+            "options": {
+                "A": "Possible bacterial infection",
+                "B": "Macrosomia",
+                "C": "Childhood obesity",
+                "D": "Ear infection only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-123",
+            "question": "A young infant with possible serious bacterial infection requires:",
+            "options": {
+                "A": "Urgent assessment and appropriate management",
+                "B": "Routine home advice only",
+                "C": "Delayed review after one month",
+                "D": "No treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-124",
+            "question": "Which of the following is a danger sign in a young infant?",
+            "options": {
+                "A": "Not feeding well",
+                "B": "Normal breastfeeding",
+                "C": "Normal crying",
+                "D": "Normal body temperature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-125",
+            "question": "Which temperature may indicate possible serious bacterial infection in a young infant?",
+            "options": {
+                "A": "37.5°C or more",
+                "B": "36.5°C",
+                "C": "36.8°C",
+                "D": "37.0°C"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-126",
+            "question": "Which temperature is a danger sign in a young infant?",
+            "options": {
+                "A": "Below 35.5°C",
+                "B": "36.5°C",
+                "C": "36.8°C",
+                "D": "37.0°C"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-127",
+            "question": "Which of the following is a sign of critical illness in a young infant?",
+            "options": {
+                "A": "Convulsions",
+                "B": "Normal sucking",
+                "C": "Normal movement",
+                "D": "Regular breathing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-128",
+            "question": "Which feeding-related finding is a serious sign in a young infant?",
+            "options": {
+                "A": "Unable to feed at all",
+                "B": "Breastfeeding eight times daily",
+                "C": "Good attachment",
+                "D": "Effective sucking"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-129",
+            "question": "Which respiratory sign may indicate severe illness in a young infant?",
+            "options": {
+                "A": "Severe chest indrawing",
+                "B": "Mild nasal congestion",
+                "C": "Normal breathing",
+                "D": "Occasional sneezing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-130",
+            "question": "A young infant who has no movement on stimulation may be classified as having:",
+            "options": {
+                "A": "Critical illness",
+                "B": "Normal health",
+                "C": "Simple feeding problem",
+                "D": "No bacterial infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-131",
+            "question": "Which fontanelle finding is included among the severe signs in the chart?",
+            "options": {
+                "A": "Bulging anterior fontanelle",
+                "B": "Normal anterior fontanelle",
+                "C": "Sunken eyes only",
+                "D": "Closed posterior fontanelle"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-132",
+            "question": "Fast breathing in an infant less than 7 days old is:",
+            "options": {
+                "A": "60 breaths/minute or more",
+                "B": "40 breaths/minute or more",
+                "C": "50 breaths/minute or more",
+                "D": "80 breaths/minute or more"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-133",
+            "question": "Which of the following may be a sign of severe pneumonia in a young infant?",
+            "options": {
+                "A": "Fast breathing",
+                "B": "Normal feeding",
+                "C": "Normal temperature",
+                "D": "Good activity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-134",
+            "question": "Which colour change may indicate severe illness in a young infant?",
+            "options": {
+                "A": "Cyanosis",
+                "B": "Normal pink colour",
+                "C": "Normal skin tone",
+                "D": "Mild facial flushing only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-135",
+            "question": "During the young-infant assessment, the healthcare worker should ask whether the infant has:",
+            "options": {
+                "A": "Diarrhoea",
+                "B": "Joint pain",
+                "C": "Headache",
+                "D": "Back pain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-136",
+            "question": "The young-infant chart includes assessment for:",
+            "options": {
+                "A": "HIV infection",
+                "B": "Adult hypertension",
+                "C": "Osteoarthritis",
+                "D": "Diabetes mellitus in every infant"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-137",
+            "question": "The HIV assessment considers whether:",
+            "options": {
+                "A": "The mother or infant has had an HIV test",
+                "B": "The infant has started solid foods",
+                "C": "The infant has developed teeth",
+                "D": "The mother has a history of asthma"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-138",
+            "question": "Which test is used to identify HIV infection in a young infant?",
+            "options": {
+                "A": "Virological test",
+                "B": "Widal test",
+                "C": "Mantoux test",
+                "D": "Blood grouping"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-139",
+            "question": "An infant whose mother is HIV-positive but whose virological test is negative while breastfeeding may be classified as:",
+            "options": {
+                "A": "HIV exposed; possible HIV infection",
+                "B": "Confirmed HIV infection",
+                "C": "HIV infection unlikely in every circumstance",
+                "D": "HIV status unknown in every circumstance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-140",
+            "question": "The chart recommends cotrimoxazole prophylaxis for an infant with confirmed HIV infection from:",
+            "options": {
+                "A": "Birth",
+                "B": "2 weeks",
+                "C": "6 weeks",
+                "D": "6 months"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IMCI-141",
+            "question": "The chart recommends cotrimoxazole prophylaxis for an HIV-exposed infant from:",
+            "options": {
+                "A": "4–6 weeks",
+                "B": "Birth",
+                "C": "12 months",
+                "D": "2 years"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-142",
+            "question": "During feeding assessment, the nurse should ask whether the infant is:",
+            "options": {
+                "A": "Breastfed",
+                "B": "Walking",
+                "C": "Eating family meals",
+                "D": "Attending school"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-143",
+            "question": "How many times in 24 hours should the nurse ask about breastfeeding frequency?",
+            "options": {
+                "A": "Number of breastfeeds in the last 24 hours",
+                "B": "Number of feeds in the last week",
+                "C": "Number of feeds in the last month",
+                "D": "Number of feeds since birth only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-144",
+            "question": "Breastfeeding fewer than how many times in 24 hours is listed as a feeding problem?",
+            "options": {
+                "A": "4",
+                "B": "6",
+                "C": "8",
+                "D": "12"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IMCI-145",
+            "question": "Which of the following may indicate a feeding problem?",
+            "options": {
+                "A": "Receiving other foods or drinks",
+                "B": "Exclusive breastfeeding",
+                "C": "Good attachment",
+                "D": "Effective suckling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-146",
+            "question": "Which oral finding may indicate a feeding problem?",
+            "options": {
+                "A": "Ulcers or white patches in the mouth",
+                "B": "Normal pink oral mucosa",
+                "C": "Normal tongue movement",
+                "D": "Normal palate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-147",
+            "question": "White patches or ulcers in the mouth may indicate:",
+            "options": {
+                "A": "Thrush",
+                "B": "Pneumonia",
+                "C": "Malaria",
+                "D": "Dehydration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-148",
+            "question": "When assessing breastfeeding attachment, the infant's chin should be:",
+            "options": {
+                "A": "Touching the breast",
+                "B": "Away from the breast",
+                "C": "Below the mother's arm",
+                "D": "Facing away from the breast"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-149",
+            "question": "Which mouth finding indicates good attachment?",
+            "options": {
+                "A": "Mouth wide open",
+                "B": "Mouth tightly closed",
+                "C": "Lower lip turned inward",
+                "D": "No areola visible"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-150",
+            "question": "During good attachment, the lower lip should be:",
+            "options": {
+                "A": "Turned outward",
+                "B": "Turned inward",
+                "C": "Covered completely",
+                "D": "Tightly closed"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-151",
+            "question": "In good attachment, more areola should be visible:",
+            "options": {
+                "A": "Above the mouth than below",
+                "B": "Below the mouth than above",
+                "C": "Equally above and below in every case",
+                "D": "Not visible at all"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-152",
+            "question": "Effective suckling is characterized by:",
+            "options": {
+                "A": "Slow, deep sucks with pauses",
+                "B": "Rapid shallow sucking only",
+                "C": "No sucking",
+                "D": "Continuous weak sucking"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-153",
+            "question": "If an infant has not breastfed in the previous hour, the nurse should:",
+            "options": {
+                "A": "Ask the mother to put the infant to the breast and observe feeding",
+                "B": "Give solid food",
+                "C": "Discharge the infant",
+                "D": "Avoid assessing attachment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-154",
+            "question": "The chart recommends observing breastfeeding for approximately:",
+            "options": {
+                "A": "1 minute",
+                "B": "2 minutes",
+                "C": "4 minutes",
+                "D": "15 minutes"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IMCI-155",
+            "question": "Which immunization is listed at birth?",
+            "options": {
+                "A": "BCG, OPV-0 and HBV-0",
+                "B": "Penta-1, PCV-1 and OPV-1",
+                "C": "Measles vaccine only",
+                "D": "Vitamin A only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-156",
+            "question": "Which vaccines are listed at 6 weeks?",
+            "options": {
+                "A": "Penta-1, PCV-1 and OPV-1",
+                "B": "BCG and OPV-0 only",
+                "C": "Measles and yellow fever",
+                "D": "Vitamin A and measles"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-157",
+            "question": "Sick young infants should be immunized as needed unless they are:",
+            "options": {
+                "A": "Being referred",
+                "B": "Breastfeeding",
+                "C": "Sleeping",
+                "D": "Gaining weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-158",
+            "question": "Which method is recommended to keep a young infant warm during referral?",
+            "options": {
+                "A": "Skin-to-skin contact",
+                "B": "Leaving the infant uncovered",
+                "C": "Giving a cold bath",
+                "D": "Separating the infant from the mother"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-159",
+            "question": "Which additional clothing may be used to keep the young infant warm?",
+            "options": {
+                "A": "Hat, gloves and socks",
+                "B": "Only a thin vest",
+                "C": "Wet clothing",
+                "D": "No clothing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-160",
+            "question": "The young-infant assessment includes checking:",
+            "options": {
+                "A": "The mother's own health",
+                "B": "The father's blood group only",
+                "C": "The mother's childhood immunization only",
+                "D": "The mother's occupation only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-161",
+            "question": "Why is a young infant with possible serious bacterial infection referred urgently?",
+            "options": {
+                "A": "Young infants can become seriously ill and require prompt treatment",
+                "B": "All young infants require routine admission",
+                "C": "Bacterial infection is always mild",
+                "D": "Referral is only needed after two months"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-162",
+            "question": "Why should the nurse assess feeding ability directly rather than relying only on the mother's report?",
+            "options": {
+                "A": "Direct observation helps identify poor attachment and ineffective suckling",
+                "B": "The mother cannot provide any useful history",
+                "C": "Feeding is unrelated to infant health",
+                "D": "Observation replaces all other assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-163",
+            "question": "Why is breastfeeding frequency important in the young-infant assessment?",
+            "options": {
+                "A": "Infrequent feeding may indicate a feeding problem and inadequate intake",
+                "B": "Frequent breastfeeding always causes infection",
+                "C": "Feeding frequency determines the infant's sex",
+                "D": "It is used to diagnose macrosomia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-164",
+            "question": "Why should the nurse check the infant's mouth for white patches or ulcers?",
+            "options": {
+                "A": "They may indicate thrush, which can interfere with feeding",
+                "B": "They are always normal",
+                "C": "They indicate severe dehydration in every case",
+                "D": "They confirm HIV infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-165",
+            "question": "Why is temperature assessment important in a young infant?",
+            "options": {
+                "A": "Both fever and low temperature may indicate serious illness",
+                "B": "Temperature is only important after six months",
+                "C": "Young infants cannot develop fever",
+                "D": "Temperature does not affect classification"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-166",
+            "question": "Why should a young infant with a bulging anterior fontanelle be assessed urgently?",
+            "options": {
+                "A": "It is listed among signs associated with severe illness",
+                "B": "It indicates normal feeding",
+                "C": "It confirms good hydration",
+                "D": "It is a normal sign of growth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-167",
+            "question": "Why does the young-infant chart include assessment of the mother's health?",
+            "options": {
+                "A": "Maternal illness and breast problems may affect infant care and feeding",
+                "B": "Maternal health is unrelated to infant health",
+                "C": "It replaces the infant examination",
+                "D": "It is only needed when the infant is over five years"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-168",
+            "question": "Why is keeping a sick young infant warm especially important during referral?",
+            "options": {
+                "A": "It helps prevent heat loss and hypothermia",
+                "B": "It increases the infant's respiratory rate",
+                "C": "It treats all bacterial infections",
+                "D": "It replaces antibiotics"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-169",
+            "question": "Why does the chart encourage skin-to-skin contact?",
+            "options": {
+                "A": "It helps keep the infant warm",
+                "B": "It prevents all infections",
+                "C": "It replaces breastfeeding assessment",
+                "D": "It treats diarrhoea"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-170",
+            "question": "Why should the healthcare worker assess immunization status during the visit?",
+            "options": {
+                "A": "To identify missed doses and provide immunization when appropriate",
+                "B": "To replace bacterial infection assessment",
+                "C": "To diagnose HIV",
+                "D": "To determine the infant's birth weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-171",
+            "question": "A 3-week-old infant has a temperature of 38°C and is not feeding well. Which problem should the nurse suspect?",
+            "options": {
+                "A": "Possible serious bacterial infection",
+                "B": "Normal newborn adaptation",
+                "C": "Simple feeding problem only",
+                "D": "Macrosomia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-172",
+            "question": "A 5-day-old infant has a respiratory rate of 64 breaths per minute. How should this finding be interpreted?",
+            "options": {
+                "A": "Fast breathing",
+                "B": "Normal respiratory rate",
+                "C": "Bradypnoea",
+                "D": "Apnoea"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-173",
+            "question": "A young infant is unable to feed at all and has no movement on stimulation. Which classification is most appropriate?",
+            "options": {
+                "A": "Critical illness",
+                "B": "No feeding problem",
+                "C": "Bacterial infection unlikely",
+                "D": "Normal health"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-174",
+            "question": "A young infant has white patches in the mouth and feeds poorly. What condition should the nurse consider?",
+            "options": {
+                "A": "Thrush",
+                "B": "Measles",
+                "C": "Pneumonia",
+                "D": "Malaria"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-175",
+            "question": "A mother reports that her 6-week-old infant breastfeeds only five times in 24 hours and receives water between feeds. What should the nurse identify?",
+            "options": {
+                "A": "Feeding problem or underweight risk",
+                "B": "Normal feeding pattern",
+                "C": "Confirmed HIV infection",
+                "D": "Severe pneumonia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-176",
+            "question": "During observation, the infant's chin does not touch the breast, the mouth is not wide open and the lower lip is turned inward. What does this suggest?",
+            "options": {
+                "A": "Poor attachment",
+                "B": "Good attachment",
+                "C": "Effective suckling",
+                "D": "Normal positioning"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-177",
+            "question": "A 6-week-old infant has a mother who is HIV-positive but the infant's virological test is negative while breastfeeding. Which classification is indicated by the chart?",
+            "options": {
+                "A": "HIV exposed; possible HIV infection",
+                "B": "Confirmed HIV infection",
+                "C": "HIV infection unlikely in every circumstance",
+                "D": "No HIV risk"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-178",
+            "question": "A young infant is being urgently referred to hospital. Which nursing action helps maintain warmth during transport?",
+            "options": {
+                "A": "Encourage skin-to-skin contact and cover the infant adequately",
+                "B": "Leave the infant uncovered for observation",
+                "C": "Give the infant a cold bath",
+                "D": "Delay referral until the infant is warm"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-179",
+            "question": "A mother has sore nipples and breast engorgement while caring for her sick young infant. What should the healthcare worker do?",
+            "options": {
+                "A": "Provide care or refer her for help",
+                "B": "Ignore the mother's condition",
+                "C": "Stop breastfeeding without assessment",
+                "D": "Treat only the infant"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IMCI-180",
+            "question": "A young infant is due for a vaccine but is also being referred urgently. What does the chart advise?",
+            "options": {
+                "A": "Immunize sick infants as needed unless they are being referred",
+                "B": "Delay every vaccine until one year",
+                "C": "Give every vaccine before referral regardless of condition",
+                "D": "Never immunize a sick infant"
+            },
+            "answer": "A"
+        }
+    ]
+}

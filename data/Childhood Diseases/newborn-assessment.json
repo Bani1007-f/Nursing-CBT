@@ -1,0 +1,1769 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Newborn Assessment",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "NA-001",
+            "question": "A newborn or neonate is defined as a baby within the first how many days of life?",
+            "options": {
+                "A": "7 days",
+                "B": "14 days",
+                "C": "28 days",
+                "D": "42 days"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-002",
+            "question": "The newborn is described as a newly delivered product of:",
+            "options": {
+                "A": "Implantation",
+                "B": "Conception",
+                "C": "Fertilization only",
+                "D": "Labour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-003",
+            "question": "When does the initial assessment of a newborn begin during delivery?",
+            "options": {
+                "A": "After the placenta is delivered",
+                "B": "After the first breastfeeding",
+                "C": "As soon as the baby's head is born",
+                "D": "After the baby is bathed"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-004",
+            "question": "Immediately after the baby's head is delivered, the midwife should first check for:",
+            "options": {
+                "A": "Umbilical infection",
+                "B": "Cord around the neck",
+                "C": "Cleft palate",
+                "D": "Abdominal distension"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-005",
+            "question": "If the umbilical cord is loosely wrapped around the newborn's neck, the appropriate action is to:",
+            "options": {
+                "A": "Pull the baby forcefully",
+                "B": "Slip the cord over the head",
+                "C": "Cut the baby's neck area",
+                "D": "Ignore the cord"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-006",
+            "question": "The primary purpose of clearing mucus from the newborn's airway when necessary is to:",
+            "options": {
+                "A": "Prevent hypothermia",
+                "B": "Establish a clear airway",
+                "C": "Prevent jaundice",
+                "D": "Improve digestion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-007",
+            "question": "Handling and stimulation of the newborn after delivery help to:",
+            "options": {
+                "A": "Reduce the heart rate",
+                "B": "Initiate crying and establish breathing",
+                "C": "Prevent physiological weight loss",
+                "D": "Close the fontanelles"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-008",
+            "question": "Immediately after birth, the newborn should be delivered into:",
+            "options": {
+                "A": "A cold environment",
+                "B": "A warm environment",
+                "C": "A wet environment",
+                "D": "A brightly illuminated cold room"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-009",
+            "question": "The recommended immediate position for a stable newborn to promote bonding is:",
+            "options": {
+                "A": "On the mother's abdomen or chest",
+                "B": "On a cold examination table",
+                "C": "In a separate nursery",
+                "D": "Under running water"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-010",
+            "question": "Skin-to-skin contact immediately after birth primarily helps the newborn to:",
+            "options": {
+                "A": "Increase physiological weight loss",
+                "B": "Receive warmth and promote bonding",
+                "C": "Prevent all congenital abnormalities",
+                "D": "Accelerate closure of the fontanelles"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-011",
+            "question": "According to the document, breastfeeding should commence approximately:",
+            "options": {
+                "A": "Immediately after 6 hours",
+                "B": "30 minutes to 1 hour after birth",
+                "C": "12 hours after birth",
+                "D": "24 hours after birth"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-012",
+            "question": "The Apgar scoring system was developed by:",
+            "options": {
+                "A": "Florence Nightingale",
+                "B": "Virginia Apgar",
+                "C": "Jean Watson",
+                "D": "Dorothea Orem"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-013",
+            "question": "The Apgar scoring system was introduced in:",
+            "options": {
+                "A": "1935",
+                "B": "1945",
+                "C": "1953",
+                "D": "1965"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-014",
+            "question": "The primary purpose of the Apgar score is to assess the newborn's:",
+            "options": {
+                "A": "Long-term intelligence",
+                "B": "Immediate adjustment to extrauterine life",
+                "C": "Future growth rate",
+                "D": "Nutritional status"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-015",
+            "question": "At what two time intervals is the Apgar score routinely assessed?",
+            "options": {
+                "A": "At birth and 30 minutes",
+                "B": "1 minute and 5 minutes",
+                "C": "5 minutes and 10 hours",
+                "D": "12 hours and 24 hours"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-016",
+            "question": "Which of the following correctly represents the meaning of APGAR?",
+            "options": {
+                "A": "Appearance, Pulse, Grimace, Activity, Respiration",
+                "B": "Activity, Pressure, Growth, Appearance, Reflex",
+                "C": "Appearance, Position, Growth, Alertness, Respiration",
+                "D": "Assessment, Pulse, Gait, Activity, Response"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-017",
+            "question": "Which Apgar component assesses the colour of the newborn's skin?",
+            "options": {
+                "A": "Pulse",
+                "B": "Appearance",
+                "C": "Grimace",
+                "D": "Activity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-018",
+            "question": "During Apgar assessment, the pulse component is best assessed by:",
+            "options": {
+                "A": "Observing the abdomen",
+                "B": "Listening to the heart or feeling the pulse",
+                "C": "Examining the fontanelle",
+                "D": "Checking the umbilical cord"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-019",
+            "question": "When assessing the pulse component of the Apgar score, the heart rate should be counted for:",
+            "options": {
+                "A": "10 seconds",
+                "B": "15 seconds",
+                "C": "30 seconds",
+                "D": "One full minute"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NA-020",
+            "question": "The grimace component of the Apgar score evaluates the newborn's:",
+            "options": {
+                "A": "Muscle strength",
+                "B": "Response to stimulation",
+                "C": "Skin colour",
+                "D": "Heart rate"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-021",
+            "question": "Which action is used to assess the newborn's response to stimulation during Apgar scoring?",
+            "options": {
+                "A": "Measuring head circumference",
+                "B": "Gently rubbing the baby's back",
+                "C": "Checking the umbilical vessels",
+                "D": "Measuring abdominal circumference"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-022",
+            "question": "The activity component of the Apgar score assesses:",
+            "options": {
+                "A": "Muscle tone and movement",
+                "B": "Skin pigmentation",
+                "C": "Respiratory rate only",
+                "D": "Blood glucose"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-023",
+            "question": "During Apgar scoring, respiration is assessed by observing:",
+            "options": {
+                "A": "The movement of the chest and abdomen",
+                "B": "The movement of the fingers",
+                "C": "The colour of the fontanelle",
+                "D": "The passage of urine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-024",
+            "question": "Each of the five Apgar parameters is scored between:",
+            "options": {
+                "A": "0 and 1",
+                "B": "0 and 2",
+                "C": "1 and 3",
+                "D": "1 and 5"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-025",
+            "question": "What is the maximum possible Apgar score?",
+            "options": {
+                "A": "5",
+                "B": "8",
+                "C": "10",
+                "D": "12"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-026",
+            "question": "A newborn has a blue or pale appearance. What score should be awarded for appearance?",
+            "options": {
+                "A": "0",
+                "B": "1",
+                "C": "2",
+                "D": "3"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-027",
+            "question": "A newborn has a pink body but blue extremities. What is the appearance score?",
+            "options": {
+                "A": "0",
+                "B": "1",
+                "C": "2",
+                "D": "3"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-028",
+            "question": "A newborn whose entire body is completely pink receives what appearance score?",
+            "options": {
+                "A": "0",
+                "B": "1",
+                "C": "2",
+                "D": "3"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-029",
+            "question": "A newborn has no detectable heartbeat. What pulse score should be recorded?",
+            "options": {
+                "A": "0",
+                "B": "1",
+                "C": "2",
+                "D": "3"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-030",
+            "question": "According to the Apgar table in the document, a heart rate below 100 beats per minute receives:",
+            "options": {
+                "A": "0",
+                "B": "1",
+                "C": "2",
+                "D": "3"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-031",
+            "question": "A newborn has a heart rate of 140 beats per minute. What pulse score is appropriate?",
+            "options": {
+                "A": "0",
+                "B": "1",
+                "C": "2",
+                "D": "3"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-032",
+            "question": "A newborn demonstrates no response to stimulation. What grimace score should be given?",
+            "options": {
+                "A": "0",
+                "B": "1",
+                "C": "2",
+                "D": "3"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-033",
+            "question": "A newborn responds to stimulation with minimal facial grimacing. What is the grimace score?",
+            "options": {
+                "A": "0",
+                "B": "1",
+                "C": "2",
+                "D": "3"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-034",
+            "question": "A newborn responds to stimulation by crying, coughing or sneezing. What is the grimace score?",
+            "options": {
+                "A": "0",
+                "B": "1",
+                "C": "2",
+                "D": "3"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-035",
+            "question": "A newborn has no muscle tone, remains limp and shows no movement. What activity score is appropriate?",
+            "options": {
+                "A": "0",
+                "B": "1",
+                "C": "2",
+                "D": "3"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-036",
+            "question": "A newborn demonstrates some flexion of the limbs and slight movement. What activity score should be recorded?",
+            "options": {
+                "A": "0",
+                "B": "1",
+                "C": "2",
+                "D": "3"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-037",
+            "question": "A newborn actively moves the arms and legs and demonstrates flexion. What activity score is appropriate?",
+            "options": {
+                "A": "0",
+                "B": "1",
+                "C": "2",
+                "D": "3"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-038",
+            "question": "A newborn is not breathing and makes no cry. What respiration score should be awarded?",
+            "options": {
+                "A": "0",
+                "B": "1",
+                "C": "2",
+                "D": "3"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-039",
+            "question": "A newborn has slow, irregular breathing with grunting. What respiration score is appropriate?",
+            "options": {
+                "A": "0",
+                "B": "1",
+                "C": "2",
+                "D": "3"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-040",
+            "question": "A newborn has good, strong, regular breathing and cries vigorously. What respiration score should be recorded?",
+            "options": {
+                "A": "0",
+                "B": "1",
+                "C": "2",
+                "D": "3"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-041",
+            "question": "An Apgar score of 0–4 represents:",
+            "options": {
+                "A": "Normal adaptation",
+                "B": "Mild distress",
+                "C": "Severe distress",
+                "D": "Complete physiological stability"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-042",
+            "question": "An Apgar score of 5–7 indicates:",
+            "options": {
+                "A": "Moderate distress",
+                "B": "Severe distress",
+                "C": "No difficulty adjusting",
+                "D": "Normal growth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-043",
+            "question": "An Apgar score of 8–10 indicates:",
+            "options": {
+                "A": "Severe birth asphyxia",
+                "B": "Moderate distress",
+                "C": "Absence of difficulty in adjusting to extrauterine life",
+                "D": "Immediate cardiac arrest"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-044",
+            "question": "A newborn has an Apgar score of 3. What is the most appropriate interpretation?",
+            "options": {
+                "A": "Normal adaptation",
+                "B": "Severe birth asphyxia",
+                "C": "Moderate distress",
+                "D": "Excellent condition"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-045",
+            "question": "A newborn has an Apgar score of 6. How should this score be interpreted according to the document?",
+            "options": {
+                "A": "No distress",
+                "B": "Moderate distress",
+                "C": "Severe distress",
+                "D": "Complete absence of asphyxia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-046",
+            "question": "A newborn obtains the following scores: appearance 2, pulse 2, grimace 2, activity 2 and respiration 2. What is the total Apgar score?",
+            "options": {
+                "A": "6",
+                "B": "7",
+                "C": "8",
+                "D": "10"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NA-047",
+            "question": "A newborn has a blue body, absent pulse, no response to stimulation, limp muscles and absent breathing. What is the total Apgar score?",
+            "options": {
+                "A": "0",
+                "B": "2",
+                "C": "4",
+                "D": "5"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-048",
+            "question": "A newborn scores 1 for appearance, 2 for pulse, 1 for grimace, 1 for activity and 1 for respiration. What is the total score?",
+            "options": {
+                "A": "5",
+                "B": "6",
+                "C": "7",
+                "D": "8"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-049",
+            "question": "A newborn has an Apgar score below 6. According to the document, this calls for:",
+            "options": {
+                "A": "Routine discharge",
+                "B": "Immediate attention and further resuscitation",
+                "C": "Delayed assessment after 24 hours",
+                "D": "Bathing and breastfeeding only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-050",
+            "question": "A newborn has an Apgar score of 3 and shows no improvement. What should the midwife do?",
+            "options": {
+                "A": "Continue routine observation only",
+                "B": "Refer immediately to a paediatrician",
+                "C": "Delay intervention until the next day",
+                "D": "Place the baby in the nursery without assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-051",
+            "question": "The Apgar score should be fully documented in:",
+            "options": {
+                "A": "The mother's labour chart and the baby's records",
+                "B": "Only the midwife's personal notebook",
+                "C": "The pharmacy register",
+                "D": "The hospital financial record"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-052",
+            "question": "Transitional assessment of a newborn is also known as:",
+            "options": {
+                "A": "Neurological scoring",
+                "B": "Periods of reactivity",
+                "C": "Growth assessment",
+                "D": "Nutritional assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-053",
+            "question": "The first stage of the first period of reactivity occurs during approximately the first:",
+            "options": {
+                "A": "10 minutes",
+                "B": "30 minutes",
+                "C": "2 hours",
+                "D": "5 hours"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-054",
+            "question": "During the first stage of the first period of reactivity, the newborn is commonly:",
+            "options": {
+                "A": "Deeply asleep and unresponsive",
+                "B": "Physiologically unstable, alert and crying vigorously",
+                "C": "Completely inactive",
+                "D": "Unable to suck"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-055",
+            "question": "Which behaviour is characteristic of the first stage of the first period of reactivity?",
+            "options": {
+                "A": "Greedy sucking of the fist",
+                "B": "Complete absence of reflexes",
+                "C": "Persistent deep sleep",
+                "D": "Reduced alertness throughout"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-056",
+            "question": "During the second stage of the first period of reactivity, the newborn commonly experiences:",
+            "options": {
+                "A": "Increased vital signs and mucus production",
+                "B": "Reduced vital signs and mucus production",
+                "C": "Persistent vigorous crying",
+                "D": "Increased passage of meconium"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-057",
+            "question": "The second stage of the first period of reactivity usually lasts approximately:",
+            "options": {
+                "A": "10–20 minutes",
+                "B": "30–60 minutes",
+                "C": "2–4 hours",
+                "D": "8–12 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-058",
+            "question": "During the second stage of the first period of reactivity, the newborn is generally:",
+            "options": {
+                "A": "Alert and very active",
+                "B": "Asleep and relatively calm",
+                "C": "Continuously crying",
+                "D": "Unable to breathe"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-059",
+            "question": "The second period of reactivity usually lasts approximately:",
+            "options": {
+                "A": "15–30 minutes",
+                "B": "30 minutes to 1 hour",
+                "C": "2–5 hours",
+                "D": "12–24 hours"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-060",
+            "question": "Which of the following is characteristic of the second period of reactivity?",
+            "options": {
+                "A": "Decreased respiratory secretions",
+                "B": "Increased heart and respiratory rates and increased secretions",
+                "C": "Complete absence of gastric activity",
+                "D": "Persistent deep sleep"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-061",
+            "question": "Passage of which substance commonly occurs during the second period of reactivity?",
+            "options": {
+                "A": "Urine only",
+                "B": "Meconium",
+                "C": "Saliva",
+                "D": "Bile from the mouth"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-062",
+            "question": "What generally follows the second period of reactivity?",
+            "options": {
+                "A": "A period of stabilization",
+                "B": "Permanent physiological instability",
+                "C": "Immediate loss of reflexes",
+                "D": "Severe physiological distress in every newborn"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-063",
+            "question": "Which of the following is included in the systematic physical examination of a newborn?",
+            "options": {
+                "A": "Growth measurements",
+                "B": "Vital signs",
+                "C": "General appearance",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NA-064",
+            "question": "During general assessment, the normal posture of a newborn is usually characterized by:",
+            "options": {
+                "A": "Complete extension of all limbs",
+                "B": "Flexion of the head and extremities towards the chest and abdomen",
+                "C": "A permanently rigid neck",
+                "D": "Complete flaccidity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-065",
+            "question": "The average birth weight of a term newborn is approximately:",
+            "options": {
+                "A": "1,000–2,000 g",
+                "B": "2,500–4,000 g",
+                "C": "4,500–5,500 g",
+                "D": "5,000–6,000 g"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-066",
+            "question": "Which instrument is appropriate for measuring a newborn's weight?",
+            "options": {
+                "A": "Ordinary bathroom scale",
+                "B": "Zeroed, calibrated digital scale",
+                "C": "Measuring tape",
+                "D": "Sphygmomanometer"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-067",
+            "question": "During accurate weighing, the newborn should be:",
+            "options": {
+                "A": "Fully clothed",
+                "B": "Completely naked",
+                "C": "Wrapped in a heavy blanket",
+                "D": "Wearing a diaper and shoes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-068",
+            "question": "The average term newborn length is approximately:",
+            "options": {
+                "A": "30–40 cm",
+                "B": "45–55 cm",
+                "C": "60–70 cm",
+                "D": "70–80 cm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-069",
+            "question": "The length of a newborn is best measured using:",
+            "options": {
+                "A": "A flexible measuring tape only",
+                "B": "An infantometer or non-stretchable tape",
+                "C": "A weighing scale",
+                "D": "A thermometer"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-070",
+            "question": "When measuring the newborn's length, the baby should be positioned:",
+            "options": {
+                "A": "Sitting upright",
+                "B": "Lying flat with the legs gently straightened",
+                "C": "On the abdomen with knees flexed",
+                "D": "Standing with support"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-071",
+            "question": "The normal head circumference of a term newborn is approximately:",
+            "options": {
+                "A": "20–25 cm",
+                "B": "25–30 cm",
+                "C": "32–37 cm",
+                "D": "40–45 cm"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-072",
+            "question": "Head circumference is measured around the:",
+            "options": {
+                "A": "Lower jaw and neck",
+                "B": "Maximum occipitofrontal circumference",
+                "C": "Middle of the forehead only",
+                "D": "Base of the skull only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-073",
+            "question": "For accurate measurement of head circumference, the tape should pass over the most prominent part of the occiput and:",
+            "options": {
+                "A": "Below the chin",
+                "B": "Just above the eyebrows",
+                "C": "Across the ears only",
+                "D": "Around the neck"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-074",
+            "question": "The normal chest circumference of a term newborn is approximately:",
+            "options": {
+                "A": "20–25 cm",
+                "B": "25–28 cm",
+                "C": "30–33 cm",
+                "D": "38–42 cm"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-075",
+            "question": "In a full-term newborn, the chest circumference is usually:",
+            "options": {
+                "A": "1–3 cm greater than the head circumference",
+                "B": "1–3 cm less than the head circumference",
+                "C": "Equal to twice the head circumference",
+                "D": "Unrelated to head circumference"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-076",
+            "question": "A newborn has a chest circumference of 28 cm. What might this measurement suggest according to the document?",
+            "options": {
+                "A": "Normal chest development in every term newborn",
+                "B": "Possible prematurity",
+                "C": "Excessive birth weight",
+                "D": "Hydrocephalus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-077",
+            "question": "Which measurement is taken at the level of the nipple line?",
+            "options": {
+                "A": "Head circumference",
+                "B": "Abdominal circumference",
+                "C": "Chest circumference",
+                "D": "Length"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-078",
+            "question": "The newborn's routine vital-sign monitoring includes:",
+            "options": {
+                "A": "Temperature, heart rate and respiratory rate",
+                "B": "Height, weight and head circumference only",
+                "C": "Blood glucose and urine output only",
+                "D": "Blood pressure and reflexes only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-079",
+            "question": "Which of the following is a normal term newborn temperature range stated in the document?",
+            "options": {
+                "A": "34.0–35.0°C",
+                "B": "35.0–35.5°C",
+                "C": "36.5–37.0°C",
+                "D": "38.0–39.0°C"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-080",
+            "question": "A newborn is being assessed immediately after delivery. The midwife observes that the baby is alert, cries vigorously, has good muscle tone and shows interest in the environment. This behaviour is most consistent with:",
+            "options": {
+                "A": "The first stage of the first period of reactivity",
+                "B": "The second stage of the first period of reactivity",
+                "C": "The period of stabilization",
+                "D": "Severe neonatal asphyxia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-081",
+            "question": "Which of the following is a characteristic of healthy newborn skin?",
+            "options": {
+                "A": "Blue throughout",
+                "B": "Pink tinge",
+                "C": "Yellow throughout",
+                "D": "Deep purple colour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-082",
+            "question": "Acrocyanosis refers to:",
+            "options": {
+                "A": "Yellow discoloration of the skin",
+                "B": "Bluish discoloration of the hands and feet",
+                "C": "Redness of the entire body",
+                "D": "Pale discoloration of the face"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-083",
+            "question": "According to the document, acrocyanosis may normally be present during the first:",
+            "options": {
+                "A": "2–6 hours after birth",
+                "B": "2–6 days after birth",
+                "C": "2–6 weeks after birth",
+                "D": "2–6 months after birth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-084",
+            "question": "A newborn has bluish hands and feet shortly after delivery, but the face and trunk remain pink. This finding is most consistent with:",
+            "options": {
+                "A": "Central cyanosis",
+                "B": "Acrocyanosis",
+                "C": "Physiological jaundice",
+                "D": "Mottling"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-085",
+            "question": "Which skin finding is characterized by a soft, yellowish-white, creamy substance covering the newborn's body?",
+            "options": {
+                "A": "Lanugo",
+                "B": "Vernix caseosa",
+                "C": "Meconium",
+                "D": "Desquamation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-086",
+            "question": "The main function of vernix caseosa is to:",
+            "options": {
+                "A": "Cause physiological jaundice",
+                "B": "Prevent friction and protect the skin in utero",
+                "C": "Increase body temperature permanently",
+                "D": "Promote meconium passage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-087",
+            "question": "Lanugo refers to:",
+            "options": {
+                "A": "Fine hair observed on the newborn's skin",
+                "B": "A yellow substance covering the skin",
+                "C": "A collection of blood under the scalp",
+                "D": "Peeling of the skin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-088",
+            "question": "Lanugo is generally more pronounced in:",
+            "options": {
+                "A": "Post-term babies",
+                "B": "Premature babies",
+                "C": "All adults",
+                "D": "Babies with hydrocephalus only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-089",
+            "question": "According to the document, lanugo is expected to disappear during approximately the:",
+            "options": {
+                "A": "First week of life",
+                "B": "First six months",
+                "C": "Second year of life",
+                "D": "Third month of pregnancy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-090",
+            "question": "Mongolian spots are typically described as:",
+            "options": {
+                "A": "Raised red blisters",
+                "B": "Bluish-grey or blackish-blue spots",
+                "C": "Yellow patches on the palms",
+                "D": "White spots on the tongue"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-091",
+            "question": "Mongolian spots are commonly observed on the newborn's:",
+            "options": {
+                "A": "Face and eyelids",
+                "B": "Buttocks or lower back",
+                "C": "Palms and soles",
+                "D": "Chest and abdomen only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-092",
+            "question": "Desquamation refers to:",
+            "options": {
+                "A": "Swelling of the scalp",
+                "B": "Peeling of the skin",
+                "C": "Bluish discoloration of the extremities",
+                "D": "Bleeding from the umbilical cord"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-093",
+            "question": "Desquamation commonly occurs within:",
+            "options": {
+                "A": "2–4 hours after birth",
+                "B": "2–4 days after birth",
+                "C": "2–4 weeks after birth",
+                "D": "2–4 months after birth"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-094",
+            "question": "Physiological jaundice is characterized by yellow discoloration of the:",
+            "options": {
+                "A": "Skin and sclera",
+                "B": "Fingernails only",
+                "C": "Umbilical cord only",
+                "D": "Hair and scalp only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-095",
+            "question": "According to the document, physiological jaundice normally appears:",
+            "options": {
+                "A": "Within the first 6 hours",
+                "B": "Within 12 hours",
+                "C": "After 24 hours",
+                "D": "Only after 7 days"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-096",
+            "question": "Jaundice appearing within the first 24 hours of life is classified in the document as:",
+            "options": {
+                "A": "Physiological jaundice",
+                "B": "Pathological jaundice",
+                "C": "Normal acrocyanosis",
+                "D": "Desquamation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-097",
+            "question": "A newborn develops yellow discoloration of the skin and sclera 10 hours after birth. What is the most appropriate interpretation?",
+            "options": {
+                "A": "Normal physiological jaundice",
+                "B": "Pathological jaundice requiring assessment",
+                "C": "Normal acrocyanosis",
+                "D": "Normal skin peeling"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-098",
+            "question": "Which of the following is a method mentioned in the document for managing physiological jaundice?",
+            "options": {
+                "A": "Phototherapy",
+                "B": "Restricting all feeds",
+                "C": "Applying alcohol to the skin",
+                "D": "Withholding fluids"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-099",
+            "question": "Which condition is described as an abnormally large head at birth?",
+            "options": {
+                "A": "Microcephaly",
+                "B": "Hydrocephalus",
+                "C": "Marasmus",
+                "D": "Clubfoot"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-100",
+            "question": "During head assessment, the midwife should examine the:",
+            "options": {
+                "A": "Hair distribution, head shape and size",
+                "B": "Colour of the toenails only",
+                "C": "Abdominal sounds only",
+                "D": "Position of the umbilicus only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-101",
+            "question": "The anterior fontanelle is normally described as:",
+            "options": {
+                "A": "Circular and completely closed at birth",
+                "B": "Diamond-shaped",
+                "C": "Triangular and rigid",
+                "D": "Square-shaped"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-102",
+            "question": "According to the initial assessment section, the approximate width of the anterior fontanelle is:",
+            "options": {
+                "A": "1–2 cm",
+                "B": "2–3 cm",
+                "C": "4–5 cm",
+                "D": "6–7 cm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-103",
+            "question": "The anterior fontanelle is expected to measure approximately how long according to the initial assessment section?",
+            "options": {
+                "A": "1–2 cm",
+                "B": "2–3 cm",
+                "C": "3–4 cm",
+                "D": "5–6 cm"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-104",
+            "question": "A normal anterior fontanelle may pulsate and bulge temporarily when the newborn:",
+            "options": {
+                "A": "Is sleeping quietly",
+                "B": "Cries",
+                "C": "Is bathing",
+                "D": "Is being weighed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-105",
+            "question": "A persistently bulging fontanelle in a calm newborn may indicate:",
+            "options": {
+                "A": "Dehydration",
+                "B": "Increased intracranial pressure",
+                "C": "Normal physiological weight loss",
+                "D": "Acrocyanosis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-106",
+            "question": "A depressed fontanelle in a newborn is commonly associated with:",
+            "options": {
+                "A": "Increased intracranial pressure",
+                "B": "Dehydration",
+                "C": "Hydrocephalus",
+                "D": "Physiological jaundice"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-107",
+            "question": "Caput succedaneum is best described as:",
+            "options": {
+                "A": "Blood collected beneath the periosteum",
+                "B": "Soft swelling of the scalp caused by pressure during delivery",
+                "C": "A congenital absence of skull bones",
+                "D": "A collection of pus in the scalp"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-108",
+            "question": "Which statement correctly describes caput succedaneum?",
+            "options": {
+                "A": "It does not cross suture lines",
+                "B": "It crosses suture lines",
+                "C": "It is always limited to one skull bone",
+                "D": "It always appears several weeks after birth"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-109",
+            "question": "Caput succedaneum is generally:",
+            "options": {
+                "A": "Hard and fixed",
+                "B": "Soft and superficial",
+                "C": "Deeply attached to the skull",
+                "D": "A permanent skull deformity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-110",
+            "question": "According to the initial assessment section, caput succedaneum usually resolves within:",
+            "options": {
+                "A": "24–48 hours",
+                "B": "2–3 weeks",
+                "C": "2–3 months",
+                "D": "One year"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-111",
+            "question": "Cephalhematoma refers to:",
+            "options": {
+                "A": "Fluid accumulation within the lungs",
+                "B": "Blood collection between the skull bone and periosteum",
+                "C": "Generalized swelling of the entire body",
+                "D": "Infection of the fontanelle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-112",
+            "question": "Which of the following distinguishes cephalhematoma from caput succedaneum?",
+            "options": {
+                "A": "Cephalhematoma crosses suture lines",
+                "B": "Cephalhematoma does not cross suture lines",
+                "C": "Caput succedaneum is always deep",
+                "D": "Cephalhematoma is always present at birth"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-113",
+            "question": "Cephalhematoma is commonly associated with:",
+            "options": {
+                "A": "Difficult or assisted delivery",
+                "B": "Normal breastfeeding",
+                "C": "Physiological weight loss",
+                "D": "Routine bathing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-114",
+            "question": "Which complication may be associated with cephalhematoma because of the breakdown of collected red blood cells?",
+            "options": {
+                "A": "Hypoglycaemia only",
+                "B": "Physiological jaundice",
+                "C": "Clubfoot",
+                "D": "Hydrocephalus in every case"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-115",
+            "question": "A newborn has a soft scalp swelling that crosses the suture lines and begins resolving within two days. Which condition is most likely?",
+            "options": {
+                "A": "Cephalhematoma",
+                "B": "Caput succedaneum",
+                "C": "Hydrocephalus",
+                "D": "Microcephaly"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-116",
+            "question": "A newborn develops a localized scalp swelling on the second day after a difficult delivery. The swelling does not cross suture lines. What is the likely diagnosis?",
+            "options": {
+                "A": "Caput succedaneum",
+                "B": "Cephalhematoma",
+                "C": "Meningitis",
+                "D": "Craniosynostosis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-117",
+            "question": "When examining a newborn's eyes, the midwife should assess:",
+            "options": {
+                "A": "Pupil equality and reaction to light",
+                "B": "Only the colour of the hair",
+                "C": "The size of the abdomen",
+                "D": "The movement of the toes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-118",
+            "question": "Which reflex should be present at birth according to the initial eye assessment section?",
+            "options": {
+                "A": "Blinking reflex",
+                "B": "Babinski reflex only",
+                "C": "Stepping reflex",
+                "D": "Trunk incurvation reflex only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-119",
+            "question": "The ability of a newborn to follow an object briefly with the eyes is described in the document as:",
+            "options": {
+                "A": "Rooting",
+                "B": "Rudimentary fixation",
+                "C": "Palmar grasp",
+                "D": "Tonic neck reflex"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-120",
+            "question": "Small subconjunctival haemorrhages in a newborn are generally caused by:",
+            "options": {
+                "A": "Bacterial infection in every case",
+                "B": "Changes in vascular tension or ocular pressure during birth",
+                "C": "Excessive breastfeeding",
+                "D": "Vitamin K administration"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-121",
+            "question": "Small subconjunctival haemorrhages usually have:",
+            "options": {
+                "A": "Permanent effects on vision",
+                "B": "No pathological significance",
+                "C": "An immediate effect on hearing",
+                "D": "A direct effect on kidney function"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-122",
+            "question": "Chemical conjunctivitis may occur following the installation of:",
+            "options": {
+                "A": "Vitamin K",
+                "B": "Silver nitrate eye drops",
+                "C": "Naloxone",
+                "D": "10% dextrose"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-123",
+            "question": "Purulent greenish-yellow eye discharge in a newborn may indicate:",
+            "options": {
+                "A": "Physiological eye development",
+                "B": "Infectious conjunctivitis",
+                "C": "Normal tear production",
+                "D": "Acrocyanosis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-124",
+            "question": "Infectious conjunctivitis in the newborn may be caused by:",
+            "options": {
+                "A": "Gonococcus and Chlamydia",
+                "B": "Only vitamin deficiency",
+                "C": "Vernix caseosa",
+                "D": "Meconium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-125",
+            "question": "The newborn's eyelids are normally:",
+            "options": {
+                "A": "Completely free from swelling",
+                "B": "Sometimes swollen due to pressure during birth",
+                "C": "Permanently closed",
+                "D": "Always associated with infection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-126",
+            "question": "During ear assessment, the normal newborn pinna should be:",
+            "options": {
+                "A": "Hard and permanently folded",
+                "B": "Soft, pliable and able to recoil when folded",
+                "C": "Completely rigid",
+                "D": "Abnormally low in every newborn"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-127",
+            "question": "The normal insertion site of the newborn's ear should be approximately parallel to the:",
+            "options": {
+                "A": "Nose",
+                "B": "Inner canthus of the eye",
+                "C": "Lower lip",
+                "D": "Umbilicus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-128",
+            "question": "Low-set ears in a newborn may suggest:",
+            "options": {
+                "A": "Normal physiological weight loss",
+                "B": "Chromosomal or congenital abnormalities",
+                "C": "Normal acrocyanosis",
+                "D": "Excessive milk intake"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-129",
+            "question": "Which of the following abnormalities may be associated with low-set ears?",
+            "options": {
+                "A": "Bilateral renal agenesis",
+                "B": "Physiological desquamation",
+                "C": "Normal meconium passage",
+                "D": "Caput succedaneum"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-130",
+            "question": "A newborn's ear is examined for shape, size, position and:",
+            "options": {
+                "A": "Cartilage firmness",
+                "B": "Abdominal distension",
+                "C": "Urinary output",
+                "D": "Muscle tone only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-131",
+            "question": "The newborn's hearing can be assessed informally by observing the response to:",
+            "options": {
+                "A": "Loud or moderately loud sounds without vibrations",
+                "B": "Bright light only",
+                "C": "Gentle abdominal pressure",
+                "D": "Feeding frequency"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-132",
+            "question": "A sleeping newborn who stirs or awakens in response to nearby sounds demonstrates:",
+            "options": {
+                "A": "Possible auditory responsiveness",
+                "B": "Absence of hearing",
+                "C": "A primitive grasp reflex",
+                "D": "Increased intracranial pressure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-133",
+            "question": "Newborns are particularly sensitive to:",
+            "options": {
+                "A": "Only very high-frequency sounds",
+                "B": "The individual characteristics of the human voice",
+                "C": "Complete silence only",
+                "D": "Vibrations without sound"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-134",
+            "question": "The newborn's nose is characteristically:",
+            "options": {
+                "A": "Large and wide",
+                "B": "Small and narrow",
+                "C": "Completely developed like an adult's",
+                "D": "Permanently blocked"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-135",
+            "question": "Newborns are generally obligatory nose breathers during the:",
+            "options": {
+                "A": "First few months of life",
+                "B": "First five years",
+                "C": "Entire childhood",
+                "D": "First few days only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-136",
+            "question": "A newborn whose skin becomes pink only when crying but is cyanotic at rest may have:",
+            "options": {
+                "A": "Choanal atresia",
+                "B": "Caput succedaneum",
+                "C": "Physiological jaundice",
+                "D": "Polydactyly"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-137",
+            "question": "Choanal atresia refers to:",
+            "options": {
+                "A": "Congenital blockage between the nose and pharynx",
+                "B": "Absence of the external ear",
+                "C": "A collection of blood beneath the scalp",
+                "D": "Abnormal closure of the fontanelle"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-138",
+            "question": "Which finding suggests that the newborn's nasal passages are patent?",
+            "options": {
+                "A": "The baby breathes through the nose with the mouth closed",
+                "B": "The baby cannot breathe when the mouth is closed",
+                "C": "Persistent central cyanosis",
+                "D": "Continuous nasal obstruction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-139",
+            "question": "Thin white mucus in a newborn's nose is generally considered:",
+            "options": {
+                "A": "An indication of severe infection",
+                "B": "Normal",
+                "C": "Evidence of choanal atresia",
+                "D": "A sign of renal failure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-140",
+            "question": "During mouth assessment, the midwife should specifically check for:",
+            "options": {
+                "A": "Cleft lip and cleft palate",
+                "B": "Clubfoot",
+                "C": "Umbilical hernia only",
+                "D": "Hydrocephalus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-141",
+            "question": "Epstein's pearls are described as:",
+            "options": {
+                "A": "Large infected ulcers",
+                "B": "Tiny white or yellowish harmless bumps on the gums or roof of the mouth",
+                "C": "Blood-filled lesions on the tongue",
+                "D": "Congenital openings in the palate"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-142",
+            "question": "Epstein's pearls usually:",
+            "options": {
+                "A": "Require immediate surgery",
+                "B": "Disappear within a few weeks",
+                "C": "Develop into malignant tumours",
+                "D": "Cause permanent feeding difficulties"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-143",
+            "question": "Thrush in a newborn is characterized by:",
+            "options": {
+                "A": "Yellow discoloration of the sclera",
+                "B": "White patches resembling milk curds that adhere to mucous membranes",
+                "C": "Bluish discoloration of the feet",
+                "D": "A soft swelling of the scalp"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-144",
+            "question": "Which organism is responsible for newborn oral thrush?",
+            "options": {
+                "A": "Escherichia coli",
+                "B": "Candida albicans",
+                "C": "Plasmodium falciparum",
+                "D": "Staphylococcus epidermidis only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-145",
+            "question": "According to the document, newborn thrush is treated with:",
+            "options": {
+                "A": "Nystatin",
+                "B": "Naloxone",
+                "C": "Vitamin K",
+                "D": "Adrenaline"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-146",
+            "question": "A newborn has white patches on the oral mucosa that bleed when removed. Which condition is most likely?",
+            "options": {
+                "A": "Epstein's pearls",
+                "B": "Oral thrush",
+                "C": "Cleft palate",
+                "D": "Physiological jaundice"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-147",
+            "question": "Tongue-tie is associated with:",
+            "options": {
+                "A": "An unusually short or restrictive lingual frenulum",
+                "B": "An enlarged fontanelle",
+                "C": "An absent tongue",
+                "D": "A cleft in the upper lip"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-148",
+            "question": "Why is routine clipping of the tissue associated with tongue-tie discouraged in the document?",
+            "options": {
+                "A": "It causes hydrocephalus",
+                "B": "Cutting may create an entry point for infection",
+                "C": "It permanently stops saliva production",
+                "D": "It causes physiological jaundice"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-149",
+            "question": "During neck assessment, the newborn's neck is normally described as:",
+            "options": {
+                "A": "Long and rigid",
+                "B": "Short and covered with skin folds",
+                "C": "Completely absent",
+                "D": "Permanently twisted"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-150",
+            "question": "The cheeks of a normal newborn should appear:",
+            "options": {
+                "A": "Flat and hollow",
+                "B": "Robust and bulging",
+                "C": "Deeply sunken",
+                "D": "Completely rigid"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-151",
+            "question": "The rounded appearance of the newborn's cheeks is mainly due to:",
+            "options": {
+                "A": "Excessive fluid accumulation",
+                "B": "Fatty sucking pads",
+                "C": "Enlarged salivary glands",
+                "D": "Infection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-152",
+            "question": "During abdominal assessment, the newborn's abdomen should be:",
+            "options": {
+                "A": "Severely distended",
+                "B": "Symmetrical in shape",
+                "C": "Hard and rigid",
+                "D": "Permanently sunken"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-153",
+            "question": "What is the expected colour of the umbilical cord immediately after birth according to the initial assessment section?",
+            "options": {
+                "A": "Black and dry",
+                "B": "Bluish-white",
+                "C": "Bright red",
+                "D": "Yellow and green"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-154",
+            "question": "The normal newborn heart rate is approximately:",
+            "options": {
+                "A": "40–60 beats/minute",
+                "B": "60–80 beats/minute",
+                "C": "120–160 beats/minute",
+                "D": "180–220 beats/minute"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NA-155",
+            "question": "When assessing the newborn's heart rate accurately, the apical pulse should preferably be counted for:",
+            "options": {
+                "A": "10 seconds",
+                "B": "15 seconds",
+                "C": "30 seconds",
+                "D": "One full minute"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NA-156",
+            "question": "The newborn's heart rate may increase significantly during:",
+            "options": {
+                "A": "Deep sleep only",
+                "B": "Crying or physical activity",
+                "C": "Complete relaxation only",
+                "D": "Reduced body temperature in every case"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-157",
+            "question": "A slur or slushing sound heard after the first heart sound may indicate:",
+            "options": {
+                "A": "A heart murmur",
+                "B": "Normal bowel activity",
+                "C": "Nasal obstruction",
+                "D": "Physiological jaundice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-158",
+            "question": "The umbilical cord normally contains:",
+            "options": {
+                "A": "Two veins and one artery",
+                "B": "Two arteries and one vein",
+                "C": "One artery and one vein",
+                "D": "Three arteries and two veins"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NA-159",
+            "question": "Why is it important to count the vessels in the umbilical cord?",
+            "options": {
+                "A": "A single umbilical artery may be associated with congenital anomalies",
+                "B": "It determines the newborn's blood group",
+                "C": "It predicts the baby's future height",
+                "D": "It determines the baby's feeding pattern"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NA-160",
+            "question": "A newborn demonstrates absent sucking, marked hypotonia, poor responsiveness and persistent abnormal movements. Which area of assessment should receive particular attention?",
+            "options": {
+                "A": "Skin assessment only",
+                "B": "Neurological assessment",
+                "C": "Anthropometric assessment only",
+                "D": "Umbilical cord assessment only"
+            },
+            "answer": "B"
+        }
+    ]
+}

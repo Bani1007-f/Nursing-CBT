@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Imperforate Hymen",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "IH-001",
+            "question": "Imperforate hymen is a congenital condition in which:",
+            "options": {
+                "A": "The hymen completely covers the vaginal opening",
+                "B": "The uterus is absent",
+                "C": "The ovaries are enlarged",
+                "D": "The cervix is infected"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-002",
+            "question": "The hymen is a membrane located at the:",
+            "options": {
+                "A": "Entrance of the vagina",
+                "B": "Entrance of the urethra",
+                "C": "Opening of the anus",
+                "D": "Cervix of the uterus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-003",
+            "question": "Imperforate hymen results from:",
+            "options": {
+                "A": "Failure of the hymenal membrane to develop a normal opening",
+                "B": "Bacterial infection",
+                "C": "Poor maternal hygiene",
+                "D": "Premature delivery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-004",
+            "question": "Which of the following is a characteristic of imperforate hymen?",
+            "options": {
+                "A": "Complete covering of the vaginal opening",
+                "B": "Absent urethral opening",
+                "C": "Absent anal opening",
+                "D": "Enlarged spleen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-005",
+            "question": "Accumulation of mucus within the vagina is known as:",
+            "options": {
+                "A": "Mucocolpos",
+                "B": "Hematocolpos",
+                "C": "Haematoma",
+                "D": "Hydrocele"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-006",
+            "question": "Accumulation of fluid within the vagina is called:",
+            "options": {
+                "A": "Hydrocolpos",
+                "B": "Haemothorax",
+                "C": "Hydrocephalus",
+                "D": "Hydronephrosis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-007",
+            "question": "Accumulation of menstrual blood within the vagina is called:",
+            "options": {
+                "A": "Hematocolpos",
+                "B": "Mucocolpos",
+                "C": "Hydrocolpos",
+                "D": "Haematuria"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-008",
+            "question": "Why can vaginal secretions accumulate in a newborn with imperforate hymen?",
+            "options": {
+                "A": "The vaginal opening is obstructed",
+                "B": "The kidneys produce excess mucus",
+                "C": "The bladder is absent",
+                "D": "The baby has no uterus in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-009",
+            "question": "Which maternal hormone stimulates vaginal secretions in a newborn girl?",
+            "options": {
+                "A": "Oestrogen",
+                "B": "Insulin",
+                "C": "Thyroxine",
+                "D": "Adrenaline"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-010",
+            "question": "A common clinical finding in newborns with imperforate hymen is:",
+            "options": {
+                "A": "Bulging membrane at the vaginal opening",
+                "B": "Absent anal opening",
+                "C": "Urethral opening on the penis",
+                "D": "Cyanosis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-011",
+            "question": "Which investigation is particularly useful for identifying accumulated vaginal fluid?",
+            "options": {
+                "A": "Pelvic ultrasound",
+                "B": "Chest X-ray",
+                "C": "EEG",
+                "D": "ECG"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-012",
+            "question": "Which complication may occur when accumulated vaginal fluid compresses the urinary tract?",
+            "options": {
+                "A": "Urinary retention",
+                "B": "Increased urine production",
+                "C": "Hyperglycaemia",
+                "D": "Cerebral palsy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-013",
+            "question": "Hydronephrosis refers to:",
+            "options": {
+                "A": "Swelling of the kidney due to urine accumulation",
+                "B": "Infection of the lungs",
+                "C": "Enlargement of the liver",
+                "D": "Inflammation of the bladder only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-014",
+            "question": "Which of the following may be a sign of imperforate hymen in a newborn?",
+            "options": {
+                "A": "Lower abdominal swelling",
+                "B": "Absent fontanelle",
+                "C": "Enlarged testes",
+                "D": "Abnormal penile curvature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-015",
+            "question": "The main treatment for symptomatic imperforate hymen is:",
+            "options": {
+                "A": "Surgical correction",
+                "B": "Antimalarial therapy",
+                "C": "Chemotherapy",
+                "D": "Anticonvulsant therapy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-016",
+            "question": "Hymenotomy refers to:",
+            "options": {
+                "A": "Surgical incision to create an opening in the hymen",
+                "B": "Removal of the kidneys",
+                "C": "Repair of the urethra",
+                "D": "Removal of the uterus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-017",
+            "question": "Hymenectomy refers to:",
+            "options": {
+                "A": "Surgical removal of hymenal tissue",
+                "B": "Removal of the ovaries",
+                "C": "Repair of the anus",
+                "D": "Removal of the bladder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-018",
+            "question": "Which of the following is a possible complication of untreated imperforate hymen?",
+            "options": {
+                "A": "Urinary tract obstruction",
+                "B": "Hypospadias",
+                "C": "Neonatal seizures in every case",
+                "D": "Congenital malaria"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-019",
+            "question": "Which investigation may be used to assess possible kidney involvement?",
+            "options": {
+                "A": "Renal ultrasound",
+                "B": "EEG",
+                "C": "Chest X-ray",
+                "D": "Stool culture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-020",
+            "question": "Which of the following is true about imperforate hymen?",
+            "options": {
+                "A": "It is a congenital developmental abnormality",
+                "B": "It is always sexually transmitted",
+                "C": "It is caused by poor bathing",
+                "D": "It is caused by breastfeeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-021",
+            "question": "The most important external examination in suspected imperforate hymen involves:",
+            "options": {
+                "A": "Inspection of the external genitalia",
+                "B": "Examination of the ears",
+                "C": "Examination of the eyes",
+                "D": "Inspection of the scalp"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-022",
+            "question": "Which of the following is a possible cause of abdominal distension in imperforate hymen?",
+            "options": {
+                "A": "Accumulation of vaginal secretions",
+                "B": "Reduced oxygen supply",
+                "C": "Excessive insulin production",
+                "D": "Intestinal infection in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-023",
+            "question": "Primary amenorrhoea associated with imperforate hymen means:",
+            "options": {
+                "A": "Failure to experience menstruation by the expected age",
+                "B": "Excessive menstrual bleeding",
+                "C": "Painful urination",
+                "D": "Early menopause"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-024",
+            "question": "Which of the following may occur in an older girl with imperforate hymen?",
+            "options": {
+                "A": "Cyclical lower abdominal pain",
+                "B": "Excessive breastfeeding",
+                "C": "Neonatal jaundice",
+                "D": "Umbilical infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-025",
+            "question": "Why may an older girl with imperforate hymen develop cyclical pain?",
+            "options": {
+                "A": "Menstrual blood accumulates behind the obstructed hymen",
+                "B": "The kidneys stop producing urine",
+                "C": "The ovaries stop developing",
+                "D": "The bladder produces blood"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-026",
+            "question": "Which specialist is most appropriate for managing imperforate hymen?",
+            "options": {
+                "A": "Paediatric or adolescent gynaecologist",
+                "B": "Cardiologist",
+                "C": "Neurologist",
+                "D": "Ophthalmologist"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-027",
+            "question": "Which of the following is an important nursing intervention?",
+            "options": {
+                "A": "Monitoring urine output",
+                "B": "Inserting objects into the vaginal opening",
+                "C": "Applying unprescribed chemicals",
+                "D": "Ignoring abdominal swelling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-028",
+            "question": "Which laboratory investigation may be necessary if urinary obstruction is suspected?",
+            "options": {
+                "A": "Renal function tests",
+                "B": "EEG",
+                "C": "Stool microscopy",
+                "D": "Hearing assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-029",
+            "question": "Which of the following is a possible symptom of urinary retention?",
+            "options": {
+                "A": "Reduced urine output",
+                "B": "Increased appetite",
+                "C": "Excessive sweating only",
+                "D": "Frequent sneezing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-030",
+            "question": "Which of the following statements about prevention is correct?",
+            "options": {
+                "A": "There is no established guaranteed method of preventing the congenital abnormality",
+                "B": "Daily bathing prevents it",
+                "C": "Antibiotics during pregnancy always prevent it",
+                "D": "Breastfeeding prevents it"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-031",
+            "question": "Scenario: A newborn girl has a bulging membrane completely covering the vaginal opening. What is the likely diagnosis?",
+            "options": {
+                "A": "Imperforate hymen",
+                "B": "Hypospadias",
+                "C": "Epispadias",
+                "D": "Imperforate anus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-032",
+            "question": "Scenario: A baby girl develops lower abdominal swelling and difficulty passing urine. Examination reveals a bulging hymenal membrane. What is the likely explanation?",
+            "options": {
+                "A": "Accumulation of vaginal secretions causing pressure on the urinary tract",
+                "B": "Increased milk production",
+                "C": "Excessive intestinal gas only",
+                "D": "Congenital malaria"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-033",
+            "question": "Scenario: A newborn has fluid accumulation within the vagina due to an obstructed hymenal opening. What is this condition called?",
+            "options": {
+                "A": "Hydrocolpos",
+                "B": "Hematocolpos",
+                "C": "Hydrocephalus",
+                "D": "Hydronephrosis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-034",
+            "question": "Scenario: An adolescent girl with imperforate hymen has never menstruated but experiences monthly abdominal pain. What is the likely cause?",
+            "options": {
+                "A": "Menstrual blood is trapped behind the hymen",
+                "B": "The ovaries are absent",
+                "C": "The kidneys are producing excess urine",
+                "D": "The uterus is producing insulin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-035",
+            "question": "Scenario: A newborn with imperforate hymen develops reduced urine output. Which complication should be investigated?",
+            "options": {
+                "A": "Urinary obstruction",
+                "B": "Epispadias",
+                "C": "Neonatal malaria",
+                "D": "Hypoglycaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-036",
+            "question": "Scenario: A pelvic ultrasound shows fluid collection within the vagina. Which condition does this finding support?",
+            "options": {
+                "A": "Hydrocolpos",
+                "B": "Imperforate anus",
+                "C": "Hypospadias",
+                "D": "Pneumonia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-037",
+            "question": "Scenario: A nurse is caring for a newborn following hymenotomy. Which observation is most important?",
+            "options": {
+                "A": "Bleeding, infection and urine output",
+                "B": "Hair growth",
+                "C": "Tooth eruption",
+                "D": "Hearing response only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-038",
+            "question": "Scenario: Parents believe imperforate hymen is caused by poor genital hygiene. What is the most appropriate explanation?",
+            "options": {
+                "A": "It is a congenital developmental abnormality",
+                "B": "It is caused by dirty nappies",
+                "C": "It is caused by delayed bathing",
+                "D": "It is always caused by infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-039",
+            "question": "Scenario: A baby with imperforate hymen develops hydronephrosis. What is the likely mechanism?",
+            "options": {
+                "A": "Accumulated vaginal fluid is compressing the urinary tract",
+                "B": "Excessive breastfeeding",
+                "C": "Increased oxygen supply",
+                "D": "Increased intestinal absorption"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IH-040",
+            "question": "Scenario: A nurse suspects imperforate hymen in a newborn. Which action is appropriate?",
+            "options": {
+                "A": "Inform the paediatric team and arrange assessment",
+                "B": "Attempt to open the membrane using an instrument",
+                "C": "Insert a catheter through the hymen",
+                "D": "Apply unprescribed medication"
+            },
+            "answer": "A"
+        }
+    ]
+}

@@ -1,0 +1,559 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Thermoregulation",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "THER-001",
+            "question": "What is thermoregulation?",
+            "options": {
+                "A": "Regulation of body temperature",
+                "B": "Regulation of blood glucose",
+                "C": "Production of urine",
+                "D": "Digestion of food"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-002",
+            "question": "What is the normal axillary temperature range of a newborn?",
+            "options": {
+                "A": "34.5–35.5°C",
+                "B": "35.0–36.0°C",
+                "C": "36.5–37.5°C",
+                "D": "38.0–39.0°C"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "THER-003",
+            "question": "Why are newborns more vulnerable to heat loss than adults?",
+            "options": {
+                "A": "They have a large surface area relative to body weight",
+                "B": "They have thick skin",
+                "C": "They have abundant subcutaneous fat",
+                "D": "They sweat excessively"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-004",
+            "question": "Which type of fat helps newborns produce heat?",
+            "options": {
+                "A": "White fat",
+                "B": "Brown fat",
+                "C": "Yellow marrow",
+                "D": "Subcutaneous water"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THER-005",
+            "question": "What is the main mechanism of heat production in newborns?",
+            "options": {
+                "A": "Shivering",
+                "B": "Non-shivering thermogenesis",
+                "C": "Sweating",
+                "D": "Voluntary movement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THER-006",
+            "question": "Brown fat produces heat through:",
+            "options": {
+                "A": "Non-shivering thermogenesis",
+                "B": "Digestion",
+                "C": "Urination",
+                "D": "Sweating"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-007",
+            "question": "Which area contains important deposits of brown fat?",
+            "options": {
+                "A": "Around the neck and between the shoulder blades",
+                "B": "Fingernails",
+                "C": "Hair shafts",
+                "D": "Teeth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-008",
+            "question": "What is evaporation?",
+            "options": {
+                "A": "Heat loss when moisture on the skin changes into vapour",
+                "B": "Heat loss through direct contact",
+                "C": "Heat loss through air currents",
+                "D": "Heat loss to nearby cold objects"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-009",
+            "question": "What is conduction?",
+            "options": {
+                "A": "Heat loss through direct contact with a colder object",
+                "B": "Heat loss through evaporation",
+                "C": "Heat loss through air currents",
+                "D": "Heat loss through sunlight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-010",
+            "question": "What is convection?",
+            "options": {
+                "A": "Heat loss through moving air or fluid",
+                "B": "Heat loss through direct contact",
+                "C": "Heat loss through sweating only",
+                "D": "Heat loss through radiation only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-011",
+            "question": "What is radiation?",
+            "options": {
+                "A": "Heat transfer to nearby cooler objects without direct contact",
+                "B": "Heat loss through wet skin",
+                "C": "Heat loss through direct contact",
+                "D": "Heat loss through breathing only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-012",
+            "question": "A newborn placed on a cold weighing scale loses heat mainly through:",
+            "options": {
+                "A": "Radiation",
+                "B": "Conduction",
+                "C": "Evaporation",
+                "D": "Convection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THER-013",
+            "question": "A newborn exposed to a cold draught loses heat mainly through:",
+            "options": {
+                "A": "Convection",
+                "B": "Conduction",
+                "C": "Evaporation",
+                "D": "Digestion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-014",
+            "question": "A wet newborn loses heat mainly through:",
+            "options": {
+                "A": "Evaporation",
+                "B": "Conduction",
+                "C": "Radiation",
+                "D": "Metabolism"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-015",
+            "question": "A newborn placed near a cold window loses heat mainly through:",
+            "options": {
+                "A": "Radiation",
+                "B": "Conduction",
+                "C": "Evaporation",
+                "D": "Urination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-016",
+            "question": "What is hypothermia?",
+            "options": {
+                "A": "Abnormally low body temperature",
+                "B": "Abnormally high blood glucose",
+                "C": "Increased body weight",
+                "D": "Excessive urine production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-017",
+            "question": "In newborn care, hypothermia is generally defined as a temperature below:",
+            "options": {
+                "A": "35.0°C",
+                "B": "36.0°C",
+                "C": "36.5°C",
+                "D": "38.5°C"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "THER-018",
+            "question": "What is hyperthermia?",
+            "options": {
+                "A": "Abnormally elevated body temperature",
+                "B": "Low body temperature",
+                "C": "Low blood pressure",
+                "D": "Reduced respiration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-019",
+            "question": "What is cold stress?",
+            "options": {
+                "A": "Increased metabolic demand due to exposure to cold",
+                "B": "Increased feeding",
+                "C": "Normal sleep",
+                "D": "Excessive sweating"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-020",
+            "question": "Cold stress increases the newborn's need for:",
+            "options": {
+                "A": "Oxygen and glucose",
+                "B": "Bilirubin",
+                "C": "Bile",
+                "D": "Calcium only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-021",
+            "question": "Severe cold stress may lead to:",
+            "options": {
+                "A": "Hypoglycaemia and metabolic acidosis",
+                "B": "Increased surfactant production",
+                "C": "Improved oxygenation",
+                "D": "Increased feeding reflexes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-022",
+            "question": "Which newborn is at greatest risk of hypothermia?",
+            "options": {
+                "A": "Premature low-birth-weight newborn",
+                "B": "Healthy term newborn in skin-to-skin contact",
+                "C": "Newborn kept dry and warm",
+                "D": "Newborn appropriately wrapped"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-023",
+            "question": "What is the first important action to prevent evaporative heat loss after birth?",
+            "options": {
+                "A": "Dry the newborn thoroughly",
+                "B": "Bathe immediately",
+                "C": "Leave the baby uncovered",
+                "D": "Place the baby near an open window"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-024",
+            "question": "Which intervention helps maintain newborn warmth?",
+            "options": {
+                "A": "Skin-to-skin contact",
+                "B": "Leaving the newborn wet",
+                "C": "Exposing the newborn to draughts",
+                "D": "Placing the newborn on a cold surface"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-025",
+            "question": "Why should a newborn's head be covered when appropriate?",
+            "options": {
+                "A": "The head can contribute significantly to heat loss",
+                "B": "It increases urine production",
+                "C": "It prevents jaundice",
+                "D": "It prevents all infections"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-026",
+            "question": "What is the purpose of a radiant warmer?",
+            "options": {
+                "A": "To provide external heat",
+                "B": "To measure blood glucose",
+                "C": "To improve digestion",
+                "D": "To increase bilirubin production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-027",
+            "question": "What is the purpose of an incubator?",
+            "options": {
+                "A": "To provide a controlled thermal environment",
+                "B": "To replace the kidneys",
+                "C": "To produce surfactant",
+                "D": "To measure birth weight only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-028",
+            "question": "Why should a newborn be dried immediately after birth?",
+            "options": {
+                "A": "To reduce evaporative heat loss",
+                "B": "To increase heat loss",
+                "C": "To increase sweating",
+                "D": "To prevent urination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-029",
+            "question": "Which newborn is at increased risk of cold stress?",
+            "options": {
+                "A": "A newborn with low birth weight",
+                "B": "A newborn in appropriate skin-to-skin contact",
+                "C": "A dry newborn under a warm cover",
+                "D": "A newborn in a neutral thermal environment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-030",
+            "question": "Which finding may be associated with neonatal hypothermia?",
+            "options": {
+                "A": "Cold skin and lethargy",
+                "B": "Excessive activity only",
+                "C": "Improved feeding",
+                "D": "Increased alertness in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-031",
+            "question": "Which sign may occur in a newborn with hyperthermia?",
+            "options": {
+                "A": "Elevated body temperature",
+                "B": "Low body temperature",
+                "C": "Reduced temperature only",
+                "D": "Normal temperature in all cases"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-032",
+            "question": "Which factor can cause hyperthermia in a newborn?",
+            "options": {
+                "A": "Excessive environmental heat",
+                "B": "Wet skin in a cold room",
+                "C": "Cold weighing scale",
+                "D": "Exposure to a draught"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-033",
+            "question": "What is the neutral thermal environment?",
+            "options": {
+                "A": "An environment in which the newborn uses minimal energy to maintain normal temperature",
+                "B": "An environment that is always cold",
+                "C": "An environment that causes sweating",
+                "D": "An environment without oxygen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-034",
+            "question": "Which observation is important when monitoring thermoregulation?",
+            "options": {
+                "A": "Regular temperature assessment",
+                "B": "Hair growth",
+                "C": "Eye colour",
+                "D": "Number of fingers"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-035",
+            "question": "Why are premature babies particularly vulnerable to heat loss?",
+            "options": {
+                "A": "They have less brown fat and thinner skin",
+                "B": "They have excessive insulation",
+                "C": "They have fully developed temperature control",
+                "D": "They cannot lose heat"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-036",
+            "question": "Which action should be avoided when caring for a newborn to prevent heat loss?",
+            "options": {
+                "A": "Placing the baby on an unheated surface",
+                "B": "Drying the baby",
+                "C": "Covering the baby",
+                "D": "Maintaining a warm environment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-037",
+            "question": "Which process is responsible for heat production from brown fat?",
+            "options": {
+                "A": "Non-shivering thermogenesis",
+                "B": "Evaporation",
+                "C": "Convection",
+                "D": "Conduction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-038",
+            "question": "Why is shivering not the main method of heat production in newborns?",
+            "options": {
+                "A": "Their shivering response is poorly developed",
+                "B": "They have no muscles",
+                "C": "They cannot produce glucose",
+                "D": "Their lungs are immature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-039",
+            "question": "What may happen when a newborn is exposed to excessive heat?",
+            "options": {
+                "A": "Increased risk of dehydration and hyperthermia",
+                "B": "Improved temperature regulation",
+                "C": "Reduced fluid loss in all cases",
+                "D": "Increased surfactant"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-040",
+            "question": "Which nursing action is most appropriate for preventing hypothermia?",
+            "options": {
+                "A": "Drying, wrapping, skin-to-skin care and temperature monitoring",
+                "B": "Immediate bathing",
+                "C": "Leaving the baby uncovered",
+                "D": "Placing the baby near a fan"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-041",
+            "question": "Why can cold stress cause hypoglycaemia?",
+            "options": {
+                "A": "The newborn uses more glucose to generate heat",
+                "B": "Cold stops all glucose use",
+                "C": "Cold increases insulin production in every newborn",
+                "D": "Cold causes glucose to become bilirubin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-042",
+            "question": "Why is a wet newborn particularly vulnerable to hypothermia?",
+            "options": {
+                "A": "Evaporation of moisture removes body heat",
+                "B": "Water produces extra brown fat",
+                "C": "Wet skin prevents all heat loss",
+                "D": "Moisture increases oxygen production"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-043",
+            "question": "Why is skin-to-skin contact effective in preventing hypothermia?",
+            "options": {
+                "A": "Maternal body heat helps maintain newborn temperature",
+                "B": "It prevents all infections",
+                "C": "It stops metabolism",
+                "D": "It eliminates the need for temperature monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-044",
+            "question": "Why does a premature newborn require closer temperature monitoring?",
+            "options": {
+                "A": "Immature temperature regulation and limited heat stores increase heat-loss risk",
+                "B": "Premature babies cannot develop hypothermia",
+                "C": "They produce excessive brown fat",
+                "D": "Their skin is thicker than adult skin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-045",
+            "question": "Why can cold stress worsen respiratory problems?",
+            "options": {
+                "A": "It increases oxygen demand and metabolic workload",
+                "B": "It stops the need for oxygen",
+                "C": "It closes the lungs",
+                "D": "It increases surfactant in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-046",
+            "question": "A newborn is delivered and left wet and uncovered. Which form of heat loss is most likely?",
+            "options": {
+                "A": "Evaporation",
+                "B": "Radiation",
+                "C": "Conduction",
+                "D": "Convection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-047",
+            "question": "A nurse places a newborn on a cold weighing scale. Which heat-loss mechanism occurs?",
+            "options": {
+                "A": "Conduction",
+                "B": "Radiation",
+                "C": "Evaporation",
+                "D": "Convection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-048",
+            "question": "A newborn's axillary temperature is 35.8°C. How should this be interpreted?",
+            "options": {
+                "A": "Hypothermia",
+                "B": "Normal temperature",
+                "C": "Hyperthermia",
+                "D": "Normal fever response"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-049",
+            "question": "A premature newborn becomes cold, lethargic and feeds poorly. Which complication should the nurse assess for?",
+            "options": {
+                "A": "Hypoglycaemia",
+                "B": "Hypercalcaemia only",
+                "C": "Excessive surfactant",
+                "D": "Normal adaptation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THER-050",
+            "question": "A nurse wants to prevent heat loss immediately after delivery. What should be done first?",
+            "options": {
+                "A": "Dry the newborn, remove wet materials and provide warmth",
+                "B": "Give the newborn a bath",
+                "C": "Leave the newborn uncovered",
+                "D": "Place the newborn beside an open window"
+            },
+            "answer": "A"
+        }
+    ]
+}

@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Hypospidias and Epispidias",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "HAE-001",
+            "question": "Hypospadias is a congenital abnormality in which the urethral opening is located on the:",
+            "options": {
+                "A": "Upper surface of the penis",
+                "B": "Underside of the penis",
+                "C": "Scrotum in every case",
+                "D": "Tip of the glans normally"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HAE-002",
+            "question": "Epispadias is characterised by a urethral opening on the:",
+            "options": {
+                "A": "Ventral surface",
+                "B": "Dorsal surface",
+                "C": "Perineum in every case",
+                "D": "Scrotal skin only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HAE-003",
+            "question": "The normal opening of the male urethra is located at the:",
+            "options": {
+                "A": "Base of the penis",
+                "B": "Tip of the glans penis",
+                "C": "Scrotum",
+                "D": "Perineum"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HAE-004",
+            "question": "The term chordee refers to:",
+            "options": {
+                "A": "Downward curvature of the penis",
+                "B": "Absence of the testes",
+                "C": "Swelling of the scrotum",
+                "D": "Inflammation of the urethra"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-005",
+            "question": "Which type of hypospadias has the urethral opening near the junction of the glans and shaft?",
+            "options": {
+                "A": "Coronal",
+                "B": "Perineal",
+                "C": "Penoscrotal",
+                "D": "Penopubic"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-006",
+            "question": "Which type of hypospadias has the urethral opening near the scrotum?",
+            "options": {
+                "A": "Glanular",
+                "B": "Coronal",
+                "C": "Penoscrotal",
+                "D": "Distal penile"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "HAE-007",
+            "question": "Which type of hypospadias is considered particularly severe?",
+            "options": {
+                "A": "Glanular",
+                "B": "Coronal",
+                "C": "Perineal",
+                "D": "Distal"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "HAE-008",
+            "question": "Hypospadias primarily results from:",
+            "options": {
+                "A": "Abnormal development and incomplete fusion of urethral folds",
+                "B": "Excessive urine production",
+                "C": "Kidney failure",
+                "D": "Bacterial infection after birth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-009",
+            "question": "Epispadias may be associated with:",
+            "options": {
+                "A": "Bladder exstrophy",
+                "B": "Cleft palate only",
+                "C": "Physiological jaundice",
+                "D": "Neonatal malaria"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-010",
+            "question": "Which of the following is a characteristic feature of hypospadias?",
+            "options": {
+                "A": "Hooded foreskin",
+                "B": "Bulging hymen",
+                "C": "Absent anal opening",
+                "D": "Enlarged spleen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-011",
+            "question": "A baby with hypospadias may experience:",
+            "options": {
+                "A": "Abnormal urinary stream",
+                "B": "Complete absence of kidneys in every case",
+                "C": "Inability to produce urine in every case",
+                "D": "Menstrual obstruction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-012",
+            "question": "Which condition is more strongly associated with urinary incontinence due to sphincter involvement?",
+            "options": {
+                "A": "Severe epispadias",
+                "B": "Mild glanular hypospadias",
+                "C": "Coronal hypospadias",
+                "D": "Normal genitalia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-013",
+            "question": "Which specialist is primarily responsible for managing hypospadias?",
+            "options": {
+                "A": "Paediatric urologist",
+                "B": "Dermatologist",
+                "C": "Ophthalmologist",
+                "D": "Cardiologist"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-014",
+            "question": "The primary treatment for significant hypospadias is:",
+            "options": {
+                "A": "Surgical reconstruction",
+                "B": "Chemotherapy",
+                "C": "Radiotherapy",
+                "D": "Long-term anticonvulsants"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-015",
+            "question": "Hypospadias repair is commonly performed at approximately:",
+            "options": {
+                "A": "1–2 weeks",
+                "B": "6–18 months",
+                "C": "5–7 years in every case",
+                "D": "After puberty only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HAE-016",
+            "question": "Why should circumcision be avoided before specialist assessment in a baby with hypospadias?",
+            "options": {
+                "A": "The foreskin may be needed for reconstruction",
+                "B": "Circumcision causes malaria",
+                "C": "It prevents kidney formation",
+                "D": "It causes imperforate anus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-017",
+            "question": "Which of the following is a possible risk factor for hypospadias?",
+            "options": {
+                "A": "Family history",
+                "B": "Breastfeeding",
+                "C": "Kangaroo mother care",
+                "D": "Routine immunisation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-018",
+            "question": "Which abnormality should be checked for in a newborn with severe hypospadias?",
+            "options": {
+                "A": "Undescended testes",
+                "B": "Cleft hymen",
+                "C": "Imperforate anus in every case",
+                "D": "Cataract"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-019",
+            "question": "The suffix 'spadias' relates to abnormal positioning of the:",
+            "options": {
+                "A": "Urethral opening",
+                "B": "Umbilicus",
+                "C": "Anal opening",
+                "D": "Vaginal opening"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-020",
+            "question": "Which investigation may be required when ambiguous genitalia or associated undescended testes are present?",
+            "options": {
+                "A": "Chromosomal and hormonal investigations",
+                "B": "Stool culture only",
+                "C": "Hearing test only",
+                "D": "Skin scraping"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-021",
+            "question": "The main aim of hypospadias surgery is to:",
+            "options": {
+                "A": "Reconstruct the urethra and correct penile curvature",
+                "B": "Remove both testes",
+                "C": "Remove the bladder",
+                "D": "Close the anal opening"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-022",
+            "question": "Which of the following is a possible complication of untreated significant hypospadias?",
+            "options": {
+                "A": "Abnormal urinary stream",
+                "B": "Neonatal meningitis in every case",
+                "C": "Hypoglycaemia in every case",
+                "D": "Hydrocolpos"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-023",
+            "question": "The term ventral refers to the:",
+            "options": {
+                "A": "Underside",
+                "B": "Upper surface",
+                "C": "Back of the head",
+                "D": "Front of the abdomen only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-024",
+            "question": "The term dorsal refers to the:",
+            "options": {
+                "A": "Upper surface",
+                "B": "Underside",
+                "C": "Inside of the bladder",
+                "D": "Perineal opening"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-025",
+            "question": "Which congenital condition is characterised by an abnormal urethral opening on the upper side of the penis?",
+            "options": {
+                "A": "Epispadias",
+                "B": "Hypospadias",
+                "C": "Phimosis",
+                "D": "Hydrocele"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-026",
+            "question": "Which nursing assessment is particularly important in a newborn with hypospadias?",
+            "options": {
+                "A": "Position of the urethral opening",
+                "B": "Menstrual history",
+                "C": "Passage of stool through the vagina",
+                "D": "Breast development"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-027",
+            "question": "Which of the following is a possible postoperative concern following hypospadias repair?",
+            "options": {
+                "A": "Wound infection",
+                "B": "Neonatal malaria",
+                "C": "Maternal hypertension",
+                "D": "Congenital cataract in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-028",
+            "question": "Which of the following is true about isolated hypospadias?",
+            "options": {
+                "A": "Diagnosis is primarily clinical",
+                "B": "It is diagnosed only by blood culture",
+                "C": "It is always caused by infection",
+                "D": "It is always associated with renal failure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-029",
+            "question": "Which of the following is a possible feature of severe epispadias?",
+            "options": {
+                "A": "Bladder neck abnormalities",
+                "B": "Absent anal opening",
+                "C": "Imperforate hymen",
+                "D": "Intestinal atresia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-030",
+            "question": "The urethra is responsible for:",
+            "options": {
+                "A": "Carrying urine from the bladder to the outside",
+                "B": "Producing insulin",
+                "C": "Producing bile",
+                "D": "Storing faeces"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-031",
+            "question": "Scenario: A newborn boy has a urethral opening on the underside of the glans. Which condition is present?",
+            "options": {
+                "A": "Epispadias",
+                "B": "Hypospadias",
+                "C": "Phimosis",
+                "D": "Hydrocele"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HAE-032",
+            "question": "Scenario: A newborn has a urethral opening on the upper surface of the penis. What is the likely diagnosis?",
+            "options": {
+                "A": "Hypospadias",
+                "B": "Epispadias",
+                "C": "Cryptorchidism",
+                "D": "Phimosis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HAE-033",
+            "question": "Scenario: A baby with hypospadias has a downward curvature of the penis. What is this abnormality called?",
+            "options": {
+                "A": "Chordee",
+                "B": "Hydrocolpos",
+                "C": "Phimosis",
+                "D": "Omphalitis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-034",
+            "question": "Scenario: A newborn with hypospadias is scheduled for routine circumcision. What should the nurse do?",
+            "options": {
+                "A": "Proceed immediately",
+                "B": "Recommend postponing circumcision until specialist assessment",
+                "C": "Apply antiseptic and circumcise",
+                "D": "Ignore the urethral abnormality"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HAE-035",
+            "question": "Scenario: A baby has a urethral opening at the junction of the penis and scrotum. Which type of hypospadias is most likely?",
+            "options": {
+                "A": "Glanular",
+                "B": "Coronal",
+                "C": "Penoscrotal",
+                "D": "Distal penile"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "HAE-036",
+            "question": "Scenario: A newborn with epispadias has continuous urinary leakage. Which associated structure may be abnormal?",
+            "options": {
+                "A": "Urinary sphincter or bladder neck",
+                "B": "Anal sphincter only",
+                "C": "Diaphragm",
+                "D": "Small intestine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-037",
+            "question": "Scenario: A baby has hypospadias and both testes are not palpable in the scrotum. What is the appropriate next step?",
+            "options": {
+                "A": "Ignore the finding",
+                "B": "Arrange specialist assessment for associated genital or developmental abnormalities",
+                "C": "Perform circumcision",
+                "D": "Begin anticonvulsants"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HAE-038",
+            "question": "Scenario: A nurse is assessing a baby following hypospadias repair. Which finding requires attention?",
+            "options": {
+                "A": "Urine draining through the prescribed catheter",
+                "B": "Increasing wound redness and discharge",
+                "C": "Mild expected postoperative swelling",
+                "D": "Stable vital signs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "HAE-039",
+            "question": "Scenario: A newborn is diagnosed with epispadias and bladder exstrophy. Which specialist team is most appropriate?",
+            "options": {
+                "A": "Paediatric urology team",
+                "B": "Dental team",
+                "C": "Ophthalmology team",
+                "D": "Dermatology team"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "HAE-040",
+            "question": "Scenario: Parents ask whether hypospadias is caused by poor hygiene after delivery. What is the best explanation?",
+            "options": {
+                "A": "It is usually a congenital developmental abnormality",
+                "B": "It is caused by dirty nappies",
+                "C": "It is caused by delayed bathing",
+                "D": "It is caused by breastfeeding"
+            },
+            "answer": "A"
+        }
+    ]
+}

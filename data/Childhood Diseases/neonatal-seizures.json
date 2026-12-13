@@ -1,0 +1,449 @@
+{
+    "course": "childhood-diseases",
+    "topic": "Neonatal Seizures",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "NS-001",
+            "question": "Neonatal seizures are best defined as:",
+            "options": {
+                "A": "Normal newborn reflexes",
+                "B": "Abnormal excessive electrical activity in the brain",
+                "C": "Temporary crying episodes",
+                "D": "Normal sleep movements"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NS-002",
+            "question": "The neonatal period refers to the first:",
+            "options": {
+                "A": "7 days of life",
+                "B": "14 days of life",
+                "C": "28 days of life",
+                "D": "3 months of life"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NS-003",
+            "question": "Which of the following is a common cause of neonatal seizures?",
+            "options": {
+                "A": "Hypoglycaemia",
+                "B": "Normal breastfeeding",
+                "C": "Physiological weight loss",
+                "D": "Umbilical cord drying"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-004",
+            "question": "The most common cause of neonatal seizures worldwide is generally associated with:",
+            "options": {
+                "A": "Hypoxic-ischaemic encephalopathy",
+                "B": "Constipation",
+                "C": "Physiological jaundice",
+                "D": "Normal teething"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-005",
+            "question": "Which type of neonatal seizure involves rhythmic jerking movements?",
+            "options": {
+                "A": "Tonic",
+                "B": "Clonic",
+                "C": "Subtle",
+                "D": "Atonic"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NS-006",
+            "question": "A tonic seizure is characterised by:",
+            "options": {
+                "A": "Sustained muscle stiffening",
+                "B": "Repeated blinking only",
+                "C": "Brief crying",
+                "D": "Excessive sucking"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-007",
+            "question": "Myoclonic seizures are characterised by:",
+            "options": {
+                "A": "Sustained muscle contraction",
+                "B": "Sudden brief shock-like jerks",
+                "C": "Continuous crying",
+                "D": "Loss of appetite"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NS-008",
+            "question": "Which of the following is an example of a subtle neonatal seizure?",
+            "options": {
+                "A": "Repeated sucking movements",
+                "B": "Normal rooting reflex",
+                "C": "Normal sneezing",
+                "D": "Hiccups after feeding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-009",
+            "question": "The investigation used to detect electrical seizure activity in the brain is:",
+            "options": {
+                "A": "ECG",
+                "B": "EEG",
+                "C": "FBC",
+                "D": "Urinalysis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NS-010",
+            "question": "Which electrolyte abnormality can cause neonatal seizures?",
+            "options": {
+                "A": "Hypercalcaemia",
+                "B": "Hypocalcaemia",
+                "C": "Normal sodium",
+                "D": "Normal potassium"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NS-011",
+            "question": "Hypoglycaemia means:",
+            "options": {
+                "A": "Increased blood glucose",
+                "B": "Reduced blood glucose",
+                "C": "Increased blood calcium",
+                "D": "Reduced blood pressure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NS-012",
+            "question": "Which of the following infections can cause neonatal seizures?",
+            "options": {
+                "A": "Meningitis",
+                "B": "Conjunctivitis only",
+                "C": "Mild diaper rash",
+                "D": "Oral thrush only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-013",
+            "question": "Which medication is commonly used as first-line treatment for neonatal seizures?",
+            "options": {
+                "A": "Paracetamol",
+                "B": "Phenobarbital",
+                "C": "Amoxicillin",
+                "D": "Vitamin K"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NS-014",
+            "question": "Hypoxic-ischaemic encephalopathy results from:",
+            "options": {
+                "A": "Excessive oxygen supply",
+                "B": "Reduced oxygen and blood supply to the brain",
+                "C": "Excessive calcium intake",
+                "D": "Increased body temperature alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NS-015",
+            "question": "Which of the following is a possible complication of neonatal seizures?",
+            "options": {
+                "A": "Cerebral palsy",
+                "B": "Increased birth weight",
+                "C": "Normal tooth eruption",
+                "D": "Increased appetite"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-016",
+            "question": "Which of the following is an important immediate nursing action during a seizure?",
+            "options": {
+                "A": "Insert a spoon into the mouth",
+                "B": "Restrain the limbs",
+                "C": "Maintain airway and observe breathing",
+                "D": "Give oral fluids"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NS-017",
+            "question": "Why is blood glucose checked immediately in a newborn with seizures?",
+            "options": {
+                "A": "To diagnose anaemia",
+                "B": "To identify a reversible cause",
+                "C": "To measure kidney function",
+                "D": "To identify jaundice"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NS-018",
+            "question": "The approximate normal neonatal sodium range is:",
+            "options": {
+                "A": "100–110 mmol/L",
+                "B": "120–130 mmol/L",
+                "C": "135–145 mmol/L",
+                "D": "155–165 mmol/L"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NS-019",
+            "question": "A commonly used operational threshold for neonatal hypoglycaemia after the transitional period is below:",
+            "options": {
+                "A": "2.6 mmol/L",
+                "B": "5.5 mmol/L",
+                "C": "8.0 mmol/L",
+                "D": "10 mmol/L"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-020",
+            "question": "Which investigation is useful for detecting intracranial haemorrhage?",
+            "options": {
+                "A": "Cranial ultrasound",
+                "B": "Urine culture",
+                "C": "Stool microscopy",
+                "D": "Skin swab"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-021",
+            "question": "Which condition may cause seizures through accumulation of unconjugated bilirubin in the brain?",
+            "options": {
+                "A": "Kernicterus",
+                "B": "Omphalitis",
+                "C": "Hydrocolpos",
+                "D": "Hypospadias"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-022",
+            "question": "The term apnoea refers to:",
+            "options": {
+                "A": "Fast breathing",
+                "B": "Temporary cessation of breathing",
+                "C": "Deep breathing",
+                "D": "Noisy breathing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NS-023",
+            "question": "Which of the following is an important risk factor for neonatal seizures?",
+            "options": {
+                "A": "Prematurity",
+                "B": "Normal breastfeeding",
+                "C": "Normal birth weight",
+                "D": "Skin-to-skin contact"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-024",
+            "question": "The purpose of blood culture in a newborn with suspected infection-related seizures is to:",
+            "options": {
+                "A": "Measure blood glucose",
+                "B": "Identify bloodstream microorganisms",
+                "C": "Assess hearing",
+                "D": "Measure calcium"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NS-025",
+            "question": "Which medication may be used as a second-line anticonvulsant?",
+            "options": {
+                "A": "Phenytoin",
+                "B": "Vitamin K",
+                "C": "Ferrous sulphate",
+                "D": "Oral rehydration solution"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-026",
+            "question": "Which of the following is a possible long-term complication of severe neonatal seizures?",
+            "options": {
+                "A": "Developmental delay",
+                "B": "Improved vision",
+                "C": "Increased muscle strength in all cases",
+                "D": "Early tooth eruption"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-027",
+            "question": "Which finding helps distinguish jitteriness from epileptic seizure activity?",
+            "options": {
+                "A": "Jitteriness may stop when the affected limb is gently held",
+                "B": "Jitteriness always causes unconsciousness",
+                "C": "Jitteriness always causes cyanosis",
+                "D": "Jitteriness cannot occur in newborns"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-028",
+            "question": "Which imaging investigation provides detailed information about neonatal brain injury?",
+            "options": {
+                "A": "MRI brain",
+                "B": "Abdominal X-ray",
+                "C": "Pelvic ultrasound",
+                "D": "Chest X-ray"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-029",
+            "question": "Which of the following should the nurse avoid during a neonatal seizure?",
+            "options": {
+                "A": "Observing the seizure",
+                "B": "Timing the episode",
+                "C": "Placing an object in the mouth",
+                "D": "Monitoring oxygen saturation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NS-030",
+            "question": "The major purpose of continuous EEG monitoring is to:",
+            "options": {
+                "A": "Monitor body temperature",
+                "B": "Detect clinical and electrographic seizures",
+                "C": "Measure blood pressure",
+                "D": "Assess feeding tolerance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NS-031",
+            "question": "Scenario: A newborn develops repeated jerking movements of the right arm. What should the nurse suspect?",
+            "options": {
+                "A": "Neonatal seizure",
+                "B": "Normal rooting reflex",
+                "C": "Physiological jaundice",
+                "D": "Colic"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-032",
+            "question": "Scenario: A newborn presents with seizures and a bedside glucose reading of 1.8 mmol/L. What is the most likely contributing condition?",
+            "options": {
+                "A": "Hyperglycaemia",
+                "B": "Hypoglycaemia",
+                "C": "Hypercalcaemia",
+                "D": "Hypernatraemia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NS-033",
+            "question": "Scenario: A newborn has repeated eye deviation, lip smacking and cycling movements of the legs. These manifestations suggest:",
+            "options": {
+                "A": "Subtle neonatal seizures",
+                "B": "Normal sleep",
+                "C": "Physiological sneezing",
+                "D": "Normal feeding behaviour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-034",
+            "question": "Scenario: A baby born following severe birth asphyxia develops seizures. Which underlying condition is most likely?",
+            "options": {
+                "A": "Hypoxic-ischaemic encephalopathy",
+                "B": "Imperforate anus",
+                "C": "Neonatal conjunctivitis",
+                "D": "Physiological weight loss"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-035",
+            "question": "Scenario: A newborn develops seizures, and laboratory investigations reveal reduced serum calcium. Which condition is responsible?",
+            "options": {
+                "A": "Hypocalcaemia",
+                "B": "Hypercalcaemia",
+                "C": "Hyperglycaemia",
+                "D": "Hypermagnesaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-036",
+            "question": "Scenario: During a seizure, a nurse attempts to prevent injury. Which action is appropriate?",
+            "options": {
+                "A": "Restrain the baby's arms tightly",
+                "B": "Place a spoon in the mouth",
+                "C": "Protect the baby and maintain airway positioning",
+                "D": "Force-feed the baby"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NS-037",
+            "question": "Scenario: A newborn has seizures accompanied by fever, poor feeding and lethargy. Which underlying condition must be investigated urgently?",
+            "options": {
+                "A": "Neonatal infection or meningitis",
+                "B": "Normal newborn adaptation",
+                "C": "Physiological weight loss",
+                "D": "Teething"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-038",
+            "question": "Scenario: A baby continues to have abnormal electrical activity on EEG despite having no visible jerking. What is this called?",
+            "options": {
+                "A": "Electrographic-only seizure",
+                "B": "Normal muscle tone",
+                "C": "Physiological tremor",
+                "D": "Normal sleep"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-039",
+            "question": "Scenario: A nurse is caring for a newborn receiving phenobarbital. Which parameter requires particular monitoring?",
+            "options": {
+                "A": "Respiratory status",
+                "B": "Hair growth",
+                "C": "Tooth eruption",
+                "D": "Nail length"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NS-040",
+            "question": "Scenario: A newborn with severe jaundice develops abnormal muscle tone and seizures. Which complication should be suspected?",
+            "options": {
+                "A": "Bilirubin encephalopathy",
+                "B": "Neonatal malaria",
+                "C": "Imperforate hymen",
+                "D": "Hypothermia alone"
+            },
+            "answer": "A"
+        }
+    ]
+}
