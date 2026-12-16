@@ -1,0 +1,999 @@
+{
+    "course": "van",
+    "topic": "SGBV",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "SGBV-001",
+            "question": "Which statement best defines Sexual and Gender-Based Violence (SGBV)?",
+            "options": {
+                "A": "Any disagreement between two people",
+                "B": "Any harmful act committed against a person's will and rooted in socially ascribed gender differences and power imbalances",
+                "C": "Violence occurring only between married couples",
+                "D": "Physical violence occurring only during war"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-002",
+            "question": "Gender-Based Violence (GBV) is best described as:",
+            "options": {
+                "A": "Violence directed at an individual based on gender identity or perceived gender norms",
+                "B": "Violence occurring only between strangers",
+                "C": "Violence affecting only women",
+                "D": "Violence occurring only in the workplace"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-003",
+            "question": "Sexual violence involves:",
+            "options": {
+                "A": "Only physical assault resulting in injury",
+                "B": "Non-consensual sexual acts, attempts or unwanted sexual advances and comments",
+                "C": "Only forced marriage",
+                "D": "Only psychological intimidation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-004",
+            "question": "Which statement best explains the relationship between GBV, sexual violence and SGBV?",
+            "options": {
+                "A": "They are completely unrelated concepts",
+                "B": "GBV is the broader concept, sexual violence is a specific form, and SGBV highlights their intersection",
+                "C": "Sexual violence includes all forms of economic abuse",
+                "D": "SGBV refers only to rape during armed conflict"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-005",
+            "question": "Which of the following is an example of sexual violence?",
+            "options": {
+                "A": "Non-consensual sexual penetration",
+                "B": "Unwanted sexual touching",
+                "C": "Sexual coercion",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "SGBV-006",
+            "question": "Which of the following is an example of psychological or emotional violence?",
+            "options": {
+                "A": "Threats, intimidation and isolation",
+                "B": "Financial independence",
+                "C": "Voluntary counselling",
+                "D": "Respectful communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-007",
+            "question": "Economic violence may involve:",
+            "options": {
+                "A": "Encouraging employment",
+                "B": "Withholding financial resources and preventing employment",
+                "C": "Sharing household expenses voluntarily",
+                "D": "Supporting independent financial decisions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-008",
+            "question": "Which of the following is classified as a harmful traditional practice in the lecture?",
+            "options": {
+                "A": "Voluntary marriage between consenting adults",
+                "B": "Female genital mutilation/cutting",
+                "C": "Routine antenatal care",
+                "D": "Voluntary family counselling"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-009",
+            "question": "Child, early and forced marriage is characterized by:",
+            "options": {
+                "A": "Marriage entered into with full and free consent by adults",
+                "B": "Marriage without the full, free and informed consent of one or both parties, or involving minors",
+                "C": "Marriage performed only in a religious institution",
+                "D": "Marriage between individuals from different communities"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-010",
+            "question": "Which of the following is an example of technology-facilitated sexual violence?",
+            "options": {
+                "A": "Sending a mutually agreed message",
+                "B": "Non-consensual sharing of intimate images",
+                "C": "Using a phone for emergency communication",
+                "D": "Attending an online class"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-011",
+            "question": "Intimate partner sexual assault refers to:",
+            "options": {
+                "A": "Sexual acts committed by strangers only",
+                "B": "Forced sexual acts committed by a current or former spouse or romantic partner",
+                "C": "Unwanted workplace comments only",
+                "D": "Financial exploitation by a relative"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-012",
+            "question": "Sexual harassment may include:",
+            "options": {
+                "A": "Unwanted sexual advances and requests for sexual favours",
+                "B": "Respectful professional communication",
+                "C": "Consensual social interaction",
+                "D": "Voluntary counselling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-013",
+            "question": "Conflict-related sexual violence may include:",
+            "options": {
+                "A": "Forced prostitution and sexual slavery used as weapons of war",
+                "B": "Voluntary marriage",
+                "C": "Routine healthcare",
+                "D": "Consensual relationships"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-014",
+            "question": "Femicide refers to:",
+            "options": {
+                "A": "Any accidental death of a woman",
+                "B": "Gender-motivated intentional killing of women and girls",
+                "C": "Any death occurring in a hospital",
+                "D": "Death caused exclusively by natural illness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-015",
+            "question": "Honor-based violence refers to:",
+            "options": {
+                "A": "Violence committed to protect an individual's medical privacy",
+                "B": "Harm or murder committed because a person is perceived to have brought dishonour to a family or community",
+                "C": "Violence occurring only during armed conflict",
+                "D": "Violence committed during sports competitions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-016",
+            "question": "Bride price or dowry-related abuse may involve:",
+            "options": {
+                "A": "Violence arising from unmet dowry demands or disputes",
+                "B": "Voluntary financial gifts",
+                "C": "Routine wedding preparations",
+                "D": "Equal financial contribution by partners"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-017",
+            "question": "Which statement about SGBV is correct?",
+            "options": {
+                "A": "It occurs only in private homes",
+                "B": "It can occur in both public and private life",
+                "C": "It only affects married women",
+                "D": "It occurs only in developing countries"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-018",
+            "question": "Which of the following is a form of physical violence?",
+            "options": {
+                "A": "Intimidation through insults only",
+                "B": "Hitting, slapping, choking or burning",
+                "C": "Withholding financial resources only",
+                "D": "Online surveillance only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-019",
+            "question": "Which of the following best describes the relationship between sexual violence and consent?",
+            "options": {
+                "A": "Physical resistance must always be present for sexual violence to occur",
+                "B": "Valid consent is the fundamental boundary separating consensual activity from sexual violence",
+                "C": "Silence always means consent",
+                "D": "Marriage automatically establishes permanent consent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-020",
+            "question": "Which of the following is a form of gender-based structural harm?",
+            "options": {
+                "A": "Discriminatory laws and social norms that reinforce gender inequality",
+                "B": "Voluntary community participation",
+                "C": "Equal access to education",
+                "D": "Fair employment opportunities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-021",
+            "question": "Female Genital Mutilation/Cutting (FGM/C) is defined as:",
+            "options": {
+                "A": "A medically necessary procedure performed to treat genital disease",
+                "B": "Non-medical procedures involving partial or total removal or injury of external female genitalia",
+                "C": "A routine reproductive health examination",
+                "D": "A procedure performed only during childbirth"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-022",
+            "question": "FGM/C is internationally recognized as:",
+            "options": {
+                "A": "A normal medical treatment",
+                "B": "A form of sexual and gender-based violence and violation of bodily integrity",
+                "C": "A routine contraceptive procedure",
+                "D": "A harmless cultural practice"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-023",
+            "question": "The term FGM is commonly preferred in:",
+            "options": {
+                "A": "Human rights, advocacy, policy and legal frameworks",
+                "B": "Routine friendly conversation only",
+                "C": "Paediatric immunization clinics",
+                "D": "General nutritional counselling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-024",
+            "question": "The term FGM/C may be preferred in community-level clinical interactions because it:",
+            "options": {
+                "A": "Justifies the practice",
+                "B": "Supports non-judgmental communication and may encourage disclosure",
+                "C": "Means the procedure is medically safe",
+                "D": "Removes the need for health education"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-025",
+            "question": "Which of the following is a major reason FGM/C is considered a violation of bodily autonomy?",
+            "options": {
+                "A": "It is performed for non-medical reasons without valid informed consent",
+                "B": "It is always performed in a hospital",
+                "C": "It is a routine medical examination",
+                "D": "It is required for all women"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-026",
+            "question": "Type I FGM/C is known as:",
+            "options": {
+                "A": "Excision",
+                "B": "Clitoridectomy",
+                "C": "Infibulation",
+                "D": "Other/unclassified"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-027",
+            "question": "Type I FGM/C involves:",
+            "options": {
+                "A": "Narrowing of the vaginal opening with a covering seal",
+                "B": "Partial or total removal of the clitoral glans and/or prepuce/clitoral hood",
+                "C": "Removal of the labia majora only",
+                "D": "Piercing of the external genitalia only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-028",
+            "question": "Type II FGM/C is called:",
+            "options": {
+                "A": "Excision",
+                "B": "Infibulation",
+                "C": "Clitoridectomy",
+                "D": "Other/unclassified"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-029",
+            "question": "Type II FGM/C involves:",
+            "options": {
+                "A": "Narrowing of the vaginal opening",
+                "B": "Partial or total removal of the clitoral glans and labia minora, with or without removal of the labia majora",
+                "C": "Removal of the uterus",
+                "D": "Piercing of the external genitalia only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-030",
+            "question": "Type III FGM/C is known as:",
+            "options": {
+                "A": "Clitoridectomy",
+                "B": "Excision",
+                "C": "Infibulation",
+                "D": "Other/unclassified"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SGBV-031",
+            "question": "Infibulation involves:",
+            "options": {
+                "A": "Removal of the uterus",
+                "B": "Narrowing of the vaginal opening by creating a covering seal through cutting and repositioning the labia",
+                "C": "Removal of the clitoral hood only",
+                "D": "Piercing of the external genitalia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-032",
+            "question": "Type IV FGM/C includes:",
+            "options": {
+                "A": "Only clitoridectomy",
+                "B": "Only excision",
+                "C": "Other harmful procedures such as pricking, piercing, incising, scraping or cauterization",
+                "D": "Only infibulation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SGBV-033",
+            "question": "Which of the following is a potential immediate complication of FGM/C?",
+            "options": {
+                "A": "Severe bleeding and infection",
+                "B": "Improved reproductive health",
+                "C": "Increased fertility",
+                "D": "Prevention of all genital infections"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-034",
+            "question": "Which of the following may be a long-term consequence of FGM/C?",
+            "options": {
+                "A": "Chronic pain and sexual dysfunction",
+                "B": "Permanent protection from childbirth complications",
+                "C": "Improved sexual function in all cases",
+                "D": "Increased bodily autonomy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-035",
+            "question": "The term medicalization of FGM/C refers to:",
+            "options": {
+                "A": "Abandoning the practice",
+                "B": "Healthcare professionals performing FGM/C in clinical settings",
+                "C": "Providing counselling to survivors",
+                "D": "Treating complications after FGM/C"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-036",
+            "question": "Which statement about the medicalization of FGM/C is correct?",
+            "options": {
+                "A": "It makes the practice ethically acceptable",
+                "B": "It is condemned because healthcare professionals performing it perpetuate the violation",
+                "C": "It eliminates all complications",
+                "D": "It converts the practice into a routine medical procedure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-037",
+            "question": "FGM/C may serve as a cultural precursor to which other harmful practice in some settings?",
+            "options": {
+                "A": "Voluntary adult education",
+                "B": "Child, early and forced marriage",
+                "C": "Routine vaccination",
+                "D": "Voluntary family planning"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-038",
+            "question": "A survivor of FGM/C presenting with childbirth complications may require:",
+            "options": {
+                "A": "Specialized obstetric and gynaecological assessment",
+                "B": "No clinical examination",
+                "C": "Immediate discharge",
+                "D": "Only financial counselling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-039",
+            "question": "Which approach should a nurse use when discussing FGM/C with a survivor?",
+            "options": {
+                "A": "Blaming language and criticism",
+                "B": "Non-judgmental, trauma-informed communication",
+                "C": "Threatening the survivor",
+                "D": "Refusing to discuss the experience"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-040",
+            "question": "What is the most appropriate public health approach to preventing FGM/C?",
+            "options": {
+                "A": "Promoting medicalization",
+                "B": "Community education, protection of bodily autonomy and prevention of harmful practices",
+                "C": "Encouraging secrecy",
+                "D": "Treating complications without prevention"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-041",
+            "question": "Consent is best defined as:",
+            "options": {
+                "A": "The absence of physical resistance",
+                "B": "Voluntary, clear and informed agreement between autonomous individuals to engage in a specific action",
+                "C": "Silence during an interaction",
+                "D": "Agreement obtained through threats"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-042",
+            "question": "Which of the following is an essential characteristic of valid consent?",
+            "options": {
+                "A": "It must be permanent",
+                "B": "It must be voluntary and uncoerced",
+                "C": "It cannot be withdrawn",
+                "D": "It is automatically provided by marriage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-043",
+            "question": "What does ongoing consent mean?",
+            "options": {
+                "A": "Consent is given once and applies to every future activity",
+                "B": "Consent must continue throughout the interaction and can be withdrawn",
+                "C": "Consent cannot be withdrawn after an examination begins",
+                "D": "Consent is unnecessary during forensic examinations"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-044",
+            "question": "Which statement about consent and intoxication is correct?",
+            "options": {
+                "A": "Intoxication always strengthens consent",
+                "B": "Intoxication may legally invalidate the ability to consent, depending on the degree and circumstances",
+                "C": "Intoxication automatically proves consent",
+                "D": "Intoxication has no relevance to consent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-045",
+            "question": "Which of the following may legally invalidate consent?",
+            "options": {
+                "A": "Voluntary agreement",
+                "B": "Unconsciousness or significant cognitive impairment",
+                "C": "Clear understanding",
+                "D": "Freedom from coercion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-046",
+            "question": "A patient agrees to wound care but declines a genital examination. What should the nurse do?",
+            "options": {
+                "A": "Refuse all treatment",
+                "B": "Provide the accepted care while respecting the refusal of the genital examination",
+                "C": "Proceed with both procedures",
+                "D": "Ask a relative to consent instead"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-047",
+            "question": "In sexual assault care, informed consent should be obtained separately for:",
+            "options": {
+                "A": "Medical treatment, forensic evidence collection and photographic documentation",
+                "B": "Only the entire hospital admission",
+                "C": "Only the patient's vital signs",
+                "D": "Every conversation with the nurse"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-048",
+            "question": "What is the purpose of a trauma-informed physical examination?",
+            "options": {
+                "A": "To complete the examination as quickly as possible regardless of distress",
+                "B": "To assess injuries systematically while minimizing further psychological trauma",
+                "C": "To force the patient to disclose every detail",
+                "D": "To collect evidence without consent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-049",
+            "question": "Before conducting a physical examination of a sexual assault survivor, healthcare providers should prioritize:",
+            "options": {
+                "A": "Immediate police interrogation",
+                "B": "Psychological first aid and survivor-centred communication",
+                "C": "Public disclosure of the incident",
+                "D": "Confronting the suspected perpetrator"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-050",
+            "question": "In the WHO LIVES protocol, the letter L stands for:",
+            "options": {
+                "A": "Legal action",
+                "B": "Listen",
+                "C": "Laboratory examination",
+                "D": "Leave"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-051",
+            "question": "In the LIVES protocol, the letter I stands for:",
+            "options": {
+                "A": "Investigate",
+                "B": "Inquire about needs and concerns",
+                "C": "Interrogate",
+                "D": "Identify the perpetrator publicly"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-052",
+            "question": "In the LIVES protocol, the letter V stands for:",
+            "options": {
+                "A": "Verify the allegation",
+                "B": "Validate the survivor's feelings",
+                "C": "Visit the perpetrator",
+                "D": "View forensic photographs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-053",
+            "question": "In the LIVES protocol, the letter E stands for:",
+            "options": {
+                "A": "Enhance safety",
+                "B": "Examine without consent",
+                "C": "Establish guilt",
+                "D": "End the relationship"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-054",
+            "question": "In the LIVES protocol, the letter S stands for:",
+            "options": {
+                "A": "Support and connect with services",
+                "B": "Separate the survivor from all family",
+                "C": "Secure a confession",
+                "D": "Suppress the disclosure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-055",
+            "question": "Which of the following is an example of biological forensic evidence?",
+            "options": {
+                "A": "Swabs containing semen, saliva, blood or vaginal fluids",
+                "B": "A nurse's personal opinion",
+                "C": "A verbal description without documentation",
+                "D": "A hospital appointment card"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-056",
+            "question": "Forensic specimens should be placed in paper containers where appropriate because:",
+            "options": {
+                "A": "Paper containers prevent all contamination",
+                "B": "They help prevent moisture-related degradation of biological specimens",
+                "C": "They destroy DNA evidence",
+                "D": "They make laboratory testing unnecessary"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-057",
+            "question": "What is the purpose of maintaining a chain of custody?",
+            "options": {
+                "A": "To record the patient's social history only",
+                "B": "To document every person handling and transferring evidence to protect its integrity",
+                "C": "To determine the survivor's credibility",
+                "D": "To replace laboratory testing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-058",
+            "question": "Which of the following is an example of forensic evidence?",
+            "options": {
+                "A": "Clothing and biological swabs collected appropriately",
+                "B": "A nurse's unverified assumption",
+                "C": "A family member's opinion alone",
+                "D": "An unrelated prescription"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-059",
+            "question": "What is the appropriate approach when a survivor declines forensic evidence collection?",
+            "options": {
+                "A": "Force the collection because evidence may disappear",
+                "B": "Respect the decision and continue to offer appropriate medical care",
+                "C": "Refuse all treatment",
+                "D": "Discharge the survivor immediately"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-060",
+            "question": "Which professional may specialize in forensic sexual assault assessment?",
+            "options": {
+                "A": "Sexual Assault Nurse Examiner (SANE)",
+                "B": "Hospital receptionist",
+                "C": "Catering officer",
+                "D": "Ward cleaner"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-061",
+            "question": "Emergency contraception following sexual assault may be offered within what period according to the lecture?",
+            "options": {
+                "A": "24 hours only",
+                "B": "72 hours only",
+                "C": "120 hours (5 days)",
+                "D": "14 days"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SGBV-062",
+            "question": "HIV post-exposure prophylaxis (PEP) should ideally be initiated:",
+            "options": {
+                "A": "Within 72 hours after exposure",
+                "B": "After 7 days",
+                "C": "After 14 days",
+                "D": "Only after symptoms develop"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-063",
+            "question": "The HIV PEP regimen described in the lecture continues for:",
+            "options": {
+                "A": "3 days",
+                "B": "7 days",
+                "C": "14 days",
+                "D": "28 days"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "SGBV-064",
+            "question": "Empiric STI prophylaxis after sexual assault may provide protection against:",
+            "options": {
+                "A": "Chlamydia, gonorrhoea and trichomoniasis",
+                "B": "Malaria, tuberculosis and measles",
+                "C": "Diabetes, hypertension and asthma",
+                "D": "Hepatitis C only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-065",
+            "question": "Which additional preventive care may be indicated after sexual assault?",
+            "options": {
+                "A": "Tetanus and hepatitis B immunization, depending on clinical indication",
+                "B": "Routine blood transfusion for all survivors",
+                "C": "Antibiotics for every viral infection",
+                "D": "Surgery for every survivor"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-066",
+            "question": "What should receive priority in the initial management of a sexual assault survivor?",
+            "options": {
+                "A": "Immediate public disclosure",
+                "B": "Survivor-centred care and medical stabilization",
+                "C": "Police questioning before treatment",
+                "D": "Confrontation with the alleged perpetrator"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-067",
+            "question": "Which of the following is an example of appropriate post-assault psychological support?",
+            "options": {
+                "A": "Telling the survivor to forget the incident",
+                "B": "Active listening and validation without judgement",
+                "C": "Forcing the survivor to describe every detail",
+                "D": "Blaming the survivor for the assault"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-068",
+            "question": "Which of the following best describes the Social-Ecological Model of SGBV determinants?",
+            "options": {
+                "A": "Violence is caused by one individual factor only",
+                "B": "Risk factors operate at societal, community, interpersonal and individual levels",
+                "C": "Violence is caused only by poverty",
+                "D": "Violence is determined only by biological factors"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-069",
+            "question": "Which is an example of a societal-level determinant of SGBV?",
+            "options": {
+                "A": "Childhood trauma",
+                "B": "Family instability",
+                "C": "Structural gender inequality and discriminatory laws",
+                "D": "Individual substance use"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SGBV-070",
+            "question": "Which is an example of a community-level determinant of SGBV?",
+            "options": {
+                "A": "Lack of community support services",
+                "B": "Individual disability",
+                "C": "Childhood trauma",
+                "D": "Power imbalance in one relationship"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-071",
+            "question": "Which is an example of an interpersonal-level determinant of SGBV?",
+            "options": {
+                "A": "Discriminatory national legislation",
+                "B": "Household conflict history and power asymmetry",
+                "C": "Neighbourhood poverty",
+                "D": "National gender policies"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-072",
+            "question": "Which is an example of an individual-level determinant of SGBV?",
+            "options": {
+                "A": "Weak national legislation",
+                "B": "High neighbourhood crime rates",
+                "C": "Young age, disability status or substance misuse",
+                "D": "Structural gender inequality"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SGBV-073",
+            "question": "Which statement about SGBV determinants is correct?",
+            "options": {
+                "A": "SGBV is always caused by a single factor",
+                "B": "Effective interventions should address factors across all four social-ecological levels",
+                "C": "Only individual-level factors matter",
+                "D": "Community factors have no influence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-074",
+            "question": "Which situation may increase conflict-related sexual violence?",
+            "options": {
+                "A": "Stable social support and peace",
+                "B": "Armed conflict and internal displacement",
+                "C": "Improved access to healthcare",
+                "D": "Strong protection systems"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-075",
+            "question": "Economic shocks and natural disasters may increase SGBV because they:",
+            "options": {
+                "A": "Eliminate household conflict",
+                "B": "Increase financial strain and disrupt support networks",
+                "C": "Automatically improve family stability",
+                "D": "Prevent exploitation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-076",
+            "question": "Technology-facilitated SGBV is a growing concern particularly because of:",
+            "options": {
+                "A": "Reduced access to digital communication",
+                "B": "Digital stalking, cyber-harassment and non-consensual image sharing",
+                "C": "Increased face-to-face communication only",
+                "D": "Elimination of privacy concerns"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-077",
+            "question": "According to the lecture, approximately what proportion of women globally have experienced physical and/or sexual IPV during their lifetime?",
+            "options": {
+                "A": "1 in 10",
+                "B": "1 in 3",
+                "C": "1 in 20",
+                "D": "1 in 100"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-078",
+            "question": "According to the lecture, approximately what proportion of women globally report non-partner sexual assault?",
+            "options": {
+                "A": "1%–2%",
+                "B": "6%–7%",
+                "C": "20%–25%",
+                "D": "40%–50%"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-079",
+            "question": "Which region is described in the lecture as having particularly high lifetime IPV rates, around 33%–37%?",
+            "options": {
+                "A": "Sub-Saharan Africa",
+                "B": "Northern Europe",
+                "C": "East Asia only",
+                "D": "North America only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-080",
+            "question": "Why is non-partner sexual assault often underreported?",
+            "options": {
+                "A": "It never causes physical injuries",
+                "B": "Stigma and fear of legal retaliation may prevent reporting",
+                "C": "All survivors receive immediate protection",
+                "D": "There are no reporting procedures"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-081",
+            "question": "Scenario: A 15-year-old girl is brought to a clinic by her aunt because of lower abdominal pain, vaginal discharge and anxiety. During a private consultation, she discloses that her stepfather has repeatedly forced sexual contact on her. She is afraid her mother will not believe her and fears returning home. What should the nurse prioritize?",
+            "options": {
+                "A": "Send her home to discuss the matter with her stepfather",
+                "B": "Ensure immediate safety, provide supportive listening, arrange appropriate medical care and activate child-protection procedures",
+                "C": "Ask the aunt to confront the stepfather",
+                "D": "Delay treatment until the girl provides physical evidence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-082",
+            "question": "Scenario: A 22-year-old woman presents to the emergency department after sexual assault approximately 48 hours earlier. She is worried about HIV and unintended pregnancy. Which intervention is most appropriate?",
+            "options": {
+                "A": "Offer only psychological counselling",
+                "B": "Assess for HIV PEP, emergency contraception and STI prophylaxis while obtaining informed consent",
+                "C": "Tell her that preventive treatment is no longer possible",
+                "D": "Wait until she develops symptoms before treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-083",
+            "question": "Scenario: A survivor of sexual assault agrees to blood tests and wound care but refuses a genital examination and forensic swabbing. She is alert, understands the procedures and communicates her decision clearly. What should the nurse do?",
+            "options": {
+                "A": "Proceed with all examinations because evidence is important",
+                "B": "Respect her refusal and provide the treatment and investigations she has accepted",
+                "C": "Ask her family to overrule her decision",
+                "D": "Refuse all further care"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-084",
+            "question": "Scenario: A 19-year-old student reports that a lecturer repeatedly sends unwanted sexual messages and threatens to fail her unless she agrees to sexual favours. Which form of SGBV is most clearly demonstrated?",
+            "options": {
+                "A": "Sexual harassment and abuse of power",
+                "B": "Self-neglect",
+                "C": "Accidental physical injury",
+                "D": "Financial independence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SGBV-085",
+            "question": "Scenario: A woman reports that her former partner has uploaded intimate photographs of her online without permission and continues to monitor her social media accounts. Which form of violence is most clearly demonstrated?",
+            "options": {
+                "A": "Institutional neglect",
+                "B": "Technology-facilitated sexual violence",
+                "C": "Accidental exposure",
+                "D": "Physical self-harm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-086",
+            "question": "Scenario: A 17-year-old girl is brought to a health centre after being forced into marriage by her family. She states that she did not freely agree to the marriage and is afraid of being sent back. Which classification best applies?",
+            "options": {
+                "A": "Voluntary adult marriage",
+                "B": "Child, early and forced marriage",
+                "C": "Consensual relationship",
+                "D": "Routine family planning"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-087",
+            "question": "Scenario: A pregnant woman with a history of Type III FGM/C presents with difficulty during childbirth. Which nursing response is most appropriate?",
+            "options": {
+                "A": "Assume the condition is normal and provide no additional assessment",
+                "B": "Arrange specialized obstetric and gynaecological assessment and trauma-informed care",
+                "C": "Blame the woman for undergoing the procedure",
+                "D": "Refuse to discuss her history"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-088",
+            "question": "Scenario: A survivor of sexual assault becomes silent, rigid and unable to respond when the nurse begins explaining the examination. The nurse notices that the survivor is not resisting physically. What is the best interpretation?",
+            "options": {
+                "A": "Silence and immobility mean consent",
+                "B": "The survivor may be experiencing a freeze response; the nurse should pause, check consent and offer reassurance",
+                "C": "The examination should continue because there is no resistance",
+                "D": "The survivor is deliberately refusing treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-089",
+            "question": "Scenario: A nurse collects clothing and biological swabs from a sexual assault survivor after obtaining informed consent. The specimens are labelled, sealed and transferred to another professional. What must be maintained throughout this process?",
+            "options": {
+                "A": "The survivor's employment history",
+                "B": "Chain of custody",
+                "C": "The nurse's personal opinion",
+                "D": "The perpetrator's medical history"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SGBV-090",
+            "question": "Scenario: A community health nurse observes that girls in a community are frequently withdrawn from school for early marriage, and some have undergone FGM/C. The nurse plans a prevention programme. Which approach is most appropriate?",
+            "options": {
+                "A": "Focus only on treating physical injuries",
+                "B": "Address gender inequality, engage community structures, promote education and strengthen protective systems",
+                "C": "Blame the affected girls and their families",
+                "D": "Avoid discussing harmful traditional practices"
+            },
+            "answer": "B"
+        }
+    ]
+}

@@ -1,0 +1,1109 @@
+{
+    "course": "van",
+    "topic": "Legal Proceedings",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "LP-001",
+            "question": "Which statement best defines autonomy in healthcare?",
+            "options": {
+                "A": "The healthcare professional's right to make all decisions for patients",
+                "B": "The patient's right to make decisions concerning their own body and healthcare",
+                "C": "The family's right to control every medical procedure",
+                "D": "The hospital's right to determine treatment without consultation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-002",
+            "question": "What is the central ethical principle underlying informed consent?",
+            "options": {
+                "A": "Justice",
+                "B": "Autonomy",
+                "C": "Beneficence alone",
+                "D": "Non-maleficence alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-003",
+            "question": "According to the lecture, competent adults have the right to:",
+            "options": {
+                "A": "Accept or refuse medical examinations and forensic evidence collection",
+                "B": "Refuse only medication but not examinations",
+                "C": "Allow relatives to make every decision",
+                "D": "Refuse emergency treatment in every circumstance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "LP-004",
+            "question": "Which of the following best describes informed consent?",
+            "options": {
+                "A": "Agreement obtained through pressure",
+                "B": "Voluntary agreement after receiving and understanding relevant information",
+                "C": "Silence during a medical examination",
+                "D": "Agreement obtained from a relative without considering the patient"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-005",
+            "question": "What does it mean for consent to be voluntary?",
+            "options": {
+                "A": "The patient agrees because the nurse insists",
+                "B": "The patient makes a decision without coercion, threats or undue pressure",
+                "C": "The patient agrees because the family demands it",
+                "D": "The patient is not allowed to change their mind"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-006",
+            "question": "What does ongoing consent mean?",
+            "options": {
+                "A": "Consent is obtained only at admission",
+                "B": "Consent must be maintained throughout the procedure and can be withdrawn",
+                "C": "Consent cannot be withdrawn once an examination starts",
+                "D": "Consent is required only for surgical procedures"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-007",
+            "question": "Granular consent means that:",
+            "options": {
+                "A": "One consent form authorizes every possible procedure",
+                "B": "Consent is obtained separately for different procedures or activities",
+                "C": "Consent is obtained only from the patient's relatives",
+                "D": "Consent is unnecessary for forensic procedures"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-008",
+            "question": "A survivor agrees to wound care but refuses a pelvic examination. What does the principle of granular consent require?",
+            "options": {
+                "A": "Proceed with both procedures",
+                "B": "Provide wound care and respect the refusal of the pelvic examination",
+                "C": "Cancel all treatment",
+                "D": "Ask the police to authorize the examination"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-009",
+            "question": "Which action may constitute battery under tort and criminal law, according to the lecture?",
+            "options": {
+                "A": "Explaining a procedure before treatment",
+                "B": "Proceeding with a medical examination without valid consent",
+                "C": "Respecting a patient's refusal",
+                "D": "Documenting a patient's decision"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-010",
+            "question": "A patient initially agrees to forensic photography but later asks the nurse to stop. What should the nurse do?",
+            "options": {
+                "A": "Continue because consent was previously given",
+                "B": "Stop the photography and respect the withdrawal of consent",
+                "C": "Ask the patient's family to force the patient to continue",
+                "D": "Complete the photographs without informing the patient"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-011",
+            "question": "Which of the following is an example of uncoerced consent?",
+            "options": {
+                "A": "A patient agrees after being threatened with discharge",
+                "B": "A patient freely agrees after understanding the procedure and alternatives",
+                "C": "A patient agrees because the perpetrator is watching",
+                "D": "A patient agrees because the nurse refuses to explain the procedure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-012",
+            "question": "Why is restoring autonomy particularly important for survivors of violence?",
+            "options": {
+                "A": "Survivors are unable to make decisions",
+                "B": "Violence often involves loss of control, making the restoration of personal choice a clinical and ethical priority",
+                "C": "Survivors must surrender all decisions to healthcare workers",
+                "D": "It eliminates the need for medical treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-013",
+            "question": "Which of the following is NOT an appropriate component of informed consent?",
+            "options": {
+                "A": "Explanation of the procedure",
+                "B": "Explanation of possible risks",
+                "C": "Opportunity to ask questions",
+                "D": "Threatening the patient to obtain agreement"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "LP-014",
+            "question": "A nurse obtains consent for blood collection. Does this automatically authorize forensic genital examination?",
+            "options": {
+                "A": "Yes, all procedures are covered by one consent",
+                "B": "No, consent for one procedure does not authorize every other procedure",
+                "C": "Yes, if the patient is an adult",
+                "D": "Yes, if the nurse considers it necessary"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-015",
+            "question": "Which statement best reflects the relationship between autonomy and trauma-informed care?",
+            "options": {
+                "A": "The nurse should make all decisions to prevent distress",
+                "B": "The survivor should be involved in decisions and allowed to exercise control over care",
+                "C": "The family should always decide what happens",
+                "D": "The survivor should be prevented from refusing examinations"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-016",
+            "question": "Implied consent in a medical emergency may apply when:",
+            "options": {
+                "A": "The patient refuses a routine examination",
+                "B": "The patient is incapacitated, faces an immediate threat to life or limb, and no surrogate is available",
+                "C": "The patient refuses to report an assault",
+                "D": "The family requests a non-urgent procedure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-017",
+            "question": "Which of the following is an example of a medical emergency where implied consent may be considered?",
+            "options": {
+                "A": "A conscious patient refusing a routine blood test",
+                "B": "An unconscious patient with life-threatening injuries requiring immediate treatment",
+                "C": "A patient declining forensic photography",
+                "D": "A patient refusing a non-urgent referral"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-018",
+            "question": "Implied consent should generally NOT be used to justify:",
+            "options": {
+                "A": "Emergency treatment for an incapacitated patient",
+                "B": "Immediate life-saving intervention",
+                "C": "A non-urgent forensic examination without consent",
+                "D": "Emergency stabilization when no surrogate is available"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "LP-019",
+            "question": "What is the age of majority typically identified in the lecture for healthcare consent?",
+            "options": {
+                "A": "12 years",
+                "B": "15 years",
+                "C": "18 years",
+                "D": "21 years"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "LP-020",
+            "question": "Statutory minor consent laws are:",
+            "options": {
+                "A": "Laws that prohibit minors from receiving healthcare",
+                "B": "Specific laws that allow minors to consent independently to certain healthcare services",
+                "C": "Rules requiring parental consent for every procedure",
+                "D": "Rules allowing healthcare workers to ignore all child-protection laws"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-021",
+            "question": "Which of the following services may be covered by statutory minor consent laws, depending on jurisdiction?",
+            "options": {
+                "A": "STI testing and treatment",
+                "B": "Contraception",
+                "C": "Mental health counselling",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "LP-022",
+            "question": "A 16-year-old requests STI testing after sexual assault. In a jurisdiction with applicable statutory minor consent laws, what may the healthcare professional be permitted to do?",
+            "options": {
+                "A": "Refuse all care until a parent arrives",
+                "B": "Provide the legally permitted service without parental approval",
+                "C": "Inform the suspected perpetrator before treatment",
+                "D": "Discharge the patient without assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-023",
+            "question": "The Mature Minor Doctrine recognizes that:",
+            "options": {
+                "A": "Every minor is legally incapable of making healthcare decisions",
+                "B": "A sufficiently mature minor may independently consent to certain healthcare procedures",
+                "C": "Only parents can consent to treatment",
+                "D": "Minors can consent only after marriage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-024",
+            "question": "Gillick competence is associated with assessing whether a minor:",
+            "options": {
+                "A": "Has sufficient understanding and maturity to make a particular healthcare decision",
+                "B": "Has reached the age of 21",
+                "C": "Has parental permission for every procedure",
+                "D": "Has completed secondary education"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "LP-025",
+            "question": "Which of the following is considered when assessing a minor's competence?",
+            "options": {
+                "A": "Understanding of the procedure",
+                "B": "Understanding of risks and benefits",
+                "C": "Ability to understand alternatives and consequences",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "LP-026",
+            "question": "Emancipated minors are minors who:",
+            "options": {
+                "A": "Have no legal rights",
+                "B": "Are legally independent from their parents under applicable law",
+                "C": "Must obtain permission from every relative",
+                "D": "Cannot consent to healthcare"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-027",
+            "question": "Which situation may be recognized as a basis for emancipated minor status, depending on jurisdiction?",
+            "options": {
+                "A": "Being legally married or living independently and self-supporting",
+                "B": "Having a disagreement with a parent",
+                "C": "Being enrolled in secondary school",
+                "D": "Having a younger sibling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "LP-028",
+            "question": "A parent brings a child to hospital but is suspected of sexually abusing the child. What ethical and legal concern arises?",
+            "options": {
+                "A": "The parent must automatically control all decisions",
+                "B": "There is a conflict of interest involving the suspected abusive guardian",
+                "C": "The child must be discharged",
+                "D": "The nurse must disclose all information to the parent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-029",
+            "question": "When a parent or guardian is suspected of abusing a child, the healthcare team should:",
+            "options": {
+                "A": "Allow the suspected perpetrator to control every decision",
+                "B": "Follow child-protection laws and appropriate statutory or judicial procedures to protect the child",
+                "C": "Ignore the disclosure until the parent confirms it",
+                "D": "Send the child home immediately"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-030",
+            "question": "Why are exceptions to ordinary parental consent rules important in cases of violence?",
+            "options": {
+                "A": "They allow healthcare workers to ignore every legal requirement",
+                "B": "They can prevent an abusive or unsafe guardian from obstructing necessary care and protection",
+                "C": "They eliminate the need for child-protection services",
+                "D": "They automatically make every minor an adult"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-031",
+            "question": "Confidentiality in healthcare refers to:",
+            "options": {
+                "A": "Sharing patient information with anyone who asks",
+                "B": "Protecting patients' personal and medical information from unauthorized disclosure",
+                "C": "Allowing relatives to access every medical record",
+                "D": "Keeping all information from the healthcare team"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-032",
+            "question": "Why is confidentiality particularly important when caring for survivors of violence?",
+            "options": {
+                "A": "It prevents all legal investigations",
+                "B": "Unauthorized disclosure may expose survivors to retaliation and further violence",
+                "C": "It eliminates the need for documentation",
+                "D": "It prevents survivors from accessing referrals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-033",
+            "question": "Which statement about confidentiality is correct?",
+            "options": {
+                "A": "Confidentiality is absolute under every circumstance",
+                "B": "Confidentiality is important but has legally recognized exceptions",
+                "C": "Nurses may disclose information whenever they wish",
+                "D": "Relatives automatically have access to all patient information"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-034",
+            "question": "Which of the following is a permissible basis for disclosing a patient's information?",
+            "options": {
+                "A": "Curiosity from a hospital visitor",
+                "B": "Explicit patient authorization",
+                "C": "A request from an unrelated neighbour",
+                "D": "A journalist's informal inquiry"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-035",
+            "question": "A survivor signs written consent allowing the nurse to share relevant medical information with a legal advocate. This is an example of:",
+            "options": {
+                "A": "Unauthorized disclosure",
+                "B": "Explicit patient authorization",
+                "C": "Mandatory disclosure without consent",
+                "D": "Breach of professional boundaries"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-036",
+            "question": "Mandatory reporting is an example of:",
+            "options": {
+                "A": "A permissible or legally required exception to confidentiality",
+                "B": "An automatic violation of patient autonomy",
+                "C": "A reason to stop all medical treatment",
+                "D": "An informal family request"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "LP-037",
+            "question": "The duty to warn or protect is associated with the:",
+            "options": {
+                "A": "Gillick principle",
+                "B": "Tarasoff principle",
+                "C": "Mature Minor Doctrine",
+                "D": "Chain of custody principle"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-038",
+            "question": "The Tarasoff principle concerns situations where:",
+            "options": {
+                "A": "A patient requests contraception",
+                "B": "A client communicates a serious, credible and imminent threat of violence against an identifiable third party",
+                "C": "A patient refuses a routine examination",
+                "D": "A nurse documents a minor injury"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-039",
+            "question": "Which condition is particularly important when considering a duty to warn or protect?",
+            "options": {
+                "A": "A vague disagreement with a stranger",
+                "B": "A serious, credible and imminent threat against an identifiable person",
+                "C": "A patient's refusal to disclose family history",
+                "D": "A minor argument without a threat"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-040",
+            "question": "A valid judicial order may require healthcare professionals to:",
+            "options": {
+                "A": "Destroy the patient's medical records",
+                "B": "Disclose specified patient information in accordance with the order",
+                "C": "Share the patient's records with the public",
+                "D": "Stop all communication with the patient"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-041",
+            "question": "According to the lecture, an attorney-issued subpoena alone:",
+            "options": {
+                "A": "Always requires immediate release of all records",
+                "B": "May require patient consent or a court-ordered motion to compel before records are released",
+                "C": "Automatically cancels confidentiality",
+                "D": "Is identical to a final judicial order in every circumstance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-042",
+            "question": "Which Nigerian law is identified in the lecture as a national health privacy framework?",
+            "options": {
+                "A": "National Health Act 2014",
+                "B": "Child Rights Act 1989",
+                "C": "Criminal Code 1945 only",
+                "D": "Evidence Act 1960 only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "LP-043",
+            "question": "HIPAA is an example of a health information privacy law in:",
+            "options": {
+                "A": "Nigeria",
+                "B": "United States",
+                "C": "United Kingdom",
+                "D": "South Africa"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-044",
+            "question": "GDPR is an example of a data protection framework associated with:",
+            "options": {
+                "A": "Europe",
+                "B": "Nigeria only",
+                "C": "Australia only",
+                "D": "Ghana only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "LP-045",
+            "question": "Before making a legally required disclosure, the healthcare professional should generally:",
+            "options": {
+                "A": "Secretly disclose all information without explanation",
+                "B": "Inform the patient transparently, unless doing so creates an immediate safety risk",
+                "C": "Inform the suspected perpetrator first",
+                "D": "Avoid documenting the disclosure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-046",
+            "question": "Clinical documentation in violence cases is important because it may serve as:",
+            "options": {
+                "A": "Personal notes without legal relevance",
+                "B": "Corroborative evidence in protection orders, custody proceedings and criminal prosecutions",
+                "C": "A replacement for all forensic investigations",
+                "D": "Proof of guilt without further investigation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-047",
+            "question": "Which principle should guide documentation of suspected violence?",
+            "options": {
+                "A": "Subjective interpretation",
+                "B": "Objectivity",
+                "C": "Personal judgement",
+                "D": "Emotional labelling"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-048",
+            "question": "Which of the following is an example of an inappropriate clinical record?",
+            "options": {
+                "A": "\"Patient states, 'My husband struck me.'\"",
+                "B": "\"Observed a 4 cm bruise on the left cheek.\"",
+                "C": "\"Patient was battered by her husband.\"",
+                "D": "\"Patient appeared tearful during the interview.\""
+            },
+            "answer": "C"
+        },
+        {
+            "id": "LP-049",
+            "question": "Which of the following is the best example of objective documentation?",
+            "options": {
+                "A": "\"The patient is clearly abused.\"",
+                "B": "\"Patient states, 'My husband struck me on the left side of my face.' A 4 cm × 3 cm purplish-blue bruise is observed over the left cheek.\"",
+                "C": "\"The husband is a violent man.\"",
+                "D": "\"The patient is telling the truth.\""
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-050",
+            "question": "Verbatim documentation means:",
+            "options": {
+                "A": "Recording the nurse's interpretation",
+                "B": "Recording the patient's exact words using quotation marks",
+                "C": "Replacing the patient's account with a summary of the suspected crime",
+                "D": "Recording only the diagnosis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-051",
+            "question": "Why should direct patient statements be documented accurately?",
+            "options": {
+                "A": "They replace the need for clinical assessment",
+                "B": "They preserve the patient's own account and may have evidentiary value",
+                "C": "They establish guilt automatically",
+                "D": "They prevent the patient from changing their account"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-052",
+            "question": "Which tool can help nurses document the size, shape, colour and location of injuries?",
+            "options": {
+                "A": "Medication chart",
+                "B": "Standardized anatomical body map",
+                "C": "Fluid balance chart",
+                "D": "Nutritional assessment form"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-053",
+            "question": "What is the purpose of using a measurement scale or ruler in clinical injury photography?",
+            "options": {
+                "A": "To identify the patient's age",
+                "B": "To show the dimensions of the injury accurately",
+                "C": "To identify the perpetrator",
+                "D": "To replace written documentation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-054",
+            "question": "Clinical photographs should be taken:",
+            "options": {
+                "A": "Without the patient's knowledge",
+                "B": "With separate informed consent and according to institutional procedures",
+                "C": "Only when relatives request them",
+                "D": "Using any personal device without safeguards"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-055",
+            "question": "Which of the following is an example of neutral behavioural documentation?",
+            "options": {
+                "A": "\"Patient is hysterical.\"",
+                "B": "\"Patient is uncooperative.\"",
+                "C": "\"Patient appeared tearful and avoided eye contact during the interview.\"",
+                "D": "\"Patient is behaving suspiciously.\""
+            },
+            "answer": "C"
+        },
+        {
+            "id": "LP-056",
+            "question": "Why should nurses avoid terms such as \"hysterical\" or \"uncooperative\" when documenting a survivor's behaviour?",
+            "options": {
+                "A": "They are always medical diagnoses",
+                "B": "They are subjective labels that may introduce bias and undermine objective documentation",
+                "C": "They are required legal terms",
+                "D": "They replace the need for clinical observations"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-057",
+            "question": "Which of the following should be recorded when documenting an injury?",
+            "options": {
+                "A": "Location, dimensions, colour and shape",
+                "B": "The nurse's personal opinion",
+                "C": "The suspected perpetrator's personality",
+                "D": "Unverified assumptions about the incident"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "LP-058",
+            "question": "Which statement correctly distinguishes observation from patient report?",
+            "options": {
+                "A": "The patient's report and nurse's observation are always identical",
+                "B": "The nurse should clearly identify what the patient said and what the nurse personally observed",
+                "C": "The nurse should record only the patient's family history",
+                "D": "The nurse should combine both into one unsupported conclusion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-059",
+            "question": "A nurse documents that a patient had a \"4 cm × 3 cm purple bruise over the right upper arm.\" This demonstrates:",
+            "options": {
+                "A": "Subjective interpretation",
+                "B": "Objective injury documentation",
+                "C": "Legal determination of guilt",
+                "D": "Breach of confidentiality"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-060",
+            "question": "Which of the following is NOT a defensible documentation practice?",
+            "options": {
+                "A": "Using exact quotations",
+                "B": "Recording objective measurements",
+                "C": "Using standardized body maps",
+                "D": "Recording assumptions as established facts"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "LP-061",
+            "question": "Forensic evidence collection is best defined as:",
+            "options": {
+                "A": "Collecting any object from a patient without consent",
+                "B": "Systematically identifying, gathering, preserving and documenting evidence for possible legal use",
+                "C": "Recording only the patient's emotional state",
+                "D": "Conducting a police interview"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-062",
+            "question": "Which of the following may constitute forensic evidence in a sexual assault investigation?",
+            "options": {
+                "A": "Clothing and biological specimens",
+                "B": "Swabs and blood samples",
+                "C": "Relevant digital traces",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "LP-063",
+            "question": "What is the main purpose of preserving forensic evidence correctly?",
+            "options": {
+                "A": "To make treatment unnecessary",
+                "B": "To prevent contamination and preserve the evidence's integrity and legal admissibility",
+                "C": "To guarantee conviction",
+                "D": "To avoid obtaining patient consent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-064",
+            "question": "Which healthcare professional may specialize in sexual assault forensic assessment?",
+            "options": {
+                "A": "Sexual Assault Nurse Examiner (SANE)",
+                "B": "Hospital receptionist",
+                "C": "Ward clerk",
+                "D": "Laboratory cleaner"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "LP-065",
+            "question": "The chain of custody refers to:",
+            "options": {
+                "A": "The order in which patients are admitted",
+                "B": "Documentation of every person who handles or transfers forensic evidence",
+                "C": "The patient's family structure",
+                "D": "The sequence of medical diagnoses"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-066",
+            "question": "Which information should be included in a chain-of-custody record?",
+            "options": {
+                "A": "Names or identities of handlers, dates, times and signatures",
+                "B": "Only the patient's age",
+                "C": "The nurse's personal opinion",
+                "D": "Only the suspected perpetrator's name"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "LP-067",
+            "question": "Why is chain-of-custody documentation necessary?",
+            "options": {
+                "A": "It proves the patient consented to every procedure",
+                "B": "It helps prevent claims of evidence tampering and supports evidentiary integrity",
+                "C": "It replaces the need for laboratory analysis",
+                "D": "It establishes the motive for the assault"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-068",
+            "question": "A forensic specimen is transferred from a nurse to a laboratory officer. What should happen?",
+            "options": {
+                "A": "The transfer should remain undocumented",
+                "B": "The transfer should be recorded with the appropriate date, time and signatures",
+                "C": "The specimen should be left unattended",
+                "D": "The specimen should be given to the patient's relative"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-069",
+            "question": "Which action could compromise forensic evidence?",
+            "options": {
+                "A": "Correct labelling and sealing",
+                "B": "Documented transfer between authorized handlers",
+                "C": "Unrecorded handling or improper storage",
+                "D": "Maintaining a chain-of-custody form"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "LP-070",
+            "question": "Which statement about clinical care and forensic evidence collection is correct?",
+            "options": {
+                "A": "Forensic evidence is more important than the patient's immediate medical needs",
+                "B": "Medical stabilization and trauma-informed care must be balanced with appropriate evidence-preservation procedures",
+                "C": "Evidence must always be collected even if the patient refuses",
+                "D": "Treatment should be delayed until police arrive"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-071",
+            "question": "Mandatory reporting refers to:",
+            "options": {
+                "A": "Voluntary disclosure to friends",
+                "B": "A legal requirement for designated professionals to report specified suspected abuse or incidents",
+                "C": "Reporting every disagreement between partners",
+                "D": "Sharing patient information with all relatives"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-072",
+            "question": "What level of evidence is generally required to trigger mandatory reporting under the lecture's description?",
+            "options": {
+                "A": "Proof beyond reasonable doubt",
+                "B": "Reasonable suspicion",
+                "C": "A final court conviction",
+                "D": "A written confession from the perpetrator"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-073",
+            "question": "Who is responsible for investigating suspected child abuse after a report is made?",
+            "options": {
+                "A": "The nurse alone",
+                "B": "Child-protection authorities or relevant investigative agencies",
+                "C": "The suspected perpetrator",
+                "D": "The child's classmates"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-074",
+            "question": "Which statement about mandatory reporting of child abuse is correct?",
+            "options": {
+                "A": "Nurses must wait until abuse is proven",
+                "B": "Reasonable suspicion of physical, sexual or emotional abuse or neglect may trigger reporting",
+                "C": "Only severe physical injuries are reportable",
+                "D": "A parent must always authorize the report"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-075",
+            "question": "When reporting suspected child abuse, the non-offending caregiver should generally be informed unless:",
+            "options": {
+                "A": "The child is attending school",
+                "B": "Informing them could endanger the child",
+                "C": "The nurse is busy",
+                "D": "The caregiver disagrees with the nurse"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-076",
+            "question": "In cases of suspected elder abuse, which ethical consideration is particularly important?",
+            "options": {
+                "A": "Older adults automatically lose their right to refuse assistance",
+                "B": "Balancing protection with the autonomy of competent older adults",
+                "C": "Family members must always decide for older adults",
+                "D": "All older adults must be institutionalized"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-077",
+            "question": "A competent older adult refuses a protective intervention after an abuse report has been filed. What principle should the nurse consider?",
+            "options": {
+                "A": "Autonomy and the older adult's right to make decisions",
+                "B": "Automatic loss of decision-making rights",
+                "C": "The caregiver's right to decide",
+                "D": "The nurse's personal preference"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "LP-078",
+            "question": "According to the lecture, blanket mandatory reporting of IPV involving competent adults is widely criticized because it may:",
+            "options": {
+                "A": "Increase survivor autonomy",
+                "B": "Deter help-seeking, undermine autonomy and increase perpetrator retaliation",
+                "C": "Eliminate all violence",
+                "D": "Guarantee prosecution"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-079",
+            "question": "Which statement about IPV reporting is most accurate according to the lecture?",
+            "options": {
+                "A": "Every adult IPV disclosure must automatically be reported",
+                "B": "Reporting requirements vary by jurisdiction and may apply to specified severe injuries",
+                "C": "IPV must never be reported",
+                "D": "Only the perpetrator can authorize reporting"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-080",
+            "question": "Which of the following is an example of an inappropriate professional boundary?",
+            "options": {
+                "A": "Maintaining a professional relationship",
+                "B": "Lending a survivor personal money and offering personal accommodation in a way that creates a dual relationship",
+                "C": "Referring the survivor to a shelter",
+                "D": "Supporting informed decision-making"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-081",
+            "question": "The Universal Declaration of Human Rights (UDHR) was adopted in:",
+            "options": {
+                "A": "1945",
+                "B": "1948",
+                "C": "1966",
+                "D": "1979"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-082",
+            "question": "The International Covenant on Civil and Political Rights (ICCPR) was adopted in:",
+            "options": {
+                "A": "1948",
+                "B": "1959",
+                "C": "1966",
+                "D": "1989"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "LP-083",
+            "question": "Which international instrument addresses discrimination against women and obligates states to prevent and respond to gender-based violence?",
+            "options": {
+                "A": "CEDAW",
+                "B": "UNCRC",
+                "C": "UDHR only",
+                "D": "DEVAW only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "LP-084",
+            "question": "CEDAW was adopted in:",
+            "options": {
+                "A": "1948",
+                "B": "1966",
+                "C": "1979",
+                "D": "1993"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "LP-085",
+            "question": "General Recommendation No. 35 of CEDAW, adopted in 2017, addresses:",
+            "options": {
+                "A": "Childhood immunization",
+                "B": "Gender-based violence against women",
+                "C": "Elderly nutritional care",
+                "D": "Hospital infection prevention"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-086",
+            "question": "Article 19 of the United Nations Convention on the Rights of the Child (UNCRC) requires states to protect children against:",
+            "options": {
+                "A": "Only financial exploitation",
+                "B": "All forms of physical or mental violence, abuse and exploitation",
+                "C": "Only violence during war",
+                "D": "Only neglect by healthcare workers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-087",
+            "question": "The UN Convention on the Rights of the Child was adopted in:",
+            "options": {
+                "A": "1948",
+                "B": "1979",
+                "C": "1989",
+                "D": "1993"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "LP-088",
+            "question": "The Declaration on the Elimination of Violence Against Women (DEVAW) was adopted in:",
+            "options": {
+                "A": "1966",
+                "B": "1979",
+                "C": "1989",
+                "D": "1993"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "LP-089",
+            "question": "Nigeria's Violence Against Persons (Prohibition) Act was enacted in:",
+            "options": {
+                "A": "1999",
+                "B": "2003",
+                "C": "2015",
+                "D": "2020"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "LP-090",
+            "question": "Which statement correctly describes the Nigeria VAPP Act, 2015, as presented in the lecture?",
+            "options": {
+                "A": "It addresses only physical violence between strangers",
+                "B": "It criminalizes several forms of violence, including spousal battery, harmful traditional practices, psychological abuse and forceful financial dependence, and provides for protection orders and survivor assistance",
+                "C": "It applies only to workplace disagreements",
+                "D": "It eliminates the need for medical and psychological support"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-091",
+            "question": "Scenario: A 30-year-old woman presents to the emergency department after being assaulted by her husband. She agrees to wound treatment and blood tests but refuses forensic photography and police notification. She is conscious, understands the information provided and can make her own decisions. What is the most appropriate nursing action?",
+            "options": {
+                "A": "Refuse to treat her unless she accepts all procedures",
+                "B": "Provide wound treatment and blood tests while respecting her refusal of photography and police notification, subject to applicable reporting law",
+                "C": "Photograph her injuries secretly because they may be useful in court",
+                "D": "Ask her husband to authorize the procedures"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-092",
+            "question": "Scenario: A 16-year-old girl attends a clinic requesting STI testing and counselling after sexual assault. She explains that her father is the suspected perpetrator and begs the nurse not to contact him. The applicable law permits minors to consent independently to these services. What should the nurse do?",
+            "options": {
+                "A": "Refuse treatment until her father arrives",
+                "B": "Provide the legally permitted services while activating appropriate safeguarding procedures",
+                "C": "Contact the father before assessing the girl",
+                "D": "Discharge her because she has no parental consent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-093",
+            "question": "Scenario: An unconscious patient is brought into the emergency department after a violent assault. She has severe bleeding and requires immediate intervention to prevent death. No family member or surrogate decision-maker is available. Which legal principle may permit the healthcare team to proceed?",
+            "options": {
+                "A": "Mature Minor Doctrine",
+                "B": "Implied consent in a medical emergency",
+                "C": "Explicit patient authorization",
+                "D": "Confidentiality exemption"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-094",
+            "question": "Scenario: A 14-year-old boy tells a nurse that his stepfather regularly beats him. The nurse observes injuries consistent with the disclosure. The boy begs the nurse not to tell anyone because he fears further punishment. What is the nurse's most appropriate action?",
+            "options": {
+                "A": "Promise absolute secrecy and take no further action",
+                "B": "Explain the limits of confidentiality, report the reasonable suspicion through child-protection channels and plan for his safety",
+                "C": "Inform the stepfather immediately",
+                "D": "Wait until the boy provides photographic proof"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-095",
+            "question": "Scenario: During counselling, a patient tells a psychiatric nurse that he intends to seriously harm a named neighbour and describes the threat as immediate. Which ethical and legal principle may permit or require disclosure to protect the threatened person?",
+            "options": {
+                "A": "Autonomy alone",
+                "B": "Tarasoff duty to warn or protect",
+                "C": "Chain of custody",
+                "D": "Mature Minor Doctrine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-096",
+            "question": "Scenario: A nurse documents a sexual assault examination by writing, \"The patient was brutally raped by her boyfriend.\" The nurse has not yet completed the examination or established the circumstances independently. What is the main documentation problem?",
+            "options": {
+                "A": "The statement contains too many measurements",
+                "B": "It presents a legal conclusion rather than objectively recording the patient's report and observed findings",
+                "C": "It protects the patient's confidentiality",
+                "D": "It provides an adequate forensic description"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-097",
+            "question": "Scenario: A nurse takes photographs of a survivor's injuries without explaining the procedure or obtaining separate consent. The patient later complains that she never agreed to be photographed. Which principle has the nurse violated?",
+            "options": {
+                "A": "Informed consent and autonomy",
+                "B": "Community advocacy",
+                "C": "Mature Minor Doctrine",
+                "D": "Duty to warn"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "LP-098",
+            "question": "Scenario: A nurse collects clothing and biological specimens during a sexual assault examination. The specimens are transferred to a laboratory, but the nurse fails to record who received them or the time of transfer. Which part of forensic practice has been compromised?",
+            "options": {
+                "A": "Patient autonomy",
+                "B": "Chain of custody",
+                "C": "Psychological first aid",
+                "D": "Mandatory reporting"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-099",
+            "question": "Scenario: A 78-year-old woman with decision-making capacity reports that her son has been taking her pension without permission. A report is made to the appropriate authority, but she refuses to move into a care home. What is the most appropriate nursing response?",
+            "options": {
+                "A": "Force her into residential care",
+                "B": "Respect her autonomy while continuing to offer protective options, safety planning and appropriate support",
+                "C": "Allow her son to make all decisions",
+                "D": "Withdraw all assistance because she refused institutional care"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "LP-100",
+            "question": "Scenario: A nurse becomes emotionally attached to a survivor of domestic violence and offers to lend her money, accommodate her in the nurse's private home and communicate through personal social media. Which professional concern is most evident?",
+            "options": {
+                "A": "Appropriate maintenance of therapeutic boundaries",
+                "B": "Dual relationships and boundary blurring",
+                "C": "Chain-of-custody violation",
+                "D": "Statutory minor consent"
+            },
+            "answer": "B"
+        }
+    ]
+}

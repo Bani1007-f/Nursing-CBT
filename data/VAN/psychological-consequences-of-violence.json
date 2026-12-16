@@ -1,0 +1,449 @@
+{
+    "course": "van",
+    "topic": "Psychological Consequences of Violence",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "PCOV-001",
+            "question": "Psychological trauma is best described as:",
+            "options": {
+                "A": "Any ordinary disagreement",
+                "B": "Emotional or psychological harm resulting from an extremely distressing or threatening experience",
+                "C": "A physical injury that always causes disability",
+                "D": "A normal developmental milestone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-002",
+            "question": "Which of the following may be an immediate psychological response to violence?",
+            "options": {
+                "A": "Anxiety and fear",
+                "B": "Improved concentration",
+                "C": "Increased self-confidence",
+                "D": "Complete emotional stability"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-003",
+            "question": "Which mental health condition may develop after exposure to a traumatic event?",
+            "options": {
+                "A": "Post-traumatic stress disorder",
+                "B": "Appendicitis",
+                "C": "Hypertension only",
+                "D": "Diabetes mellitus"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-004",
+            "question": "PTSD stands for:",
+            "options": {
+                "A": "Post-Traumatic Stress Disorder",
+                "B": "Persistent Trauma and Social Dysfunction",
+                "C": "Psychological Treatment and Stress Disorder",
+                "D": "Post-Treatment Sleep Disturbance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-005",
+            "question": "Which of the following is a major symptom cluster of PTSD?",
+            "options": {
+                "A": "Intrusion symptoms",
+                "B": "Increased intelligence",
+                "C": "Improved memory",
+                "D": "Increased appetite only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-006",
+            "question": "Intrusion symptoms in PTSD involve:",
+            "options": {
+                "A": "Avoiding all social relationships",
+                "B": "Repeated unwanted memories, nightmares or flashbacks of the traumatic event",
+                "C": "Refusing all medication",
+                "D": "Loss of physical sensation only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-007",
+            "question": "A survivor repeatedly experiences nightmares about an assault. This is an example of:",
+            "options": {
+                "A": "Avoidance",
+                "B": "Intrusion",
+                "C": "Emotional detachment only",
+                "D": "Cognitive recovery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-008",
+            "question": "Which behaviour is an example of avoidance in PTSD?",
+            "options": {
+                "A": "Repeatedly experiencing flashbacks",
+                "B": "Deliberately avoiding places associated with the traumatic experience",
+                "C": "Having nightmares",
+                "D": "Experiencing exaggerated startle responses"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-009",
+            "question": "A person who experienced domestic violence refuses to enter the street where the assault occurred. This may represent:",
+            "options": {
+                "A": "Intrusion",
+                "B": "Avoidance",
+                "C": "Hyperarousal",
+                "D": "Emotional regulation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-010",
+            "question": "Negative alterations in cognition and mood in PTSD may include:",
+            "options": {
+                "A": "Persistent feelings of guilt, shame and emotional detachment",
+                "B": "Increased energy and confidence",
+                "C": "Improved social relationships",
+                "D": "Temporary physical pain only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-011",
+            "question": "Hyperarousal or increased arousal in PTSD may present as:",
+            "options": {
+                "A": "Persistent relaxation",
+                "B": "Exaggerated startle response, irritability and difficulty sleeping",
+                "C": "Improved concentration in every situation",
+                "D": "Complete emotional detachment only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-012",
+            "question": "Which of the following is a possible physical manifestation of PTSD?",
+            "options": {
+                "A": "Persistent sleep disturbance",
+                "B": "Improved appetite in every case",
+                "C": "Increased physical strength",
+                "D": "Reduced need for sleep without distress"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-013",
+            "question": "Depression is best characterised by:",
+            "options": {
+                "A": "Persistent low mood or loss of interest and pleasure",
+                "B": "Occasional sadness lasting a few minutes",
+                "C": "Increased energy and excessive excitement only",
+                "D": "Fear of one specific object only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-014",
+            "question": "Which of the following is a common symptom of depression?",
+            "options": {
+                "A": "Persistent hopelessness",
+                "B": "Excessive confidence",
+                "C": "Increased motivation in all activities",
+                "D": "Unusually elevated mood"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-015",
+            "question": "An individual who has experienced violence loses interest in previously enjoyable activities. This symptom is called:",
+            "options": {
+                "A": "Hypervigilance",
+                "B": "Anhedonia",
+                "C": "Delusion",
+                "D": "Compulsion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-016",
+            "question": "Which of the following may be a cognitive symptom of depression?",
+            "options": {
+                "A": "Poor concentration and feelings of worthlessness",
+                "B": "Increased muscle strength",
+                "C": "Improved memory",
+                "D": "Increased alertness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-017",
+            "question": "Which of the following is a possible behavioural manifestation of depression?",
+            "options": {
+                "A": "Social withdrawal",
+                "B": "Increased social activity in every case",
+                "C": "Constant excitement",
+                "D": "Aggressive behaviour in all patients"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-018",
+            "question": "Anxiety is primarily associated with:",
+            "options": {
+                "A": "Excessive fear, worry or apprehension",
+                "B": "Permanent loss of memory",
+                "C": "Loss of physical movement",
+                "D": "Complete absence of emotional responses"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-019",
+            "question": "Which physical symptom may occur during severe anxiety?",
+            "options": {
+                "A": "Tachycardia",
+                "B": "Bradycardia in every case",
+                "C": "Improved digestion",
+                "D": "Reduced respiratory rate in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-020",
+            "question": "A survivor constantly worries that the perpetrator will return, even when currently safe. This may indicate:",
+            "options": {
+                "A": "Anxiety and hypervigilance",
+                "B": "Improved coping",
+                "C": "Complete recovery",
+                "D": "Normal physical development"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-021",
+            "question": "Which statement best distinguishes PTSD from depression?",
+            "options": {
+                "A": "PTSD involves trauma-related symptoms such as re-experiencing and avoidance, while depression involves persistent low mood or loss of interest",
+                "B": "PTSD and depression are exactly the same condition",
+                "C": "Depression always follows violence",
+                "D": "PTSD occurs only in children"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-022",
+            "question": "Can a survivor of violence experience PTSD, depression and anxiety at the same time?",
+            "options": {
+                "A": "No, these conditions cannot occur together",
+                "B": "Yes, they may occur together",
+                "C": "Only if the person is hospitalised",
+                "D": "Only in older adults"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-023",
+            "question": "Which of the following is an adaptive coping mechanism?",
+            "options": {
+                "A": "Seeking support from trusted people",
+                "B": "Excessive alcohol consumption",
+                "C": "Self-harm",
+                "D": "Avoiding all treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-024",
+            "question": "Problem-focused coping involves:",
+            "options": {
+                "A": "Avoiding the source of distress completely",
+                "B": "Taking practical steps to address the problem or its consequences",
+                "C": "Suppressing all emotions",
+                "D": "Blaming oneself for the event"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-025",
+            "question": "Emotion-focused coping primarily aims to:",
+            "options": {
+                "A": "Change the external situation immediately",
+                "B": "Manage emotional responses to a stressful situation",
+                "C": "Eliminate all memories",
+                "D": "Punish the person responsible"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-026",
+            "question": "Which of the following is an example of social-support coping?",
+            "options": {
+                "A": "Isolating oneself",
+                "B": "Speaking with trusted family members or support groups",
+                "C": "Misusing substances",
+                "D": "Refusing all assistance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-027",
+            "question": "Meaning-focused coping involves:",
+            "options": {
+                "A": "Finding purpose, meaning or positive values while dealing with adversity",
+                "B": "Denying that the event happened",
+                "C": "Avoiding all reminders of life",
+                "D": "Blaming the survivor"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-028",
+            "question": "Which of the following is an example of maladaptive coping?",
+            "options": {
+                "A": "Attending counselling",
+                "B": "Practising relaxation",
+                "C": "Using alcohol excessively to suppress traumatic memories",
+                "D": "Seeking social support"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PCOV-029",
+            "question": "Why can avoidance become a maladaptive coping strategy?",
+            "options": {
+                "A": "It always improves recovery",
+                "B": "It may prevent the person from addressing distress and accessing necessary support",
+                "C": "It guarantees emotional stability",
+                "D": "It eliminates all trauma-related symptoms"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-030",
+            "question": "Resilience refers to the ability to:",
+            "options": {
+                "A": "Avoid every stressful experience",
+                "B": "Adapt, recover or continue functioning despite adversity",
+                "C": "Forget all traumatic experiences",
+                "D": "Remain unaffected by any emotional event"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-031",
+            "question": "Which factor can strengthen resilience after violence?",
+            "options": {
+                "A": "Social isolation",
+                "B": "Supportive relationships and access to resources",
+                "C": "Continued exposure to abuse",
+                "D": "Stigma and discrimination"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-032",
+            "question": "Which statement about resilience is correct?",
+            "options": {
+                "A": "Resilient people never experience sadness",
+                "B": "Resilience means adapting despite difficulties; it does not mean the absence of distress",
+                "C": "Resilience prevents all psychiatric disorders",
+                "D": "Resilience is determined only by genetics"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-033",
+            "question": "A nurse caring for a trauma survivor should first establish:",
+            "options": {
+                "A": "A relationship based on trust, safety and respect",
+                "B": "Pressure to disclose every detail",
+                "C": "Fear of punishment",
+                "D": "Dependence on the nurse"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-034",
+            "question": "Which response demonstrates therapeutic communication with a survivor of violence?",
+            "options": {
+                "A": "\"Why didn't you leave earlier?\"",
+                "B": "\"You should have known better.\"",
+                "C": "\"I'm sorry this happened. How can I support you right now?\"",
+                "D": "\"You must forget what happened.\""
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PCOV-035",
+            "question": "Which nursing action is inappropriate when supporting a trauma survivor?",
+            "options": {
+                "A": "Listening without judgement",
+                "B": "Respecting the patient's choices",
+                "C": "Forcing the patient to recount traumatic details unnecessarily",
+                "D": "Providing information about available services"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PCOV-036",
+            "question": "A patient expresses guilt about being unable to prevent an assault. The nurse should:",
+            "options": {
+                "A": "Reinforce the patient's guilt",
+                "B": "Explain that the survivor is not responsible for the perpetrator's actions",
+                "C": "Tell the patient to stop discussing the incident",
+                "D": "Avoid further communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-037",
+            "question": "Why is early identification of psychological consequences important after violence?",
+            "options": {
+                "A": "It guarantees that symptoms will never develop",
+                "B": "It allows timely support, assessment and treatment",
+                "C": "It eliminates the need for follow-up",
+                "D": "It prevents the survivor from making decisions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-038",
+            "question": "Which intervention may be appropriate for a survivor experiencing severe PTSD symptoms?",
+            "options": {
+                "A": "Trauma-focused psychological treatment following appropriate assessment",
+                "B": "Punishment for avoidance behaviour",
+                "C": "Forced confrontation with all traumatic memories",
+                "D": "Social isolation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PCOV-039",
+            "question": "A survivor expresses thoughts of suicide. What is the nurse's immediate priority?",
+            "options": {
+                "A": "Encourage the person to sleep",
+                "B": "Conduct an immediate suicide-risk assessment and ensure safety",
+                "C": "Leave the person alone to reflect",
+                "D": "Wait until the next routine appointment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PCOV-040",
+            "question": "Which statement best describes the nurse's role in supporting the psychological recovery of survivors?",
+            "options": {
+                "A": "Provide support, assess mental health needs, promote coping and resilience, and arrange appropriate referrals",
+                "B": "Diagnose every psychiatric condition independently",
+                "C": "Focus exclusively on physical injuries",
+                "D": "Avoid discussing emotional concerns"
+            },
+            "answer": "A"
+        }
+    ]
+}

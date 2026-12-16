@@ -1,0 +1,449 @@
+{
+    "course": "van",
+    "topic": "Institutional and Structural Violence",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "IASV-001",
+            "question": "Institutional violence refers to:",
+            "options": {
+                "A": "Violence occurring only between family members",
+                "B": "Harmful practices, abuse or neglect occurring within organisations or institutions",
+                "C": "Accidental injuries occurring at home",
+                "D": "Violence committed only by strangers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-002",
+            "question": "Which of the following is an example of institutional violence in a healthcare facility?",
+            "options": {
+                "A": "Providing appropriate pain relief",
+                "B": "Deliberately withholding necessary treatment as punishment",
+                "C": "Obtaining informed consent",
+                "D": "Respecting patient confidentiality"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-003",
+            "question": "A healthcare worker repeatedly humiliates patients and threatens them when they ask questions. This represents:",
+            "options": {
+                "A": "Therapeutic communication",
+                "B": "Institutional abuse",
+                "C": "Patient advocacy",
+                "D": "Appropriate discipline"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-004",
+            "question": "Which of the following is an example of physical abuse in a care institution?",
+            "options": {
+                "A": "Assisting a patient with mobility",
+                "B": "Unnecessarily hitting or physically assaulting a resident",
+                "C": "Helping a patient with bathing",
+                "D": "Supporting independent movement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-005",
+            "question": "A nurse deliberately ignores a patient's request for essential medication despite knowing the patient needs it. This may constitute:",
+            "options": {
+                "A": "Neglect",
+                "B": "Empowerment",
+                "C": "Rehabilitation",
+                "D": "Patient-centred care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IASV-006",
+            "question": "Which of the following is an example of emotional or psychological abuse in an institution?",
+            "options": {
+                "A": "Reassuring a frightened patient",
+                "B": "Threatening, humiliating or intimidating a resident",
+                "C": "Explaining a medical procedure",
+                "D": "Providing emotional support"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-007",
+            "question": "Which situation represents sexual abuse in a healthcare or care facility?",
+            "options": {
+                "A": "Obtaining consent before examination",
+                "B": "Unwanted sexual contact with a patient or resident",
+                "C": "Maintaining professional boundaries",
+                "D": "Providing reproductive health education"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-008",
+            "question": "Which practice may constitute institutional neglect in a residential care facility?",
+            "options": {
+                "A": "Providing adequate nutrition",
+                "B": "Failing to provide necessary hygiene, nutrition and medical attention",
+                "C": "Encouraging social interaction",
+                "D": "Maintaining a safe environment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-009",
+            "question": "Which of the following is an example of financial exploitation in an institution?",
+            "options": {
+                "A": "Helping a resident manage money with consent",
+                "B": "Using a resident's funds for personal benefit without authorisation",
+                "C": "Explaining the cost of treatment",
+                "D": "Providing financial counselling"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-010",
+            "question": "Which practice in a correctional facility may constitute institutional violence?",
+            "options": {
+                "A": "Providing access to medical care",
+                "B": "Subjecting detainees to torture, degrading treatment or unnecessary force",
+                "C": "Providing legal assistance",
+                "D": "Ensuring adequate sanitation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-011",
+            "question": "Structural violence refers to:",
+            "options": {
+                "A": "Direct physical assault by one person",
+                "B": "Harm caused by social, political and economic structures that systematically disadvantage certain groups",
+                "C": "Accidental injury during treatment",
+                "D": "Conflict between two individuals only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-012",
+            "question": "Which of the following is an example of structural violence?",
+            "options": {
+                "A": "A patient accidentally falls",
+                "B": "A community consistently lacks healthcare because of systemic poverty and unequal resource distribution",
+                "C": "Two people disagree over a decision",
+                "D": "A child falls while playing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-013",
+            "question": "What distinguishes structural violence from direct interpersonal violence?",
+            "options": {
+                "A": "Structural violence always involves physical assault",
+                "B": "Structural violence is embedded in social systems and institutions rather than necessarily involving a direct attacker",
+                "C": "Structural violence affects only wealthy individuals",
+                "D": "Interpersonal violence is always unintentional"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-014",
+            "question": "Which of the following can contribute to structural violence?",
+            "options": {
+                "A": "Equal access to education",
+                "B": "Discriminatory policies and unequal distribution of resources",
+                "C": "Fair employment opportunities",
+                "D": "Accessible healthcare services"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-015",
+            "question": "Health disparities are best described as:",
+            "options": {
+                "A": "Differences in healthcare preferences only",
+                "B": "Differences in health outcomes or access to healthcare between population groups",
+                "C": "The same health outcomes in every community",
+                "D": "Normal variations in blood pressure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-016",
+            "question": "Which factor may contribute to health disparities?",
+            "options": {
+                "A": "Equal healthcare funding",
+                "B": "Poverty, discrimination and unequal access to services",
+                "C": "Adequate health insurance coverage",
+                "D": "Accessible transport to hospitals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-017",
+            "question": "A rural community has no nearby health facility, while urban communities have several well-equipped hospitals. This may demonstrate:",
+            "options": {
+                "A": "Equal resource distribution",
+                "B": "Structural inequality contributing to health disparities",
+                "C": "Improved rural healthcare access",
+                "D": "Individual violence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-018",
+            "question": "Which of the following is an example of discrimination in healthcare?",
+            "options": {
+                "A": "Providing care according to clinical need",
+                "B": "Refusing treatment because of a patient's ethnicity or disability",
+                "C": "Obtaining informed consent",
+                "D": "Providing language interpretation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-019",
+            "question": "Which group may be disproportionately affected by structural violence?",
+            "options": {
+                "A": "Groups with equal access to resources",
+                "B": "Marginalised populations experiencing poverty and discrimination",
+                "C": "Individuals with strong social protection",
+                "D": "People with unrestricted access to healthcare"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-020",
+            "question": "What is the main purpose of whistleblowing in an institution?",
+            "options": {
+                "A": "Protecting an organisation's reputation at all costs",
+                "B": "Reporting wrongdoing, abuse, unsafe practices or misconduct",
+                "C": "Punishing patients who complain",
+                "D": "Avoiding professional accountability"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-021",
+            "question": "Internal whistleblowing involves:",
+            "options": {
+                "A": "Reporting concerns to an external newspaper first",
+                "B": "Reporting misconduct through appropriate channels within the organisation",
+                "C": "Posting patient information online",
+                "D": "Keeping all misconduct secret"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-022",
+            "question": "External whistleblowing occurs when an individual reports misconduct to:",
+            "options": {
+                "A": "Only the person responsible for the abuse",
+                "B": "An appropriate authority or organisation outside the institution",
+                "C": "A patient's relatives only",
+                "D": "Other patients in the ward"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-023",
+            "question": "Which of the following is an appropriate example of whistleblowing?",
+            "options": {
+                "A": "Concealing evidence of patient abuse",
+                "B": "Reporting repeated patient mistreatment to the appropriate regulatory or oversight authority",
+                "C": "Altering clinical records",
+                "D": "Ignoring unsafe staffing practices"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-024",
+            "question": "Why is protection against retaliation important for whistleblowers?",
+            "options": {
+                "A": "It encourages staff to conceal misconduct",
+                "B": "It helps people report wrongdoing without unreasonable fear of punishment or victimisation",
+                "C": "It prevents institutions from investigating complaints",
+                "D": "It removes the need for evidence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-025",
+            "question": "Which of the following is a possible barrier to whistleblowing?",
+            "options": {
+                "A": "Clear reporting procedures",
+                "B": "Fear of losing employment or facing intimidation",
+                "C": "Strong organisational accountability",
+                "D": "Protection for reporting staff"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-026",
+            "question": "Accountability in healthcare institutions means:",
+            "options": {
+                "A": "Staff are free from responsibility for their actions",
+                "B": "Individuals and organisations are answerable for their decisions, conduct and quality of care",
+                "C": "Patients must accept all institutional decisions",
+                "D": "Misconduct should be ignored if no injury occurs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-027",
+            "question": "Which measure promotes accountability in healthcare facilities?",
+            "options": {
+                "A": "Avoiding incident reports",
+                "B": "Regular audits, transparent investigations and appropriate disciplinary procedures",
+                "C": "Discouraging patient complaints",
+                "D": "Hiding adverse events"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-028",
+            "question": "A hospital establishes a confidential complaint system for patients and staff. This primarily promotes:",
+            "options": {
+                "A": "Institutional secrecy",
+                "B": "Accountability and reporting of misconduct",
+                "C": "Social isolation",
+                "D": "Financial exploitation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-029",
+            "question": "Which action should a nurse take after witnessing abuse of a patient by a colleague?",
+            "options": {
+                "A": "Ignore the incident to protect the colleague",
+                "B": "Ensure patient safety, document objectively and report through appropriate channels",
+                "C": "Publicly post the incident online",
+                "D": "Alter the patient's medical record"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-030",
+            "question": "Which of the following is an important responsibility of healthcare management in preventing institutional abuse?",
+            "options": {
+                "A": "Encouraging excessive workloads",
+                "B": "Providing adequate staffing, supervision, training and safe reporting systems",
+                "C": "Discouraging staff education",
+                "D": "Allowing unmonitored use of restraints"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-031",
+            "question": "Which of the following may increase the risk of institutional abuse?",
+            "options": {
+                "A": "Adequate staffing and supervision",
+                "B": "Poor staff training, understaffing and weak oversight",
+                "C": "Clear professional standards",
+                "D": "Effective complaint mechanisms"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-032",
+            "question": "Which practice is appropriate when using physical restraint in a healthcare facility?",
+            "options": {
+                "A": "Using restraints to punish difficult patients",
+                "B": "Using the least restrictive option only when necessary to prevent immediate harm, with monitoring and documentation",
+                "C": "Applying restraints whenever staff are busy",
+                "D": "Leaving restrained patients unattended"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-033",
+            "question": "Which patient group may be particularly vulnerable to institutional neglect?",
+            "options": {
+                "A": "Independent adults with no care needs",
+                "B": "Older adults and people with severe disabilities who depend on caregivers",
+                "C": "Staff members with administrative duties",
+                "D": "Visitors to the facility"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-034",
+            "question": "Which action best protects patients from institutional sexual abuse?",
+            "options": {
+                "A": "Avoiding discussion of professional boundaries",
+                "B": "Maintaining professional boundaries, obtaining valid consent and providing safe reporting pathways",
+                "C": "Allowing private contact without safeguards",
+                "D": "Ignoring complaints unless injuries are visible"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-035",
+            "question": "A patient complains that staff repeatedly deny them access to food as punishment. What should the nurse recognise?",
+            "options": {
+                "A": "Appropriate behavioural management",
+                "B": "Possible institutional neglect or abuse",
+                "C": "A normal hospital routine",
+                "D": "A patient-rights privilege"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-036",
+            "question": "A facility consistently provides poorer services to patients from a disadvantaged ethnic group. This may represent:",
+            "options": {
+                "A": "Individual preference only",
+                "B": "Institutional discrimination and structural violence",
+                "C": "Equal treatment",
+                "D": "Patient empowerment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-037",
+            "question": "Which of the following best describes patient advocacy in preventing institutional violence?",
+            "options": {
+                "A": "Supporting institutional decisions regardless of harm",
+                "B": "Protecting patient rights, dignity, safety and access to appropriate care",
+                "C": "Discouraging complaints",
+                "D": "Prioritising staff convenience over patient welfare"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-038",
+            "question": "What is the purpose of incident documentation following suspected institutional abuse?",
+            "options": {
+                "A": "To blame the victim",
+                "B": "To create an accurate record that supports investigation, continuity of care and accountability",
+                "C": "To replace the need for reporting",
+                "D": "To protect the institution from all legal responsibility"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-039",
+            "question": "Which intervention addresses structural violence rather than only individual incidents?",
+            "options": {
+                "A": "Counselling one patient after an assault",
+                "B": "Improving policies and resource distribution to reduce systemic inequality",
+                "C": "Disciplining one abusive staff member only",
+                "D": "Providing first aid after an injury"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IASV-040",
+            "question": "Which statement best describes the nurse's role in preventing institutional and structural violence?",
+            "options": {
+                "A": "Nurses should focus only on direct patient treatment",
+                "B": "Nurses should identify abuse, advocate for rights, report unsafe practices and support systemic improvements",
+                "C": "Nurses should avoid reporting colleagues",
+                "D": "Nurses are responsible only for medication administration"
+            },
+            "answer": "B"
+        }
+    ]
+}

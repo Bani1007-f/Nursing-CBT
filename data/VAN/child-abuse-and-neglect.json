@@ -1,0 +1,449 @@
+{
+    "course": "van",
+    "topic": "Child Abuse and Neglect",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "CAAN-001",
+            "question": "Child abuse refers to:",
+            "options": {
+                "A": "Any form of discipline used by parents",
+                "B": "Physical, sexual or emotional maltreatment or neglect of a child that causes or risks harm",
+                "C": "A child's refusal to obey instructions",
+                "D": "Any illness occurring during childhood"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-002",
+            "question": "Child neglect is best described as:",
+            "options": {
+                "A": "Deliberately providing excessive attention",
+                "B": "Failure to provide a child's basic physical, emotional, educational or medical needs",
+                "C": "Punishing a child for wrongdoing",
+                "D": "Allowing a child to play with friends"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-003",
+            "question": "Which of the following is an example of physical child abuse?",
+            "options": {
+                "A": "Repeatedly insulting a child",
+                "B": "Withholding school fees",
+                "C": "Beating a child and causing bodily injury",
+                "D": "Failing to provide emotional reassurance"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CAAN-004",
+            "question": "A caregiver repeatedly tells a child that they are worthless and unwanted. This is an example of:",
+            "options": {
+                "A": "Physical abuse",
+                "B": "Emotional abuse",
+                "C": "Sexual abuse",
+                "D": "Educational neglect"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-005",
+            "question": "Which of the following is an example of child sexual abuse?",
+            "options": {
+                "A": "Encouraging a child to attend school",
+                "B": "Involving a child in sexual activity or exploitation",
+                "C": "Giving a child household responsibilities appropriate to their age",
+                "D": "Restricting screen time"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-006",
+            "question": "A child is consistently left alone without appropriate supervision. This is an example of:",
+            "options": {
+                "A": "Emotional abuse",
+                "B": "Physical abuse",
+                "C": "Supervisory neglect",
+                "D": "Sexual exploitation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CAAN-007",
+            "question": "Which of the following is an example of medical neglect?",
+            "options": {
+                "A": "Taking a child for routine immunisation",
+                "B": "Refusing or failing to obtain necessary medical treatment for a seriously ill child",
+                "C": "Providing prescribed medication correctly",
+                "D": "Seeking emergency care after an accident"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-008",
+            "question": "Failure to enrol a child in school or ensure regular attendance may constitute:",
+            "options": {
+                "A": "Educational neglect",
+                "B": "Physical abuse",
+                "C": "Sexual abuse",
+                "D": "Community violence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CAAN-009",
+            "question": "Which situation best represents emotional neglect?",
+            "options": {
+                "A": "Providing regular meals",
+                "B": "Consistently ignoring a child's emotional needs and offering no affection or support",
+                "C": "Taking a child for medical check-ups",
+                "D": "Encouraging a child to express feelings"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-010",
+            "question": "Child exploitation occurs when:",
+            "options": {
+                "A": "A child participates in age-appropriate recreation",
+                "B": "A child is used for another person's benefit in a harmful or abusive way",
+                "C": "A child receives an education",
+                "D": "A child is given appropriate household duties"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-011",
+            "question": "Which of the following may be a physical indicator of child abuse?",
+            "options": {
+                "A": "Unexplained bruises in different stages of healing",
+                "B": "Consistent school attendance",
+                "C": "Healthy social interaction",
+                "D": "Appropriate weight gain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CAAN-012",
+            "question": "Which injury pattern may raise suspicion of physical abuse?",
+            "options": {
+                "A": "A single minor injury with a consistent explanation",
+                "B": "Repeated injuries with explanations that are inconsistent with the child's developmental abilities",
+                "C": "A minor scratch from supervised play",
+                "D": "A bruise with a clear accidental explanation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-013",
+            "question": "Which behavioural change may indicate possible child abuse?",
+            "options": {
+                "A": "Sudden withdrawal and fearfulness",
+                "B": "Consistent confidence",
+                "C": "Normal play behaviour",
+                "D": "Improved school attendance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CAAN-014",
+            "question": "A child becomes unusually fearful whenever a particular caregiver approaches. This may be:",
+            "options": {
+                "A": "Proof that the caregiver committed abuse",
+                "B": "A possible warning sign requiring further assessment",
+                "C": "A normal sign of intelligence",
+                "D": "Evidence of a physical illness only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-015",
+            "question": "Which of the following may be a sign of sexual abuse in a child?",
+            "options": {
+                "A": "Unexplained genital pain or injury",
+                "B": "Increased interest in schoolwork",
+                "C": "Normal appetite",
+                "D": "Improved sleep"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CAAN-016",
+            "question": "A child repeatedly displays sexual knowledge or behaviour that is inappropriate for their developmental age. The nurse should:",
+            "options": {
+                "A": "Ignore the behaviour",
+                "B": "Punish the child",
+                "C": "Consider possible exposure to sexual content or abuse and assess sensitively",
+                "D": "Assume the child is deliberately misbehaving"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CAAN-017",
+            "question": "Which of the following is a possible consequence of physical child abuse?",
+            "options": {
+                "A": "Fractures and internal injuries",
+                "B": "Improved immunity",
+                "C": "Enhanced cognitive development",
+                "D": "Increased emotional security"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CAAN-018",
+            "question": "Childhood abuse can affect brain development and may lead to:",
+            "options": {
+                "A": "Improved memory in all cases",
+                "B": "Difficulties with learning, attention and emotional regulation",
+                "C": "Guaranteed academic success",
+                "D": "Complete resistance to stress"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-019",
+            "question": "Adverse Childhood Experiences (ACEs) refer to:",
+            "options": {
+                "A": "Only childhood infectious diseases",
+                "B": "Potentially traumatic or stressful experiences during childhood",
+                "C": "Normal developmental milestones",
+                "D": "All childhood vaccinations"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-020",
+            "question": "Which of the following is an example of an adverse childhood experience?",
+            "options": {
+                "A": "Receiving adequate nutrition",
+                "B": "Experiencing domestic violence in the home",
+                "C": "Attending school regularly",
+                "D": "Having supportive caregivers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-021",
+            "question": "Repeated exposure to childhood trauma may increase the risk of:",
+            "options": {
+                "A": "Depression, anxiety and post-traumatic stress symptoms",
+                "B": "Permanent immunity to psychological distress",
+                "C": "Improved emotional regulation in every child",
+                "D": "Elimination of developmental difficulties"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CAAN-022",
+            "question": "Which factor may increase a child's vulnerability to abuse?",
+            "options": {
+                "A": "Strong protective relationships",
+                "B": "Dependence on caregivers and inability to seek help independently",
+                "C": "Access to safe reporting systems",
+                "D": "Adequate supervision"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-023",
+            "question": "Which of the following is a possible long-term social consequence of child abuse?",
+            "options": {
+                "A": "Difficulty forming trusting relationships",
+                "B": "Guaranteed social confidence",
+                "C": "Improved communication in all cases",
+                "D": "Increased community participation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CAAN-024",
+            "question": "What is the first priority when a nurse suspects that a child is being abused?",
+            "options": {
+                "A": "Confront the suspected perpetrator immediately",
+                "B": "Ensure the child's immediate safety and assess urgent needs",
+                "C": "Promise the child that no one will be informed",
+                "D": "Wait until physical evidence becomes severe"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-025",
+            "question": "When interviewing a child who may have experienced abuse, the nurse should:",
+            "options": {
+                "A": "Use leading questions to obtain a confession",
+                "B": "Ask the child to repeat the story to several staff members",
+                "C": "Use age-appropriate, open-ended and non-leading questions",
+                "D": "Suggest answers to help the child remember"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CAAN-026",
+            "question": "Why should nurses avoid promising complete secrecy to a child reporting abuse?",
+            "options": {
+                "A": "Children are not allowed to discuss personal matters",
+                "B": "Information may need to be shared with appropriate professionals to protect the child",
+                "C": "All reports must be made public",
+                "D": "Confidentiality does not apply to children"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-027",
+            "question": "Which documentation practice is most appropriate when child abuse is suspected?",
+            "options": {
+                "A": "Record personal opinions about the caregiver",
+                "B": "Document objective findings, the child's words and relevant observations accurately",
+                "C": "Alter the child's account to make it clearer",
+                "D": "Avoid documenting injuries until abuse is confirmed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-028",
+            "question": "If a child describes an abusive incident, the nurse should ideally:",
+            "options": {
+                "A": "Record the child's words as accurately as possible",
+                "B": "Replace the child's words with assumptions",
+                "C": "Ask repeated detailed questions to establish guilt",
+                "D": "Tell the child to confront the alleged abuser"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CAAN-029",
+            "question": "Why is reporting suspected child abuse important?",
+            "options": {
+                "A": "It guarantees that the alleged perpetrator will be convicted",
+                "B": "It allows appropriate authorities to assess the situation and protect the child",
+                "C": "It replaces the need for medical care",
+                "D": "It ensures that the family is automatically separated"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-030",
+            "question": "In Nigeria, the Child Rights Act was enacted in:",
+            "options": {
+                "A": "1999",
+                "B": "2003",
+                "C": "2013",
+                "D": "2018"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-031",
+            "question": "Which statement about the Child Rights Act 2003 in Nigeria is correct?",
+            "options": {
+                "A": "It applies only to adults",
+                "B": "Its domestication and implementation have differed across states",
+                "C": "It abolished all forms of family responsibility",
+                "D": "It applies only to healthcare workers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-032",
+            "question": "The Violence Against Persons (Prohibition) Act in Nigeria was enacted in:",
+            "options": {
+                "A": "2003",
+                "B": "2008",
+                "C": "2015",
+                "D": "2021"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CAAN-033",
+            "question": "Which Nigerian agency is primarily associated with combating human trafficking?",
+            "options": {
+                "A": "NAFDAC",
+                "B": "NAPTIP",
+                "C": "JAMB",
+                "D": "NHIA"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-034",
+            "question": "NAPTIP was established under legislation enacted in:",
+            "options": {
+                "A": "1999",
+                "B": "2003",
+                "C": "2015",
+                "D": "2018"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-035",
+            "question": "A nurse suspects that a child has been sexually abused but has no visible physical injuries. What should the nurse do?",
+            "options": {
+                "A": "Dismiss the concern because there are no injuries",
+                "B": "Assess the child sensitively, document concerns and follow safeguarding and reporting procedures",
+                "C": "Wait until the child develops symptoms",
+                "D": "Ask the suspected perpetrator to investigate"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-036",
+            "question": "Which action is inappropriate when caring for a child who has experienced abuse?",
+            "options": {
+                "A": "Providing reassurance",
+                "B": "Respecting the child's dignity",
+                "C": "Blaming the child for what happened",
+                "D": "Arranging appropriate referrals"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CAAN-037",
+            "question": "A child arrives with repeated unexplained injuries, and the caregiver gives contradictory explanations. The nurse should:",
+            "options": {
+                "A": "Ignore the inconsistencies",
+                "B": "Suspect possible abuse and initiate appropriate safeguarding assessment",
+                "C": "Discharge the child immediately",
+                "D": "Accuse the caregiver publicly"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-038",
+            "question": "Which professional responsibility involves connecting an abused child with psychological, medical and social services?",
+            "options": {
+                "A": "Referral and coordination of care",
+                "B": "Punitive discipline",
+                "C": "Social isolation",
+                "D": "Independent investigation by the nurse"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CAAN-039",
+            "question": "Which intervention can help reduce the risk of child abuse?",
+            "options": {
+                "A": "Encouraging harsh physical punishment",
+                "B": "Parenting education, family support and community awareness",
+                "C": "Discouraging children from reporting concerns",
+                "D": "Keeping all family problems private"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CAAN-040",
+            "question": "Which statement best describes the nurse's role in child protection?",
+            "options": {
+                "A": "The nurse must independently prove who committed the abuse",
+                "B": "The nurse identifies concerns, provides care, documents findings, reports appropriately and supports referral",
+                "C": "The nurse should avoid involvement in family matters",
+                "D": "The nurse should question the suspected perpetrator before treating the child"
+            },
+            "answer": "B"
+        }
+    ]
+}

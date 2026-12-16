@@ -1,0 +1,1219 @@
+{
+    "course": "van",
+    "topic": "Elder ABUSE",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "EA-001",
+            "question": "Which of the following best defines elder abuse?",
+            "options": {
+                "A": "Any disagreement between an older adult and a relative",
+                "B": "An intentional act or failure to act that causes harm or risk of harm to an older adult within a relationship of trust",
+                "C": "Any illness experienced by an older adult",
+                "D": "Any financial difficulty experienced after retirement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-002",
+            "question": "Which phrase is particularly important in the definition of elder abuse?",
+            "options": {
+                "A": "Relationship of trust",
+                "B": "Financial independence",
+                "C": "Family disagreement",
+                "D": "Retirement age"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-003",
+            "question": "Elder abuse can occur through which of the following?",
+            "options": {
+                "A": "Only physical violence",
+                "B": "Only financial exploitation",
+                "C": "Both intentional harmful acts and failure to provide necessary care",
+                "D": "Only abandonment"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EA-004",
+            "question": "Which of the following is an example of elder abuse?",
+            "options": {
+                "A": "Helping an older adult with bathing",
+                "B": "Allowing an older adult to make personal decisions",
+                "C": "Deliberately withholding prescribed medication from an older adult dependent on the caregiver",
+                "D": "Providing assistance with feeding"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EA-005",
+            "question": "Approximately what proportion of community-dwelling older adults was reported to experience abuse or neglect in one estimate presented in the lecture?",
+            "options": {
+                "A": "1 in 2",
+                "B": "1 in 6",
+                "C": "1 in 20",
+                "D": "1 in 50"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-006",
+            "question": "Another prevalence estimate for abuse among community-dwelling adults aged 60 years and above is approximately:",
+            "options": {
+                "A": "1 in 10",
+                "B": "1 in 30",
+                "C": "1 in 50",
+                "D": "1 in 100"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-007",
+            "question": "What does the iceberg phenomenon of elder abuse describe?",
+            "options": {
+                "A": "Abuse occurs only in cold weather",
+                "B": "Most cases are reported immediately",
+                "C": "Many cases remain hidden or unreported while only a smaller proportion becomes visible",
+                "D": "Elder abuse occurs only in institutions"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EA-008",
+            "question": "Which of the following contributes to the underreporting of elder abuse?",
+            "options": {
+                "A": "Excessive availability of protective services",
+                "B": "Fear, shame, dependence and cognitive impairment",
+                "C": "Complete financial independence",
+                "D": "High public awareness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-009",
+            "question": "According to the lecture, approximately what proportion of elder abuse cases may be formally reported?",
+            "options": {
+                "A": "1 in 2",
+                "B": "1 in 5",
+                "C": "1 in 10",
+                "D": "1 in 24"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "EA-010",
+            "question": "Which statement best describes the reported association between elder abuse and premature mortality?",
+            "options": {
+                "A": "Abuse has no relationship with mortality",
+                "B": "Abused older adults may have a substantially increased risk of premature mortality",
+                "C": "Abuse always causes immediate death",
+                "D": "Only financial abuse increases mortality"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-011",
+            "question": "Which classification involves the intentional use of physical force against an older adult?",
+            "options": {
+                "A": "Psychological abuse",
+                "B": "Physical abuse",
+                "C": "Financial exploitation",
+                "D": "Self-neglect"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-012",
+            "question": "Which of the following is an example of physical abuse?",
+            "options": {
+                "A": "Refusing to discuss finances",
+                "B": "Slapping an older adult",
+                "C": "Failing to visit an older relative",
+                "D": "Forgetting to pay a utility bill"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-013",
+            "question": "Which finding may suggest physical abuse in an older adult?",
+            "options": {
+                "A": "Bilateral upper-arm grasp marks",
+                "B": "Normal skin appearance",
+                "C": "Improved appetite",
+                "D": "Stable weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-014",
+            "question": "Traumatic alopecia in an older adult may be a warning sign of:",
+            "options": {
+                "A": "Financial exploitation",
+                "B": "Physical abuse",
+                "C": "Social isolation only",
+                "D": "Normal ageing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-015",
+            "question": "Which of the following best describes caregiver neglect?",
+            "options": {
+                "A": "An older adult voluntarily refusing a social invitation",
+                "B": "A caregiver failing to provide necessary care and basic needs",
+                "C": "An older adult choosing to manage their own money",
+                "D": "A family member visiting infrequently but arranging alternative care"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-016",
+            "question": "Which of the following is an example of caregiver neglect?",
+            "options": {
+                "A": "Providing prescribed medication",
+                "B": "Assisting with personal hygiene",
+                "C": "Leaving an immobile older adult without necessary food, hygiene or medical care",
+                "D": "Encouraging safe physical activity"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EA-017",
+            "question": "Which clinical finding may indicate caregiver neglect?",
+            "options": {
+                "A": "Well-managed chronic illness",
+                "B": "Severe dehydration and malnutrition",
+                "C": "Healthy skin and adequate nutrition",
+                "D": "Appropriate medication administration"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-018",
+            "question": "An older adult develops severe pressure injuries because a responsible caregiver repeatedly fails to reposition and provide necessary skin care. This may indicate:",
+            "options": {
+                "A": "Financial exploitation",
+                "B": "Caregiver neglect",
+                "C": "Normal ageing",
+                "D": "Psychological independence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-019",
+            "question": "What is self-neglect?",
+            "options": {
+                "A": "Deliberate abuse of an older adult by a nurse",
+                "B": "Failure by an older adult to meet their own basic needs because they cannot adequately manage self-care",
+                "C": "Financial exploitation by a relative",
+                "D": "Physical assault by a caregiver"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-020",
+            "question": "Which of the following may indicate self-neglect?",
+            "options": {
+                "A": "An older adult receiving regular meals",
+                "B": "Extreme hoarding and inability to maintain personal hygiene",
+                "C": "A caregiver assisting with medication",
+                "D": "A family member arranging transport"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-021",
+            "question": "Which statement correctly distinguishes caregiver neglect from self-neglect?",
+            "options": {
+                "A": "Both always involve deliberate actions by another person",
+                "B": "Caregiver neglect involves another responsible person failing to provide care, while self-neglect involves the older adult being unable to care adequately for themselves",
+                "C": "Self-neglect is always financial abuse",
+                "D": "Caregiver neglect occurs only in hospitals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-022",
+            "question": "Which type of abuse involves causing fear, anguish or mental distress through threats, humiliation or intimidation?",
+            "options": {
+                "A": "Physical abuse",
+                "B": "Psychological abuse",
+                "C": "Financial exploitation",
+                "D": "Self-neglect"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-023",
+            "question": "An older adult is repeatedly called useless, threatened and humiliated by a relative. This is most consistent with:",
+            "options": {
+                "A": "Psychological abuse",
+                "B": "Self-neglect",
+                "C": "Physical abuse",
+                "D": "Financial exploitation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-024",
+            "question": "Which behaviour may be an indicator of psychological abuse?",
+            "options": {
+                "A": "Increased independence",
+                "B": "Fearfulness around a particular caregiver",
+                "C": "Improved social participation",
+                "D": "Increased appetite"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-025",
+            "question": "Which classification involves the unauthorized or coercive use of an older adult's money or property?",
+            "options": {
+                "A": "Physical abuse",
+                "B": "Sexual abuse",
+                "C": "Financial exploitation",
+                "D": "Self-neglect"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EA-026",
+            "question": "A relative withdraws an older adult's pension without permission and uses it for personal expenses. This is:",
+            "options": {
+                "A": "Caregiver neglect",
+                "B": "Financial exploitation",
+                "C": "Self-neglect",
+                "D": "Psychological independence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-027",
+            "question": "Which of the following may suggest financial exploitation?",
+            "options": {
+                "A": "Regular payment of bills",
+                "B": "Sudden unexplained changes to power of attorney arrangements",
+                "C": "Consistent financial records",
+                "D": "The older adult freely managing their pension"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-028",
+            "question": "An older adult has adequate financial resources, but their bills remain unpaid while their bank account shows unexplained withdrawals. The nurse should suspect:",
+            "options": {
+                "A": "Financial exploitation",
+                "B": "Normal ageing",
+                "C": "Self-neglect only",
+                "D": "Physical abuse only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-029",
+            "question": "Which of the following best describes sexual abuse of an older adult?",
+            "options": {
+                "A": "Any discussion of sexual health",
+                "B": "Non-consensual sexual contact or sexual coercion",
+                "C": "Assistance with personal hygiene performed with consent",
+                "D": "Respectful discussion of intimacy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-030",
+            "question": "Which finding may raise suspicion of sexual abuse?",
+            "options": {
+                "A": "Unexplained genital trauma",
+                "B": "Normal appetite",
+                "C": "Improved mobility",
+                "D": "Regular medication use"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-031",
+            "question": "Which of the following is a patient-level risk factor for elder abuse?",
+            "options": {
+                "A": "Adequate social support",
+                "B": "Cognitive impairment",
+                "C": "Appropriate caregiver training",
+                "D": "Sufficient institutional staffing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-032",
+            "question": "Why may dementia increase an older adult's vulnerability to abuse?",
+            "options": {
+                "A": "It always causes aggressive behaviour",
+                "B": "It may affect the person's ability to recognize, remember or report abuse",
+                "C": "It prevents all forms of dependency",
+                "D": "It guarantees family supervision"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-033",
+            "question": "Which of the following is an example of an activity of daily living (ADL)?",
+            "options": {
+                "A": "Managing investments",
+                "B": "Shopping independently",
+                "C": "Bathing",
+                "D": "Arranging transportation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EA-034",
+            "question": "Which of the following is an instrumental activity of daily living (IADL)?",
+            "options": {
+                "A": "Toileting",
+                "B": "Dressing",
+                "C": "Transferring from bed to chair",
+                "D": "Managing personal finances"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "EA-035",
+            "question": "Which group contains only activities of daily living?",
+            "options": {
+                "A": "Bathing, dressing, feeding and toileting",
+                "B": "Shopping, banking, transport and meal planning",
+                "C": "Managing medication, shopping, bathing and banking",
+                "D": "Cooking, budgeting, bathing and transport"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-036",
+            "question": "Which factor may make an older adult more vulnerable to abuse because there are fewer people available to notice warning signs?",
+            "options": {
+                "A": "Social isolation",
+                "B": "Financial independence",
+                "C": "Good mobility",
+                "D": "Strong community support"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-037",
+            "question": "Caregiver burden refers to:",
+            "options": {
+                "A": "The financial wealth of a caregiver",
+                "B": "Physical, emotional and psychological strain associated with providing care",
+                "C": "The older adult's retirement income",
+                "D": "The number of relatives living in a house"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-038",
+            "question": "Which statement about caregiver burnout is correct?",
+            "options": {
+                "A": "It automatically justifies abuse",
+                "B": "It may increase risk but does not excuse abusive behaviour",
+                "C": "It affects only professional nurses",
+                "D": "It eliminates the need for safeguarding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-039",
+            "question": "Which of the following is a caregiver-related risk factor for elder abuse?",
+            "options": {
+                "A": "Financial dependency of the perpetrator on the older adult",
+                "B": "Adequate caregiver support",
+                "C": "Appropriate staff training",
+                "D": "Strong family support"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-040",
+            "question": "Which of the following is an institutional risk factor for elder abuse?",
+            "options": {
+                "A": "Adequate staffing",
+                "B": "Regular staff education",
+                "C": "Severe understaffing",
+                "D": "Clear reporting protocols"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EA-041",
+            "question": "How can a high nurse-to-patient ratio contribute to elder neglect?",
+            "options": {
+                "A": "It guarantees more individual attention",
+                "B": "It may reduce the time available for hygiene, observation and timely care",
+                "C": "It prevents medication errors completely",
+                "D": "It eliminates caregiver fatigue"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-042",
+            "question": "Which of the following may result from inadequate gerontological training?",
+            "options": {
+                "A": "Improved recognition of elder abuse",
+                "B": "Poor understanding of older adults' care needs",
+                "C": "Better safeguarding practices",
+                "D": "More effective documentation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-043",
+            "question": "Which of the following is a possible consequence of institutional neglect?",
+            "options": {
+                "A": "Consistently timely hygiene care",
+                "B": "Missed medication and delayed recognition of deterioration",
+                "C": "Improved patient safety",
+                "D": "Increased individual attention"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-044",
+            "question": "What is the first priority when an older adult is suspected to be experiencing ongoing abuse?",
+            "options": {
+                "A": "Confronting the suspected perpetrator publicly",
+                "B": "Ensuring the older adult's immediate safety",
+                "C": "Asking the family to settle the disagreement",
+                "D": "Waiting for visible injuries"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-045",
+            "question": "What is the purpose of isolating an older adult during an abuse assessment?",
+            "options": {
+                "A": "To prevent the older adult from asking questions",
+                "B": "To allow private communication away from a possible perpetrator",
+                "C": "To discourage disclosure",
+                "D": "To avoid physical examination"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-046",
+            "question": "What does normalization mean during elder abuse screening?",
+            "options": {
+                "A": "Telling the older adult that abuse is normal",
+                "B": "Explaining that screening questions are routinely asked of patients",
+                "C": "Ignoring unusual findings",
+                "D": "Asking only relatives about possible abuse"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-047",
+            "question": "Which approach is most appropriate when screening an older adult for abuse?",
+            "options": {
+                "A": "Interviewing the older adult in front of the suspected abuser",
+                "B": "Conducting a private interview using a sensitive and respectful approach",
+                "C": "Allowing the caregiver to answer every question",
+                "D": "Avoiding questions about safety"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-048",
+            "question": "Which of the following is part of a physical examination for suspected elder abuse?",
+            "options": {
+                "A": "Assessing only blood pressure",
+                "B": "Conducting a head-to-toe assessment of skin, bruises, nutrition and possible injuries",
+                "C": "Examining only the hands",
+                "D": "Avoiding examination of pressure injuries"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-049",
+            "question": "Unexplained bruises in unusual or hidden body areas should lead the nurse to:",
+            "options": {
+                "A": "Immediately conclude that abuse has occurred",
+                "B": "Assess carefully, document findings and consider possible abuse",
+                "C": "Ignore the bruises if the patient is old",
+                "D": "Inform the suspected perpetrator first"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-050",
+            "question": "Hypernatremia in an older adult with suspected neglect may indicate:",
+            "options": {
+                "A": "Dehydration",
+                "B": "Improved nutrition",
+                "C": "Normal hydration",
+                "D": "Sexual abuse"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-051",
+            "question": "A low serum albumin level may be associated with:",
+            "options": {
+                "A": "Malnutrition or other underlying illness",
+                "B": "Financial independence",
+                "C": "Improved hydration",
+                "D": "Normal skin integrity in every patient"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-052",
+            "question": "An altered toxicology result in an older adult may raise concern about:",
+            "options": {
+                "A": "Overmedication or possible chemical restraint",
+                "B": "Normal appetite",
+                "C": "Improved mobility",
+                "D": "Financial planning"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-053",
+            "question": "Which statement about laboratory findings in elder abuse assessment is correct?",
+            "options": {
+                "A": "A single abnormal result proves abuse",
+                "B": "Laboratory results should be interpreted alongside the history and physical findings",
+                "C": "Laboratory testing is never useful",
+                "D": "Every low albumin result confirms neglect"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-054",
+            "question": "Which screening instrument is described in the lecture as a 41-item objective assessment tool?",
+            "options": {
+                "A": "EARS",
+                "B": "Elder Abuse Instrument (EAI)",
+                "C": "Glasgow Coma Scale",
+                "D": "Braden Scale"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-055",
+            "question": "What is the primary purpose of the Elder Abuse Instrument (EAI)?",
+            "options": {
+                "A": "Assessing pain intensity",
+                "B": "Assessing possible abuse, neglect, exploitation and caregiver interactions",
+                "C": "Measuring nutritional intake",
+                "D": "Assessing respiratory function"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-056",
+            "question": "Which screening tool is described as supporting rapid identification of elder abuse in emergency and acute care settings?",
+            "options": {
+                "A": "EAI",
+                "B": "EARS",
+                "C": "APGAR",
+                "D": "Mini Nutritional Assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-057",
+            "question": "Which statement correctly distinguishes EAI from EARS?",
+            "options": {
+                "A": "EAI is a detailed objective instrument, while EARS supports rapid identification",
+                "B": "EARS is used only for nutritional assessment",
+                "C": "EAI is used only for physical injuries",
+                "D": "Both are exclusively financial assessment tools"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-058",
+            "question": "When documenting an older adult's disclosure, which approach is most appropriate?",
+            "options": {
+                "A": "Summarizing the statement using the nurse's personal interpretation",
+                "B": "Recording the patient's exact words in quotation marks",
+                "C": "Recording only the caregiver's explanation",
+                "D": "Omitting statements that cannot be independently verified"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-059",
+            "question": "What is forensic body mapping?",
+            "options": {
+                "A": "A financial assessment of an older adult",
+                "B": "The use of standardized anatomical diagrams to record injury locations",
+                "C": "A method of measuring blood pressure",
+                "D": "A tool for assessing memory"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-060",
+            "question": "What does chain of custody mean in forensic evidence management?",
+            "options": {
+                "A": "Allowing anyone to handle collected evidence",
+                "B": "Recording every handler and transfer of evidence, including relevant dates and times",
+                "C": "Keeping evidence without documentation",
+                "D": "Destroying evidence after examination"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-061",
+            "question": "An 82-year-old woman is brought to a clinic by her son. She is severely dehydrated and malnourished. The son answers every question on her behalf and refuses to leave her side. What should the nurse do first when assessing possible abuse?",
+            "options": {
+                "A": "Accept the son's explanation without further assessment",
+                "B": "Arrange an opportunity to speak privately with the older woman",
+                "C": "Ask the son to complete the entire assessment",
+                "D": "Discharge the patient immediately"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-062",
+            "question": "A nurse notices bilateral grasp marks on the upper arms of an older adult. The caregiver claims the marks are from normal ageing. What is the most appropriate nursing action?",
+            "options": {
+                "A": "Ignore the marks",
+                "B": "Assess further, document their appearance and location, and investigate possible physical abuse",
+                "C": "Tell the caregiver that the marks prove assault",
+                "D": "Apply a dressing without documenting the findings"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-063",
+            "question": "An older man tells the nurse that his daughter regularly calls him worthless and threatens to abandon him if he complains. He has no visible injuries. Which form of abuse is most strongly suggested?",
+            "options": {
+                "A": "Physical abuse",
+                "B": "Psychological abuse",
+                "C": "Sexual abuse",
+                "D": "Self-neglect"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-064",
+            "question": "An older woman is unable to prepare food because of severe mobility limitations. Her caregiver knows she cannot feed herself but repeatedly leaves her without meals. Which type of abuse is most likely?",
+            "options": {
+                "A": "Self-neglect",
+                "B": "Caregiver neglect",
+                "C": "Financial exploitation",
+                "D": "Sexual abuse"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-065",
+            "question": "A 79-year-old man lives alone. Due to cognitive decline, he cannot prepare meals, maintain personal hygiene or take his medication correctly. No caregiver is involved. Which condition should the nurse consider?",
+            "options": {
+                "A": "Financial exploitation",
+                "B": "Self-neglect",
+                "C": "Institutional abuse",
+                "D": "Caregiver physical abuse"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-066",
+            "question": "A nurse discovers that an older patient's nephew has been using the patient's ATM card to withdraw pension money without permission. Which action is most appropriate?",
+            "options": {
+                "A": "Treat it as an ordinary family disagreement",
+                "B": "Recognize possible financial exploitation, document the concern and follow safeguarding procedures",
+                "C": "Tell the older adult to ignore the withdrawals",
+                "D": "Ask the nephew to keep the money safely"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-067",
+            "question": "An older woman develops unexplained genital injuries and reports that a relative touched her sexually without consent. Which type of abuse should the nurse suspect?",
+            "options": {
+                "A": "Psychological abuse",
+                "B": "Sexual abuse",
+                "C": "Financial exploitation",
+                "D": "Self-neglect"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-068",
+            "question": "A caregiver becomes frustrated because an older adult with dementia repeatedly asks the same questions. The caregiver begins shouting and threatening the patient. Which risk factor is most evident?",
+            "options": {
+                "A": "Institutional understaffing",
+                "B": "Caregiver burden and burnout",
+                "C": "Financial independence",
+                "D": "Adequate social support"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-069",
+            "question": "An older adult depends on her unemployed son for daily care. The son also depends on her pension for his personal expenses. Which risk factor is particularly relevant?",
+            "options": {
+                "A": "Financial dependency of the perpetrator on the older adult",
+                "B": "Adequate family support",
+                "C": "Independent living",
+                "D": "Appropriate medication management"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-070",
+            "question": "A nursing home has too few staff members to provide timely bathing, feeding and repositioning. Several residents develop preventable complications. Which risk factor is most directly involved?",
+            "options": {
+                "A": "Social isolation alone",
+                "B": "Institutional understaffing",
+                "C": "Patient autonomy",
+                "D": "Family financial independence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-071",
+            "question": "A nurse suspects that an older patient is being abused but the patient becomes silent whenever her daughter enters the room. What is the most appropriate next step?",
+            "options": {
+                "A": "Continue asking sensitive questions in the daughter's presence",
+                "B": "Arrange a private interview using a routine clinical explanation",
+                "C": "Ask the daughter to threaten the patient into speaking",
+                "D": "Stop the assessment permanently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-072",
+            "question": "During a private interview, an older man says, \"My grandson takes my money and threatens me whenever I ask for it.\" What should the nurse do?",
+            "options": {
+                "A": "Tell him to confront his grandson alone",
+                "B": "Assess his safety, document his exact statement and follow appropriate reporting and referral procedures",
+                "C": "Ignore the statement because no injury is visible",
+                "D": "Immediately return him to the grandson without assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-073",
+            "question": "A patient with suspected neglect has severe dehydration and a pressure injury. Which intervention should take priority alongside safeguarding?",
+            "options": {
+                "A": "Delaying treatment until the investigation is complete",
+                "B": "Clinical stabilization, including rehydration and appropriate wound care",
+                "C": "Discharging the patient to the caregiver",
+                "D": "Collecting financial records before treating the patient"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-074",
+            "question": "An older adult is suspected of being overmedicated by a caregiver. Which assessment may help identify possible chemical restraint or medication misuse?",
+            "options": {
+                "A": "Toxicology assessment when clinically indicated",
+                "B": "Visual acuity testing alone",
+                "C": "Hearing assessment alone",
+                "D": "Routine height measurement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-075",
+            "question": "A nurse records, \"The patient was difficult and dramatic.\" Why is this documentation inappropriate?",
+            "options": {
+                "A": "It is too detailed",
+                "B": "It uses subjective and judgmental language rather than objective observations",
+                "C": "It includes too many measurements",
+                "D": "It records the patient's exact words"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-076",
+            "question": "An older woman states, \"My son locks me in my room whenever I refuse to give him money.\" Which documentation is best?",
+            "options": {
+                "A": "Patient is troublesome and has a bad son",
+                "B": "Patient reports, \"My son locks me in my room whenever I refuse to give him money.\"",
+                "C": "Son is definitely guilty of a crime",
+                "D": "Patient is probably exaggerating"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-077",
+            "question": "A nurse photographs an older adult's injury for possible forensic documentation. What is an important requirement?",
+            "options": {
+                "A": "Photographing without following consent or facility policy",
+                "B": "Obtaining appropriate consent and following institutional documentation and storage procedures",
+                "C": "Sending the image to personal social media",
+                "D": "Allowing the suspected perpetrator to edit the image"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-078",
+            "question": "During a forensic examination, evidence is transferred between healthcare professionals. What must be maintained?",
+            "options": {
+                "A": "Verbal explanations only",
+                "B": "A documented chain of custody",
+                "C": "Family permission alone",
+                "D": "An informal handover without records"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-079",
+            "question": "An older adult with suspected abuse needs medical care, financial protection and a safe living arrangement. Which approach is most appropriate?",
+            "options": {
+                "A": "Managing the case through nursing care alone",
+                "B": "Interprofessional collaboration involving relevant social, medical and protective services",
+                "C": "Asking the family to resolve everything privately",
+                "D": "Referring only to the hospital cashier"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-080",
+            "question": "A nurse identifies an older adult who is unsafe at home because of suspected ongoing abuse. Which action is most appropriate?",
+            "options": {
+                "A": "Ignore the concern until the next appointment",
+                "B": "Arrange immediate safety measures and involve appropriate protective services according to applicable procedures",
+                "C": "Send the patient home without a safety assessment",
+                "D": "Inform the suspected perpetrator before protecting the patient"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-081",
+            "question": "An 84-year-old woman, Mrs. A.O., is brought to an outpatient clinic by her son. She appears weak, has dry mucous membranes and has lost considerable weight. Her son says she refuses to eat. During a private interview, she whispers, \"He keeps the food away from me because he says I am wasting his money.\" Which type of abuse should the nurse primarily suspect?",
+            "options": {
+                "A": "Self-neglect",
+                "B": "Caregiver neglect",
+                "C": "Financial exploitation only",
+                "D": "Normal ageing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-082",
+            "question": "A 76-year-old man, Mr. K.B., lives with his daughter. His pension is deposited monthly, but he has unpaid bills and no money for food. He tells the nurse that his daughter controls his bank card and refuses to let him withdraw money. What is the most appropriate interpretation?",
+            "options": {
+                "A": "Financial exploitation",
+                "B": "Normal financial management",
+                "C": "Self-neglect",
+                "D": "Physical abuse"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-083",
+            "question": "A 90-year-old woman, Mrs. E.M., is admitted with dehydration, an infected pressure injury and severe malnutrition. Her caregiver states that she is too difficult to care for and that she sometimes leaves her unattended for long periods. Which nursing response is most appropriate?",
+            "options": {
+                "A": "Accept the caregiver's explanation because caregiving is stressful",
+                "B": "Stabilize the patient, assess for neglect, document findings and initiate appropriate safeguarding procedures",
+                "C": "Discharge the patient immediately to reduce caregiver burden",
+                "D": "Focus only on the pressure injury and ignore the social history"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-084",
+            "question": "An 81-year-old man, Mr. T.O., has dementia and depends on his nephew for medication administration. He becomes unusually drowsy each time the nephew visits. The nurse suspects that medication may be administered improperly. Which action is most appropriate?",
+            "options": {
+                "A": "Assume the drowsiness is a normal feature of ageing",
+                "B": "Review the medication history, assess the patient and investigate possible overmedication",
+                "C": "Stop every prescribed medication permanently",
+                "D": "Allow the nephew to decide whether assessment is necessary"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-085",
+            "question": "A 78-year-old woman, Mrs. R.S., is admitted with unexplained bruises on her arms and a fracture. Her caregiver gives inconsistent explanations. During examination, she becomes visibly frightened when the caregiver approaches. What is the best nursing approach?",
+            "options": {
+                "A": "Conclude that the caregiver is guilty without further assessment",
+                "B": "Conduct a private assessment, document objective findings and arrange appropriate safety measures",
+                "C": "Ask the caregiver to explain the injuries in front of the patient",
+                "D": "Ignore the fear because older adults may be anxious"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-086",
+            "question": "An 86-year-old man, Mr. D.A., has severe arthritis and reduced mobility. He lives alone and has accumulated rubbish, spoiled food and dirty clothing in his home. He has not been taking his prescribed medication. He states that he wants to manage independently but cannot complete basic daily tasks. Which issue should the nurse consider?",
+            "options": {
+                "A": "Financial exploitation by a nurse",
+                "B": "Self-neglect associated with functional limitations",
+                "C": "Sexual abuse",
+                "D": "Institutional neglect"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-087",
+            "question": "A 79-year-old woman, Mrs. N.F., tells a nurse that her caregiver regularly insults her, threatens to abandon her and prevents her from speaking to friends. She appears frightened and avoids eye contact whenever the caregiver enters the room. Which combination of findings is most consistent with the suspected abuse?",
+            "options": {
+                "A": "Physical abuse alone",
+                "B": "Psychological abuse and social isolation",
+                "C": "Financial exploitation alone",
+                "D": "Self-neglect and normal ageing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-088",
+            "question": "A 83-year-old man, Mr. P.C., is admitted to a long-term care facility. He repeatedly develops pressure injuries because staff members are too few to reposition him regularly. The facility has no effective system for reporting missed care. Which conclusion is most appropriate?",
+            "options": {
+                "A": "The patient is necessarily experiencing self-neglect",
+                "B": "Institutional conditions may be contributing to caregiver neglect",
+                "C": "The injuries are always an unavoidable consequence of ageing",
+                "D": "The problem is solely the patient's responsibility"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-089",
+            "question": "An 80-year-old woman, Mrs. B.O., discloses that her son takes her pension, refuses to provide food and sometimes locks her inside her room. She is dehydrated and has an untreated pressure injury. Which plan best addresses her needs?",
+            "options": {
+                "A": "Treat the pressure injury and return her home without further assessment",
+                "B": "Ensure immediate safety, stabilize her condition, document her exact disclosure, assess capacity and involve appropriate protective and social services",
+                "C": "Confront the son and ask him to promise to stop",
+                "D": "Focus exclusively on her pension because the other concerns are family matters"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-090",
+            "question": "A 75-year-old man, Mr. F.I., is suspected of experiencing abuse by his caregiver. He has unexplained injuries, missed medication, poor hygiene and sudden financial losses. He is frightened but can communicate his preferences. Which nursing plan is the most comprehensive?",
+            "options": {
+                "A": "Make decisions without involving him and avoid documenting sensitive information",
+                "B": "Conduct a private assessment, address urgent clinical needs, document objectively, assess safety and decision-making capacity, and follow appropriate reporting and referral procedures",
+                "C": "Ask the caregiver to investigate the allegations",
+                "D": "Wait until the patient has proof of every allegation before taking action"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-091",
+            "question": "An 82-year-old woman lives with her adult son, who is responsible for preparing her meals and administering her medication. During assessment, the nurse discovers that she is frequently left without food and has missed several prescribed doses. In which setting is the suspected abuse occurring?",
+            "options": {
+                "A": "Institutional setting",
+                "B": "Domestic setting",
+                "C": "Community outreach setting",
+                "D": "Acute psychiatric setting"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-092",
+            "question": "A nurse working in a long-term care facility notices that several residents are regularly left in soiled clothing because there are insufficient staff members on duty. Which factor most directly contributes to this institutional neglect?",
+            "options": {
+                "A": "Excessive family involvement",
+                "B": "Social isolation alone",
+                "C": "Severe understaffing",
+                "D": "Financial independence of residents"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EA-093",
+            "question": "An older man reports that his grandson frequently takes his pension money without permission. The grandson also threatens to abandon him if he complains. What is the most appropriate classification of this situation?",
+            "options": {
+                "A": "Institutional neglect",
+                "B": "Financial exploitation and psychological abuse",
+                "C": "Self-neglect",
+                "D": "Accidental injury"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-094",
+            "question": "A resident in a nursing home develops pressure injuries because staff members repeatedly fail to reposition him according to his care plan. Which statement best describes this situation?",
+            "options": {
+                "A": "Domestic physical abuse",
+                "B": "Institutional caregiver neglect",
+                "C": "Self-neglect",
+                "D": "Normal ageing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-095",
+            "question": "A nurse is assessing an older woman who lives with her daughter. The daughter insists on answering every question and refuses to leave the consultation room. What should the nurse do first?",
+            "options": {
+                "A": "Accept the daughter's answers as accurate",
+                "B": "Ask the daughter to complete the assessment",
+                "C": "Arrange to interview the older woman privately",
+                "D": "Discharge the patient immediately"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EA-096",
+            "question": "Which of the following is a major challenge in identifying elder abuse within domestic settings?",
+            "options": {
+                "A": "All domestic caregivers are untrained",
+                "B": "Abuse may remain hidden because of family dependence, fear and shame",
+                "C": "Domestic abuse is always physically visible",
+                "D": "Domestic abuse is automatically reported"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-097",
+            "question": "A long-term care facility has experienced repeated reports of mistreatment among residents. Management wants to reduce further incidents. Which intervention is most appropriate?",
+            "options": {
+                "A": "Reduce staff training to save money",
+                "B": "Discourage staff from reporting colleagues",
+                "C": "Improve staffing, gerontological training and reporting procedures",
+                "D": "Allow each caregiver to establish personal care standards"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EA-098",
+            "question": "A 76-year-old patient arrives at the hospital with unexplained bruises on both upper arms. Her caregiver insists that she fell, but the patient appears frightened and avoids speaking. What should the nurse do first when assessing possible abuse?",
+            "options": {
+                "A": "Confront the caregiver publicly",
+                "B": "Interview the patient privately, away from the caregiver",
+                "C": "Immediately discharge the patient",
+                "D": "Tell the patient to report the caregiver herself"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-099",
+            "question": "During a private interview, an older patient tells the nurse, \"My son locks me inside the house and takes my pension.\" What is the best way to document this statement?",
+            "options": {
+                "A": "The son is a wicked and abusive person",
+                "B": "Patient is probably being mistreated",
+                "C": "Patient states, \"My son locks me inside the house and takes my pension.\"",
+                "D": "Patient is uncooperative with family"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EA-100",
+            "question": "A nurse suspects that an older patient is experiencing neglect. The patient has severe dehydration, malnutrition and an untreated pressure injury. Which nursing action should receive immediate priority?",
+            "options": {
+                "A": "Arrange a family meeting before treatment",
+                "B": "Stabilize the patient's immediate medical conditions",
+                "C": "Wait for the caregiver to explain the situation",
+                "D": "Begin financial counselling immediately"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-101",
+            "question": "A nurse in a community clinic suspects that an older adult is being abused by a caregiver. According to the lecture's reporting pathway, which agency receives reports in a community setting?",
+            "options": {
+                "A": "Adult Protective Services (APS)",
+                "B": "Long-Term Care Ombudsman only",
+                "C": "Hospital pharmacy department",
+                "D": "Nursing examination board"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-102",
+            "question": "An older patient in a long-term care facility has unexplained injuries and evidence of neglect. The nurse needs to involve other professionals to provide comprehensive care. Which group is most appropriate?",
+            "options": {
+                "A": "Social workers, geriatric case managers, legal aid and psychiatric specialists",
+                "B": "Hospital cleaners and catering staff only",
+                "C": "Hospital visitors and unrelated family friends",
+                "D": "Pharmacists alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-103",
+            "question": "A nurse suspects elder abuse after observing unexplained injuries and receiving a concerning disclosure. The nurse is unsure whether the abuse has been conclusively proven. What should the nurse do?",
+            "options": {
+                "A": "Wait until the investigation proves abuse",
+                "B": "Report only if the patient has a fracture",
+                "C": "Report based on reasonable suspicion through the appropriate channels",
+                "D": "Ignore the concern until the caregiver confesses"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EA-104",
+            "question": "An older patient suspected of neglect requires wound management, IV rehydration, pain relief and nutritional support. Which category of nursing intervention does this describe?",
+            "options": {
+                "A": "Clinical stabilization",
+                "B": "Financial exploitation screening",
+                "C": "Community advocacy",
+                "D": "Institutional disciplinary action"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-105",
+            "question": "A nurse discovers that an older woman is being denied access to her pension by her caregiver. The nurse helps her understand her rights and connects her with appropriate protective and legal services. Which nursing responsibility is being demonstrated?",
+            "options": {
+                "A": "Advocacy",
+                "B": "Punishment",
+                "C": "Social isolation",
+                "D": "Institutional neglect"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-106",
+            "question": "A nursing home introduces regular training on dementia care, trauma-informed nursing, behavioural de-escalation and appropriate use of restraints. What is the main purpose of this intervention?",
+            "options": {
+                "A": "To reduce the number of patients admitted",
+                "B": "To strengthen institutional protection and prevent mistreatment",
+                "C": "To transfer all responsibility to families",
+                "D": "To discourage residents from making complaints"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-107",
+            "question": "Staff members in a residential care facility are afraid to report colleagues who mistreat residents because they fear losing their jobs. Which protection mechanism would best address this problem?",
+            "options": {
+                "A": "Anonymous reporting channels and whistleblower protection",
+                "B": "Removal of all reporting procedures",
+                "C": "Encouraging staff to settle complaints privately",
+                "D": "Preventing residents from speaking to visitors"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "EA-108",
+            "question": "A community health nurse organises an awareness programme educating families about elder abuse, warning signs, older adults' rights and where to report suspected abuse. Which form of advocacy is this?",
+            "options": {
+                "A": "Individual advocacy",
+                "B": "Community advocacy",
+                "C": "Institutional advocacy",
+                "D": "Financial advocacy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "EA-109",
+            "question": "A 79-year-old woman who has full decision-making capacity reports that her son sometimes mistreats her. She understands the risks but refuses to leave her home. What is the most appropriate nursing response?",
+            "options": {
+                "A": "Force her into a protective institution",
+                "B": "Ignore her because she refused assistance",
+                "C": "Respect her autonomy while offering safety planning, resources and support options",
+                "D": "Ask her son to make all future healthcare decisions"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "EA-110",
+            "question": "A nurse is developing a protection programme for older adults. Which option best represents a legal and protective advocacy mechanism?",
+            "options": {
+                "A": "Encouraging older adults to remain silent about abuse",
+                "B": "Providing access to adult safeguarding services, legal aid and protection orders where available",
+                "C": "Allowing caregivers to control all financial decisions",
+                "D": "Preventing older adults from making independent choices"
+            },
+            "answer": "B"
+        }
+    ]
+}

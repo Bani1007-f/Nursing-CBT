@@ -1,0 +1,449 @@
+{
+    "course": "van",
+    "topic": "Introduction to Violence, Abuse and Neglect",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "ITVAA-001",
+            "question": "Which statement best defines violence according to the WHO?",
+            "options": {
+                "A": "Any disagreement between two individuals",
+                "B": "The intentional use of physical force or power against oneself, another person or a community that results in or is likely to result in harm",
+                "C": "Any behaviour that causes temporary discomfort",
+                "D": "The use of physical force only when death occurs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-002",
+            "question": "Which of the following is NOT included in the WHO definition of violence?",
+            "options": {
+                "A": "Psychological harm",
+                "B": "Death",
+                "C": "Deprivation",
+                "D": "Accidental injury without intentional use of force or power"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ITVAA-003",
+            "question": "Violence is considered a public health concern mainly because it:",
+            "options": {
+                "A": "Occurs only in hospitals",
+                "B": "Affects only the individuals directly involved",
+                "C": "Causes injury, disability, psychological trauma and death",
+                "D": "Is always caused by mental illness"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITVAA-004",
+            "question": "Which of the following is an example of psychological violence?",
+            "options": {
+                "A": "Deliberately humiliating and threatening someone",
+                "B": "Accidentally stepping on someone's foot",
+                "C": "Giving someone prescribed medication",
+                "D": "Providing emotional support"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITVAA-005",
+            "question": "A person is repeatedly prevented from accessing money despite earning an income. This is an example of:",
+            "options": {
+                "A": "Physical abuse",
+                "B": "Economic abuse",
+                "C": "Neglect",
+                "D": "Accidental harm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-006",
+            "question": "Which form of violence involves unwanted sexual contact or sexual activity without consent?",
+            "options": {
+                "A": "Verbal violence",
+                "B": "Emotional neglect",
+                "C": "Sexual violence",
+                "D": "Economic coercion"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITVAA-007",
+            "question": "Repeatedly insulting, shouting at and threatening a person primarily represents:",
+            "options": {
+                "A": "Verbal abuse",
+                "B": "Physical neglect",
+                "C": "Self-directed violence",
+                "D": "Collective violence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITVAA-008",
+            "question": "Failure to provide a dependent person with necessary food, shelter, healthcare or supervision is known as:",
+            "options": {
+                "A": "Assault",
+                "B": "Neglect",
+                "C": "Intimidation",
+                "D": "Self-harm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-009",
+            "question": "Which of the following is an example of self-directed violence?",
+            "options": {
+                "A": "Armed robbery",
+                "B": "Domestic assault",
+                "C": "Suicide attempt",
+                "D": "Workplace bullying"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITVAA-010",
+            "question": "A person deliberately injures themselves without necessarily intending to die. This is classified as:",
+            "options": {
+                "A": "Collective violence",
+                "B": "Self-harm",
+                "C": "Community violence",
+                "D": "Elder abuse"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-011",
+            "question": "Violence occurring between family members or intimate partners is classified as:",
+            "options": {
+                "A": "Family or interpersonal violence",
+                "B": "Collective violence",
+                "C": "Institutional violence only",
+                "D": "Self-directed violence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITVAA-012",
+            "question": "Which of the following is an example of community violence?",
+            "options": {
+                "A": "A parent neglecting a child at home",
+                "B": "A person attempting suicide",
+                "C": "Assault occurring during a robbery in a public place",
+                "D": "A caregiver withholding food from a resident"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITVAA-013",
+            "question": "Terrorism, armed conflict and ethnic violence are examples of:",
+            "options": {
+                "A": "Self-directed violence",
+                "B": "Collective violence",
+                "C": "Child neglect",
+                "D": "Individual psychological abuse"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-014",
+            "question": "Which classification of violence includes domestic violence, child abuse and elder abuse?",
+            "options": {
+                "A": "Collective violence",
+                "B": "Community violence",
+                "C": "Family/interpersonal violence",
+                "D": "Self-directed violence"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITVAA-015",
+            "question": "Which of the following best distinguishes collective violence from interpersonal violence?",
+            "options": {
+                "A": "Collective violence involves individuals acting alone",
+                "B": "Collective violence is committed by larger groups or states to achieve social, political or economic objectives",
+                "C": "Interpersonal violence always involves strangers",
+                "D": "Interpersonal violence occurs only in public places"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-016",
+            "question": "Which of the following is a biological factor that may contribute to aggressive behaviour?",
+            "options": {
+                "A": "Unemployment",
+                "B": "Poor housing",
+                "C": "Brain injury",
+                "D": "Peer pressure"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITVAA-017",
+            "question": "Which psychological condition may be associated with an increased risk of aggression, particularly during an acute episode?",
+            "options": {
+                "A": "Stable mood",
+                "B": "Mania",
+                "C": "Normal grief",
+                "D": "Mild situational stress"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-018",
+            "question": "Which of the following is a social or environmental contributor to violence?",
+            "options": {
+                "A": "Genetic predisposition",
+                "B": "Brain injury",
+                "C": "Poor impulse control",
+                "D": "Overcrowding and poverty"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ITVAA-019",
+            "question": "A person with a history of childhood abuse, substance misuse and poor anger control has several:",
+            "options": {
+                "A": "Protective factors",
+                "B": "Risk factors for violence",
+                "C": "Signs of resilience only",
+                "D": "Symptoms of neglect alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-020",
+            "question": "Which clinical feature may increase concern about potential violence in a person experiencing psychosis?",
+            "options": {
+                "A": "Good insight",
+                "B": "Command hallucinations",
+                "C": "Stable sleep pattern",
+                "D": "Cooperative behaviour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-021",
+            "question": "Which of the following is a situational risk factor for aggression in a healthcare setting?",
+            "options": {
+                "A": "Adequate staffing",
+                "B": "A calm environment",
+                "C": "Long waiting times and perceived provocation",
+                "D": "Effective communication"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITVAA-022",
+            "question": "Which statement about mental illness and violence is most accurate?",
+            "options": {
+                "A": "All people with mental illness are violent",
+                "B": "Mental illness always leads to aggression",
+                "C": "People with mental illness are more likely to be victims of violence than perpetrators",
+                "D": "Violence is exclusively a psychiatric problem"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITVAA-023",
+            "question": "Which factor is most likely to increase the risk of aggressive behaviour in a person with an existing psychiatric condition?",
+            "options": {
+                "A": "Consistent treatment adherence",
+                "B": "Adequate social support",
+                "C": "Untreated acute symptoms combined with substance intoxication",
+                "D": "A calm and structured environment"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITVAA-024",
+            "question": "Which of the following is a behavioural manifestation of possible escalating aggression?",
+            "options": {
+                "A": "Calm conversation",
+                "B": "Pacing and restlessness",
+                "C": "Relaxed posture",
+                "D": "Willingness to cooperate"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-025",
+            "question": "Clenched fists, sweating, muscle tension and rapid breathing are examples of:",
+            "options": {
+                "A": "Cognitive manifestations",
+                "B": "Physical manifestations",
+                "C": "Social protective factors",
+                "D": "Recovery indicators"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-026",
+            "question": "Suspiciousness, poor judgement and delusional thinking are primarily:",
+            "options": {
+                "A": "Cognitive manifestations",
+                "B": "Physical manifestations",
+                "C": "Environmental factors",
+                "D": "Protective behaviours"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITVAA-027",
+            "question": "During the triggering phase of an aggressive episode, the individual may experience:",
+            "options": {
+                "A": "Complete loss of consciousness",
+                "B": "Initial stress, criticism or conflict",
+                "C": "Full recovery and reflection",
+                "D": "Permanent behavioural change"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-028",
+            "question": "Which phase of the aggression cycle is characterised by pacing, raised voice, restlessness and increasing tension?",
+            "options": {
+                "A": "Post-crisis",
+                "B": "Recovery",
+                "C": "Escalation",
+                "D": "Triggering only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITVAA-029",
+            "question": "What is the most appropriate time for nurses to attempt early de-escalation?",
+            "options": {
+                "A": "During the escalation phase",
+                "B": "Only after physical assault occurs",
+                "C": "After the patient has been discharged",
+                "D": "During the post-crisis phase only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ITVAA-030",
+            "question": "A patient begins throwing objects and attempting to hit staff. Which phase of the aggressive episode is occurring?",
+            "options": {
+                "A": "Triggering",
+                "B": "Recovery",
+                "C": "Crisis",
+                "D": "Post-crisis"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITVAA-031",
+            "question": "During the recovery phase, the nurse should primarily:",
+            "options": {
+                "A": "Immediately confront the patient about their behaviour",
+                "B": "Continue provoking the patient to test their control",
+                "C": "Provide appropriate observation and emotional support",
+                "D": "Ignore the patient completely"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITVAA-032",
+            "question": "A patient becomes calm after an aggressive incident and expresses shame about what happened. This is most consistent with the:",
+            "options": {
+                "A": "Escalation phase",
+                "B": "Post-crisis phase",
+                "C": "Triggering phase",
+                "D": "Crisis phase"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-033",
+            "question": "Which information is especially important when assessing a patient's risk of violence?",
+            "options": {
+                "A": "Favourite food",
+                "B": "History of previous violent behaviour",
+                "C": "Preferred clothing colour",
+                "D": "Educational qualification alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-034",
+            "question": "Which mental status examination finding requires particular attention when assessing potential violence?",
+            "options": {
+                "A": "Clear speech and good insight",
+                "B": "Command hallucinations instructing the patient to harm someone",
+                "C": "Appropriate dress",
+                "D": "Normal orientation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-035",
+            "question": "A nurse assessing a potentially aggressive patient should first prioritise:",
+            "options": {
+                "A": "Arguing about the patient's beliefs",
+                "B": "Maintaining safety and assessing immediate risk",
+                "C": "Punishing threatening behaviour",
+                "D": "Immediately leaving the patient without arranging support"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-036",
+            "question": "Which communication approach is most appropriate when interacting with an agitated patient?",
+            "options": {
+                "A": "Speak loudly to establish authority",
+                "B": "Use long explanations and repeated questions",
+                "C": "Use calm, clear and brief statements",
+                "D": "Challenge every statement made by the patient"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "ITVAA-037",
+            "question": "Which action is an appropriate de-escalation technique?",
+            "options": {
+                "A": "Blocking the patient's exit",
+                "B": "Maintaining personal space and offering simple choices",
+                "C": "Surrounding the patient with unnecessary staff",
+                "D": "Threatening punishment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-038",
+            "question": "Seclusion and physical restraints should be used:",
+            "options": {
+                "A": "As punishment for disobedience",
+                "B": "Whenever a patient refuses medication",
+                "C": "For staff convenience",
+                "D": "Only when necessary to prevent immediate danger and less restrictive measures have failed"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "ITVAA-039",
+            "question": "Which nursing responsibility is essential when a patient is placed in physical restraints?",
+            "options": {
+                "A": "Leaving the patient alone until they become calm",
+                "B": "Monitoring circulation, skin condition, vital signs and level of consciousness",
+                "C": "Restricting access to food and fluids indefinitely",
+                "D": "Avoiding documentation to protect confidentiality"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "ITVAA-040",
+            "question": "Which intervention best supports the long-term prevention of violence?",
+            "options": {
+                "A": "Ignoring early warning signs",
+                "B": "Relying exclusively on restraints",
+                "C": "Early identification of risk factors, treatment, education and conflict-resolution support",
+                "D": "Avoiding communication with patients who have a history of aggression"
+            },
+            "answer": "C"
+        }
+    ]
+}

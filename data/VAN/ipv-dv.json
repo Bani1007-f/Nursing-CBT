@@ -1,0 +1,999 @@
+{
+    "course": "van",
+    "topic": "IPV/DV",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "IPVD-001",
+            "question": "Which statement best defines Intimate Partner Violence (IPV)?",
+            "options": {
+                "A": "Violence occurring only between married couples living together",
+                "B": "Behaviour by a current or former intimate partner that causes physical, sexual or psychological harm",
+                "C": "Violence occurring only between blood relatives",
+                "D": "Any disagreement between romantic partners"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-002",
+            "question": "What is the defining factor that distinguishes IPV from other forms of domestic violence?",
+            "options": {
+                "A": "The age of the victim",
+                "B": "The location of the incident",
+                "C": "The intimate or romantic relationship between the individuals",
+                "D": "Whether the individuals have children"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IPVD-003",
+            "question": "Domestic violence is best described as:",
+            "options": {
+                "A": "Violence occurring exclusively between spouses",
+                "B": "An umbrella term covering abusive behaviours used to gain power and control in a domestic or family context",
+                "C": "Violence occurring only in public places",
+                "D": "Any argument between household members"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-004",
+            "question": "Which statement correctly distinguishes IPV from domestic violence?",
+            "options": {
+                "A": "IPV includes all forms of domestic violence",
+                "B": "Domestic violence occurs only between romantic partners",
+                "C": "All IPV is domestic violence, but not all domestic violence is IPV",
+                "D": "IPV and domestic violence are completely unrelated"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IPVD-005",
+            "question": "Which of the following can be a victim of domestic violence?",
+            "options": {
+                "A": "Only a married woman",
+                "B": "Only a child",
+                "C": "Only an elderly person",
+                "D": "A spouse, child, parent, sibling or other household member"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "IPVD-006",
+            "question": "Which statement about cohabitation and IPV is correct?",
+            "options": {
+                "A": "IPV only occurs when partners live together",
+                "B": "IPV can occur even when partners do not share a residence",
+                "C": "IPV stops when partners live separately",
+                "D": "Cohabitation is the only proof of an intimate relationship"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-007",
+            "question": "Which of the following is a core form of IPV?",
+            "options": {
+                "A": "Physical assault",
+                "B": "Forced sexual contact",
+                "C": "Psychological aggression and coercive control",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "IPVD-008",
+            "question": "The primary focus of IPV is:",
+            "options": {
+                "A": "Interpersonal power and romantic coercion",
+                "B": "Institutional staffing problems",
+                "C": "Financial disagreements between strangers",
+                "D": "Violence occurring only during armed conflict"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IPVD-009",
+            "question": "Which of the following is an example of domestic violence that may not be IPV?",
+            "options": {
+                "A": "A husband assaulting his wife",
+                "B": "A former boyfriend stalking his ex-partner",
+                "C": "An adult child physically abusing an elderly parent",
+                "D": "A dating partner forcing sexual contact"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IPVD-010",
+            "question": "The central mechanism underlying coercive control is:",
+            "options": {
+                "A": "Mutual compromise",
+                "B": "Deliberate dominance and erosion of another person's autonomy",
+                "C": "Temporary anger",
+                "D": "Accidental misunderstanding"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-011",
+            "question": "Which statement best describes abuse in an intimate relationship?",
+            "options": {
+                "A": "It is always an isolated emotional outburst",
+                "B": "It is usually a systemic pattern rather than isolated incidents",
+                "C": "It occurs only when physical injuries are visible",
+                "D": "It always involves physical assault"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-012",
+            "question": "Coercive control refers to:",
+            "options": {
+                "A": "A partner encouraging independence",
+                "B": "A continuous pattern of behaviour designed to remove autonomy, agency and independence",
+                "C": "A disagreement about household responsibilities",
+                "D": "A temporary refusal to communicate"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-013",
+            "question": "Which of the following is an example of intimidation and threats?",
+            "options": {
+                "A": "Encouraging a partner to attend school",
+                "B": "Threatening physical harm to force compliance",
+                "C": "Sharing household expenses",
+                "D": "Respecting a partner's privacy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-014",
+            "question": "Deliberately preventing a partner from communicating with friends and family is known as:",
+            "options": {
+                "A": "Economic independence",
+                "B": "Social isolation",
+                "C": "Conflict resolution",
+                "D": "Emotional support"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-015",
+            "question": "Gaslighting involves:",
+            "options": {
+                "A": "Encouraging a partner to seek counselling",
+                "B": "Manipulating another person's perception of reality so that they question their memory or judgement",
+                "C": "Providing financial support",
+                "D": "Allowing a partner to make independent decisions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-016",
+            "question": "Which behaviour is an example of economic abuse?",
+            "options": {
+                "A": "Encouraging a partner to work",
+                "B": "Giving a partner access to joint accounts",
+                "C": "Withholding access to money and controlling financial resources",
+                "D": "Sharing financial responsibilities"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IPVD-017",
+            "question": "Employment sabotage occurs when an abusive partner:",
+            "options": {
+                "A": "Helps the victim obtain employment",
+                "B": "Deliberately prevents the victim from obtaining or keeping a job",
+                "C": "Encourages professional development",
+                "D": "Shares household expenses"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-018",
+            "question": "Which of the following is an example of reproductive coercion?",
+            "options": {
+                "A": "Supporting a partner's contraceptive choices",
+                "B": "Respecting a partner's decision about pregnancy",
+                "C": "Interfering with contraception or pressuring a partner about pregnancy",
+                "D": "Attending antenatal appointments together voluntarily"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IPVD-019",
+            "question": "Digital stalking may involve:",
+            "options": {
+                "A": "Sending a mutually agreed message",
+                "B": "Continuous unwanted tracking, monitoring or online contact that creates fear",
+                "C": "Sharing photographs with permission",
+                "D": "Using a phone for emergency communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-020",
+            "question": "Which statement about non-physical IPV is correct?",
+            "options": {
+                "A": "It is harmless without bruises",
+                "B": "It can cause serious psychological harm and may precede physical violence",
+                "C": "It is not considered abuse",
+                "D": "It only occurs in marriages"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-021",
+            "question": "How many phases are described in the three-phase cycle of violence in the lecture?",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Five"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-022",
+            "question": "During the tension-building phase, the perpetrator commonly demonstrates:",
+            "options": {
+                "A": "Remorse and gifts",
+                "B": "Escalating stress, irritability, verbal threats and put-downs",
+                "C": "Complete behavioural change",
+                "D": "Permanent separation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-023",
+            "question": "During the tension-building phase, the survivor may experience:",
+            "options": {
+                "A": "Increased confidence and freedom",
+                "B": "Anxiety and feeling as though they are walking on eggshells",
+                "C": "Complete emotional recovery",
+                "D": "No awareness of danger"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-024",
+            "question": "Which phase involves explosive physical, sexual or emotional violence?",
+            "options": {
+                "A": "Tension-building phase",
+                "B": "Acute battering incident",
+                "C": "Honeymoon phase",
+                "D": "Reconciliation phase"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-025",
+            "question": "During the acute battering incident, the survivor's immediate priority is often:",
+            "options": {
+                "A": "Planning a long-term career",
+                "B": "Immediate survival and seeking medical attention if injured",
+                "C": "Reassuring the perpetrator",
+                "D": "Re-establishing financial independence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-026",
+            "question": "The honeymoon or reconciliation phase is commonly characterized by:",
+            "options": {
+                "A": "Continuous physical attacks without interruption",
+                "B": "Remorse, apologies, gifts and promises of change",
+                "C": "Permanent loss of contact",
+                "D": "Immediate legal prosecution"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-027",
+            "question": "What may happen to the honeymoon phase as abuse escalates over time?",
+            "options": {
+                "A": "It becomes longer and more consistent",
+                "B": "It disappears or becomes shorter",
+                "C": "It permanently prevents further abuse",
+                "D": "It guarantees that the perpetrator has changed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-028",
+            "question": "Trauma bonding may develop because of:",
+            "options": {
+                "A": "Continuous independence from the perpetrator",
+                "B": "Repeated cycles of abuse and reconciliation",
+                "C": "Complete absence of emotional attachment",
+                "D": "A single disagreement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-029",
+            "question": "Which statement best explains the misconception that an abusive partner simply loses their temper?",
+            "options": {
+                "A": "Abuse is always accidental",
+                "B": "Abuse may involve deliberate behaviour intended to establish dominance and control",
+                "C": "Abuse occurs only during intoxication",
+                "D": "Abuse is caused only by poor communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-030",
+            "question": "Which of the following is a psychological barrier to leaving an abusive relationship?",
+            "options": {
+                "A": "Access to independent accommodation",
+                "B": "Trauma bonding and reduced self-worth",
+                "C": "Availability of legal assistance",
+                "D": "A strong support network"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-031",
+            "question": "Financial dependency may prevent a survivor from leaving because:",
+            "options": {
+                "A": "The survivor always prefers the relationship",
+                "B": "The perpetrator may control money, employment and access to basic necessities",
+                "C": "Financial independence increases abuse in every case",
+                "D": "The survivor cannot seek medical care"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-032",
+            "question": "Why can separation from an abusive partner be particularly dangerous?",
+            "options": {
+                "A": "The perpetrator may perceive separation as loss of control and escalate violence",
+                "B": "Separation automatically stops stalking",
+                "C": "The survivor loses all legal rights",
+                "D": "The perpetrator always accepts the decision"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IPVD-033",
+            "question": "Which period is associated with increased risk of severe violence, stalking and homicide in an abusive relationship?",
+            "options": {
+                "A": "The period after separation",
+                "B": "The period before the relationship begins",
+                "C": "The honeymoon phase only",
+                "D": "The period of financial independence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IPVD-034",
+            "question": "Which of the following is a legal or familial barrier to leaving?",
+            "options": {
+                "A": "Access to a crisis shelter",
+                "B": "Threats involving child custody and family separation",
+                "C": "Availability of counselling",
+                "D": "Support from trusted relatives"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-035",
+            "question": "An abusive partner threatens to report the victim's immigration status if she leaves. This is an example of:",
+            "options": {
+                "A": "Emotional support",
+                "B": "Systemic and legal threats used as coercive control",
+                "C": "Healthy relationship boundaries",
+                "D": "Financial independence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-036",
+            "question": "Which factor may contribute to a survivor feeling unable to live independently?",
+            "options": {
+                "A": "Strong social support",
+                "B": "Erosion of self-worth through repeated humiliation and fear",
+                "C": "Access to employment",
+                "D": "Independent housing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-037",
+            "question": "Which statement about survivors who remain in abusive relationships is most appropriate?",
+            "options": {
+                "A": "They remain because they enjoy violence",
+                "B": "They may face complex safety, financial, psychological and family barriers",
+                "C": "They are responsible for the perpetrator's behaviour",
+                "D": "They do not understand that abuse is harmful"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-038",
+            "question": "Which of the following is an example of social isolation?",
+            "options": {
+                "A": "Encouraging contact with relatives",
+                "B": "Monitoring and restricting contact with friends and family",
+                "C": "Supporting community participation",
+                "D": "Helping a partner maintain friendships"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-039",
+            "question": "What is the main purpose of coercive control?",
+            "options": {
+                "A": "To encourage equal decision-making",
+                "B": "To systematically remove freedom, independence and personal choice",
+                "C": "To improve communication",
+                "D": "To resolve household disagreements"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-040",
+            "question": "Which of the following best explains why leaving should not be forced by healthcare workers?",
+            "options": {
+                "A": "Survivors never need assistance",
+                "B": "Forced separation may increase danger and undermine autonomy",
+                "C": "Leaving always guarantees safety",
+                "D": "Nurses have no role in safety planning"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-041",
+            "question": "What is the nurse's most important first-line responsibility when IPV is suspected?",
+            "options": {
+                "A": "Punish the suspected perpetrator",
+                "B": "Identify concerns and provide a safe opportunity for disclosure",
+                "C": "Force the patient to leave the relationship",
+                "D": "Contact the media"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-042",
+            "question": "Routine IPV screening should be conducted:",
+            "options": {
+                "A": "Only in patients with visible bruises",
+                "B": "In private, without the partner present",
+                "C": "Only when the partner requests it",
+                "D": "Only after a police investigation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-043",
+            "question": "Which question is an appropriate non-judgmental IPV screening question?",
+            "options": {
+                "A": "\"Why do you allow your partner to treat you this way?\"",
+                "B": "\"Has a current or former partner ever hurt, threatened or controlled you?\"",
+                "C": "\"Why haven't you left?\"",
+                "D": "\"Are you sure you are telling the truth?\""
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-044",
+            "question": "A partner insists on remaining in the consultation room and answering all questions for the patient. This behaviour should alert the nurse to possible:",
+            "options": {
+                "A": "Healthy communication",
+                "B": "Controlling behaviour",
+                "C": "Normal patient advocacy",
+                "D": "Financial independence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-045",
+            "question": "Which screening tool contains four questions assessing humiliation, fear, rape and kick/physical harm?",
+            "options": {
+                "A": "HARK",
+                "B": "HITS",
+                "C": "EAI",
+                "D": "EARS"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IPVD-046",
+            "question": "In the HARK screening tool, the letter H stands for:",
+            "options": {
+                "A": "Harm",
+                "B": "Humiliation",
+                "C": "Homicide",
+                "D": "Hospitalization"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-047",
+            "question": "In the HARK screening tool, the letter A stands for:",
+            "options": {
+                "A": "Assault",
+                "B": "Afraid",
+                "C": "Anger",
+                "D": "Anxiety"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-048",
+            "question": "In the HARK screening tool, the letter R stands for:",
+            "options": {
+                "A": "Reproductive health",
+                "B": "Rape",
+                "C": "Restraint",
+                "D": "Reconciliation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-049",
+            "question": "In the HARK screening tool, the letter K stands for:",
+            "options": {
+                "A": "Knowledge",
+                "B": "Kick",
+                "C": "Kindness",
+                "D": "Kinship"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-050",
+            "question": "The HITS screening tool assesses how often a partner:",
+            "options": {
+                "A": "Helps, informs, treats and supports",
+                "B": "Hurts, insults, threatens and screams at the patient",
+                "C": "Hides, isolates, tracks and controls",
+                "D": "Harasses, intimidates, stalks and exploits"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-051",
+            "question": "According to the lecture, what HITS score indicates IPV?",
+            "options": {
+                "A": "Above 5",
+                "B": "Above 10",
+                "C": "Above 15",
+                "D": "Above 20"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-052",
+            "question": "The Danger Assessment tool is primarily used to evaluate:",
+            "options": {
+                "A": "Nutritional status",
+                "B": "Immediate risk of femicide or homicide in abused women",
+                "C": "Risk of pressure injuries",
+                "D": "Financial literacy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-053",
+            "question": "Which of the following is a high-risk clinical indicator of IPV?",
+            "options": {
+                "A": "Minor injury to an exposed extremity with a consistent explanation",
+                "B": "Patterned injuries on the face, neck, chest or abdomen",
+                "C": "A healed surgical scar",
+                "D": "Mild headache after exercise"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-054",
+            "question": "Bruising on the outer forearms or palms may represent:",
+            "options": {
+                "A": "Defensive wounds",
+                "B": "Normal ageing",
+                "C": "A definite sign of self-neglect",
+                "D": "Evidence of malnutrition only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IPVD-055",
+            "question": "Which finding may indicate a history of strangulation?",
+            "options": {
+                "A": "Improved appetite",
+                "B": "Hoarseness, neck tenderness and difficulty swallowing",
+                "C": "Increased visual acuity",
+                "D": "Improved memory"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-056",
+            "question": "Non-fatal strangulation is clinically important because it:",
+            "options": {
+                "A": "Has no serious consequences without visible marks",
+                "B": "Is a major predictor of future homicide and may cause serious internal injury",
+                "C": "Only causes temporary skin redness",
+                "D": "Is unrelated to IPV"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-057",
+            "question": "Which of the following is a neurological symptom that should be documented after suspected strangulation?",
+            "options": {
+                "A": "Increased appetite",
+                "B": "Loss of consciousness or memory changes",
+                "C": "Hair growth",
+                "D": "Increased urine output"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-058",
+            "question": "Which behavioural finding may raise concern during IPV assessment?",
+            "options": {
+                "A": "The patient speaks freely in private",
+                "B": "The partner answers for the patient and refuses to leave",
+                "C": "The patient independently describes the injury",
+                "D": "The patient asks for information about services"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-059",
+            "question": "What should a nurse do when the patient's explanation of an injury is inconsistent with the physical findings?",
+            "options": {
+                "A": "Immediately accuse the partner",
+                "B": "Explore the history sensitively and document objective findings",
+                "C": "Ignore the injury",
+                "D": "Record that the patient is lying"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-060",
+            "question": "Which statement represents appropriate trauma-informed communication?",
+            "options": {
+                "A": "\"Why didn't you leave earlier?\"",
+                "B": "\"You should have fought back.\"",
+                "C": "\"What concerns do you have about your safety?\"",
+                "D": "\"You must report your partner today.\""
+            },
+            "answer": "C"
+        },
+        {
+            "id": "IPVD-061",
+            "question": "Which principle is central to trauma-informed nursing care?",
+            "options": {
+                "A": "Blaming the survivor",
+                "B": "Respecting autonomy and avoiding judgement",
+                "C": "Forcing disclosure",
+                "D": "Making all decisions for the survivor"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-062",
+            "question": "When a patient discloses IPV, the nurse should first communicate that:",
+            "options": {
+                "A": "The patient caused the violence",
+                "B": "The violence is not the patient's fault",
+                "C": "The patient must immediately separate",
+                "D": "The nurse cannot help"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-063",
+            "question": "What is the most appropriate response when a survivor is not ready to disclose every detail of the abuse?",
+            "options": {
+                "A": "Pressure the survivor to provide a complete account",
+                "B": "Listen without pressure and provide support",
+                "C": "Refuse further care",
+                "D": "Threaten to report the survivor"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-064",
+            "question": "Why should the nurse explain the limits of confidentiality before screening?",
+            "options": {
+                "A": "To discourage disclosure",
+                "B": "To ensure the patient understands circumstances in which information may have to be reported",
+                "C": "To obtain permission to tell everyone",
+                "D": "To avoid documenting the assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-065",
+            "question": "Which of the following is a component of immediate safety planning?",
+            "options": {
+                "A": "Identifying safe exits and emergency contacts",
+                "B": "Encouraging confrontation with the perpetrator",
+                "C": "Removing all communication devices",
+                "D": "Asking the survivor to return home without assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IPVD-066",
+            "question": "An emergency code word is:",
+            "options": {
+                "A": "A password used to access hospital records",
+                "B": "A discreet phrase or visual signal agreed upon to alert trusted people that emergency help is needed",
+                "C": "A legal document proving abuse",
+                "D": "A medication used during an emergency"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-067",
+            "question": "Which location should a survivor be advised to avoid during an escalating conflict, where possible?",
+            "options": {
+                "A": "A room with a safe exit",
+                "B": "A room containing accessible weapons or hard surfaces, such as a kitchen or bathroom",
+                "C": "An area near a safe exit",
+                "D": "A location with a working phone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-068",
+            "question": "The emergency evacuation \"go-bag\" should ideally contain:",
+            "options": {
+                "A": "Only clothing",
+                "B": "Essential documents, money, medications, keys and a charged phone",
+                "C": "Household decorations",
+                "D": "Unnecessary valuables only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-069",
+            "question": "Which item is an important part of a survivor's emergency go-bag?",
+            "options": {
+                "A": "Medical records and prescription medications",
+                "B": "Unused household furniture",
+                "C": "Kitchen appliances",
+                "D": "Decorative items"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IPVD-070",
+            "question": "Which service can assist a survivor who needs immediate emergency housing?",
+            "options": {
+                "A": "Crisis lines and shelters",
+                "B": "Hospital laboratory only",
+                "C": "Pharmacy department only",
+                "D": "Medical records department"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IPVD-071",
+            "question": "Which professional service can assist with protection orders and custody-related legal issues?",
+            "options": {
+                "A": "Legal advocacy",
+                "B": "Catering services",
+                "C": "Laboratory services",
+                "D": "Physiotherapy alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IPVD-072",
+            "question": "The primary purpose of nursing documentation in IPV cases is to:",
+            "options": {
+                "A": "Express the nurse's personal opinion",
+                "B": "Record objective findings, patient statements and interventions accurately",
+                "C": "Establish guilt without investigation",
+                "D": "Replace the patient's consent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-073",
+            "question": "Which is the best example of objective documentation?",
+            "options": {
+                "A": "\"The patient was badly beaten.\"",
+                "B": "\"Patient states, 'My boyfriend punched me in the face.' A 3 cm purple bruise is observed over the left cheek.\"",
+                "C": "\"The boyfriend is clearly violent.\"",
+                "D": "\"Patient is exaggerating the injury.\""
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-074",
+            "question": "When documenting a survivor's exact words, the nurse should:",
+            "options": {
+                "A": "Rewrite the statement in personal language",
+                "B": "Use quotation marks and record the words verbatim",
+                "C": "Remove statements that appear emotional",
+                "D": "Replace the statement with a legal conclusion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-075",
+            "question": "Which of the following is one of the four key components of the IPV chart described in the lecture?",
+            "options": {
+                "A": "Patient narrative and history",
+                "B": "Nurse's personal judgement",
+                "C": "Perpetrator's financial statement only",
+                "D": "Media reports"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IPVD-076",
+            "question": "Photodocumentation of injuries should be performed:",
+            "options": {
+                "A": "Without informing the patient",
+                "B": "With appropriate consent and according to clinical protocol",
+                "C": "Only when the perpetrator agrees",
+                "D": "By using a personal phone without safeguards"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-077",
+            "question": "Which information should be included when documenting an injury?",
+            "options": {
+                "A": "Exact location, size, colour, shape and pattern",
+                "B": "Only the patient's age",
+                "C": "The nurse's opinion about the perpetrator",
+                "D": "The patient's social status"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "IPVD-078",
+            "question": "Why is it important to document non-fatal strangulation symptoms carefully?",
+            "options": {
+                "A": "They are always visible to the naked eye",
+                "B": "They may indicate serious injury and future risk, even when external marks are limited",
+                "C": "They are unrelated to patient safety",
+                "D": "They are only relevant to psychological assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-079",
+            "question": "Which of the following is an appropriate multidisciplinary referral for an IPV survivor?",
+            "options": {
+                "A": "Social work and counselling services",
+                "B": "Crisis shelter and legal advocacy",
+                "C": "Psychiatric or psychological support where indicated",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "IPVD-080",
+            "question": "What is the most appropriate discharge planning approach for a patient experiencing IPV?",
+            "options": {
+                "A": "Discharge to any available location without discussion",
+                "B": "Establish a safety plan, assess risk and identify a safe destination and support services",
+                "C": "Require the patient to return to the partner",
+                "D": "Ignore the patient's concerns if injuries are treated"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-081",
+            "question": "Scenario: A 29-year-old woman attends a primary healthcare clinic with repeated bruises on her upper arms and chest. Her husband accompanies her and insists on answering every question. When the nurse asks to examine her alone, he becomes irritated and says that he must know everything discussed. What is the nurse's most appropriate action?",
+            "options": {
+                "A": "Continue the assessment with the husband present to avoid conflict",
+                "B": "Arrange a private interview using routine clinic policy and assess the woman's safety",
+                "C": "Accuse the husband of abuse in front of the patient",
+                "D": "Send the woman home without further assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-082",
+            "question": "Scenario: A 35-year-old woman reports that her partner has never hit her but controls her bank account, prevents her from working, checks her phone constantly and has stopped her from visiting her family. Which interpretation is most appropriate?",
+            "options": {
+                "A": "No abuse is occurring because there are no physical injuries",
+                "B": "She is experiencing coercive control involving economic, psychological and social isolation tactics",
+                "C": "This is normal relationship behaviour",
+                "D": "This is exclusively physical abuse"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-083",
+            "question": "Scenario: A 41-year-old patient presents with hoarseness, difficulty swallowing and neck tenderness. She tells the nurse privately that her partner recently compressed her neck during an argument. She did not lose consciousness and has no obvious external bruising. What should the nurse recognize?",
+            "options": {
+                "A": "The absence of bruising excludes serious injury",
+                "B": "Possible non-fatal strangulation requiring urgent medical assessment",
+                "C": "The symptoms are proof of anxiety only",
+                "D": "The patient can be discharged without further evaluation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-084",
+            "question": "Scenario: A 32-year-old woman discloses that her former partner has threatened to kill her if she leaves. She recently separated from him, and he has been following her to work. What should the nurse prioritize?",
+            "options": {
+                "A": "Tell her to meet him and resolve the disagreement",
+                "B": "Conduct an immediate safety and danger assessment and connect her with appropriate protective services",
+                "C": "Advise her to ignore the threats",
+                "D": "Tell her that separation always reduces danger"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-085",
+            "question": "Scenario: A patient tells the nurse, \"He says I am useless, that I cannot remember anything correctly, and that nobody will believe me.\" She has become withdrawn and doubts her own memory. Which form of psychological abuse is most clearly demonstrated?",
+            "options": {
+                "A": "Financial exploitation",
+                "B": "Gaslighting",
+                "C": "Physical restraint",
+                "D": "Accidental neglect"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-086",
+            "question": "Scenario: A 27-year-old woman reports that her partner repeatedly apologizes after assaulting her, buys gifts and promises never to hurt her again. After some time, the threats and assaults begin again. Which concept best explains this pattern?",
+            "options": {
+                "A": "Social-ecological model",
+                "B": "Three-phase cycle of violence",
+                "C": "Self-neglect",
+                "D": "Healthy conflict resolution"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-087",
+            "question": "Scenario: A survivor tells a nurse that she wants to leave her abusive partner but has no money, no job and nowhere to stay. Her partner controls all household finances. What is the most appropriate nursing response?",
+            "options": {
+                "A": "Tell her that she must leave immediately regardless of the consequences",
+                "B": "Explore her safety concerns and connect her with shelter, social work, legal and financial support",
+                "C": "Tell her to remain permanently because she is financially dependent",
+                "D": "Blame her for not finding employment earlier"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-088",
+            "question": "Scenario: A nurse is documenting a patient's account of an assault. The patient says, \"My boyfriend punched me twice in the face.\" The nurse observes a 2 cm by 3 cm purple bruise on the left cheek. Which entry is best?",
+            "options": {
+                "A": "\"Patient was assaulted by a violent boyfriend.\"",
+                "B": "\"Patient states, 'My boyfriend punched me twice in the face.' A 2 cm × 3 cm purple bruise is observed on the left cheek.\"",
+                "C": "\"Patient has a suspicious face injury.\"",
+                "D": "\"Patient claims that her boyfriend is abusive.\""
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-089",
+            "question": "Scenario: A woman experiencing IPV says she is not ready to report her partner to the police. She understands the available services and has decision-making capacity. There is no known legal requirement to make a report in her circumstances. What should the nurse do?",
+            "options": {
+                "A": "Force her to make a police report",
+                "B": "Respect her decision, explain available options and support safety planning",
+                "C": "Refuse to provide further care",
+                "D": "Contact the perpetrator to obtain his explanation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "IPVD-090",
+            "question": "Scenario: A nurse screens a woman using the HARK tool. The woman answers positively to questions about humiliation, fear and being forced into sexual activity. What is the most appropriate next step?",
+            "options": {
+                "A": "Conclude that the tool alone proves the perpetrator's guilt",
+                "B": "Conduct a supportive assessment, explore immediate safety and offer appropriate interventions and referrals",
+                "C": "Ignore the result because she has no bruises",
+                "D": "Ask the partner to confirm her answers"
+            },
+            "answer": "B"
+        }
+    ]
+}

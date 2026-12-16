@@ -304,7 +304,8 @@
                         {
                             "id": "bu-nsc-401",
                             "code": "BU-NSC 401",
-                            "title": "Violence, Abuse and Neglect"
+                            "title": "Violence, Abuse and Neglect",
+                            "bankFolder": "VAN"
                         },
                         {
                             "id": "bu-nsc-403",

@@ -1,0 +1,449 @@
+{
+    "course": "van",
+    "topic": "Mental Health Support and Referral Pathways in Care Homes and Institutions",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "MHSAR-001",
+            "question": "Mental health support in care homes and institutions primarily aims to:",
+            "options": {
+                "A": "Control residents' behaviour through punishment",
+                "B": "Promote psychological well-being, identify mental health problems and provide appropriate care",
+                "C": "Replace all medical services",
+                "D": "Prevent residents from expressing emotions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-002",
+            "question": "Which of the following is a common mental health concern among residents of care homes?",
+            "options": {
+                "A": "Depression",
+                "B": "Appendicitis",
+                "C": "Fracture",
+                "D": "Malaria only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-003",
+            "question": "Which factor may increase the risk of depression among institutionalised older adults?",
+            "options": {
+                "A": "Regular social interaction",
+                "B": "Loneliness and loss of independence",
+                "C": "Adequate emotional support",
+                "D": "Meaningful recreational activities"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-004",
+            "question": "Which of the following may indicate anxiety in a care-home resident?",
+            "options": {
+                "A": "Persistent excessive worry and restlessness",
+                "B": "Improved sleep and relaxation",
+                "C": "Increased social confidence",
+                "D": "Complete absence of fear"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-005",
+            "question": "Which condition is characterised by progressive deterioration in memory and other cognitive abilities that interferes with daily functioning?",
+            "options": {
+                "A": "Dementia",
+                "B": "Acute anxiety",
+                "C": "Normal ageing alone",
+                "D": "Panic attack"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-006",
+            "question": "Delirium is best described as:",
+            "options": {
+                "A": "A gradual and usually irreversible decline in memory",
+                "B": "An acute disturbance in attention and awareness, often associated with an underlying medical cause",
+                "C": "A permanent personality trait",
+                "D": "A normal part of ageing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-007",
+            "question": "Which feature best distinguishes delirium from dementia?",
+            "options": {
+                "A": "Delirium usually develops acutely and may fluctuate, while dementia generally develops gradually",
+                "B": "Dementia always develops within hours",
+                "C": "Delirium is always permanent",
+                "D": "Both conditions have identical patterns of onset"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-008",
+            "question": "A previously alert older resident suddenly becomes confused and inattentive. The nurse should suspect:",
+            "options": {
+                "A": "Normal ageing",
+                "B": "Possible delirium requiring prompt assessment",
+                "C": "Permanent dementia without further assessment",
+                "D": "A personality disorder"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-009",
+            "question": "Which of the following may cause delirium in an older institutionalised patient?",
+            "options": {
+                "A": "Infection or medication effects",
+                "B": "Good social support",
+                "C": "Adequate hydration",
+                "D": "Regular sleep"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-010",
+            "question": "Which mental health condition may occur after a resident experiences assault, neglect or other traumatic events?",
+            "options": {
+                "A": "PTSD",
+                "B": "Diabetes mellitus",
+                "C": "Osteoarthritis",
+                "D": "Cataract"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-011",
+            "question": "A resident hears voices that others cannot hear and develops fixed false beliefs. The nurse should assess for:",
+            "options": {
+                "A": "Psychotic symptoms",
+                "B": "Normal ageing",
+                "C": "Simple forgetfulness",
+                "D": "Physical disability only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-012",
+            "question": "Which of the following may indicate substance misuse in an institutional resident?",
+            "options": {
+                "A": "Repeated unexplained intoxication or withdrawal symptoms",
+                "B": "Consistent medication adherence",
+                "C": "Improved social functioning",
+                "D": "Regular participation in activities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-013",
+            "question": "Which is an important component of psychological support in care homes?",
+            "options": {
+                "A": "Social isolation",
+                "B": "Active listening and emotional support",
+                "C": "Threatening residents",
+                "D": "Discouraging communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-014",
+            "question": "Which activity may help reduce loneliness and social isolation among residents?",
+            "options": {
+                "A": "Group recreational activities",
+                "B": "Restricting visitors without reason",
+                "C": "Keeping residents in their rooms",
+                "D": "Discouraging peer interaction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-015",
+            "question": "Which intervention supports the mental health of residents with cognitive impairment?",
+            "options": {
+                "A": "Maintaining a familiar routine and supportive environment",
+                "B": "Frequently changing caregivers and routines",
+                "C": "Using threatening communication",
+                "D": "Preventing family contact"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-016",
+            "question": "Which type of professional may provide psychological assessment and psychotherapy?",
+            "options": {
+                "A": "Clinical psychologist",
+                "B": "Laboratory technician",
+                "C": "Pharmacist only",
+                "D": "Radiographer"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-017",
+            "question": "Which professional is primarily responsible for the medical diagnosis and treatment of psychiatric disorders?",
+            "options": {
+                "A": "Psychiatrist",
+                "B": "Social worker",
+                "C": "Occupational therapist",
+                "D": "Physiotherapist"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-018",
+            "question": "What is an important role of a social worker in mental health care?",
+            "options": {
+                "A": "Performing surgery",
+                "B": "Assessing social needs and connecting patients with support services",
+                "C": "Prescribing all psychiatric medications",
+                "D": "Conducting laboratory tests only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-019",
+            "question": "Which professional may help residents regain independence in daily activities through rehabilitation?",
+            "options": {
+                "A": "Occupational therapist",
+                "B": "Security officer",
+                "C": "Medical records officer",
+                "D": "Laboratory scientist"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-020",
+            "question": "Which intervention may help a resident with impaired mobility and reduced physical functioning?",
+            "options": {
+                "A": "Physiotherapy and rehabilitation",
+                "B": "Social isolation",
+                "C": "Punitive restraint",
+                "D": "Avoidance of movement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-021",
+            "question": "Which statement best describes a multidisciplinary mental health team?",
+            "options": {
+                "A": "A group of nurses only",
+                "B": "Professionals from different disciplines working together to provide coordinated care",
+                "C": "A group of patients making treatment decisions for everyone",
+                "D": "Healthcare workers who operate independently without communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-022",
+            "question": "What is the first step in a mental health referral pathway?",
+            "options": {
+                "A": "Discharge the patient immediately",
+                "B": "Identify the concern and conduct an initial assessment",
+                "C": "Refer every resident directly to a tertiary hospital",
+                "D": "Begin long-term psychotherapy without assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-023",
+            "question": "After identifying a mental health concern, the nurse should next determine:",
+            "options": {
+                "A": "The patient's financial status only",
+                "B": "The urgency and level of risk requiring intervention",
+                "C": "Whether the patient is popular",
+                "D": "Whether the patient wants to leave the institution"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-024",
+            "question": "Which situation requires emergency mental health assessment?",
+            "options": {
+                "A": "A resident requesting recreational activities",
+                "B": "A resident expressing an immediate intention to commit suicide with a plan",
+                "C": "A resident reporting occasional boredom",
+                "D": "A resident requesting a family visit"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-025",
+            "question": "Which patient requires urgent assessment for possible delirium?",
+            "options": {
+                "A": "A resident with stable long-term memory difficulties",
+                "B": "A resident with sudden confusion and reduced attention",
+                "C": "A resident who prefers quiet activities",
+                "D": "A resident with a longstanding physical disability"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-026",
+            "question": "Which healthcare facility level generally provides specialist psychiatric services in Nigeria?",
+            "options": {
+                "A": "Tertiary level",
+                "B": "Household level",
+                "C": "Community pharmacy only",
+                "D": "Primary school level"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-027",
+            "question": "What is the role of primary healthcare in mental health services?",
+            "options": {
+                "A": "Providing only highly specialised neurosurgery",
+                "B": "Early identification, basic assessment, appropriate treatment and referral",
+                "C": "Managing every severe psychiatric emergency independently",
+                "D": "Replacing specialist mental health services"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-028",
+            "question": "Which statement about mental health referral in Nigeria is most accurate?",
+            "options": {
+                "A": "All patients must go directly to a federal neuropsychiatric hospital",
+                "B": "Patients may enter care at different levels, with referral depending on clinical need and available services",
+                "C": "Only private hospitals can provide mental health care",
+                "D": "Primary healthcare facilities have no role in mental health"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-029",
+            "question": "Nigeria's National Mental Health Act was passed by the National Assembly in:",
+            "options": {
+                "A": "2003",
+                "B": "2013",
+                "C": "2021",
+                "D": "2025"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MHSAR-030",
+            "question": "Nigeria's National Mental Health Act was signed into law in:",
+            "options": {
+                "A": "2015",
+                "B": "2019",
+                "C": "2021",
+                "D": "2023"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MHSAR-031",
+            "question": "Which of the following is a key purpose of Nigeria's National Mental Health Act?",
+            "options": {
+                "A": "To criminalise all people with mental illness",
+                "B": "To protect the rights and dignity of people with mental health conditions and improve mental healthcare",
+                "C": "To abolish mental health services",
+                "D": "To prevent patients from receiving community care"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-032",
+            "question": "Which of the following Nigerian institutions provides specialist psychiatric services?",
+            "options": {
+                "A": "Federal Neuro-Psychiatric Hospital, Yaba",
+                "B": "NAFDAC headquarters",
+                "C": "JAMB headquarters",
+                "D": "Nigerian Ports Authority"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-033",
+            "question": "Which Nigerian agency is responsible for coordinating responses to human trafficking and supporting victims?",
+            "options": {
+                "A": "NAPTIP",
+                "B": "NUC",
+                "C": "FRSC",
+                "D": "WAEC"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-034",
+            "question": "In Lagos State, the Domestic and Sexual Violence Agency (DSVA) is associated with:",
+            "options": {
+                "A": "Coordinating responses and support for survivors of domestic and sexual violence",
+                "B": "Regulating pharmaceutical manufacturing",
+                "C": "Conducting university examinations",
+                "D": "Managing road traffic offences"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MHSAR-035",
+            "question": "Which of the following is an important nursing responsibility when referring a resident for mental health services?",
+            "options": {
+                "A": "Sending the resident without any clinical information",
+                "B": "Providing relevant assessment findings and ensuring continuity of care",
+                "C": "Withholding important risk information",
+                "D": "Allowing the resident to manage an emergency alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-036",
+            "question": "Why is follow-up important after a mental health referral?",
+            "options": {
+                "A": "It guarantees that symptoms cannot return",
+                "B": "It helps assess treatment response, identify ongoing needs and support continuity of care",
+                "C": "It replaces the initial assessment",
+                "D": "It removes the need for medication monitoring"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-037",
+            "question": "Which action is most appropriate when a resident expresses suicidal thoughts?",
+            "options": {
+                "A": "Leave the resident alone",
+                "B": "Ensure immediate safety, assess suicide risk and arrange urgent professional intervention",
+                "C": "Tell the resident to be more positive",
+                "D": "Wait for symptoms to disappear"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-038",
+            "question": "Which of the following is a major barrier to mental health referral in Nigeria?",
+            "options": {
+                "A": "Adequate specialist availability",
+                "B": "Stigma, limited services and financial constraints",
+                "C": "Strong community support",
+                "D": "Accessible mental health education"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-039",
+            "question": "Which intervention may improve mental health support in Nigerian care homes and institutions?",
+            "options": {
+                "A": "Restricting staff training",
+                "B": "Improving staff education, referral systems, funding and access to mental health services",
+                "C": "Avoiding collaboration with families",
+                "D": "Discouraging early identification"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MHSAR-040",
+            "question": "Which statement best describes the nurse's overall role in mental health support and referral pathways?",
+            "options": {
+                "A": "Identify concerns, assess risk, provide initial support, coordinate referrals, monitor progress and advocate for residents' rights",
+                "B": "Diagnose and treat every psychiatric disorder without referral",
+                "C": "Focus only on physical care",
+                "D": "Transfer responsibility entirely to the patient's family"
+            },
+            "answer": "A"
+        }
+    ]
+}

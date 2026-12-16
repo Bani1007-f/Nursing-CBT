@@ -1,0 +1,449 @@
+{
+    "course": "van",
+    "topic": "Violence Against Vulnerable Populations",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "VAVP-001",
+            "question": "Vulnerable populations are groups of people who:",
+            "options": {
+                "A": "Are naturally violent",
+                "B": "May face increased exposure to harm because of social, economic, physical or structural disadvantages",
+                "C": "Cannot experience psychological trauma",
+                "D": "Have equal access to all resources"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-002",
+            "question": "Which of the following may increase the risk of violence against people with disabilities?",
+            "options": {
+                "A": "Accessibility and inclusion",
+                "B": "Dependence on caregivers and social isolation",
+                "C": "Strong legal protection",
+                "D": "Independent living support"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-003",
+            "question": "A caregiver deliberately withholds food and medication from a person with a disability. This is an example of:",
+            "options": {
+                "A": "Appropriate care",
+                "B": "Neglect and abuse",
+                "C": "Healthy independence",
+                "D": "Rehabilitation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-004",
+            "question": "Which of the following is an example of financial abuse against a person with a disability?",
+            "options": {
+                "A": "Helping them manage their finances with consent",
+                "B": "Stealing or misusing their money without permission",
+                "C": "Providing financial education",
+                "D": "Supporting their employment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-005",
+            "question": "Which factor may make it difficult for a person with a disability to report abuse?",
+            "options": {
+                "A": "Accessible reporting systems",
+                "B": "Communication barriers and dependence on the perpetrator",
+                "C": "Adequate social support",
+                "D": "Independent access to transport"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-006",
+            "question": "Which approach is most appropriate when assessing a person with a communication disability who may have experienced abuse?",
+            "options": {
+                "A": "Speak only to the caregiver",
+                "B": "Use appropriate communication aids and address the person directly",
+                "C": "Assume they cannot provide information",
+                "D": "Avoid asking about safety"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-007",
+            "question": "The Discrimination Against Persons with Disabilities (Prohibition) Act in Nigeria was passed in:",
+            "options": {
+                "A": "2003",
+                "B": "2010",
+                "C": "2018",
+                "D": "2021"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "VAVP-008",
+            "question": "Nigeria's Disability Act was signed into law in:",
+            "options": {
+                "A": "2015",
+                "B": "2017",
+                "C": "2019",
+                "D": "2023"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "VAVP-009",
+            "question": "The primary aim of the Nigerian Disability Act is to:",
+            "options": {
+                "A": "Restrict the movement of people with disabilities",
+                "B": "Prohibit discrimination and promote inclusion and accessibility",
+                "C": "Replace all disability support services",
+                "D": "Require people with disabilities to live in institutions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-010",
+            "question": "Migrants are people who:",
+            "options": {
+                "A": "Have never left their birthplace",
+                "B": "Move from one place to another, within or across national borders",
+                "C": "Are necessarily refugees",
+                "D": "Are always victims of trafficking"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-011",
+            "question": "A refugee is generally a person who:",
+            "options": {
+                "A": "Travels abroad for tourism",
+                "B": "Has fled their country because of persecution, conflict or serious threats and requires international protection",
+                "C": "Moves temporarily for employment only",
+                "D": "Has been convicted of a crime"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-012",
+            "question": "Internally displaced persons (IDPs) are people who:",
+            "options": {
+                "A": "Have crossed an international border to seek protection",
+                "B": "Have been forced to leave their homes but remain within their own country",
+                "C": "Have permanently migrated for education",
+                "D": "Are always victims of human trafficking"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-013",
+            "question": "Which situation may increase the risk of violence against refugees and IDPs?",
+            "options": {
+                "A": "Secure housing and legal protection",
+                "B": "Displacement, insecurity, poverty and dependence on others",
+                "C": "Access to healthcare",
+                "D": "Community acceptance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-014",
+            "question": "Which of the following is a possible form of violence against displaced women and children?",
+            "options": {
+                "A": "Sexual exploitation",
+                "B": "Equal access to education",
+                "C": "Community participation",
+                "D": "Safe accommodation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VAVP-015",
+            "question": "Why may migrants and refugees hesitate to report abuse?",
+            "options": {
+                "A": "They always have access to legal support",
+                "B": "Fear of deportation, discrimination, language barriers or authorities",
+                "C": "They cannot experience violence",
+                "D": "Reporting is always anonymous"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-016",
+            "question": "Which nursing approach is most appropriate when caring for a migrant who has experienced violence?",
+            "options": {
+                "A": "Make assumptions based on nationality",
+                "B": "Provide culturally sensitive, nonjudgmental care and use interpretation support when needed",
+                "C": "Refuse care until immigration status is confirmed",
+                "D": "Ask unrelated questions about their legal status"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-017",
+            "question": "Human trafficking is best defined as:",
+            "options": {
+                "A": "Any voluntary movement between countries",
+                "B": "Recruitment, transportation, transfer, harbouring or receipt of persons through specified exploitative means for exploitation",
+                "C": "The legal employment of migrant workers",
+                "D": "The movement of people for tourism"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-018",
+            "question": "Which of the following may be an exploitative purpose of human trafficking?",
+            "options": {
+                "A": "Access to education",
+                "B": "Forced labour or sexual exploitation",
+                "C": "Voluntary travel",
+                "D": "Family reunification"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-019",
+            "question": "Which statement best distinguishes human trafficking from human smuggling?",
+            "options": {
+                "A": "Trafficking always involves crossing an international border",
+                "B": "Smuggling necessarily involves forced labour",
+                "C": "Trafficking involves exploitation, while smuggling primarily involves facilitating unlawful border crossing",
+                "D": "Both terms have exactly the same meaning"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "VAVP-020",
+            "question": "Which of the following is true about human trafficking?",
+            "options": {
+                "A": "It must always involve international movement",
+                "B": "It can occur within a person's own country",
+                "C": "It only affects adults",
+                "D": "It only involves sexual exploitation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-021",
+            "question": "Which Nigerian agency is responsible for coordinating efforts against human trafficking?",
+            "options": {
+                "A": "NAPTIP",
+                "B": "NAFDAC",
+                "C": "FRSC",
+                "D": "NECO"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "VAVP-022",
+            "question": "A person is recruited with false promises of employment and later forced to work without freedom to leave. This suggests:",
+            "options": {
+                "A": "Voluntary employment",
+                "B": "Human trafficking",
+                "C": "Legal migration",
+                "D": "Ordinary workplace disagreement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-023",
+            "question": "Which of the following may indicate possible human trafficking during a healthcare assessment?",
+            "options": {
+                "A": "The patient freely answers questions and controls their documents",
+                "B": "Another person controls the patient's movements and answers all questions for them",
+                "C": "The patient has access to private communication",
+                "D": "The patient understands their employment conditions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-024",
+            "question": "When a nurse suspects human trafficking, the most appropriate action is to:",
+            "options": {
+                "A": "Confront the suspected trafficker in front of the patient",
+                "B": "Prioritise safety, conduct sensitive assessment and follow appropriate referral procedures",
+                "C": "Immediately discharge the patient",
+                "D": "Publicly identify the patient as a trafficking victim"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-025",
+            "question": "Which group may be particularly vulnerable to exploitation during migration?",
+            "options": {
+                "A": "People with secure housing and stable employment",
+                "B": "Unaccompanied children and people with limited social support",
+                "C": "People with strong legal protection",
+                "D": "Individuals with reliable access to healthcare"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-026",
+            "question": "LGBTQ+ refers broadly to:",
+            "options": {
+                "A": "A group defined only by nationality",
+                "B": "Lesbian, gay, bisexual, transgender, queer/questioning and related identities",
+                "C": "People with physical disabilities only",
+                "D": "People who have migrated internationally"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-027",
+            "question": "Which factor may increase the risk of violence against LGBTQ+ individuals?",
+            "options": {
+                "A": "Social acceptance",
+                "B": "Discrimination, stigma and prejudice",
+                "C": "Equal protection under the law",
+                "D": "Inclusive healthcare"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-028",
+            "question": "Minority stress refers to:",
+            "options": {
+                "A": "Stress experienced by every person equally",
+                "B": "Additional stress experienced by people from stigmatised minority groups due to prejudice and discrimination",
+                "C": "Stress caused only by physical illness",
+                "D": "Normal developmental stress in childhood"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-029",
+            "question": "Which of the following is an example of violence based on sexual orientation or gender identity?",
+            "options": {
+                "A": "Providing equal healthcare",
+                "B": "Harassment or physical assault because of a person's identity",
+                "C": "Offering confidential counselling",
+                "D": "Protecting someone from discrimination"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-030",
+            "question": "Which Nigerian law was enacted in 2013 and concerns same-sex marriage and related activities?",
+            "options": {
+                "A": "Child Rights Act",
+                "B": "Same Sex Marriage (Prohibition) Act",
+                "C": "Disability Act",
+                "D": "VAPP Act"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-031",
+            "question": "Which nursing approach is appropriate when caring for an LGBTQ+ patient?",
+            "options": {
+                "A": "Make assumptions about their behaviour",
+                "B": "Use respectful language, protect confidentiality and provide nonjudgmental care",
+                "C": "Refuse treatment based on identity",
+                "D": "Discuss their identity with other patients"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-032",
+            "question": "Why is confidentiality particularly important for patients who may face identity-based discrimination?",
+            "options": {
+                "A": "It prevents all forms of violence",
+                "B": "Unauthorised disclosure may expose them to stigma, discrimination or harm",
+                "C": "It removes the need for documentation",
+                "D": "It means healthcare workers cannot make referrals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-033",
+            "question": "A patient fears seeking healthcare because of previous discrimination related to their identity. This is an example of:",
+            "options": {
+                "A": "A protective factor",
+                "B": "A healthcare access barrier",
+                "C": "Improved social support",
+                "D": "A normal referral process"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-034",
+            "question": "Which of the following is an example of intersectional vulnerability?",
+            "options": {
+                "A": "A person experiences only one form of disadvantage",
+                "B": "A migrant woman with a disability experiences overlapping discrimination and barriers",
+                "C": "A person has access to multiple support services",
+                "D": "A person experiences no social disadvantage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-035",
+            "question": "Which action best supports a person with a disability who reports caregiver abuse?",
+            "options": {
+                "A": "Automatically return the person to the caregiver",
+                "B": "Assess immediate safety, listen respectfully and arrange appropriate protection and support",
+                "C": "Ignore the report unless there is a fracture",
+                "D": "Publicly confront the caregiver"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-036",
+            "question": "A refugee reports sexual violence but fears that reporting will affect their immigration status. The nurse should:",
+            "options": {
+                "A": "Dismiss the concern",
+                "B": "Provide confidential, sensitive care and explain available support and reporting options",
+                "C": "Promise that no information will ever be shared under any circumstances",
+                "D": "Contact immigration authorities before assessing the patient"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-037",
+            "question": "Which intervention can help reduce violence against vulnerable populations?",
+            "options": {
+                "A": "Increasing social exclusion",
+                "B": "Improving accessibility, legal protection, education and community support",
+                "C": "Discouraging reporting",
+                "D": "Limiting healthcare access"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-038",
+            "question": "Which of the following is an important principle when supporting survivors from culturally diverse backgrounds?",
+            "options": {
+                "A": "Assuming everyone from a culture shares identical beliefs",
+                "B": "Respecting individual preferences and avoiding stereotypes",
+                "C": "Forcing cultural practices on patients",
+                "D": "Ignoring language differences"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-039",
+            "question": "Which factor may increase an older migrant's vulnerability to abuse?",
+            "options": {
+                "A": "Strong social support",
+                "B": "Language barriers, isolation and dependence on caregivers",
+                "C": "Access to legal services",
+                "D": "Financial independence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "VAVP-040",
+            "question": "The overall responsibility of nurses when caring for vulnerable populations includes:",
+            "options": {
+                "A": "Judging patients according to social identity",
+                "B": "Identifying risks, protecting dignity, providing care and facilitating appropriate referrals",
+                "C": "Avoiding patients with complex social needs",
+                "D": "Reporting every patient publicly"
+            },
+            "answer": "B"
+        }
+    ]
+}

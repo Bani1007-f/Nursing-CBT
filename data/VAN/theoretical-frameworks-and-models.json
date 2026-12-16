@@ -1,0 +1,449 @@
+{
+    "course": "van",
+    "topic": "Theoretical Frameworks and Models",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "TFAM-001",
+            "question": "The ecological model of violence explains violence as the result of interactions between:",
+            "options": {
+                "A": "Biological factors only",
+                "B": "Individual, relationship, community and societal factors",
+                "C": "Economic factors only",
+                "D": "Individual personality and genetics only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-002",
+            "question": "How many major levels are commonly identified in the ecological model of violence?",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Five"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TFAM-003",
+            "question": "Which level of the ecological model focuses on personal characteristics such as age, education, substance use and previous experiences?",
+            "options": {
+                "A": "Individual level",
+                "B": "Relationship level",
+                "C": "Community level",
+                "D": "Societal level"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TFAM-004",
+            "question": "A person's history of childhood abuse and poor impulse control are examples of factors at which ecological level?",
+            "options": {
+                "A": "Societal",
+                "B": "Community",
+                "C": "Relationship",
+                "D": "Individual"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "TFAM-005",
+            "question": "Which level examines how relationships with family members, intimate partners and peers influence violence?",
+            "options": {
+                "A": "Individual",
+                "B": "Relationship",
+                "C": "Community",
+                "D": "Societal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-006",
+            "question": "A child witnesses repeated violence between their parents at home. Which ecological level is most directly involved?",
+            "options": {
+                "A": "Individual",
+                "B": "Relationship",
+                "C": "Societal",
+                "D": "Global"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-007",
+            "question": "Poverty, unemployment, neighbourhood crime and poor access to community services are examples of factors at the:",
+            "options": {
+                "A": "Individual level",
+                "B": "Relationship level",
+                "C": "Community level",
+                "D": "Biological level"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TFAM-008",
+            "question": "Gender inequality, harmful cultural norms and laws that tolerate discrimination are examples of:",
+            "options": {
+                "A": "Individual factors",
+                "B": "Relationship factors",
+                "C": "Community factors",
+                "D": "Societal factors"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "TFAM-009",
+            "question": "Which is the main purpose of the ecological model in understanding violence?",
+            "options": {
+                "A": "To identify one cause of every violent incident",
+                "B": "To explain how different levels of influence interact to increase or reduce violence",
+                "C": "To prove that violence is always inherited",
+                "D": "To classify psychiatric disorders"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-010",
+            "question": "A nurse using the ecological model to prevent domestic violence should:",
+            "options": {
+                "A": "Focus only on the victim's personality",
+                "B": "Consider individual, family, community and wider societal influences",
+                "C": "Ignore cultural and economic conditions",
+                "D": "Focus only on medication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-011",
+            "question": "Which intervention best addresses violence at the individual level?",
+            "options": {
+                "A": "National legislation against discrimination",
+                "B": "Community policing",
+                "C": "Anger-management and coping-skills training",
+                "D": "Family mediation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TFAM-012",
+            "question": "Which intervention primarily targets the relationship level?",
+            "options": {
+                "A": "Improving national employment policies",
+                "B": "Family counselling and healthy relationship education",
+                "C": "Increasing neighbourhood street lighting",
+                "D": "Changing national laws"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-013",
+            "question": "Which of the following is a community-level violence-prevention strategy?",
+            "options": {
+                "A": "Individual psychotherapy",
+                "B": "Improving neighbourhood safety and access to support services",
+                "C": "Prescribing antipsychotic medication",
+                "D": "Teaching one person relaxation techniques"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-014",
+            "question": "Which is an example of a societal-level intervention?",
+            "options": {
+                "A": "Teaching an individual emotional regulation",
+                "B": "Improving communication between spouses",
+                "C": "Establishing laws that protect people from abuse",
+                "D": "Providing one patient with counselling"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TFAM-015",
+            "question": "The cycle of abuse is commonly associated with the work of:",
+            "options": {
+                "A": "Sigmund Freud",
+                "B": "Lenore Walker",
+                "C": "Jean Piaget",
+                "D": "Erik Erikson"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-016",
+            "question": "Lenore Walker's cycle of abuse model was introduced in:",
+            "options": {
+                "A": "1948",
+                "B": "1965",
+                "C": "1979",
+                "D": "2002"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TFAM-017",
+            "question": "How many commonly described stages are in the traditional cycle of abuse?",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Five"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-018",
+            "question": "Which stage of the cycle of abuse involves increasing tension, irritability and conflict?",
+            "options": {
+                "A": "Honeymoon stage",
+                "B": "Tension-building stage",
+                "C": "Acute incident stage",
+                "D": "Recovery stage"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-019",
+            "question": "During the tension-building stage, the abusive partner may:",
+            "options": {
+                "A": "Become increasingly critical, controlling or hostile",
+                "B": "Show no signs of conflict",
+                "C": "Permanently end the relationship",
+                "D": "Accept responsibility and seek treatment immediately"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TFAM-020",
+            "question": "Which stage involves an actual episode of physical, sexual or severe psychological abuse?",
+            "options": {
+                "A": "Tension-building",
+                "B": "Reconciliation",
+                "C": "Acute abusive incident",
+                "D": "Honeymoon"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TFAM-021",
+            "question": "After an abusive incident, the perpetrator apologises, promises to change and expresses regret. This is most consistent with:",
+            "options": {
+                "A": "Acute violence",
+                "B": "Tension-building",
+                "C": "Reconciliation or honeymoon",
+                "D": "Permanent separation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TFAM-022",
+            "question": "Why can the honeymoon stage make it difficult for a victim to leave an abusive relationship?",
+            "options": {
+                "A": "The abuse has permanently stopped",
+                "B": "The victim may develop hope that the perpetrator has genuinely changed",
+                "C": "The victim becomes legally responsible for the abuse",
+                "D": "The perpetrator loses all control"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-023",
+            "question": "What may happen to the cycle of abuse over time if the abusive behaviour continues?",
+            "options": {
+                "A": "The abuse always becomes less severe",
+                "B": "The cycle automatically ends",
+                "C": "The periods of reconciliation may shorten or disappear while abuse may become more severe",
+                "D": "The victim always becomes the perpetrator"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TFAM-024",
+            "question": "Which statement about the cycle of abuse is correct?",
+            "options": {
+                "A": "Every abusive relationship follows the same pattern",
+                "B": "The cycle explains one possible pattern, but not all abusive relationships follow it",
+                "C": "Abuse only occurs during the acute incident stage",
+                "D": "The honeymoon stage proves that abuse was accidental"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-025",
+            "question": "The power and control model is primarily used to explain:",
+            "options": {
+                "A": "How diseases spread within communities",
+                "B": "How an abusive person maintains dominance over another person",
+                "C": "How children develop language",
+                "D": "How psychiatric medications work"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-026",
+            "question": "Which of the following is an example of coercive control?",
+            "options": {
+                "A": "Encouraging a partner to make independent decisions",
+                "B": "Monitoring a partner's movements and restricting their contacts",
+                "C": "Supporting a partner's education",
+                "D": "Sharing household responsibilities fairly"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-027",
+            "question": "An abusive partner prevents someone from seeing friends and relatives. This is an example of:",
+            "options": {
+                "A": "Social isolation",
+                "B": "Positive reinforcement",
+                "C": "Healthy boundary-setting",
+                "D": "Conflict resolution"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TFAM-028",
+            "question": "Preventing a partner from accessing money or employment is an example of:",
+            "options": {
+                "A": "Emotional support",
+                "B": "Economic control",
+                "C": "Mutual decision-making",
+                "D": "Community participation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-029",
+            "question": "Gaslighting refers to a pattern of behaviour in which an individual:",
+            "options": {
+                "A": "Provides false reassurance during emergencies",
+                "B": "Manipulates another person into doubting their memory, perception or judgement",
+                "C": "Encourages independent thinking",
+                "D": "Uses physical force only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-030",
+            "question": "Which statement best describes intimidation as a power-and-control tactic?",
+            "options": {
+                "A": "Supporting someone to make decisions",
+                "B": "Using threats, aggressive gestures or frightening behaviour to create fear",
+                "C": "Allowing someone to maintain friendships",
+                "D": "Encouraging open communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-031",
+            "question": "Which of the following is an example of using children as a means of control in an abusive relationship?",
+            "options": {
+                "A": "Encouraging healthy co-parenting",
+                "B": "Threatening to take the children away to frighten or control a partner",
+                "C": "Supporting children's education",
+                "D": "Ensuring children receive healthcare"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-032",
+            "question": "The trauma-informed care framework recognises that:",
+            "options": {
+                "A": "Only people with diagnosed PTSD experience trauma",
+                "B": "Past trauma can influence a person's behaviour, health and response to care",
+                "C": "Trauma is always visible during assessment",
+                "D": "All trauma survivors respond in the same way"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-033",
+            "question": "Which is a central principle of trauma-informed care?",
+            "options": {
+                "A": "Punishment",
+                "B": "Retraumatization",
+                "C": "Safety",
+                "D": "Forced disclosure"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TFAM-034",
+            "question": "Which of the following is one of the commonly recognised principles of trauma-informed care?",
+            "options": {
+                "A": "Secrecy and isolation",
+                "B": "Trustworthiness and transparency",
+                "C": "Blaming the victim",
+                "D": "Removing patient choice"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-035",
+            "question": "A nurse explains every procedure before touching a patient who has experienced sexual violence. Which principle is being demonstrated?",
+            "options": {
+                "A": "Empowerment and choice",
+                "B": "Punishment",
+                "C": "Social isolation",
+                "D": "Coercive control"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TFAM-036",
+            "question": "Which action best demonstrates collaboration in trauma-informed care?",
+            "options": {
+                "A": "Making all decisions without consulting the patient",
+                "B": "Working with the patient when planning their care",
+                "C": "Forcing the patient to recount traumatic events",
+                "D": "Ignoring the patient's preferences"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-037",
+            "question": "A patient refuses to discuss a traumatic experience. What is the most appropriate nursing response?",
+            "options": {
+                "A": "Force the patient to explain what happened",
+                "B": "Tell the patient that recovery requires disclosure",
+                "C": "Respect the patient's choice and offer support without pressure",
+                "D": "End the therapeutic relationship"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TFAM-038",
+            "question": "Which nursing action may cause retraumatization?",
+            "options": {
+                "A": "Asking permission before procedures",
+                "B": "Providing choices during care",
+                "C": "Using threatening language and forcing unnecessary disclosure",
+                "D": "Explaining confidentiality limits"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TFAM-039",
+            "question": "Why is patient empowerment important in trauma-informed care?",
+            "options": {
+                "A": "It increases the patient's dependence on healthcare workers",
+                "B": "It helps restore control, choice and confidence after traumatic experiences",
+                "C": "It removes the need for professional care",
+                "D": "It ensures the patient never experiences distress again"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TFAM-040",
+            "question": "A survivor becomes distressed when a healthcare worker approaches unexpectedly. Which response is most appropriate?",
+            "options": {
+                "A": "Continue the procedure without explanation",
+                "B": "Maintain a calm approach, explain actions and ask permission where possible",
+                "C": "Tell the patient they are overreacting",
+                "D": "Restrain the patient immediately"
+            },
+            "answer": "B"
+        }
+    ]
+}
