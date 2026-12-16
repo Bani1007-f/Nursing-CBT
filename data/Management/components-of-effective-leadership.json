@@ -1,0 +1,449 @@
+{
+    "course": "management",
+    "topic": "Components of Effective Leadership",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "COEL-001",
+            "question": "The DAC framework describes three major outcomes of effective leadership. They are:",
+            "options": {
+                "A": "Discipline, Authority and Control",
+                "B": "Direction, Alignment and Commitment",
+                "C": "Delegation, Assessment and Coordination",
+                "D": "Development, Accountability and Communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COEL-002",
+            "question": "In the DAC framework, Direction refers to:",
+            "options": {
+                "A": "Giving every employee the same task",
+                "B": "Ensuring that workers receive equal salaries",
+                "C": "Widespread agreement on collective goals and strategic priorities",
+                "D": "Allowing employees to work without goals"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COEL-003",
+            "question": "A hospital's nursing, pharmacy and laboratory departments coordinate their activities to achieve a shared patient-care objective. Which DAC outcome is demonstrated?",
+            "options": {
+                "A": "Alignment",
+                "B": "Direction",
+                "C": "Commitment",
+                "D": "Self-awareness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COEL-004",
+            "question": "Staff members accept mutual responsibility and remain dedicated to achieving the organisation's goals. This represents:",
+            "options": {
+                "A": "Alignment",
+                "B": "Direction",
+                "C": "Strategic planning",
+                "D": "Commitment"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COEL-005",
+            "question": "A leader explains the organisation's long-term goals clearly and connects each worker's duties to the overall mission. Which component is demonstrated?",
+            "options": {
+                "A": "Emotional intelligence",
+                "B": "Strategic vision and direction",
+                "C": "Smart delegation",
+                "D": "Accountability alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COEL-006",
+            "question": "A manager anticipates changes in healthcare needs and prepares the organisation before those changes occur. This demonstrates:",
+            "options": {
+                "A": "Reactive management",
+                "B": "Poor alignment",
+                "C": "Proactive strategy",
+                "D": "Excessive delegation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COEL-007",
+            "question": "A leader understands personal weaknesses, strengths and emotional triggers. Which aspect of emotional intelligence is this?",
+            "options": {
+                "A": "Self-awareness",
+                "B": "Social empathy",
+                "C": "Relationship management",
+                "D": "Self-regulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COEL-008",
+            "question": "During a stressful emergency, a nurse manager remains calm and maintains professional behaviour instead of reacting angrily. This demonstrates:",
+            "options": {
+                "A": "Social empathy",
+                "B": "Relationship management",
+                "C": "Self-awareness",
+                "D": "Self-regulation"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COEL-009",
+            "question": "A ward manager recognises that a staff member is distressed and considers the person's feelings before responding. Which emotional intelligence component is demonstrated?",
+            "options": {
+                "A": "Self-regulation",
+                "B": "Social empathy",
+                "C": "Goal clarity",
+                "D": "Strategic vision"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COEL-010",
+            "question": "A leader resolves disagreements between two departments and builds trust among their members. This demonstrates:",
+            "options": {
+                "A": "Self-awareness",
+                "B": "Proactive strategy",
+                "C": "Relationship management",
+                "D": "Smart delegation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COEL-011",
+            "question": "A supervisor listens carefully to staff members before giving instructions or making a decision. Which communication practice is being used?",
+            "options": {
+                "A": "Active listening",
+                "B": "Message avoidance",
+                "C": "Aggressive communication",
+                "D": "One-way communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COEL-012",
+            "question": "A manager regularly provides constructive feedback and allows employees to discuss their performance. This demonstrates:",
+            "options": {
+                "A": "Centralised authority",
+                "B": "Poor communication",
+                "C": "Punitive supervision",
+                "D": "A feedback loop"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COEL-013",
+            "question": "A leader explains duties, standards and organisational constraints clearly so that staff members understand what is expected. This demonstrates:",
+            "options": {
+                "A": "Excessive control",
+                "B": "Transparency",
+                "C": "Avoidance of responsibility",
+                "D": "Laissez-faire leadership"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COEL-014",
+            "question": "A manager accepts responsibility when a team makes a mistake instead of blaming junior employees. Which component is demonstrated?",
+            "options": {
+                "A": "Strategic vision",
+                "B": "Social empathy only",
+                "C": "Owning results and accountability",
+                "D": "Minimal supervision"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COEL-015",
+            "question": "A leader maintains honesty and fairness when making difficult decisions during a crisis. This demonstrates:",
+            "options": {
+                "A": "Ethical integrity",
+                "B": "Laissez-faire leadership",
+                "C": "Informal authority",
+                "D": "Audience engagement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COEL-016",
+            "question": "A supervisor gives a competent nurse responsibility for organising a health programme and allows the nurse to make appropriate decisions. This demonstrates:",
+            "options": {
+                "A": "Micromanagement",
+                "B": "Aggressiveness",
+                "C": "Punitive control",
+                "D": "Smart delegation"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COEL-017",
+            "question": "A manager encourages staff to ask questions, report errors and suggest improvements without fear of punishment. Which component is demonstrated?",
+            "options": {
+                "A": "Autocratic control",
+                "B": "Psychological safety",
+                "C": "Transactional leadership",
+                "D": "Bureaucratic rigidity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COEL-018",
+            "question": "A leader spends time training junior staff, developing their skills and preparing them for future responsibilities. This demonstrates:",
+            "options": {
+                "A": "Strategic avoidance",
+                "B": "Centralised authority",
+                "C": "Mentorship and growth",
+                "D": "Laissez-faire leadership"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COEL-019",
+            "question": "A ward manager asks nurses to contribute ideas before deciding how to reorganise the duty roster. Which leadership style is this?",
+            "options": {
+                "A": "Democratic",
+                "B": "Autocratic",
+                "C": "Bureaucratic",
+                "D": "Transactional"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COEL-020",
+            "question": "During a sudden emergency, a leader gives direct instructions and makes decisions without consulting the team because immediate action is required. Which style is being used?",
+            "options": {
+                "A": "Servant",
+                "B": "Democratic",
+                "C": "Laissez-faire",
+                "D": "Autocratic"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COEL-021",
+            "question": "A hospital director encourages staff to embrace a new patient-care vision, inspires innovation and motivates personal development. Which leadership style is demonstrated?",
+            "options": {
+                "A": "Transactional",
+                "B": "Transformational",
+                "C": "Bureaucratic",
+                "D": "Laissez-faire"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COEL-022",
+            "question": "A supervisor tells employees that meeting monthly targets will earn rewards, while failure to meet agreed standards will attract penalties. This is:",
+            "options": {
+                "A": "Servant leadership",
+                "B": "Coaching leadership",
+                "C": "Transactional leadership",
+                "D": "Transformational leadership"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COEL-023",
+            "question": "A nurse manager prioritises staff welfare, supports their needs and helps them grow before focusing on personal recognition. Which style is demonstrated?",
+            "options": {
+                "A": "Autocratic",
+                "B": "Bureaucratic",
+                "C": "Transactional",
+                "D": "Servant"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COEL-024",
+            "question": "A laboratory manager allows highly experienced specialists to organise their work independently with minimal supervision. Which leadership style is this?",
+            "options": {
+                "A": "Laissez-faire",
+                "B": "Autocratic",
+                "C": "Bureaucratic",
+                "D": "Coaching"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COEL-025",
+            "question": "A nursing manager insists that all staff follow approved procedures, reporting lines and documented safety protocols. Which style is demonstrated?",
+            "options": {
+                "A": "Democratic",
+                "B": "Bureaucratic",
+                "C": "Servant",
+                "D": "Transformational"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COEL-026",
+            "question": "A senior nurse meets individually with a junior nurse, identifies areas for improvement and provides continuous guidance to build competence. This is:",
+            "options": {
+                "A": "Transactional leadership",
+                "B": "Autocratic leadership",
+                "C": "Coaching leadership",
+                "D": "Laissez-faire leadership"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COEL-027",
+            "question": "A team leader asks staff for suggestions about a new patient handover system, discusses the suggestions and makes a shared decision. Which style is this?",
+            "options": {
+                "A": "Democratic",
+                "B": "Autocratic",
+                "C": "Bureaucratic",
+                "D": "Transactional"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COEL-028",
+            "question": "A manager makes every decision alone, expects immediate obedience and does not permit staff input. Which style is demonstrated?",
+            "options": {
+                "A": "Servant",
+                "B": "Coaching",
+                "C": "Democratic",
+                "D": "Autocratic"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COEL-029",
+            "question": "A hospital leader introduces a new vision for improving care, motivates staff to challenge outdated practices and encourages innovation. Which style best describes this leader?",
+            "options": {
+                "A": "Bureaucratic",
+                "B": "Transformational",
+                "C": "Transactional",
+                "D": "Laissez-faire"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COEL-030",
+            "question": "A ward supervisor rewards nurses who complete documentation accurately and applies agreed consequences when standards are repeatedly ignored. Which style is being used?",
+            "options": {
+                "A": "Transformational",
+                "B": "Servant",
+                "C": "Transactional",
+                "D": "Democratic"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COEL-031",
+            "question": "A manager regularly asks staff what support they need, removes obstacles affecting their work and prioritises their professional well-being. Which style is demonstrated?",
+            "options": {
+                "A": "Servant",
+                "B": "Autocratic",
+                "C": "Bureaucratic",
+                "D": "Transactional"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COEL-032",
+            "question": "A research team consists of experienced specialists who understand their tasks. The leader gives them freedom to determine how to complete the project. Which style is most evident?",
+            "options": {
+                "A": "Autocratic",
+                "B": "Coaching",
+                "C": "Bureaucratic",
+                "D": "Laissez-faire"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COEL-033",
+            "question": "A nurse manager refuses to allow staff to bypass approved medication-administration procedures, even when they feel the rules are inconvenient. Which leadership style is most evident?",
+            "options": {
+                "A": "Democratic",
+                "B": "Bureaucratic",
+                "C": "Servant",
+                "D": "Laissez-faire"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COEL-034",
+            "question": "A supervisor identifies a nurse's weakness in communication, gives individual feedback and creates a plan to improve that skill. Which style is being applied?",
+            "options": {
+                "A": "Autocratic",
+                "B": "Transactional",
+                "C": "Coaching",
+                "D": "Laissez-faire"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COEL-035",
+            "question": "A newly employed nurse has little experience with a procedure. The leader provides clear instructions and closely directs the nurse's work, with little supportive behaviour. Which situational leadership style is appropriate?",
+            "options": {
+                "A": "S1 Directing",
+                "B": "S2 Coaching",
+                "C": "S3 Supporting",
+                "D": "S4 Delegating"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COEL-036",
+            "question": "A nurse is developing competence but still needs instructions and encouragement. The leader provides high direction and high support. Which style is this?",
+            "options": {
+                "A": "S1 Directing",
+                "B": "S3 Supporting",
+                "C": "S4 Delegating",
+                "D": "S2 Coaching"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COEL-037",
+            "question": "An experienced nurse can perform a task but lacks confidence. The manager provides encouragement and shared decision-making, with less instruction. Which style is appropriate?",
+            "options": {
+                "A": "S1 Directing",
+                "B": "S3 Supporting",
+                "C": "S2 Coaching",
+                "D": "S4 Delegating"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COEL-038",
+            "question": "A highly competent and confident nurse is assigned a familiar responsibility. The manager gives the nurse autonomy with minimal direction and support. Which style is this?",
+            "options": {
+                "A": "S2 Coaching",
+                "B": "S1 Directing",
+                "C": "S4 Delegating",
+                "D": "S3 Supporting"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COEL-039",
+            "question": "Which statement best describes the difference between management and leadership in the lecture notes?",
+            "options": {
+                "A": "Management focuses on order and stability, while leadership focuses on change and movement.",
+                "B": "Management is only about motivation, while leadership is only about budgeting.",
+                "C": "Management and leadership have exactly the same purpose.",
+                "D": "Leadership focuses only on controlling resources."
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COEL-040",
+            "question": "A leader sets a clear vision, aligns staff around shared goals, communicates openly, accepts responsibility and develops team members. Which conclusion is most appropriate?",
+            "options": {
+                "A": "The leader is only using transactional leadership.",
+                "B": "The leader is avoiding management responsibilities.",
+                "C": "The leader is relying only on formal authority.",
+                "D": "The leader is combining important components of effective leadership."
+            },
+            "answer": "D"
+        }
+    ]
+}

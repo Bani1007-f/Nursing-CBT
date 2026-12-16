@@ -1,0 +1,1714 @@
+{
+    "course": "mh-2",
+    "topic": "Psycopharmacology",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "PSYC-001",
+            "question": "What is psychopharmacology?",
+            "options": {
+                "A": "Study of surgical treatment of mental illness",
+                "B": "Study of how drugs affect mood, behaviour, cognition and mental processes",
+                "C": "Study of infectious diseases",
+                "D": "Study of physical exercise"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-002",
+            "question": "Which is the major purpose of psychotropic medications?",
+            "options": {
+                "A": "To control or manage symptoms of mental disorders",
+                "B": "To replace all forms of nursing care",
+                "C": "To cure every mental illness permanently",
+                "D": "To prevent all physical illnesses"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-003",
+            "question": "Which of the following is an example of a psychotropic medication?",
+            "options": {
+                "A": "Amoxicillin",
+                "B": "Paracetamol",
+                "C": "Haloperidol",
+                "D": "Oral rehydration solution"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PSYC-004",
+            "question": "Which condition may require treatment with psychotropic medication?",
+            "options": {
+                "A": "Schizophrenia",
+                "B": "Malaria",
+                "C": "Fracture",
+                "D": "Appendicitis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-005",
+            "question": "Which healthcare professional is responsible for monitoring a patient's response to prescribed psychotropic medication as part of nursing care?",
+            "options": {
+                "A": "Nurse",
+                "B": "Radiographer",
+                "C": "Laboratory scientist only",
+                "D": "Physiotherapist only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-006",
+            "question": "A patient with depression is prescribed an antidepressant. What is the main aim of the medication?",
+            "options": {
+                "A": "To increase blood glucose",
+                "B": "To improve depressive symptoms",
+                "C": "To treat bacterial infection",
+                "D": "To increase body temperature"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-007",
+            "question": "Which of the following is a major consideration before administering a psychotropic drug?",
+            "options": {
+                "A": "Patient's favourite colour",
+                "B": "Medication history and possible allergies",
+                "C": "Patient's handwriting",
+                "D": "Patient's occupation only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-008",
+            "question": "Why should a nurse monitor a patient receiving psychotropic medication?",
+            "options": {
+                "A": "To identify therapeutic response and adverse effects",
+                "B": "To ensure the patient sleeps throughout the day",
+                "C": "To stop the medication once symptoms improve",
+                "D": "To avoid communicating with the patient"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-009",
+            "question": "Which statement about psychotropic medications is correct?",
+            "options": {
+                "A": "They have no adverse effects",
+                "B": "They should be taken only when a patient feels like it",
+                "C": "They can affect brain chemicals and nervous system activity",
+                "D": "They are used only for physical injuries"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PSYC-010",
+            "question": "A patient stops taking an antipsychotic because the hallucinations have disappeared. What is the major concern?",
+            "options": {
+                "A": "Immediate improvement in immunity",
+                "B": "Return of psychotic symptoms or relapse",
+                "C": "Development of malaria",
+                "D": "Permanent loss of appetite"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-011",
+            "question": "Which of the following best describes therapeutic monitoring?",
+            "options": {
+                "A": "Observing whether treatment is effective and safe",
+                "B": "Giving medication without assessment",
+                "C": "Discontinuing medication without consultation",
+                "D": "Avoiding laboratory investigations"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-012",
+            "question": "Which factor can influence the choice of psychotropic medication?",
+            "options": {
+                "A": "Diagnosis and clinical condition",
+                "B": "Patient's shoe size",
+                "C": "Patient's favourite food alone",
+                "D": "Height of the hospital building"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-013",
+            "question": "Why is patient education important in psychopharmacology?",
+            "options": {
+                "A": "It encourages medication misuse",
+                "B": "It helps patients understand correct use, precautions and warning signs",
+                "C": "It eliminates the need for follow-up",
+                "D": "It guarantees immediate recovery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-014",
+            "question": "A patient develops an unusual reaction after taking a psychiatric medication. What should the nurse do?",
+            "options": {
+                "A": "Ignore the reaction",
+                "B": "Assess the patient and report the suspected adverse effect",
+                "C": "Double the next dose",
+                "D": "Advise the patient to take another person's medication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-015",
+            "question": "Which statement best describes the relationship between psychopharmacology and psychiatric nursing?",
+            "options": {
+                "A": "Psychopharmacology replaces psychiatric nursing",
+                "B": "It supports safe medication management as part of holistic psychiatric care",
+                "C": "It focuses only on surgery",
+                "D": "It eliminates psychosocial interventions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-016",
+            "question": "What are neurotransmitters?",
+            "options": {
+                "A": "Hormones produced only by the thyroid gland",
+                "B": "Chemical messengers that transmit signals between nerve cells",
+                "C": "Digestive enzymes",
+                "D": "Blood-clotting proteins"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-017",
+            "question": "Which neurotransmitter is strongly associated with mood, sleep, anxiety and impulse control?",
+            "options": {
+                "A": "Dopamine",
+                "B": "Serotonin",
+                "C": "Acetylcholine",
+                "D": "Glutamate"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-018",
+            "question": "Dopamine is particularly involved in which functions?",
+            "options": {
+                "A": "Reward, executive function and motor control",
+                "B": "Blood clotting and digestion",
+                "C": "Bone formation",
+                "D": "Oxygen transport"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-019",
+            "question": "Which neurotransmitter is associated with arousal, vigilance and stress response?",
+            "options": {
+                "A": "Norepinephrine",
+                "B": "Acetylcholine",
+                "C": "GABA",
+                "D": "Glutamate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-020",
+            "question": "Which neurotransmitter is the major inhibitory neurotransmitter in the brain?",
+            "options": {
+                "A": "Glutamate",
+                "B": "Dopamine",
+                "C": "GABA",
+                "D": "Norepinephrine"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PSYC-021",
+            "question": "Which neurotransmitter is mainly associated with excitatory activity, learning and plasticity?",
+            "options": {
+                "A": "GABA",
+                "B": "Glutamate",
+                "C": "Serotonin",
+                "D": "Acetylcholine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-022",
+            "question": "Acetylcholine is particularly important in which function?",
+            "options": {
+                "A": "Cognition and memory",
+                "B": "Blood clotting",
+                "C": "Kidney filtration",
+                "D": "Bone growth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-023",
+            "question": "Which neurotransmitter is implicated in schizophrenia and is a major target of antipsychotic drugs?",
+            "options": {
+                "A": "Dopamine",
+                "B": "Acetylcholine",
+                "C": "GABA",
+                "D": "Glutamate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-024",
+            "question": "A patient with depression is prescribed fluoxetine. Which neurotransmitter system does this medication primarily target?",
+            "options": {
+                "A": "Dopamine",
+                "B": "Serotonin",
+                "C": "Acetylcholine",
+                "D": "Glutamate"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-025",
+            "question": "Benzodiazepines produce their calming effects mainly by enhancing the activity of which neurotransmitter?",
+            "options": {
+                "A": "GABA",
+                "B": "Dopamine",
+                "C": "Glutamate",
+                "D": "Norepinephrine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-026",
+            "question": "Which drug class targets serotonin and norepinephrine reuptake?",
+            "options": {
+                "A": "SSRIs",
+                "B": "SNRIs",
+                "C": "NDRIs",
+                "D": "Antipsychotics"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-027",
+            "question": "Which neurotransmitter is associated with anxiety, insomnia and seizures in the lecture's neurotransmitter table?",
+            "options": {
+                "A": "GABA",
+                "B": "Acetylcholine",
+                "C": "Dopamine",
+                "D": "Glutamate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-028",
+            "question": "A patient receives ketamine for treatment-resistant depression. Which neurotransmitter system is targeted by this medication?",
+            "options": {
+                "A": "Acetylcholine",
+                "B": "Glutamate",
+                "C": "Dopamine",
+                "D": "Norepinephrine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-029",
+            "question": "Which drug group increases the availability of acetylcholine by inhibiting its breakdown?",
+            "options": {
+                "A": "Acetylcholinesterase inhibitors",
+                "B": "Antipsychotics",
+                "C": "Benzodiazepines",
+                "D": "SSRIs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-030",
+            "question": "A medication blocks dopamine receptors to reduce psychotic symptoms. Which neurotransmitter is directly affected?",
+            "options": {
+                "A": "Serotonin",
+                "B": "GABA",
+                "C": "Dopamine",
+                "D": "Acetylcholine"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PSYC-031",
+            "question": "Antipsychotic drugs are also known as:",
+            "options": {
+                "A": "Analgesics",
+                "B": "Neuroleptics",
+                "C": "Antipyretics",
+                "D": "Anticoagulants"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-032",
+            "question": "Which of the following is a first-generation antipsychotic?",
+            "options": {
+                "A": "Olanzapine",
+                "B": "Clozapine",
+                "C": "Haloperidol",
+                "D": "Quetiapine"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PSYC-033",
+            "question": "First-generation antipsychotics primarily work by:",
+            "options": {
+                "A": "Blocking dopamine receptors",
+                "B": "Increasing acetylcholine breakdown",
+                "C": "Blocking insulin production",
+                "D": "Increasing histamine release"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-034",
+            "question": "Which of the following is a second-generation antipsychotic?",
+            "options": {
+                "A": "Fluphenazine",
+                "B": "Haloperidol",
+                "C": "Chlorpromazine",
+                "D": "Olanzapine"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PSYC-035",
+            "question": "Which group of symptoms is antipsychotic medication mainly used to reduce?",
+            "options": {
+                "A": "Positive symptoms of psychosis, such as hallucinations and delusions",
+                "B": "Symptoms of malaria",
+                "C": "Symptoms of anaemia",
+                "D": "Symptoms of dehydration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-036",
+            "question": "Which adverse effect is particularly associated with first-generation antipsychotics?",
+            "options": {
+                "A": "Extrapyramidal symptoms",
+                "B": "Severe hypoglycaemia",
+                "C": "Hearing loss",
+                "D": "Kidney stones"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-037",
+            "question": "A patient taking haloperidol develops severe neck muscle spasms and difficulty swallowing. What is the likely adverse effect?",
+            "options": {
+                "A": "Acute dystonia",
+                "B": "Hyperglycaemia",
+                "C": "Hyponatraemia",
+                "D": "Insomnia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-038",
+            "question": "A patient taking an antipsychotic cannot sit still and constantly paces around the ward. Which extrapyramidal symptom is most likely?",
+            "options": {
+                "A": "Akathisia",
+                "B": "Tardive dyskinesia",
+                "C": "Neuroleptic malignant syndrome",
+                "D": "Agranulocytosis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-039",
+            "question": "A patient on long-term antipsychotic treatment develops repetitive lip-smacking and tongue movements. What is the likely condition?",
+            "options": {
+                "A": "Acute dystonia",
+                "B": "Tardive dyskinesia",
+                "C": "Akathisia",
+                "D": "Orthostatic hypotension"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-040",
+            "question": "Which condition is a life-threatening adverse reaction to antipsychotic medication, characterized by high fever and severe muscle rigidity?",
+            "options": {
+                "A": "Serotonin syndrome",
+                "B": "Neuroleptic malignant syndrome",
+                "C": "Lithium toxicity",
+                "D": "Hypertensive crisis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-041",
+            "question": "A patient taking haloperidol develops high fever, confusion, heavy sweating and lead-pipe muscle rigidity. What is the priority action?",
+            "options": {
+                "A": "Give the next dose of haloperidol",
+                "B": "Stop the suspected medication and seek emergency medical care",
+                "C": "Encourage the patient to exercise",
+                "D": "Reassure the patient and discharge them"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-042",
+            "question": "Which second-generation antipsychotic is particularly associated with significant weight gain and metabolic syndrome?",
+            "options": {
+                "A": "Olanzapine",
+                "B": "Haloperidol",
+                "C": "Fluphenazine",
+                "D": "Thiothixene"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-043",
+            "question": "Which serious adverse effect requires regular absolute neutrophil count (ANC) monitoring in patients taking clozapine?",
+            "options": {
+                "A": "Agranulocytosis",
+                "B": "Hyperthyroidism",
+                "C": "Hypoglycaemia",
+                "D": "Osteoporosis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-044",
+            "question": "Which parameters should be monitored in patients taking second-generation antipsychotics because of metabolic risks?",
+            "options": {
+                "A": "Weight, blood glucose and lipid profile",
+                "B": "Hair colour and height",
+                "C": "Hearing and visual acuity only",
+                "D": "Blood group and genotype only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-045",
+            "question": "A patient taking clozapine reports fever, sore throat and chills. What should the nurse suspect?",
+            "options": {
+                "A": "Possible infection associated with neutropenia or agranulocytosis",
+                "B": "Normal medication response",
+                "C": "Acute dystonia",
+                "D": "Tardive dyskinesia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-046",
+            "question": "Antidepressants are commonly used in the treatment of:",
+            "options": {
+                "A": "Major depressive disorder",
+                "B": "Bone fractures",
+                "C": "Malaria",
+                "D": "Peptic ulcer disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-047",
+            "question": "What does SSRI stand for?",
+            "options": {
+                "A": "Selective Serotonin Reuptake Inhibitor",
+                "B": "Specific Sedative Receptor Inhibitor",
+                "C": "Serotonin Synthesis Reduction Intervention",
+                "D": "Selective Stimulation of Receptor Inhibitors"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-048",
+            "question": "Which of the following is an SSRI?",
+            "options": {
+                "A": "Fluoxetine",
+                "B": "Amitriptyline",
+                "C": "Phenelzine",
+                "D": "Venlafaxine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-049",
+            "question": "SSRIs primarily work by:",
+            "options": {
+                "A": "Blocking serotonin reuptake",
+                "B": "Blocking dopamine receptors",
+                "C": "Increasing GABA breakdown",
+                "D": "Blocking acetylcholine receptors"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-050",
+            "question": "Which of the following is an SNRI?",
+            "options": {
+                "A": "Sertraline",
+                "B": "Venlafaxine",
+                "C": "Bupropion",
+                "D": "Haloperidol"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-051",
+            "question": "SNRIs primarily affect which neurotransmitters?",
+            "options": {
+                "A": "Serotonin and norepinephrine",
+                "B": "Dopamine and acetylcholine",
+                "C": "GABA and glutamate",
+                "D": "Histamine and acetylcholine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-052",
+            "question": "Which antidepressant class inhibits the reuptake of norepinephrine and dopamine?",
+            "options": {
+                "A": "SSRIs",
+                "B": "SNRIs",
+                "C": "NDRIs",
+                "D": "MAOIs"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PSYC-053",
+            "question": "Which medication is an example of an NDRI?",
+            "options": {
+                "A": "Bupropion",
+                "B": "Fluoxetine",
+                "C": "Amitriptyline",
+                "D": "Phenelzine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-054",
+            "question": "Which adverse effect is commonly associated with SSRIs?",
+            "options": {
+                "A": "Sexual dysfunction",
+                "B": "Severe muscle rigidity",
+                "C": "Agranulocytosis",
+                "D": "Lead-pipe rigidity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-055",
+            "question": "A patient has been taking fluoxetine for five days and says the depression has not improved. Which response by the nurse is most appropriate?",
+            "options": {
+                "A": "The medication should work immediately",
+                "B": "Antidepressant effects may take several weeks to become noticeable",
+                "C": "The patient should double the dose",
+                "D": "The patient should stop treatment immediately"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-056",
+            "question": "Which instruction should be given to a patient taking an SSRI?",
+            "options": {
+                "A": "Stop the medication once feeling better",
+                "B": "Avoid abrupt discontinuation without medical advice",
+                "C": "Take another person's antidepressant if a dose is missed",
+                "D": "Double the next dose after a missed dose"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-057",
+            "question": "Which antidepressant class can cause a hypertensive crisis when combined with tyramine-containing foods?",
+            "options": {
+                "A": "SSRIs",
+                "B": "SNRIs",
+                "C": "MAOIs",
+                "D": "NDRIs"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PSYC-058",
+            "question": "A patient taking an MAOI eats aged cheese and develops a severe headache, palpitations and sweating. What complication should be suspected?",
+            "options": {
+                "A": "Hypertensive crisis",
+                "B": "Acute dystonia",
+                "C": "Lithium toxicity",
+                "D": "Agranulocytosis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-059",
+            "question": "Which adverse effects are particularly associated with tricyclic antidepressants (TCAs)?",
+            "options": {
+                "A": "Dry mouth, blurred vision and constipation",
+                "B": "Excessive salivation and diarrhoea only",
+                "C": "Severe neutropenia",
+                "D": "Lead-pipe muscle rigidity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-060",
+            "question": "A patient taking an antidepressant develops agitation, sweating, tremor, fever and diarrhoea after combining it with another serotonergic medication. What should the nurse suspect?",
+            "options": {
+                "A": "Serotonin syndrome",
+                "B": "Neuroleptic malignant syndrome",
+                "C": "Lithium toxicity",
+                "D": "Tardive dyskinesia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-061",
+            "question": "Mood stabilizers are primarily used in the treatment of:",
+            "options": {
+                "A": "Bipolar disorder",
+                "B": "Malaria",
+                "C": "Tuberculosis",
+                "D": "Peptic ulcer disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-062",
+            "question": "Which of the following is a mood stabilizer?",
+            "options": {
+                "A": "Lithium",
+                "B": "Amoxicillin",
+                "C": "Paracetamol",
+                "D": "Furosemide"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-063",
+            "question": "Which medication is available as lithium carbonate?",
+            "options": {
+                "A": "Lithobid",
+                "B": "Prozac",
+                "C": "Haldol",
+                "D": "BuSpar"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-064",
+            "question": "Which of the following is a common early adverse effect of lithium?",
+            "options": {
+                "A": "Fine hand tremor",
+                "B": "Severe hair loss in every patient",
+                "C": "Permanent blindness",
+                "D": "Hearing loss"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-065",
+            "question": "Which laboratory monitoring is particularly important in a patient taking lithium?",
+            "options": {
+                "A": "Serum lithium level and renal function",
+                "B": "Blood group only",
+                "C": "Liver function only",
+                "D": "Visual acuity only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-066",
+            "question": "When should a trough lithium blood level generally be collected according to the lecture?",
+            "options": {
+                "A": "2 hours after the dose",
+                "B": "6 hours after the dose",
+                "C": "12 hours after the dose",
+                "D": "Immediately before the first dose"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PSYC-067",
+            "question": "Why should a patient taking lithium maintain consistent fluid and sodium intake?",
+            "options": {
+                "A": "Changes in fluid and sodium balance can increase lithium levels and toxicity risk",
+                "B": "It prevents all infections",
+                "C": "It increases the absorption of iron",
+                "D": "It prevents all allergic reactions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-068",
+            "question": "Which of the following can increase lithium levels and the risk of toxicity?",
+            "options": {
+                "A": "Ibuprofen",
+                "B": "Paracetamol",
+                "C": "Normal water intake",
+                "D": "Consistent sodium intake"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-069",
+            "question": "A patient taking lithium develops coarse tremors, severe vomiting, diarrhoea and confusion. What should the nurse suspect?",
+            "options": {
+                "A": "Lithium toxicity",
+                "B": "Normal therapeutic response",
+                "C": "Acute dystonia",
+                "D": "Serotonin deficiency"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-070",
+            "question": "Which medication is associated with the risk of liver injury and pancreatitis when used as a mood stabilizer?",
+            "options": {
+                "A": "Valproate",
+                "B": "Buspirone",
+                "C": "Fluoxetine",
+                "D": "Haloperidol"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-071",
+            "question": "Which serious risk should be discussed with a woman of childbearing potential who is prescribed valproate?",
+            "options": {
+                "A": "Teratogenic effects",
+                "B": "Increased height",
+                "C": "Permanent hearing improvement",
+                "D": "Reduced risk of all infections"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-072",
+            "question": "Which mood stabilizer is associated with Stevens–Johnson syndrome (SJS)?",
+            "options": {
+                "A": "Lamotrigine",
+                "B": "Lithium",
+                "C": "Buspirone",
+                "D": "Diazepam"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-073",
+            "question": "Why is lamotrigine usually introduced gradually with slow dose increases?",
+            "options": {
+                "A": "To reduce the risk of serious skin reactions",
+                "B": "To cause immediate sedation",
+                "C": "To increase the risk of seizures",
+                "D": "To prevent weight gain completely"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-074",
+            "question": "Which of the following is another medication used as a mood stabilizer?",
+            "options": {
+                "A": "Carbamazepine",
+                "B": "Zolpidem",
+                "C": "Sertraline",
+                "D": "Lorazepam"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-075",
+            "question": "A patient taking lithium reports severe diarrhoea, worsening tremors and difficulty walking. What is the most appropriate nursing response?",
+            "options": {
+                "A": "Reassure the patient that these are harmless effects",
+                "B": "Suspect toxicity and arrange urgent clinical assessment",
+                "C": "Advise the patient to double the next dose",
+                "D": "Encourage the patient to restrict fluids"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-076",
+            "question": "Anxiolytics are medications primarily used to:",
+            "options": {
+                "A": "Reduce anxiety",
+                "B": "Treat bacterial infections",
+                "C": "Increase blood clotting",
+                "D": "Treat fractures"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-077",
+            "question": "Hypnotic medications are mainly used to:",
+            "options": {
+                "A": "Promote sleep",
+                "B": "Increase appetite",
+                "C": "Treat hypertension",
+                "D": "Reduce blood glucose"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-078",
+            "question": "Which of the following is a benzodiazepine?",
+            "options": {
+                "A": "Lorazepam",
+                "B": "Fluoxetine",
+                "C": "Lithium",
+                "D": "Haloperidol"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-079",
+            "question": "Benzodiazepines produce their main effects by enhancing the activity of:",
+            "options": {
+                "A": "GABA",
+                "B": "Dopamine",
+                "C": "Serotonin",
+                "D": "Acetylcholine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-080",
+            "question": "Which of the following is a common adverse effect of benzodiazepines?",
+            "options": {
+                "A": "Drowsiness and sedation",
+                "B": "Severe hyperglycaemia",
+                "C": "Agranulocytosis",
+                "D": "Hypertensive crisis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-081",
+            "question": "Which serious complication can occur when benzodiazepines are combined with opioids?",
+            "options": {
+                "A": "Profound sedation and respiratory depression",
+                "B": "Increased bone formation",
+                "C": "Severe hyperthyroidism",
+                "D": "Increased hearing ability"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-082",
+            "question": "Why should patients who have used benzodiazepines for a prolonged period avoid stopping them abruptly?",
+            "options": {
+                "A": "It may cause withdrawal symptoms, including seizures",
+                "B": "It causes immediate weight loss",
+                "C": "It prevents all anxiety permanently",
+                "D": "It causes bacterial resistance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-083",
+            "question": "Which benzodiazepine is identified in the lecture as having direct glucuronidation and being useful in hepatic impairment?",
+            "options": {
+                "A": "Lorazepam",
+                "B": "Diazepam",
+                "C": "Alprazolam",
+                "D": "Temazepam"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-084",
+            "question": "Which medication is a non-benzodiazepine anxiolytic?",
+            "options": {
+                "A": "Buspirone",
+                "B": "Haloperidol",
+                "C": "Lithium",
+                "D": "Amitriptyline"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-085",
+            "question": "Buspirone produces its anxiolytic effect mainly by acting as a:",
+            "options": {
+                "A": "Receptor partial agonist",
+                "B": "Dopamine receptor antagonist",
+                "C": "GABA breakdown enzyme",
+                "D": "Serotonin receptor destroyer"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-086",
+            "question": "Which statement about buspirone is correct?",
+            "options": {
+                "A": "It provides immediate relief of panic attacks",
+                "B": "It usually takes 2–4 weeks of daily use for therapeutic benefits",
+                "C": "It causes severe physical dependence in most patients",
+                "D": "It should only be taken when anxiety occurs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-087",
+            "question": "A patient taking buspirone asks whether it can be used only when feeling anxious. What should the nurse explain?",
+            "options": {
+                "A": "It should be taken continuously on a fixed daily schedule",
+                "B": "It should be taken only during panic attacks",
+                "C": "It should be stopped after three days",
+                "D": "It should be taken together with alcohol"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-088",
+            "question": "Which of the following is a non-benzodiazepine hypnotic, also called a Z-drug?",
+            "options": {
+                "A": "Zolpidem",
+                "B": "Lorazepam",
+                "C": "Buspirone",
+                "D": "Lithium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-089",
+            "question": "A patient taking zolpidem reports walking around the house while asleep and having no memory of it the next morning. What adverse effect does this suggest?",
+            "options": {
+                "A": "Complex sleep behaviour",
+                "B": "Acute dystonia",
+                "C": "Lithium toxicity",
+                "D": "Hyperprolactinaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-090",
+            "question": "What instruction should be given to a patient taking zolpidem or eszopiclone?",
+            "options": {
+                "A": "Take it before bed when prepared to remain in bed for a full night",
+                "B": "Take it before driving",
+                "C": "Combine it with alcohol to improve sleep",
+                "D": "Take it only after waking up"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-091",
+            "question": "Which three broad intervention areas are integrated in holistic psychiatric nursing practice?",
+            "options": {
+                "A": "Biological, somatic and psychosocial interventions",
+                "B": "Surgical, dental and nutritional interventions",
+                "C": "Physical, financial and legal interventions",
+                "D": "Diagnostic, surgical and emergency interventions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-092",
+            "question": "Which is an important focus of holistic psychiatric nursing practice?",
+            "options": {
+                "A": "Evidence-based medication safety and client advocacy",
+                "B": "Avoiding communication with clients",
+                "C": "Using medication without assessment",
+                "D": "Treating symptoms without considering the person"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-093",
+            "question": "Which of the following is a therapeutic indication for antidepressants identified in the lecture?",
+            "options": {
+                "A": "Post-traumatic stress disorder (PTSD)",
+                "B": "Bone cancer",
+                "C": "Malaria",
+                "D": "Renal stones"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-094",
+            "question": "Which disorder is included among the conditions for which antidepressants may be used?",
+            "options": {
+                "A": "Obsessive-compulsive disorder (OCD)",
+                "B": "Appendicitis",
+                "C": "Tuberculosis",
+                "D": "Osteoporosis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-095",
+            "question": "Which is an important part of safe psychotropic pharmacotherapy?",
+            "options": {
+                "A": "Understanding drug interactions",
+                "B": "Ignoring the prescribed dose",
+                "C": "Sharing medication with other patients",
+                "D": "Stopping treatment without advice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-096",
+            "question": "Why are dosage parameters important when administering psychotropic medication?",
+            "options": {
+                "A": "They help ensure safe and appropriate medication use",
+                "B": "They eliminate the need to monitor the patient",
+                "C": "They guarantee that adverse effects cannot occur",
+                "D": "They allow every patient to receive the same dose"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-097",
+            "question": "What is the purpose of checking therapeutic serum levels for selected psychiatric medications?",
+            "options": {
+                "A": "To assess medication concentration and support safe treatment",
+                "B": "To determine the patient's blood group",
+                "C": "To diagnose every mental disorder",
+                "D": "To measure the patient's oxygen saturation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-098",
+            "question": "A patient asks why psychiatric medication is combined with psychosocial interventions. Which response best reflects holistic care?",
+            "options": {
+                "A": "Both approaches can contribute to the person's overall recovery",
+                "B": "Psychosocial care is unnecessary when medication is prescribed",
+                "C": "Medication should replace all other care",
+                "D": "Psychosocial interventions are only for patients who refuse medication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-099",
+            "question": "Which action demonstrates client advocacy in psychopharmacology?",
+            "options": {
+                "A": "Explaining medication benefits and risks and supporting informed decisions",
+                "B": "Hiding possible adverse effects from the patient",
+                "C": "Forcing the patient to accept medication without explanation",
+                "D": "Ignoring the patient's concerns"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-100",
+            "question": "Which statement about psychopharmacological treatment is most appropriate?",
+            "options": {
+                "A": "Treatment requires attention to effectiveness, safety and the individual patient's needs",
+                "B": "Every patient responds identically to the same drug",
+                "C": "Once medication is prescribed, monitoring is unnecessary",
+                "D": "Psychotropic drugs should always be discontinued when symptoms improve"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-101",
+            "question": "Which neurotransmitter is most closely associated with impulse control, mood and sleep?",
+            "options": {
+                "A": "Serotonin",
+                "B": "Glutamate",
+                "C": "Acetylcholine",
+                "D": "Dopamine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-102",
+            "question": "A drug used to manage schizophrenia acts on the neurotransmitter involved in reward and motor control. Which neurotransmitter is this?",
+            "options": {
+                "A": "GABA",
+                "B": "Dopamine",
+                "C": "Serotonin",
+                "D": "Acetylcholine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-103",
+            "question": "Which neurotransmitter is associated with the body's arousal and vigilance responses?",
+            "options": {
+                "A": "Norepinephrine",
+                "B": "GABA",
+                "C": "Acetylcholine",
+                "D": "Glutamate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-104",
+            "question": "Which statement best describes GABA?",
+            "options": {
+                "A": "It is the major inhibitory neurotransmitter in the brain",
+                "B": "It is the major excitatory neurotransmitter in the brain",
+                "C": "It is responsible only for memory",
+                "D": "It is responsible only for reward"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-105",
+            "question": "Which neurotransmitter is associated with learning and excitatory plasticity?",
+            "options": {
+                "A": "Glutamate",
+                "B": "GABA",
+                "C": "Serotonin",
+                "D": "Norepinephrine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-106",
+            "question": "A patient is prescribed an acetylcholinesterase inhibitor for a condition involving cognitive impairment. Which neurotransmitter is the medication intended to preserve?",
+            "options": {
+                "A": "Dopamine",
+                "B": "Acetylcholine",
+                "C": "GABA",
+                "D": "Norepinephrine"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-107",
+            "question": "Which group of antidepressants is listed as targeting serotonin in the lecture's neurotransmitter table?",
+            "options": {
+                "A": "SSRIs, SNRIs, TCAs and MAOIs",
+                "B": "Benzodiazepines and Z-drugs only",
+                "C": "Antipsychotics only",
+                "D": "Mood stabilizers only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-108",
+            "question": "Which neurotransmitter is linked in the lecture to anxiety, insomnia and seizures?",
+            "options": {
+                "A": "GABA",
+                "B": "Dopamine",
+                "C": "Acetylcholine",
+                "D": "Serotonin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-109",
+            "question": "A patient receives a medication that targets norepinephrine and dopamine reuptake. Which two neurotransmitters are involved?",
+            "options": {
+                "A": "Serotonin and GABA",
+                "B": "Norepinephrine and dopamine",
+                "C": "Acetylcholine and glutamate",
+                "D": "GABA and serotonin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PSYC-110",
+            "question": "Which neurotransmitter system is targeted by ketamine and esketamine according to the lecture?",
+            "options": {
+                "A": "Glutamate",
+                "B": "Acetylcholine",
+                "C": "Dopamine",
+                "D": "GABA"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-111",
+            "question": "Which of the following is a high-potency first-generation antipsychotic?",
+            "options": {
+                "A": "Fluphenazine",
+                "B": "Chlorpromazine",
+                "C": "Olanzapine",
+                "D": "Quetiapine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-112",
+            "question": "Which first-generation antipsychotic is associated with photosensitivity?",
+            "options": {
+                "A": "Fluphenazine",
+                "B": "Haloperidol",
+                "C": "Thiothixene",
+                "D": "Perphenazine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-113",
+            "question": "What advice should be given to a patient taking fluphenazine because of photosensitivity?",
+            "options": {
+                "A": "Use sunscreen and protective clothing outdoors",
+                "B": "Avoid drinking water",
+                "C": "Remain in bed throughout the day",
+                "D": "Take the medication only when symptoms occur"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-114",
+            "question": "Which second-generation antipsychotic is described as having a high risk of QTc prolongation and requiring administration with meals?",
+            "options": {
+                "A": "Ziprasidone",
+                "B": "Olanzapine",
+                "C": "Clozapine",
+                "D": "Quetiapine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-115",
+            "question": "A patient taking risperidone develops breast milk secretion and menstrual irregularities. Which adverse effect is likely?",
+            "options": {
+                "A": "Hyperprolactinaemia",
+                "B": "Agranulocytosis",
+                "C": "Hypoglycaemia",
+                "D": "Lithium toxicity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-116",
+            "question": "Which second-generation antipsychotic is described as highly sedating and associated with orthostatic hypotension?",
+            "options": {
+                "A": "Quetiapine",
+                "B": "Aripiprazole",
+                "C": "Ziprasidone",
+                "D": "Lurasidone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-117",
+            "question": "Which antipsychotic is considered a major option for treatment-resistant schizophrenia but requires strict blood monitoring?",
+            "options": {
+                "A": "Clozapine",
+                "B": "Haloperidol",
+                "C": "Fluphenazine",
+                "D": "Chlorpromazine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-118",
+            "question": "Which serious adverse effects, apart from agranulocytosis, are associated with clozapine in the lecture?",
+            "options": {
+                "A": "Myocarditis and seizures",
+                "B": "Kidney stones and hearing loss",
+                "C": "Hypoglycaemia and fractures",
+                "D": "Cataracts and anaemia only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-119",
+            "question": "Which statement about aripiprazole is correct?",
+            "options": {
+                "A": "It is a dopamine D2 partial agonist",
+                "B": "It is a benzodiazepine",
+                "C": "It is an MAOI",
+                "D": "It is a lithium formulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-120",
+            "question": "A patient taking an antipsychotic reports palpitations, chest pain and fainting. What should the nurse do?",
+            "options": {
+                "A": "Treat the symptoms as warning signs requiring prompt clinical assessment",
+                "B": "Reassure the patient that these symptoms are always harmless",
+                "C": "Advise the patient to double the dose",
+                "D": "Tell the patient to ignore the symptoms unless hallucinations return"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-121",
+            "question": "Which medication is an example of an SNRI?",
+            "options": {
+                "A": "Duloxetine",
+                "B": "Sertraline",
+                "C": "Bupropion",
+                "D": "Trazodone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-122",
+            "question": "Which adverse effect of SNRIs makes regular blood pressure monitoring important?",
+            "options": {
+                "A": "Dose-dependent hypertension",
+                "B": "Severe hypoglycaemia",
+                "C": "Agranulocytosis",
+                "D": "Tardive dyskinesia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-123",
+            "question": "Which SNRI is associated with a risk of severe liver injury?",
+            "options": {
+                "A": "Duloxetine",
+                "B": "Venlafaxine",
+                "C": "Desvenlafaxine",
+                "D": "Levomilnacipran"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-124",
+            "question": "Which antidepressant is associated with a dose-dependent reduction in seizure threshold?",
+            "options": {
+                "A": "Bupropion",
+                "B": "Sertraline",
+                "C": "Trazodone",
+                "D": "Escitalopram"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-125",
+            "question": "What is the correct instruction for a patient taking bupropion SR?",
+            "options": {
+                "A": "Keep doses at least 8 hours apart",
+                "B": "Take both doses together",
+                "C": "Crush the tablet before swallowing",
+                "D": "Take the medication only at bedtime"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-126",
+            "question": "Why should bupropion SR and XL tablets not be crushed or chewed?",
+            "options": {
+                "A": "This may destroy the modified-release mechanism and cause dose dumping",
+                "B": "It prevents the medication from being absorbed at all",
+                "C": "It changes the medication into an antipsychotic",
+                "D": "It eliminates the risk of seizures"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-127",
+            "question": "Which antidepressant is particularly associated with increased appetite, sedation and weight gain?",
+            "options": {
+                "A": "Mirtazapine",
+                "B": "Bupropion",
+                "C": "Fluoxetine",
+                "D": "Venlafaxine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-128",
+            "question": "A male patient taking trazodone reports a painful erection lasting five hours. What should the nurse advise?",
+            "options": {
+                "A": "Seek emergency medical attention immediately",
+                "B": "Wait until the next routine appointment",
+                "C": "Take another dose of trazodone",
+                "D": "Reduce fluid intake"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-129",
+            "question": "Which food instruction is important for a patient taking vilazodone?",
+            "options": {
+                "A": "Take it with food",
+                "B": "Take it only with grapefruit juice",
+                "C": "Take it on an empty stomach",
+                "D": "Avoid all carbohydrates"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-130",
+            "question": "Which rapid-acting antidepressant treatment is associated with dissociation and a transient increase in blood pressure?",
+            "options": {
+                "A": "Esketamine",
+                "B": "Bupropion XL",
+                "C": "Amitriptyline",
+                "D": "Phenelzine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-131",
+            "question": "Which monitoring programme is associated with esketamine treatment in the lecture?",
+            "options": {
+                "A": "REMS monitoring for 2 hours",
+                "B": "Weekly eye examinations",
+                "C": "Daily blood glucose testing only",
+                "D": "Monthly hearing tests"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-132",
+            "question": "Which antidepressant is associated with a risk of severe hypertensive crisis when combined with tyramine?",
+            "options": {
+                "A": "Phenelzine",
+                "B": "Sertraline",
+                "C": "Bupropion",
+                "D": "Trazodone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-133",
+            "question": "Which food should a patient taking an MAOI avoid?",
+            "options": {
+                "A": "Aged cheese",
+                "B": "Fresh apples",
+                "C": "Plain rice",
+                "D": "Fresh carrots"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-134",
+            "question": "For how long should the low-tyramine dietary restriction continue after stopping an MAOI, according to the lecture?",
+            "options": {
+                "A": "2 days",
+                "B": "5 days",
+                "C": "14 days",
+                "D": "30 days"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PSYC-135",
+            "question": "Which symptom is particularly associated with serotonin syndrome?",
+            "options": {
+                "A": "Hyperreflexia",
+                "B": "Reduced muscle reflexes",
+                "C": "Slow hair growth",
+                "D": "Increased appetite only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-136",
+            "question": "Which formulation of lithium is mentioned in the lecture?",
+            "options": {
+                "A": "Immediate-release and extended-release oral formulations",
+                "B": "Intramuscular and topical formulations only",
+                "C": "Inhaled and rectal formulations",
+                "D": "Eye drops and ear drops"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-137",
+            "question": "Which long-term complication may occur in a patient receiving lithium therapy?",
+            "options": {
+                "A": "Hypothyroidism",
+                "B": "Agranulocytosis",
+                "C": "Priapism",
+                "D": "Photosensitivity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-138",
+            "question": "Which condition may develop from lithium's effect on the kidneys?",
+            "options": {
+                "A": "Nephrogenic diabetes insipidus",
+                "B": "Acute appendicitis",
+                "C": "Peptic ulcer disease",
+                "D": "Cataracts"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-139",
+            "question": "A patient taking lithium plans to begin a low-sodium diet. What should the nurse explain?",
+            "options": {
+                "A": "Sudden reduction in sodium intake can increase lithium levels and toxicity risk",
+                "B": "Sodium intake has no relationship with lithium",
+                "C": "Low sodium intake always prevents lithium toxicity",
+                "D": "The patient should stop drinking water"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-140",
+            "question": "Which medication group should a patient taking lithium avoid using without medical consultation because it can increase lithium levels?",
+            "options": {
+                "A": "NSAIDs such as ibuprofen and naproxen",
+                "B": "Ordinary multivitamins",
+                "C": "Antacids only",
+                "D": "Topical moisturisers"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-141",
+            "question": "Which mood stabilizer is available as divalproex sodium?",
+            "options": {
+                "A": "Valproate",
+                "B": "Lithium",
+                "C": "Lamotrigine",
+                "D": "Carbamazepine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-142",
+            "question": "Which adverse effect of valproate may present with yellowing of the skin and eyes?",
+            "options": {
+                "A": "Hepatotoxicity",
+                "B": "Akathisia",
+                "C": "Photosensitivity",
+                "D": "Orthostatic hypotension"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-143",
+            "question": "A patient taking valproate reports severe abdominal pain in the upper right abdomen radiating to the back. Which serious complication should be considered?",
+            "options": {
+                "A": "Pancreatitis",
+                "B": "Tardive dyskinesia",
+                "C": "Agranulocytosis",
+                "D": "NMS"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-144",
+            "question": "Which blood tests are important during valproate therapy according to the lecture?",
+            "options": {
+                "A": "Drug levels, liver enzymes and blood counts",
+                "B": "Blood group and Rh factor only",
+                "C": "Hearing and visual tests only",
+                "D": "Urine pregnancy test only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-145",
+            "question": "A patient taking lamotrigine develops a new rash. What is the important concern?",
+            "options": {
+                "A": "Possible serious skin reaction, including Stevens–Johnson syndrome",
+                "B": "Normal evidence of therapeutic response",
+                "C": "Lithium toxicity",
+                "D": "Hypertensive crisis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-146",
+            "question": "Which benzodiazepine is described as short/intermediate-acting and high-potency, and is used for panic disorder and acute anxiety?",
+            "options": {
+                "A": "Alprazolam",
+                "B": "Diazepam",
+                "C": "Temazepam",
+                "D": "Lorazepam"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-147",
+            "question": "Which benzodiazepine is very long-acting and has active metabolites?",
+            "options": {
+                "A": "Diazepam",
+                "B": "Alprazolam",
+                "C": "Lorazepam",
+                "D": "Temazepam"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-148",
+            "question": "Which benzodiazepine is primarily indicated for short-term insomnia in the lecture?",
+            "options": {
+                "A": "Temazepam",
+                "B": "Clonazepam",
+                "C": "Alprazolam",
+                "D": "Lorazepam"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-149",
+            "question": "Which cognitive adverse effect can occur with benzodiazepines?",
+            "options": {
+                "A": "Anterograde amnesia",
+                "B": "Permanent memory enhancement",
+                "C": "Increased concentration",
+                "D": "Improved coordination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-150",
+            "question": "Which is a possible paradoxical reaction to benzodiazepines, particularly in some paediatric and geriatric patients?",
+            "options": {
+                "A": "Agitation",
+                "B": "Permanent sedation without recovery",
+                "C": "Increased appetite only",
+                "D": "Improved balance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-151",
+            "question": "What should a patient taking benzodiazepines be advised about alcohol?",
+            "options": {
+                "A": "Avoid alcohol because it can increase sedation and other dangerous effects",
+                "B": "Alcohol improves the medication's safety",
+                "C": "Alcohol prevents dependence",
+                "D": "Alcohol should be taken with every dose"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-152",
+            "question": "Why should benzodiazepines be stored securely?",
+            "options": {
+                "A": "They have potential for misuse and dependence",
+                "B": "They lose all effectiveness when exposed to light",
+                "C": "They are ordinary food supplements",
+                "D": "They must be kept away from water only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-153",
+            "question": "Which instruction should a patient taking buspirone follow regarding food?",
+            "options": {
+                "A": "Take it consistently either always with food or always without food",
+                "B": "Take it only with a high-fat meal",
+                "C": "Take it with grapefruit juice every time",
+                "D": "Avoid eating for 24 hours after taking it"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-154",
+            "question": "Which fruit product should a patient taking buspirone avoid consuming in large quantities?",
+            "options": {
+                "A": "Grapefruit juice",
+                "B": "Orange juice",
+                "C": "Apple juice",
+                "D": "Pineapple juice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PSYC-155",
+            "question": "Which instruction is appropriate for a patient taking zaleplon?",
+            "options": {
+                "A": "It may be used for sleep-onset insomnia and requires a shorter sleep window than zolpidem or eszopiclone",
+                "B": "It must be taken with alcohol",
+                "C": "It is used as a long-term mood stabilizer",
+                "D": "It should be taken in the morning to improve alertness"
+            },
+            "answer": "A"
+        }
+    ]
+}

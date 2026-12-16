@@ -334,7 +334,8 @@
                         {
                             "id": "nsc-405",
                             "code": "NSC 405",
-                            "title": "Mental Health Nursing II"
+                            "title": "Mental Health Nursing II",
+                            "bankFolder": "MH 2"
                         },
                         {
                             "id": "nsc-407",
@@ -344,7 +345,8 @@
                         {
                             "id": "nsc-409",
                             "code": "NSC 409",
-                            "title": "Management of Nursing Services"
+                            "title": "Management of Nursing Services",
+                            "bankFolder": "Management"
                         },
                         {
                             "id": "nsc-411",

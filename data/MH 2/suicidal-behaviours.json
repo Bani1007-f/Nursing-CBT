@@ -1,0 +1,229 @@
+{
+    "course": "mh-2",
+    "topic": "Suicidal Behaviours",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "SB-001",
+            "question": "Suicide is best defined as:",
+            "options": {
+                "A": "Deliberate self-injury without intent to die",
+                "B": "Death resulting from intentional self-inflicted behaviour",
+                "C": "Accidental death caused by negligence",
+                "D": "Any behaviour that causes emotional distress"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SB-002",
+            "question": "Which term describes thoughts about ending one's own life?",
+            "options": {
+                "A": "Suicidal ideation",
+                "B": "Self-neglect",
+                "C": "Homicidal ideation",
+                "D": "Delusion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-003",
+            "question": "A suicide attempt refers to:",
+            "options": {
+                "A": "Any accidental injury",
+                "B": "A potentially self-injurious act undertaken with at least some intent to die",
+                "C": "Deliberate self-injury without suicidal intent",
+                "D": "A verbal expression of anger"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SB-004",
+            "question": "Which statement best describes suicidal ideation?",
+            "options": {
+                "A": "Thoughts or wishes about suicide that may vary in intensity and specificity",
+                "B": "A confirmed suicide attempt",
+                "C": "A psychiatric diagnosis in itself",
+                "D": "A form of hallucination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-005",
+            "question": "Which of the following is a major risk factor for suicide?",
+            "options": {
+                "A": "Previous suicide attempt",
+                "B": "Strong social support",
+                "C": "Effective coping skills",
+                "D": "Stable treatment engagement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-006",
+            "question": "Which mental health condition is strongly associated with increased suicide risk?",
+            "options": {
+                "A": "Major depressive disorder",
+                "B": "Specific phobia only",
+                "C": "Mild adjustment to a new environment",
+                "D": "Isolated insomnia without other concerns"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-007",
+            "question": "Which of the following may be a warning sign of suicide risk?",
+            "options": {
+                "A": "Expressing hopelessness and feeling like a burden",
+                "B": "Making realistic future plans",
+                "C": "Seeking emotional support",
+                "D": "Showing improved coping skills"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-008",
+            "question": "Which question is appropriate when assessing suicide risk?",
+            "options": {
+                "A": "\"Are you thinking about killing yourself?\"",
+                "B": "\"You are not thinking of suicide, are you?\"",
+                "C": "\"You would never do something like that, right?\"",
+                "D": "\"Why would you think about something so foolish?\""
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-009",
+            "question": "Which factor is considered protective against suicide?",
+            "options": {
+                "A": "Strong supportive relationships",
+                "B": "Social isolation",
+                "C": "Untreated depression",
+                "D": "Previous suicide attempts"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-010",
+            "question": "Which nursing action is the priority for a patient with immediate suicide risk?",
+            "options": {
+                "A": "Ensure safety and initiate appropriate observation and emergency interventions",
+                "B": "Leave the patient alone",
+                "C": "Encourage the patient to manage independently",
+                "D": "Delay assessment until the next appointment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-011",
+            "question": "Which statement about suicide risk assessment is correct?",
+            "options": {
+                "A": "It should explore ideation, intent, plans, access to means, and previous attempts",
+                "B": "It should focus only on the patient's mood",
+                "C": "It is unnecessary if the patient appears calm",
+                "D": "It should be performed only after an attempt"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-012",
+            "question": "Which intervention is most appropriate for a patient expressing suicidal thoughts?",
+            "options": {
+                "A": "Listen without judgment and conduct a direct risk assessment",
+                "B": "Tell the patient to be grateful",
+                "C": "Avoid discussing suicide",
+                "D": "Promise that everything will immediately improve"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-013",
+            "question": "Which of the following is a misconception about suicide?",
+            "options": {
+                "A": "Asking directly about suicide can help identify risk",
+                "B": "People who talk about suicide may need help",
+                "C": "Anyone who mentions suicide is only seeking attention",
+                "D": "Suicide risk can change over time"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SB-014",
+            "question": "Which statement about a suicide safety plan is correct?",
+            "options": {
+                "A": "It identifies warning signs, coping strategies, supportive contacts, and emergency resources",
+                "B": "It is simply a promise not to attempt suicide",
+                "C": "It replaces professional assessment",
+                "D": "It is used only after discharge"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-015",
+            "question": "Which approach is most appropriate when caring for a patient following a suicide attempt?",
+            "options": {
+                "A": "Address physical stabilization, psychological assessment, and ongoing safety",
+                "B": "Focus only on the physical injury",
+                "C": "Blame the patient for the attempt",
+                "D": "Avoid discussing the event"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-016",
+            "question": "Critical thinking: A patient denies current suicidal thoughts but has a recent attempt, severe hopelessness, and access to lethal means. What is the most appropriate interpretation?",
+            "options": {
+                "A": "The patient is safe because they deny current thoughts",
+                "B": "The patient remains at significant risk and requires comprehensive reassessment and safety measures",
+                "C": "No further assessment is necessary",
+                "D": "The risk can be determined by appearance alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SB-017",
+            "question": "Critical thinking: Why is a previous suicide attempt particularly important in risk assessment?",
+            "options": {
+                "A": "It is a significant predictor of future suicidal behaviour",
+                "B": "It guarantees another attempt",
+                "C": "It proves the patient has a psychotic disorder",
+                "D": "It eliminates the need to assess current intent"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-018",
+            "question": "Critical thinking: A patient with suicidal ideation suddenly appears cheerful after a prolonged period of severe depression. What should the nurse do?",
+            "options": {
+                "A": "Assume the depression has completely resolved",
+                "B": "Reassess suicide risk and investigate the change in mood",
+                "C": "Discontinue observation immediately",
+                "D": "Avoid asking about suicide"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SB-019",
+            "question": "Critical thinking: Why should a nurse assess access to potentially lethal means?",
+            "options": {
+                "A": "Access may increase the likelihood that suicidal thoughts progress to a fatal act",
+                "B": "It determines the patient's intelligence",
+                "C": "It establishes the exact psychiatric diagnosis",
+                "D": "It eliminates the need for supportive care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-020",
+            "question": "Critical thinking: Which approach provides the most appropriate long-term suicide prevention?",
+            "options": {
+                "A": "Combining treatment of underlying disorders, safety planning, follow-up, and social support",
+                "B": "Relying exclusively on verbal promises",
+                "C": "Avoiding discussion of suicidal thoughts",
+                "D": "Discharging patients once they deny ideation"
+            },
+            "answer": "A"
+        }
+    ]
+}

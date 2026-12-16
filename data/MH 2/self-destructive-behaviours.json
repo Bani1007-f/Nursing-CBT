@@ -1,0 +1,889 @@
+{
+    "course": "mh-2",
+    "topic": "Self-destructive Behaviours",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "SB-001",
+            "question": "Self-destructive behaviour refers to behaviour that:",
+            "options": {
+                "A": "Promotes personal development",
+                "B": "Causes or increases the risk of physical or psychological harm to oneself",
+                "C": "Improves interpersonal relationships",
+                "D": "Always involves suicidal intent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SB-002",
+            "question": "Which of the following is an example of self-destructive behaviour?",
+            "options": {
+                "A": "Seeking professional counselling",
+                "B": "Repeatedly engaging in dangerous activities despite awareness of harm",
+                "C": "Maintaining healthy relationships",
+                "D": "Following prescribed treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SB-003",
+            "question": "Which statement best distinguishes self-destructive behaviour from suicidal behaviour?",
+            "options": {
+                "A": "Self-destructive behaviour always results in death",
+                "B": "Self-destructive behaviour may occur without an intention to die",
+                "C": "Suicidal behaviour never involves self-injury",
+                "D": "Both terms have exactly the same meaning"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SB-004",
+            "question": "Non-suicidal self-injury (NSSI) refers to:",
+            "options": {
+                "A": "Deliberate self-inflicted injury without suicidal intent",
+                "B": "Accidental injury during sports",
+                "C": "An attempt to end one's life",
+                "D": "Injury caused by another person"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-005",
+            "question": "Which of the following is an example of NSSI?",
+            "options": {
+                "A": "Deliberately cutting oneself to regulate emotional distress without intending to die",
+                "B": "Taking medication with the intention of dying",
+                "C": "Accidentally falling down stairs",
+                "D": "Sustaining an injury during an accident"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-006",
+            "question": "Which behaviour is commonly associated with NSSI?",
+            "options": {
+                "A": "Deliberate cutting or burning of the skin",
+                "B": "Regular exercise",
+                "C": "Seeking social support",
+                "D": "Taking medication as prescribed"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-007",
+            "question": "Which statement about NSSI is correct?",
+            "options": {
+                "A": "It always indicates an intention to die",
+                "B": "It may serve as a maladaptive method of coping with emotional distress",
+                "C": "It occurs only in individuals with psychosis",
+                "D": "It never requires clinical assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SB-008",
+            "question": "Which psychological function may be served by self-injury?",
+            "options": {
+                "A": "Emotional regulation",
+                "B": "Improved memory",
+                "C": "Increased intelligence",
+                "D": "Enhanced physical coordination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-009",
+            "question": "Some individuals engage in self-injury because it temporarily helps them to:",
+            "options": {
+                "A": "Express or reduce overwhelming emotional distress",
+                "B": "Eliminate every psychological problem",
+                "C": "Improve their academic performance",
+                "D": "Avoid all future emotional difficulties"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-010",
+            "question": "Which of the following is an example of self-neglect?",
+            "options": {
+                "A": "Maintaining personal hygiene",
+                "B": "Repeatedly failing to meet essential nutritional and personal-care needs",
+                "C": "Attending medical appointments",
+                "D": "Taking prescribed medication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SB-011",
+            "question": "Self-neglect may involve:",
+            "options": {
+                "A": "Failure to maintain basic hygiene, nutrition, and safety",
+                "B": "Excessive interest in healthy activities",
+                "C": "Consistent medical follow-up",
+                "D": "Appropriate help-seeking behaviour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-012",
+            "question": "Which of the following is an example of indirect self-destructive behaviour?",
+            "options": {
+                "A": "Repeatedly driving dangerously despite awareness of the risks",
+                "B": "Seeking psychological support",
+                "C": "Practising relaxation techniques",
+                "D": "Attending rehabilitation appointments"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-013",
+            "question": "Which behaviour may represent deliberate self-sabotage?",
+            "options": {
+                "A": "Repeatedly undermining one's opportunities despite wanting to succeed",
+                "B": "Setting realistic goals",
+                "C": "Seeking constructive feedback",
+                "D": "Developing healthy coping mechanisms"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-014",
+            "question": "Which statement best describes self-sabotage?",
+            "options": {
+                "A": "Behaviour that unintentionally or deliberately interferes with one's own goals and well-being",
+                "B": "A behaviour that always improves confidence",
+                "C": "A form of physical rehabilitation",
+                "D": "A normal stage of cognitive development"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-015",
+            "question": "Which psychological factor may contribute to self-destructive behaviour?",
+            "options": {
+                "A": "Low self-esteem",
+                "B": "Strong coping ability",
+                "C": "Positive self-image",
+                "D": "Emotional resilience"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-016",
+            "question": "Which childhood experience may increase vulnerability to self-destructive behaviour later in life?",
+            "options": {
+                "A": "Childhood abuse or neglect",
+                "B": "Consistent emotional support",
+                "C": "Secure attachment",
+                "D": "Positive parental involvement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-017",
+            "question": "Which of the following is a possible consequence of prolonged emotional abuse?",
+            "options": {
+                "A": "Increased emotional security",
+                "B": "Psychological distress and maladaptive coping",
+                "C": "Guaranteed resilience",
+                "D": "Improved self-esteem"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SB-018",
+            "question": "Which mental health condition may be associated with recurrent self-injury?",
+            "options": {
+                "A": "Borderline personality disorder",
+                "B": "Specific phobia only",
+                "C": "Primary insomnia only",
+                "D": "Intellectual giftedness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-019",
+            "question": "Which of the following may increase the likelihood of self-destructive behaviour?",
+            "options": {
+                "A": "Poor emotional regulation",
+                "B": "Strong social support",
+                "C": "Effective problem-solving",
+                "D": "Stable relationships"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-020",
+            "question": "Which statement best explains the relationship between trauma and self-destructive behaviour?",
+            "options": {
+                "A": "Trauma may contribute to emotional distress and maladaptive coping patterns",
+                "B": "Trauma always causes self-injury",
+                "C": "Trauma has no relationship with behaviour",
+                "D": "Only physical trauma affects mental health"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-021",
+            "question": "Which of the following may trigger an episode of self-injury in a vulnerable individual?",
+            "options": {
+                "A": "Intense emotional distress or interpersonal conflict",
+                "B": "Consistent emotional support",
+                "C": "Successful stress management",
+                "D": "Adequate sleep"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-022",
+            "question": "Which concept describes difficulty managing intense emotions without resorting to harmful behaviours?",
+            "options": {
+                "A": "Emotional dysregulation",
+                "B": "Cognitive enhancement",
+                "C": "Emotional intelligence",
+                "D": "Social facilitation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-023",
+            "question": "Which behaviour may be used by some individuals to cope with feelings of numbness or dissociation?",
+            "options": {
+                "A": "Self-injury",
+                "B": "Healthy social interaction",
+                "C": "Meditation",
+                "D": "Seeking reassurance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-024",
+            "question": "Which statement about self-injury and emotional relief is most accurate?",
+            "options": {
+                "A": "Any relief experienced is usually temporary and does not resolve the underlying problem",
+                "B": "Self-injury permanently removes emotional distress",
+                "C": "Self-injury is an effective long-term treatment",
+                "D": "Emotional distress cannot recur after self-injury"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-025",
+            "question": "Which of the following is a possible physical complication of repeated self-injury?",
+            "options": {
+                "A": "Infection and tissue damage",
+                "B": "Improved wound healing in every case",
+                "C": "Increased immunity",
+                "D": "Improved blood circulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-026",
+            "question": "Repeated self-inflicted injuries may result in:",
+            "options": {
+                "A": "Scarring and permanent tissue damage",
+                "B": "Guaranteed emotional recovery",
+                "C": "Improved physical functioning",
+                "D": "Increased resistance to infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-027",
+            "question": "Which of the following is a possible consequence of untreated self-destructive behaviour?",
+            "options": {
+                "A": "Deterioration in physical and psychological functioning",
+                "B": "Guaranteed personal growth",
+                "C": "Improved interpersonal relationships",
+                "D": "Elimination of stress"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-028",
+            "question": "Which statement about substance misuse as a self-destructive behaviour is correct?",
+            "options": {
+                "A": "It may expose an individual to physical, psychological, and social harm",
+                "B": "It always improves emotional regulation",
+                "C": "It prevents impulsive behaviour",
+                "D": "It has no relationship with mental health"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-029",
+            "question": "Which behaviour may indicate deliberate risk-taking?",
+            "options": {
+                "A": "Repeatedly engaging in unsafe sexual practices without considering consequences",
+                "B": "Wearing protective equipment",
+                "C": "Following traffic regulations",
+                "D": "Avoiding dangerous situations"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-030",
+            "question": "Which factor may make an individual more vulnerable to repeated self-destructive behaviour?",
+            "options": {
+                "A": "Social isolation",
+                "B": "Strong family support",
+                "C": "Effective communication",
+                "D": "Healthy coping strategies"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-031",
+            "question": "Which of the following is a psychological warning sign that may accompany self-destructive behaviour?",
+            "options": {
+                "A": "Persistent feelings of worthlessness",
+                "B": "Consistent emotional stability",
+                "C": "Healthy self-confidence",
+                "D": "Improved concentration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-032",
+            "question": "Which statement best describes impulsivity in relation to self-destructive behaviour?",
+            "options": {
+                "A": "Acting quickly without adequately considering harmful consequences",
+                "B": "Carefully evaluating risks before acting",
+                "C": "Consistently delaying gratification",
+                "D": "Avoiding emotionally charged situations"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-033",
+            "question": "Which cognitive pattern may contribute to self-destructive behaviour?",
+            "options": {
+                "A": "Persistent negative self-beliefs",
+                "B": "Balanced self-evaluation",
+                "C": "Realistic optimism",
+                "D": "Constructive problem-solving"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-034",
+            "question": "Which of the following may be a sign of self-destructive behaviour in an adolescent?",
+            "options": {
+                "A": "Unexplained repeated injuries and concealment of wounds",
+                "B": "Consistent participation in school activities",
+                "C": "Healthy friendships",
+                "D": "Appropriate help-seeking"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-035",
+            "question": "Why should unexplained repeated injuries be assessed carefully?",
+            "options": {
+                "A": "They may indicate self-injury, abuse, or another underlying problem",
+                "B": "They always prove deliberate self-harm",
+                "C": "They are never medically significant",
+                "D": "They should automatically be ignored"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-036",
+            "question": "Which approach is most appropriate when assessing a patient suspected of self-injury?",
+            "options": {
+                "A": "Ask direct, nonjudgmental questions about the behaviour and its purpose",
+                "B": "Accuse the patient of attention-seeking",
+                "C": "Avoid discussing the injuries",
+                "D": "Assume the patient intends to die"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-037",
+            "question": "Which information should the nurse obtain when assessing self-injury?",
+            "options": {
+                "A": "Frequency, circumstances, triggers, medical severity, and suicidal intent",
+                "B": "Only the patient's occupation",
+                "C": "Only the patient's family income",
+                "D": "Only the patient's educational level"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-038",
+            "question": "Why is it important to assess suicidal intent even when a patient reports non-suicidal self-injury?",
+            "options": {
+                "A": "Suicidal thoughts and NSSI may coexist, and intent can change",
+                "B": "NSSI always means the patient is suicidal",
+                "C": "Suicidal thoughts cannot occur in people who self-injure",
+                "D": "It is unnecessary once the patient denies intent"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-039",
+            "question": "Which assessment is important when a patient presents with recent self-inflicted injuries?",
+            "options": {
+                "A": "Physical assessment of wounds and immediate medical needs",
+                "B": "Assessment of personality type only",
+                "C": "Assessment of educational achievement",
+                "D": "Assessment of occupational preferences"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-040",
+            "question": "Which nursing action is appropriate when assessing a patient who engages in self-injury?",
+            "options": {
+                "A": "Maintain privacy, dignity, empathy, and confidentiality within safety limits",
+                "B": "Shame the patient",
+                "C": "Threaten punishment",
+                "D": "Refuse to discuss emotional distress"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-041",
+            "question": "Which nursing response is most appropriate when a patient discloses self-injury?",
+            "options": {
+                "A": "Thank you for telling me. I would like to understand what you have been experiencing.",
+                "B": "You are only doing this for attention.",
+                "C": "You should be ashamed of yourself.",
+                "D": "Other people have worse problems."
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-042",
+            "question": "Which approach should be avoided when caring for a patient who self-injures?",
+            "options": {
+                "A": "Judgmental and punitive responses",
+                "B": "Active listening",
+                "C": "Emotional validation",
+                "D": "Collaborative care planning"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-043",
+            "question": "Emotional validation involves:",
+            "options": {
+                "A": "Acknowledging that the person's feelings are real without necessarily agreeing with harmful behaviour",
+                "B": "Approving every action taken by the patient",
+                "C": "Ignoring the patient's emotional experience",
+                "D": "Telling the patient that their feelings are irrational"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-044",
+            "question": "Which intervention can help a patient develop healthier ways of managing emotional distress?",
+            "options": {
+                "A": "Teaching alternative coping skills",
+                "B": "Encouraging further self-injury",
+                "C": "Promoting social withdrawal",
+                "D": "Avoiding discussion of triggers"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-045",
+            "question": "Which of the following is an example of a healthier alternative coping strategy?",
+            "options": {
+                "A": "Grounding exercises and relaxation techniques",
+                "B": "Deliberately causing physical pain",
+                "C": "Misusing alcohol",
+                "D": "Repeatedly engaging in dangerous activities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-046",
+            "question": "Dialectical behaviour therapy (DBT) is particularly useful in managing:",
+            "options": {
+                "A": "Emotional dysregulation and recurrent self-harming behaviours",
+                "B": "Acute bacterial infections",
+                "C": "Visual impairment",
+                "D": "Physical fractures"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-047",
+            "question": "Which DBT skill helps individuals tolerate emotional distress without engaging in harmful behaviour?",
+            "options": {
+                "A": "Distress tolerance",
+                "B": "Punishment",
+                "C": "Social avoidance",
+                "D": "Thought suppression alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-048",
+            "question": "Which DBT component focuses on identifying and regulating intense emotional reactions?",
+            "options": {
+                "A": "Emotion regulation",
+                "B": "Physical restraint",
+                "C": "Sensory deprivation",
+                "D": "Behavioural punishment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-049",
+            "question": "Which therapeutic approach helps patients identify triggers and understand the relationship between thoughts, emotions, and behaviours?",
+            "options": {
+                "A": "Cognitive behavioural therapy",
+                "B": "Electroconvulsive therapy only",
+                "C": "Physical rehabilitation",
+                "D": "Hypnosis as the only intervention"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-050",
+            "question": "A behavioural chain analysis is used to:",
+            "options": {
+                "A": "Examine events, thoughts, feelings, and actions leading to a harmful behaviour",
+                "B": "Identify a patient's blood group",
+                "C": "Determine the patient's intelligence level",
+                "D": "Establish the patient's family income"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-051",
+            "question": "Which nursing intervention is appropriate for preventing recurrent self-injury in a high-risk patient?",
+            "options": {
+                "A": "Develop an individualized safety plan and monitor risk",
+                "B": "Ignore warning signs",
+                "C": "Encourage the patient to remain isolated",
+                "D": "Rely exclusively on verbal promises"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-052",
+            "question": "A safety plan should include:",
+            "options": {
+                "A": "Warning signs, coping strategies, supportive contacts, and emergency resources",
+                "B": "Punishments for self-injury",
+                "C": "Instructions to conceal injuries",
+                "D": "A list of activities that increase distress"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-053",
+            "question": "Which environmental intervention may be necessary for a patient at immediate risk of serious self-injury?",
+            "options": {
+                "A": "Restrict access to identified harmful objects and provide appropriate observation",
+                "B": "Leave potentially dangerous objects within reach",
+                "C": "Reduce staff contact",
+                "D": "Allow unsupervised access to unsafe areas"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-054",
+            "question": "Which statement about observation of a high-risk patient is correct?",
+            "options": {
+                "A": "The level of observation should be based on ongoing individualized risk assessment",
+                "B": "All patients require identical observation",
+                "C": "Observation is unnecessary if the patient appears calm",
+                "D": "Observation should stop after the patient denies self-harm once"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-055",
+            "question": "Which nursing goal is most appropriate for a patient who repeatedly self-injures?",
+            "options": {
+                "A": "The patient will identify triggers and use safer coping strategies when distressed",
+                "B": "The patient will never experience negative emotions",
+                "C": "The patient will avoid discussing feelings",
+                "D": "The patient will become completely independent immediately"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-056",
+            "question": "Which intervention can help reduce self-neglect in a patient with severe mental illness?",
+            "options": {
+                "A": "Establish structured routines for hygiene, nutrition, and treatment",
+                "B": "Ignore unmet basic needs",
+                "C": "Provide criticism when the patient struggles",
+                "D": "Remove all opportunities for independence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-057",
+            "question": "Which approach is most appropriate when supporting a patient with substance-related self-destructive behaviour?",
+            "options": {
+                "A": "Combine appropriate treatment, relapse prevention, and psychosocial support",
+                "B": "Use punishment as the main treatment",
+                "C": "Encourage abrupt unsupervised withdrawal in every case",
+                "D": "Avoid assessing physical complications"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-058",
+            "question": "Why is family involvement sometimes useful in the management of self-destructive behaviour?",
+            "options": {
+                "A": "It can strengthen support, improve understanding, and assist with safety planning when appropriate",
+                "B": "It removes the need for patient consent in every situation",
+                "C": "It guarantees that self-harm will stop",
+                "D": "It transfers all clinical responsibility to relatives"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-059",
+            "question": "Which factor is important when planning discharge for a patient with recurrent self-injury?",
+            "options": {
+                "A": "A clear follow-up plan and access to appropriate mental health support",
+                "B": "Discharging without referrals",
+                "C": "Advising the patient to avoid all social contact",
+                "D": "Discontinuing treatment immediately"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-060",
+            "question": "Which outcome best indicates improvement in managing self-destructive behaviour?",
+            "options": {
+                "A": "Increased use of safe coping strategies and reduced harmful behaviour",
+                "B": "Complete suppression of all emotions",
+                "C": "Avoidance of all relationships",
+                "D": "Dependence on constant punishment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-061",
+            "question": "Which statement about self-destructive behaviour and borderline personality disorder is correct?",
+            "options": {
+                "A": "Recurrent self-injury may occur as a maladaptive response to intense emotional distress",
+                "B": "Self-injury is required for diagnosis",
+                "C": "Every person with the disorder self-injures",
+                "D": "Self-injury is always intended to cause death"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-062",
+            "question": "Which behaviour may be associated with chronic self-destructive patterns?",
+            "options": {
+                "A": "Repeatedly entering harmful relationships despite recognizing the risks",
+                "B": "Establishing healthy boundaries",
+                "C": "Seeking supportive friendships",
+                "D": "Practising assertive communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-063",
+            "question": "Which of the following is an example of self-defeating interpersonal behaviour?",
+            "options": {
+                "A": "Repeatedly provoking conflict that damages important relationships",
+                "B": "Communicating needs respectfully",
+                "C": "Resolving disagreements constructively",
+                "D": "Accepting appropriate support"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-064",
+            "question": "Which concept describes repeatedly returning to harmful situations despite recognizing their negative effects?",
+            "options": {
+                "A": "Repetitive maladaptive behaviour",
+                "B": "Adaptive coping",
+                "C": "Resilience",
+                "D": "Self-actualization"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-065",
+            "question": "Which of the following is a protective factor against self-destructive behaviour?",
+            "options": {
+                "A": "Strong social support and effective coping skills",
+                "B": "Persistent hopelessness",
+                "C": "Social isolation",
+                "D": "Untreated trauma"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-066",
+            "question": "Which intervention is most appropriate for a patient whose self-injury is associated with overwhelming anxiety?",
+            "options": {
+                "A": "Teach anxiety-management skills and develop alternative responses to distress",
+                "B": "Encourage avoidance of all treatment",
+                "C": "Dismiss the patient's anxiety",
+                "D": "Reinforce the self-injury"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-067",
+            "question": "Which statement about self-injury in adolescents is correct?",
+            "options": {
+                "A": "It requires careful assessment and should not be dismissed as attention-seeking",
+                "B": "It is always a normal developmental phase",
+                "C": "It never occurs in adolescents with depression",
+                "D": "It requires no professional intervention if wounds are minor"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-068",
+            "question": "Which factor may maintain a cycle of self-destructive behaviour?",
+            "options": {
+                "A": "Temporary emotional relief reinforces the harmful behaviour",
+                "B": "Immediate development of healthy coping",
+                "C": "Consistent resolution of underlying distress",
+                "D": "Stronger problem-solving skills"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-069",
+            "question": "Which approach is most likely to improve treatment engagement in a patient who self-injures?",
+            "options": {
+                "A": "Collaborative, respectful, and nonjudgmental care",
+                "B": "Threats and humiliation",
+                "C": "Withholding information",
+                "D": "Making decisions without involving the patient"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-070",
+            "question": "Which of the following is an important principle in managing self-destructive behaviour?",
+            "options": {
+                "A": "Treat underlying psychological difficulties while addressing immediate safety",
+                "B": "Focus only on visible injuries",
+                "C": "Ignore the patient's social environment",
+                "D": "Assume every behaviour has the same cause"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-071",
+            "question": "A patient repeatedly self-injures and reports that the behaviour temporarily reduces emotional tension. Which explanation best accounts for the repetition of this behaviour?",
+            "options": {
+                "A": "Negative reinforcement through temporary reduction of distress",
+                "B": "Positive reinforcement through improved physical health",
+                "C": "Classical conditioning through medication",
+                "D": "Cognitive enhancement through pain"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-072",
+            "question": "Why should a nurse avoid assuming that a patient who self-injures has no suicidal risk simply because they deny wanting to die?",
+            "options": {
+                "A": "Suicidal intent can coexist with NSSI or change over time, requiring repeated assessment",
+                "B": "NSSI always develops into a suicide attempt",
+                "C": "Patients who self-injure cannot communicate accurately",
+                "D": "Denial of suicidal intent confirms that the patient is safe"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-073",
+            "question": "A patient has recurrent self-injury linked to interpersonal conflict, emotional instability, and difficulty regulating distress. Which treatment approach is most appropriate to consider?",
+            "options": {
+                "A": "Dialectical behaviour therapy",
+                "B": "Punitive behavioural control",
+                "C": "Social isolation",
+                "D": "Medication without psychosocial intervention"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-074",
+            "question": "A patient repeatedly engages in dangerous activities despite understanding the consequences. Which intervention addresses the underlying behavioural pattern most effectively?",
+            "options": {
+                "A": "Identify triggers and consequences, strengthen problem-solving, and develop safer alternatives",
+                "B": "Focus exclusively on punishment",
+                "C": "Avoid discussing the behaviour",
+                "D": "Remove all personal decision-making permanently"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-075",
+            "question": "Why is a multidisciplinary approach useful for patients with complex self-destructive behaviours?",
+            "options": {
+                "A": "It addresses physical injuries, psychological needs, social factors, and ongoing safety together",
+                "B": "It eliminates the need for nursing assessment",
+                "C": "It ensures that only one professional makes decisions",
+                "D": "It prevents patients from participating in treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-076",
+            "question": "A 19-year-old patient presents with repeated superficial cuts and explains that the injuries help them cope with intense emotional distress. They deny wanting to die. What should the nurse do first?",
+            "options": {
+                "A": "Assess the injuries, explore the behaviour and its triggers, and evaluate suicidal risk",
+                "B": "Accuse the patient of seeking attention",
+                "C": "Discharge the patient immediately",
+                "D": "Ignore the injuries because suicidal intent is denied"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-077",
+            "question": "A patient with a history of self-injury becomes visibly distressed after an argument with a family member. Which nursing intervention is most appropriate?",
+            "options": {
+                "A": "Offer emotional support and help the patient use an agreed coping strategy",
+                "B": "Tell the patient to stop overreacting",
+                "C": "Leave the patient alone without assessment",
+                "D": "Threaten disciplinary action"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-078",
+            "question": "A hospitalized patient with recurrent self-injury attempts to access an unsafe object. What should the nurse prioritize?",
+            "options": {
+                "A": "Immediate safety, removal of access to the identified hazard, and appropriate observation",
+                "B": "Allow the patient to continue to demonstrate independence",
+                "C": "Delay intervention until the next ward round",
+                "D": "Punish the patient by withdrawing all communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-079",
+            "question": "A patient with depression neglects bathing, nutrition, and prescribed treatment because of severe loss of motivation. Which nursing intervention is most appropriate?",
+            "options": {
+                "A": "Establish manageable daily routines and provide assistance while encouraging participation",
+                "B": "Criticize the patient's hygiene",
+                "C": "Expect complete independence immediately",
+                "D": "Ignore the patient's basic needs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SB-080",
+            "question": "A patient reports recurrent self-injury following episodes of intense emotional distress and says they do not know how else to cope. Which outcome should the nurse prioritize in the care plan?",
+            "options": {
+                "A": "The patient will identify triggers and demonstrate safer coping strategies",
+                "B": "The patient will avoid all emotional discussions",
+                "C": "The patient will promise never to experience distress",
+                "D": "The patient will remain dependent on staff for every decision"
+            },
+            "answer": "A"
+        }
+    ]
+}

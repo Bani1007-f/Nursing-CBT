@@ -1,0 +1,999 @@
+{
+    "course": "mh-2",
+    "topic": "Schizophrenia",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "SCHI-001",
+            "question": "Schizophrenia is best described as:",
+            "options": {
+                "A": "A disorder involving disturbances in thought, perception, emotion, and behaviour",
+                "B": "A condition characterized exclusively by memory loss",
+                "C": "A temporary reaction to everyday stress",
+                "D": "A disorder involving only physical movement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-002",
+            "question": "Which statement about schizophrenia is correct?",
+            "options": {
+                "A": "It involves multiple personality states",
+                "B": "It is a psychotic disorder that can significantly affect functioning",
+                "C": "It is always caused by poor parenting",
+                "D": "It is characterized by intellectual disability in every patient"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SCHI-003",
+            "question": "Which of the following is considered a positive symptom of schizophrenia?",
+            "options": {
+                "A": "Avolition",
+                "B": "Anhedonia",
+                "C": "Delusions",
+                "D": "Flat affect"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SCHI-004",
+            "question": "Positive symptoms of schizophrenia are described as positive because they:",
+            "options": {
+                "A": "Improve the patient's functioning",
+                "B": "Represent an addition or distortion of normal mental experiences",
+                "C": "Occur only in children",
+                "D": "Indicate successful treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SCHI-005",
+            "question": "Which of the following is a negative symptom of schizophrenia?",
+            "options": {
+                "A": "Auditory hallucinations",
+                "B": "Delusions of persecution",
+                "C": "Disorganized speech",
+                "D": "Avolition"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "SCHI-006",
+            "question": "A patient with schizophrenia shows little facial expression and speaks in a monotonous voice. This is known as:",
+            "options": {
+                "A": "Flat affect",
+                "B": "Echolalia",
+                "C": "Grandiosity",
+                "D": "Flight of ideas"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-007",
+            "question": "Which symptom refers to reduced ability to initiate and sustain goal-directed activities?",
+            "options": {
+                "A": "Avolition",
+                "B": "Alogia",
+                "C": "Anhedonia",
+                "D": "Echopraxia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-008",
+            "question": "A patient gives very brief answers and rarely speaks spontaneously. Which negative symptom is demonstrated?",
+            "options": {
+                "A": "Anhedonia",
+                "B": "Alogia",
+                "C": "Agitation",
+                "D": "Delusion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SCHI-009",
+            "question": "Anhedonia refers to:",
+            "options": {
+                "A": "Inability to experience pleasure",
+                "B": "Inability to remember recent events",
+                "C": "Excessive motor activity",
+                "D": "False sensory perception"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-010",
+            "question": "Which of the following best describes asociality in schizophrenia?",
+            "options": {
+                "A": "Excessive desire for attention",
+                "B": "Reduced interest in social relationships",
+                "C": "Increased sexual activity",
+                "D": "Repeated involuntary movements"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SCHI-011",
+            "question": "Which hallucination is most commonly reported in schizophrenia?",
+            "options": {
+                "A": "Auditory",
+                "B": "Gustatory",
+                "C": "Olfactory",
+                "D": "Tactile"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-012",
+            "question": "A patient believes that television presenters are sending personal messages specifically to them. This is an example of:",
+            "options": {
+                "A": "Delusion of reference",
+                "B": "Delusion of grandeur",
+                "C": "Somatic delusion",
+                "D": "Nihilistic delusion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-013",
+            "question": "A patient believes they possess exceptional powers and are destined to rule the world. This is:",
+            "options": {
+                "A": "Persecutory delusion",
+                "B": "Grandiose delusion",
+                "C": "Somatic delusion",
+                "D": "Delusion of guilt"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SCHI-014",
+            "question": "Which delusion involves the belief that another person is romantically in love with the patient?",
+            "options": {
+                "A": "Erotomanic delusion",
+                "B": "Nihilistic delusion",
+                "C": "Somatic delusion",
+                "D": "Persecutory delusion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-015",
+            "question": "A patient believes that insects are crawling beneath their skin despite no physical evidence. This may represent:",
+            "options": {
+                "A": "Somatic or tactile-related delusional experience",
+                "B": "Delusion of reference",
+                "C": "Thought broadcasting",
+                "D": "Delusion of grandeur"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-016",
+            "question": "Which statement best describes persecutory delusions?",
+            "options": {
+                "A": "Believing one has extraordinary wealth",
+                "B": "Believing one is being harmed, followed, or plotted against",
+                "C": "Believing one's body is disappearing",
+                "D": "Believing strangers are secretly in love with them"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SCHI-017",
+            "question": "Thought broadcasting refers to the belief that:",
+            "options": {
+                "A": "Other people can hear or know one's thoughts",
+                "B": "Thoughts have completely disappeared",
+                "C": "Someone is inserting thoughts into the mind",
+                "D": "Thoughts are moving too quickly"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-018",
+            "question": "Thought insertion occurs when a patient believes that:",
+            "options": {
+                "A": "Their thoughts are being removed",
+                "B": "Thoughts are being placed into their mind by an external source",
+                "C": "Their thoughts are publicly broadcast",
+                "D": "They cannot remember their thoughts"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SCHI-019",
+            "question": "Thought withdrawal refers to the belief that:",
+            "options": {
+                "A": "Someone is taking thoughts out of the patient's mind",
+                "B": "Someone is reading the patient's body language",
+                "C": "Thoughts are being spoken aloud",
+                "D": "Thoughts are becoming unusually pleasant"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-020",
+            "question": "Which symptom involves a sudden interruption in the flow of thought or speech?",
+            "options": {
+                "A": "Thought blocking",
+                "B": "Echolalia",
+                "C": "Neologism",
+                "D": "Perseveration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-021",
+            "question": "A patient repeatedly uses invented words that have no recognizable meaning to others. This is called:",
+            "options": {
+                "A": "Neologism",
+                "B": "Echopraxia",
+                "C": "Circumstantiality",
+                "D": "Clang association"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-022",
+            "question": "Which speech pattern involves the repetition of another person's words?",
+            "options": {
+                "A": "Echolalia",
+                "B": "Neologism",
+                "C": "Word salad",
+                "D": "Tangentiality"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-023",
+            "question": "A patient repeatedly imitates another person's movements. This is known as:",
+            "options": {
+                "A": "Echopraxia",
+                "B": "Echolalia",
+                "C": "Alogia",
+                "D": "Avolition"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-024",
+            "question": "Which term describes severely disorganized speech in which words and phrases lack understandable logical connections?",
+            "options": {
+                "A": "Word salad",
+                "B": "Circumstantiality",
+                "C": "Perseveration",
+                "D": "Clang association"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-025",
+            "question": "A patient answers a question with excessive unnecessary details but eventually returns to the original point. This is:",
+            "options": {
+                "A": "Circumstantiality",
+                "B": "Tangentiality",
+                "C": "Thought blocking",
+                "D": "Mutism"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-026",
+            "question": "Which speech disturbance occurs when a patient moves away from the question and never returns to the original point?",
+            "options": {
+                "A": "Tangentiality",
+                "B": "Circumstantiality",
+                "C": "Echolalia",
+                "D": "Perseveration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-027",
+            "question": "Perseveration is best described as:",
+            "options": {
+                "A": "Repeatedly returning to the same word, idea, or response despite changes in questions",
+                "B": "Speaking in rhyming words",
+                "C": "Creating new words",
+                "D": "Rapidly changing from one topic to another"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-028",
+            "question": "Clang association occurs when speech is guided mainly by:",
+            "options": {
+                "A": "The sound or rhyme of words rather than their meaning",
+                "B": "Logical reasoning",
+                "C": "Past memories",
+                "D": "Visual hallucinations"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-029",
+            "question": "Which feature is most consistent with disorganized behaviour in schizophrenia?",
+            "options": {
+                "A": "Purposeful and organized daily activities",
+                "B": "Inappropriate or unpredictable behaviour that interferes with functioning",
+                "C": "Consistent emotional responses",
+                "D": "Improved concentration"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SCHI-030",
+            "question": "Catatonia may involve:",
+            "options": {
+                "A": "Markedly reduced movement, unusual postures, or excessive purposeless activity",
+                "B": "Only excessive talking",
+                "C": "Increased appetite and thirst",
+                "D": "Repeated panic attacks"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-031",
+            "question": "Which feature is associated with catatonic stupor?",
+            "options": {
+                "A": "Extreme excitement and continuous movement",
+                "B": "Markedly reduced responsiveness and movement",
+                "C": "Rapid speech",
+                "D": "Excessive social interaction"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SCHI-032",
+            "question": "Waxy flexibility refers to:",
+            "options": {
+                "A": "Maintaining a position in which the examiner places the patient's limb",
+                "B": "Sudden involuntary blinking",
+                "C": "Excessive muscle strength",
+                "D": "Inability to recognize familiar faces"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-033",
+            "question": "Which neurotransmitter is most strongly implicated in the dopamine hypothesis of schizophrenia?",
+            "options": {
+                "A": "Dopamine",
+                "B": "Melatonin",
+                "C": "GABA only",
+                "D": "Endorphin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-034",
+            "question": "The dopamine hypothesis suggests that excessive dopamine activity in certain pathways contributes particularly to:",
+            "options": {
+                "A": "Positive psychotic symptoms",
+                "B": "All negative symptoms exclusively",
+                "C": "Physical paralysis",
+                "D": "Loss of hearing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-035",
+            "question": "Which brain region is commonly associated with cognitive and executive-function disturbances in schizophrenia?",
+            "options": {
+                "A": "Prefrontal cortex",
+                "B": "Occipital cortex only",
+                "C": "Cerebellum only",
+                "D": "Spinal cord"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-036",
+            "question": "Which factor is considered a biological risk factor for schizophrenia?",
+            "options": {
+                "A": "Genetic vulnerability",
+                "B": "Poor handwriting",
+                "C": "Left-handedness alone",
+                "D": "Low educational achievement alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-037",
+            "question": "Having a close relative with schizophrenia increases a person's risk because of:",
+            "options": {
+                "A": "Genetic susceptibility",
+                "B": "Guaranteed inheritance of the disorder",
+                "C": "Inevitable exposure to infection",
+                "D": "Learned behaviour alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-038",
+            "question": "Which statement best describes the cause of schizophrenia?",
+            "options": {
+                "A": "It has one established cause",
+                "B": "It results from an interaction of genetic, neurobiological, and environmental factors",
+                "C": "It is always caused by substance use",
+                "D": "It results exclusively from family conflict"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SCHI-039",
+            "question": "Which environmental factor may contribute to the development of psychotic disorders in vulnerable individuals?",
+            "options": {
+                "A": "Exposure to certain prenatal or early-life complications",
+                "B": "Having a supportive family",
+                "C": "Regular physical exercise",
+                "D": "Adequate nutrition"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-040",
+            "question": "Which substance is particularly associated with increased risk of psychotic experiences, especially with frequent or early use?",
+            "options": {
+                "A": "Cannabis",
+                "B": "Oral rehydration solution",
+                "C": "Paracetamol",
+                "D": "Vitamin C"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-041",
+            "question": "Which age pattern is commonly associated with the onset of schizophrenia?",
+            "options": {
+                "A": "It commonly begins in late adolescence or early adulthood",
+                "B": "It always begins after age 70",
+                "C": "It occurs only during infancy",
+                "D": "It always begins during middle adulthood"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-042",
+            "question": "Which statement about the course of schizophrenia is most accurate?",
+            "options": {
+                "A": "Every patient experiences identical symptoms",
+                "B": "The course varies, and symptoms may include episodes of exacerbation and periods of improvement",
+                "C": "Symptoms always disappear without treatment",
+                "D": "The condition always progresses rapidly to total disability"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SCHI-043",
+            "question": "Which condition is characterized by psychotic symptoms lasting at least one month but less than six months?",
+            "options": {
+                "A": "Schizophreniform disorder",
+                "B": "Brief psychotic disorder",
+                "C": "Schizoaffective disorder",
+                "D": "Delusional disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-044",
+            "question": "Brief psychotic disorder is generally characterized by psychotic symptoms lasting:",
+            "options": {
+                "A": "At least one month but less than six months",
+                "B": "At least six months",
+                "C": "At least one year",
+                "D": "At least five years"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SCHI-045",
+            "question": "Schizoaffective disorder involves:",
+            "options": {
+                "A": "Schizophrenia-related psychotic symptoms together with significant mood episodes",
+                "B": "Anxiety without psychotic symptoms",
+                "C": "Memory loss without mood disturbance",
+                "D": "Personality changes caused exclusively by old age"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-046",
+            "question": "Delusional disorder is primarily characterized by:",
+            "options": {
+                "A": "Persistent delusions without the broad symptom pattern typical of schizophrenia",
+                "B": "Severe memory loss and disorientation",
+                "C": "Recurrent panic attacks",
+                "D": "Multiple distinct personality states"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-047",
+            "question": "Which feature distinguishes delusional disorder from typical schizophrenia presentations?",
+            "options": {
+                "A": "Delusions occur without the broader prominent disorganization and negative symptoms commonly seen in schizophrenia",
+                "B": "Delusions never occur",
+                "C": "Hallucinations must be present continuously",
+                "D": "The patient always has severe cognitive impairment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-048",
+            "question": "Which assessment is most important when a patient presents with new-onset psychotic symptoms?",
+            "options": {
+                "A": "Assessment for medical conditions, medication effects, and substance use",
+                "B": "Assessment of clothing preferences only",
+                "C": "Assessment of educational qualifications only",
+                "D": "Assessment of occupational ambitions only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-049",
+            "question": "Which investigation is particularly useful in confirming and monitoring hallucinations and other psychotic symptoms?",
+            "options": {
+                "A": "Clinical psychiatric assessment and mental status examination",
+                "B": "Blood group testing",
+                "C": "Routine vision screening alone",
+                "D": "Skin allergy testing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-050",
+            "question": "Which symptom should prompt immediate evaluation of safety in a patient with schizophrenia?",
+            "options": {
+                "A": "Hearing voices that command the patient to harm someone",
+                "B": "Mild social withdrawal",
+                "C": "Occasional difficulty concentrating",
+                "D": "Reduced interest in hobbies"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-051",
+            "question": "Which question is most appropriate when assessing command hallucinations?",
+            "options": {
+                "A": "\"What are the voices telling you to do?\"",
+                "B": "\"Why do you believe in such things?\"",
+                "C": "\"Can you stop imagining things?\"",
+                "D": "\"Do you think the voices are ridiculous?\""
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-052",
+            "question": "The most appropriate initial nursing response to a patient experiencing hallucinations is to:",
+            "options": {
+                "A": "Assess the experience and determine whether the voices are threatening or commanding",
+                "B": "Agree that the hallucinations are real",
+                "C": "Tell the patient to ignore all symptoms",
+                "D": "Avoid interacting with the patient"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-053",
+            "question": "Which nursing response is appropriate when a patient expresses a persecutory delusion?",
+            "options": {
+                "A": "\"I understand that you feel frightened, but I do not see evidence that you are being followed.\"",
+                "B": "\"You are correct; everyone is against you.\"",
+                "C": "\"That is completely foolish.\"",
+                "D": "\"You should stop talking about it.\""
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-054",
+            "question": "Why should nurses avoid arguing directly with patients about delusions?",
+            "options": {
+                "A": "Arguing may increase anxiety, defensiveness, and mistrust",
+                "B": "It always causes immediate recovery",
+                "C": "It confirms that the delusion is true",
+                "D": "It prevents medication absorption"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-055",
+            "question": "Which intervention is most appropriate for a patient experiencing severe disorganized thinking?",
+            "options": {
+                "A": "Use simple, clear, brief statements",
+                "B": "Give multiple instructions simultaneously",
+                "C": "Use abstract language",
+                "D": "Ask several complicated questions at once"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-056",
+            "question": "Which nursing intervention is appropriate for a patient with social withdrawal and reduced motivation?",
+            "options": {
+                "A": "Encourage gradual participation in structured activities",
+                "B": "Force immediate participation in large groups",
+                "C": "Leave the patient without interaction",
+                "D": "Criticize the patient's lack of motivation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-057",
+            "question": "Which intervention is most useful when caring for a patient with poor self-care abilities?",
+            "options": {
+                "A": "Establish a simple daily routine and provide assistance as needed",
+                "B": "Expect immediate independent functioning",
+                "C": "Avoid discussing personal hygiene",
+                "D": "Remove all opportunities for self-care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-058",
+            "question": "Which environmental arrangement is most appropriate for a patient experiencing acute psychosis?",
+            "options": {
+                "A": "A calm, structured environment with reduced stimulation",
+                "B": "A crowded and noisy environment",
+                "C": "Frequent changes in caregivers and routines",
+                "D": "Unrestricted access to potentially dangerous objects"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-059",
+            "question": "Which nursing action is most important when a patient demonstrates increasing agitation?",
+            "options": {
+                "A": "Maintain a safe distance, use calm communication, and assess the risk of harm",
+                "B": "Shout instructions",
+                "C": "Block the patient's movement immediately without assessment",
+                "D": "Challenge the patient to fight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-060",
+            "question": "What is the primary purpose of establishing a therapeutic nurse-patient relationship with a person with schizophrenia?",
+            "options": {
+                "A": "To build trust and support treatment engagement",
+                "B": "To eliminate the need for medication",
+                "C": "To make the patient dependent on the nurse",
+                "D": "To prevent all family contact"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-061",
+            "question": "Which class of medication is commonly used in the treatment of schizophrenia?",
+            "options": {
+                "A": "Antipsychotics",
+                "B": "Antacids",
+                "C": "Anticoagulants",
+                "D": "Antimalarials"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-062",
+            "question": "Which medication is an example of a first-generation antipsychotic?",
+            "options": {
+                "A": "Haloperidol",
+                "B": "Risperidone",
+                "C": "Olanzapine",
+                "D": "Quetiapine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-063",
+            "question": "Which medication is an example of a second-generation antipsychotic?",
+            "options": {
+                "A": "Chlorpromazine",
+                "B": "Haloperidol",
+                "C": "Risperidone",
+                "D": "Fluphenazine"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SCHI-064",
+            "question": "First-generation antipsychotics primarily exert their therapeutic effects through:",
+            "options": {
+                "A": "Dopamine D2 receptor antagonism",
+                "B": "Serotonin reuptake inhibition",
+                "C": "Acetylcholinesterase activation",
+                "D": "Increased dopamine release"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-065",
+            "question": "Which adverse effect is particularly associated with typical antipsychotics?",
+            "options": {
+                "A": "Extrapyramidal symptoms",
+                "B": "Severe hypoglycaemia in every patient",
+                "C": "Permanent hearing loss",
+                "D": "Increased bone growth"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-066",
+            "question": "Which condition involves painful muscle spasms and abnormal sustained postures following antipsychotic use?",
+            "options": {
+                "A": "Acute dystonia",
+                "B": "Akathisia",
+                "C": "Tardive dyskinesia",
+                "D": "Neuroleptic malignant syndrome"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-067",
+            "question": "Akathisia is best described as:",
+            "options": {
+                "A": "Subjective inner restlessness with an urge to move",
+                "B": "Involuntary repetitive facial movements",
+                "C": "Severe muscle rigidity with fever",
+                "D": "Excessive sleepiness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-068",
+            "question": "Which adverse effect resembles Parkinson's disease and may occur with antipsychotic medication?",
+            "options": {
+                "A": "Drug-induced pseudoparkinsonism",
+                "B": "Tardive dyskinesia",
+                "C": "Agranulocytosis",
+                "D": "Photosensitivity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-069",
+            "question": "Tardive dyskinesia is commonly characterized by:",
+            "options": {
+                "A": "Repetitive involuntary movements, especially of the face and tongue",
+                "B": "Sudden severe muscle spasms immediately after one dose",
+                "C": "High fever and severe rigidity",
+                "D": "Persistent excessive urination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-070",
+            "question": "Which finding is most concerning for neuroleptic malignant syndrome?",
+            "options": {
+                "A": "Fever, severe muscle rigidity, and altered mental status",
+                "B": "Mild dry mouth",
+                "C": "Increased appetite",
+                "D": "Occasional headache"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-071",
+            "question": "Which nursing action is appropriate when neuroleptic malignant syndrome is suspected?",
+            "options": {
+                "A": "Stop the suspected antipsychotic and arrange urgent medical assessment",
+                "B": "Give the next dose early",
+                "C": "Encourage strenuous exercise",
+                "D": "Reassure the patient that the symptoms are harmless"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-072",
+            "question": "Which antipsychotic requires regular monitoring because of the risk of severe neutropenia or agranulocytosis?",
+            "options": {
+                "A": "Clozapine",
+                "B": "Haloperidol",
+                "C": "Quetiapine",
+                "D": "Aripiprazole"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-073",
+            "question": "Which metabolic complication should be monitored in patients receiving some second-generation antipsychotics?",
+            "options": {
+                "A": "Weight gain, dyslipidaemia, and hyperglycaemia",
+                "B": "Severe dehydration in every patient",
+                "C": "Permanent visual loss",
+                "D": "Reduced bone length"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-074",
+            "question": "Which statement about clozapine is correct?",
+            "options": {
+                "A": "It may be used for treatment-resistant schizophrenia and requires blood monitoring",
+                "B": "It is free of serious adverse effects",
+                "C": "It is primarily an antibiotic",
+                "D": "It never causes metabolic complications"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-075",
+            "question": "Why is medication adherence important in schizophrenia?",
+            "options": {
+                "A": "It reduces the risk of relapse and hospitalization",
+                "B": "It guarantees that symptoms will never return",
+                "C": "It removes the need for psychosocial support",
+                "D": "It prevents every possible adverse effect"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-076",
+            "question": "Which intervention can support long-term recovery in schizophrenia in addition to medication?",
+            "options": {
+                "A": "Psychosocial rehabilitation",
+                "B": "Social isolation",
+                "C": "Punishment for unusual behaviour",
+                "D": "Restriction of all independent activities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-077",
+            "question": "Family psychoeducation in schizophrenia aims to:",
+            "options": {
+                "A": "Improve understanding, communication, and relapse prevention",
+                "B": "Blame family members for the illness",
+                "C": "Encourage families to discontinue treatment",
+                "D": "Replace professional follow-up"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-078",
+            "question": "Which factor is associated with a greater risk of relapse in schizophrenia?",
+            "options": {
+                "A": "Discontinuing prescribed antipsychotic medication without clinical guidance",
+                "B": "Regular follow-up",
+                "C": "Early identification of warning signs",
+                "D": "Family education and support"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-079",
+            "question": "Which intervention best supports community reintegration for a person with schizophrenia?",
+            "options": {
+                "A": "Social skills training and supported vocational activities",
+                "B": "Permanent separation from society",
+                "C": "Avoiding all community contact",
+                "D": "Restricting the person to bed rest"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-080",
+            "question": "Which outcome best indicates effective long-term management of schizophrenia?",
+            "options": {
+                "A": "Improved functioning, symptom control, safety, and quality of life",
+                "B": "Complete dependence on caregivers",
+                "C": "Permanent absence of all emotions",
+                "D": "Avoidance of every social interaction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-081",
+            "question": "A patient believes that nurses are poisoning their food and refuses meals. What is the nurse's best initial approach?",
+            "options": {
+                "A": "Explore the patient's fears, assess nutritional risk, and offer safe food choices",
+                "B": "Force-feed the patient immediately",
+                "C": "Agree that the food is poisoned",
+                "D": "Tell the patient that the belief is irrational"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-082",
+            "question": "A patient reports hearing a voice commanding them to jump from a height. What is the nurse's priority?",
+            "options": {
+                "A": "Assess immediate suicide risk and take protective safety measures",
+                "B": "Tell the patient to ignore the voice",
+                "C": "Leave the patient alone to rest",
+                "D": "Discuss unrelated family matters"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-083",
+            "question": "A patient taking haloperidol develops sudden neck twisting and upward deviation of the eyes. What should the nurse suspect?",
+            "options": {
+                "A": "Acute dystonia",
+                "B": "Tardive dyskinesia",
+                "C": "Neuroleptic malignant syndrome",
+                "D": "Akathisia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-084",
+            "question": "A patient on long-term antipsychotic treatment develops repetitive lip-smacking and tongue movements. Which complication is most likely?",
+            "options": {
+                "A": "Tardive dyskinesia",
+                "B": "Acute dystonia",
+                "C": "Pseudoparkinsonism",
+                "D": "Panic disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-085",
+            "question": "A patient with schizophrenia has stopped attending appointments and discontinued medication because they feel well. Which nursing intervention is most appropriate?",
+            "options": {
+                "A": "Discuss the importance of continued treatment and collaboratively identify barriers to adherence",
+                "B": "Scold the patient for noncompliance",
+                "C": "Tell the patient that recovery is impossible",
+                "D": "Discharge the patient from follow-up"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-086",
+            "question": "A patient states, \"The radio presenter is sending me secret instructions.\" Which response demonstrates therapeutic communication?",
+            "options": {
+                "A": "\"That sounds unsettling. I do not hear those instructions, but I would like to understand what you are experiencing.\"",
+                "B": "\"Yes, the presenter is definitely communicating with you.\"",
+                "C": "\"You are imagining everything.\"",
+                "D": "\"You must stop listening to the radio.\""
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-087",
+            "question": "A patient with schizophrenia suddenly becomes restless, repeatedly paces, and reports feeling unable to sit still after starting an antipsychotic. What should the nurse suspect?",
+            "options": {
+                "A": "Akathisia",
+                "B": "Flat affect",
+                "C": "Alogia",
+                "D": "Waxy flexibility"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-088",
+            "question": "A patient with schizophrenia has not bathed for several days, avoids others, and requires prompting to eat. Which nursing goal should receive priority?",
+            "options": {
+                "A": "Improve basic self-care, nutrition, and daily functioning through structured support",
+                "B": "Encourage independent living immediately without assistance",
+                "C": "Focus exclusively on discussing delusions",
+                "D": "Avoid setting daily goals"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-089",
+            "question": "A patient receiving antipsychotic medication develops fever, severe rigidity, confusion, and unstable vital signs. What is the most appropriate interpretation?",
+            "options": {
+                "A": "Possible neuroleptic malignant syndrome requiring emergency intervention",
+                "B": "Expected mild medication adjustment",
+                "C": "Normal symptoms of schizophrenia",
+                "D": "Simple social withdrawal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SCHI-090",
+            "question": "A patient with schizophrenia has persistent symptoms despite adequate trials of appropriate antipsychotic medication. Which treatment may be considered under specialist supervision?",
+            "options": {
+                "A": "Clozapine",
+                "B": "Paracetamol",
+                "C": "Diazepam as the only long-term treatment",
+                "D": "An antacid"
+            },
+            "answer": "A"
+        }
+    ]
+}

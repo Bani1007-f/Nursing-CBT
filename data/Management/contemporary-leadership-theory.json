@@ -1,0 +1,889 @@
+{
+    "course": "management",
+    "topic": "Contemporary Leadership Theory",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "CLT-001",
+            "question": "The Trait Model of Leadership focuses mainly on identifying:",
+            "options": {
+                "A": "Organizational structures",
+                "B": "Personal characteristics that distinguish leaders from non-leaders",
+                "C": "Employees' salaries",
+                "D": "Workplace rules"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-002",
+            "question": "The core premise of the Trait Model is that:",
+            "options": {
+                "A": "Leaders are developed only through training",
+                "B": "Leadership depends entirely on situations",
+                "C": "Great leaders are born, not made",
+                "D": "All employees have equal leadership abilities"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-003",
+            "question": "Which of the following is a key trait associated with effective leaders in the Trait Model?",
+            "options": {
+                "A": "High energy",
+                "B": "Poor communication",
+                "C": "Low self-confidence",
+                "D": "Lack of integrity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-004",
+            "question": "Which of these is NOT listed as a key leadership trait in the presentation?",
+            "options": {
+                "A": "Intelligence",
+                "B": "Emotional maturity",
+                "C": "Self-confidence",
+                "D": "Carelessness"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-005",
+            "question": "The Trait Model considers which of the following when distinguishing leaders from non-leaders?",
+            "options": {
+                "A": "Personal characteristics, intellect and physical traits",
+                "B": "Financial background only",
+                "C": "Educational qualifications only",
+                "D": "Age and family background only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-006",
+            "question": "According to the Big Five Personality Predictors in the presentation, which trait is the strongest correlate with leadership emergence?",
+            "options": {
+                "A": "Openness",
+                "B": "Extraversion",
+                "C": "Agreeableness",
+                "D": "Conscientiousness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-007",
+            "question": "Conscientiousness contributes to leadership by promoting:",
+            "options": {
+                "A": "Creativity and adaptive strategy",
+                "B": "Emotional dependence",
+                "C": "Task discipline and commitment",
+                "D": "Strict supervision"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-008",
+            "question": "Openness as a personality predictor encourages:",
+            "options": {
+                "A": "Resistance to change",
+                "B": "Close supervision",
+                "C": "Job insecurity",
+                "D": "Creativity and adaptive strategy"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-009",
+            "question": "One major limitation of the Trait Model is that it:",
+            "options": {
+                "A": "Ignores situational context",
+                "B": "Rejects personal characteristics",
+                "C": "Focuses only on employee motivation",
+                "D": "Does not recognize leadership traits"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-010",
+            "question": "Why does possessing leadership traits not guarantee leadership success?",
+            "options": {
+                "A": "Traits are unrelated to leadership",
+                "B": "Leadership success is not determined by personal traits alone",
+                "C": "All leaders must use authoritarian leadership",
+                "D": "Personality has no influence on leadership"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-011",
+            "question": "The practical managerial implication of the Trait Model is to focus on:",
+            "options": {
+                "A": "Changing the organizational environment",
+                "B": "Employee punishment",
+                "C": "Selection and recruitment",
+                "D": "Removing leadership positions"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-012",
+            "question": "McGregor's Theory X and Theory Y explain leadership based mainly on:",
+            "options": {
+                "A": "Physical characteristics of leaders",
+                "B": "Organizational size",
+                "C": "Financial resources",
+                "D": "Managerial assumptions about employees"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-013",
+            "question": "Theory X is also known as the:",
+            "options": {
+                "A": "Authoritarian approach",
+                "B": "Participative approach",
+                "C": "Supportive approach",
+                "D": "Delegating approach"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-014",
+            "question": "According to Theory X, workers generally:",
+            "options": {
+                "A": "Enjoy every type of work",
+                "B": "Inherently dislike work and avoid responsibility",
+                "C": "Prefer complete independence",
+                "D": "Always seek additional responsibility"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-015",
+            "question": "A manager who believes employees dislike work and need constant supervision is applying:",
+            "options": {
+                "A": "Theory Y",
+                "B": "Trait Model",
+                "C": "Theory X",
+                "D": "Path-Goal Theory"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-016",
+            "question": "Which management approach is most associated with Theory X?",
+            "options": {
+                "A": "Mutual trust and autonomy",
+                "B": "Employee participation",
+                "C": "Self-direction",
+                "D": "Strict control and close supervision"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-017",
+            "question": "According to Theory X, employees are primarily motivated by:",
+            "options": {
+                "A": "Financial rewards and job security",
+                "B": "Creativity and innovation",
+                "C": "Personal recognition alone",
+                "D": "Independence and autonomy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-018",
+            "question": "Theory Y views work as:",
+            "options": {
+                "A": "A punishment",
+                "B": "Natural and intrinsically rewarding",
+                "C": "Something employees always avoid",
+                "D": "An activity requiring coercion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-019",
+            "question": "Employees who exercise self-direction and seek responsibility are consistent with:",
+            "options": {
+                "A": "Theory X",
+                "B": "Fiedler's Model",
+                "C": "Theory Y",
+                "D": "Trait Model"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-020",
+            "question": "Which of the following is encouraged by Theory Y?",
+            "options": {
+                "A": "Strict coercion",
+                "B": "Excessive supervision",
+                "C": "Avoidance of responsibility",
+                "D": "Innovation, autonomy and mutual trust"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-021",
+            "question": "A manager who trusts employees to make decisions and take responsibility is demonstrating:",
+            "options": {
+                "A": "Theory Y",
+                "B": "Theory X",
+                "C": "Authoritarian leadership",
+                "D": "Trait leadership"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-022",
+            "question": "Which statement correctly distinguishes Theory X from Theory Y?",
+            "options": {
+                "A": "Both assume workers dislike work",
+                "B": "Theory X emphasizes control, while Theory Y encourages self-direction",
+                "C": "Theory X promotes autonomy, while Theory Y promotes coercion",
+                "D": "Both reject employee responsibility"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-023",
+            "question": "The managerial implication of Theory X and Theory Y is that assumptions about human nature:",
+            "options": {
+                "A": "Determine the leader's physical appearance",
+                "B": "Have no effect on management",
+                "C": "Shape leadership style and organizational climate",
+                "D": "Eliminate the need for supervision"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-024",
+            "question": "The Ohio State Leadership Studies identify two major leadership behaviours known as:",
+            "options": {
+                "A": "Theory X and Theory Y",
+                "B": "Directive and supportive leadership",
+                "C": "Telling and delegating",
+                "D": "Initiating Structure and Consideration"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-025",
+            "question": "Initiating Structure refers to:",
+            "options": {
+                "A": "Task-oriented behaviours that define work roles and procedures",
+                "B": "Emotional support for employees only",
+                "C": "Giving employees complete independence",
+                "D": "Developing personal friendships with employees"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-026",
+            "question": "Which of the following is a focus of Initiating Structure?",
+            "options": {
+                "A": "Employee well-being",
+                "B": "Schedules, targets and work rules",
+                "C": "Warmth and respect",
+                "D": "Personal relationships"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-027",
+            "question": "Consideration in the Ohio State Studies refers to:",
+            "options": {
+                "A": "Strict task supervision",
+                "B": "Setting work targets",
+                "C": "People-oriented behaviours that build trust, warmth and respect",
+                "D": "Establishing formal procedures only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-028",
+            "question": "Which of the following is associated with Consideration?",
+            "options": {
+                "A": "Strict control",
+                "B": "Work schedules",
+                "C": "Punishment and coercion",
+                "D": "Employee well-being and support"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-029",
+            "question": "A nurse manager who clearly assigns duties, establishes schedules and sets targets demonstrates:",
+            "options": {
+                "A": "Initiating Structure",
+                "B": "Consideration",
+                "C": "Theory Y",
+                "D": "Supportive leadership"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-030",
+            "question": "A nursing supervisor who shows concern for staff welfare and builds mutual respect demonstrates:",
+            "options": {
+                "A": "Position Power",
+                "B": "Consideration",
+                "C": "Initiating Structure",
+                "D": "Theory X"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-031",
+            "question": "The Ohio State Leadership Studies focus on which primary leadership variable?",
+            "options": {
+                "A": "Personality traits",
+                "B": "Financial rewards",
+                "C": "Structure versus Consideration",
+                "D": "Situational favourability"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-032",
+            "question": "One managerial implication of the Ohio State Studies is that leadership behaviours can be:",
+            "options": {
+                "A": "Ignored during staff development",
+                "B": "Determined only by birth",
+                "C": "Applied only in emergencies",
+                "D": "Developed through training"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-033",
+            "question": "Fiedler's Contingency Model suggests that leadership performance depends on:",
+            "options": {
+                "A": "Matching a leader's fixed style with the situation",
+                "B": "The leader's physical appearance",
+                "C": "Employees' financial rewards alone",
+                "D": "Using one leadership style in every situation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-034",
+            "question": "In Fiedler's Model, the leader's style is assessed using the:",
+            "options": {
+                "A": "Big Five scale",
+                "B": "LPC scale",
+                "C": "Readiness scale",
+                "D": "Motivation scale"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-035",
+            "question": "LPC in Fiedler's Contingency Model refers to the:",
+            "options": {
+                "A": "Leadership Performance Chart",
+                "B": "Leadership Planning Criteria",
+                "C": "Least Preferred Coworker scale",
+                "D": "Leader Position Control"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-036",
+            "question": "How many major situational variables are identified in Fiedler's Model?",
+            "options": {
+                "A": "Two",
+                "B": "Four",
+                "C": "Five",
+                "D": "Three"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-037",
+            "question": "Which of the following is the first situational variable in Fiedler's Model?",
+            "options": {
+                "A": "Leader-member relations",
+                "B": "Employee motivation",
+                "C": "Task complexity",
+                "D": "Organizational size"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-038",
+            "question": "Leader-member relations refer to the degree of:",
+            "options": {
+                "A": "Financial reward available to staff",
+                "B": "Confidence, trust and respect followers have in the leader",
+                "C": "Formalization of job assignments",
+                "D": "Influence over staff promotion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-039",
+            "question": "Task Structure refers to the extent to which:",
+            "options": {
+                "A": "Employees trust the manager",
+                "B": "The leader controls staff welfare",
+                "C": "Job assignments are formalized and structured",
+                "D": "Employees receive financial incentives"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-040",
+            "question": "Position Power refers to the leader's influence over:",
+            "options": {
+                "A": "Employee friendships",
+                "B": "Task instructions only",
+                "C": "Patient satisfaction",
+                "D": "Hiring, firing, discipline and promotions"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-041",
+            "question": "A manager who has the authority to hire, discipline and promote employees has strong:",
+            "options": {
+                "A": "Position Power",
+                "B": "Consideration",
+                "C": "Openness",
+                "D": "Employee readiness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-042",
+            "question": "Which of the following is NOT one of Fiedler's three situational variables?",
+            "options": {
+                "A": "Task Structure",
+                "B": "Employee readiness",
+                "C": "Leader-member relations",
+                "D": "Position Power"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-043",
+            "question": "The managerial implication of Fiedler's Model is that organizations may need to:",
+            "options": {
+                "A": "Force every leader to use the same style",
+                "B": "Ignore situational conditions",
+                "C": "Change the leader or modify the context",
+                "D": "Eliminate formal job assignments"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-044",
+            "question": "The Hersey-Blanchard Situational Leadership Model is based on adapting leadership behaviour to:",
+            "options": {
+                "A": "The leader's personality alone",
+                "B": "The organization's financial position",
+                "C": "The number of departments",
+                "D": "Subordinate readiness"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-045",
+            "question": "In the Situational Leadership Model, subordinate readiness is determined by:",
+            "options": {
+                "A": "Ability and willingness",
+                "B": "Age and experience only",
+                "C": "Salary and position",
+                "D": "Intelligence and physical strength only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-046",
+            "question": "Which leadership style is represented by S1 in the Hersey-Blanchard Model?",
+            "options": {
+                "A": "Selling",
+                "B": "Telling",
+                "C": "Participating",
+                "D": "Delegating"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-047",
+            "question": "S1 Telling is characterized by:",
+            "options": {
+                "A": "Low task and high relationship",
+                "B": "High task and high relationship",
+                "C": "High task and low relationship",
+                "D": "Low task and low relationship"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-048",
+            "question": "Telling leadership is most appropriate for followers who are:",
+            "options": {
+                "A": "Able and willing",
+                "B": "Able but unwilling",
+                "C": "Unable but willing",
+                "D": "Unable and unwilling"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-049",
+            "question": "Which leadership style is represented by S2?",
+            "options": {
+                "A": "Selling",
+                "B": "Telling",
+                "C": "Participating",
+                "D": "Delegating"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-050",
+            "question": "S2 Selling is characterized by:",
+            "options": {
+                "A": "Low task and low relationship",
+                "B": "High task and high relationship",
+                "C": "Low task and high relationship",
+                "D": "High task and low relationship"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-051",
+            "question": "Selling leadership is suitable for followers who are:",
+            "options": {
+                "A": "Able but unwilling",
+                "B": "Unable and unwilling",
+                "C": "Unable but willing",
+                "D": "Able and willing"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-052",
+            "question": "Which leadership style is represented by S3?",
+            "options": {
+                "A": "Telling",
+                "B": "Selling",
+                "C": "Delegating",
+                "D": "Participating"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-053",
+            "question": "S3 Participating is characterized by:",
+            "options": {
+                "A": "Low task and high relationship",
+                "B": "High task and low relationship",
+                "C": "High task and high relationship",
+                "D": "Low task and low relationship"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-054",
+            "question": "Participating leadership is most suitable for followers who are:",
+            "options": {
+                "A": "Unable and unwilling",
+                "B": "Able but unwilling",
+                "C": "Unable but willing",
+                "D": "Able and willing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-055",
+            "question": "Which leadership style is represented by S4?",
+            "options": {
+                "A": "Participating",
+                "B": "Selling",
+                "C": "Delegating",
+                "D": "Telling"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-056",
+            "question": "S4 Delegating is characterized by:",
+            "options": {
+                "A": "High task and high relationship",
+                "B": "High task and low relationship",
+                "C": "Low task and high relationship",
+                "D": "Low task and low relationship"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-057",
+            "question": "Delegating leadership is most appropriate for followers who are:",
+            "options": {
+                "A": "Able and willing",
+                "B": "Unable and unwilling",
+                "C": "Unable but willing",
+                "D": "Able but unwilling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-058",
+            "question": "House's Path-Goal Theory focuses on:",
+            "options": {
+                "A": "Identifying inherited leadership traits",
+                "B": "Clearing obstacles to improve subordinate performance",
+                "C": "Strictly controlling employee behaviour",
+                "D": "Matching fixed leadership styles with situational variables"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-059",
+            "question": "A leader who provides clear expectations and specific task guidance is using which Path-Goal style?",
+            "options": {
+                "A": "Supportive",
+                "B": "Participative",
+                "C": "Directive",
+                "D": "Achievement-oriented"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-060",
+            "question": "A leader who shows concern for employees' well-being and needs is using which Path-Goal style?",
+            "options": {
+                "A": "Directive",
+                "B": "Participative",
+                "C": "Achievement-oriented",
+                "D": "Supportive"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-061",
+            "question": "Which Path-Goal leadership style involves consulting team members before making decisions?",
+            "options": {
+                "A": "Participative",
+                "B": "Directive",
+                "C": "Supportive",
+                "D": "Achievement-oriented"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-062",
+            "question": "A leader who sets challenging goals and expects high excellence is demonstrating:",
+            "options": {
+                "A": "Supportive leadership",
+                "B": "Achievement-oriented leadership",
+                "C": "Directive leadership",
+                "D": "Participative leadership"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-063",
+            "question": "Which Path-Goal style is most concerned with giving employees clear instructions and task expectations?",
+            "options": {
+                "A": "Participative",
+                "B": "Supportive",
+                "C": "Directive",
+                "D": "Achievement-oriented"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-064",
+            "question": "The primary focus of Path-Goal Theory in the comparison matrix is:",
+            "options": {
+                "A": "Inherent qualities",
+                "B": "Observable behaviours",
+                "C": "Situational favourability",
+                "D": "Subordinate motivation"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-065",
+            "question": "According to the comparison matrix, the key variable in Path-Goal Theory includes:",
+            "options": {
+                "A": "Task and follower characteristics",
+                "B": "Personal characteristics only",
+                "C": "Position power only",
+                "D": "Perception of human nature only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-066",
+            "question": "Which leadership theory has inherent qualities as its primary focus?",
+            "options": {
+                "A": "Ohio State Studies",
+                "B": "Trait Model",
+                "C": "Fiedler's Model",
+                "D": "Path-Goal Theory"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-067",
+            "question": "In the theoretical comparison matrix, Theory X and Y focus on:",
+            "options": {
+                "A": "Observable behaviours",
+                "B": "Situational favourability",
+                "C": "Managerial assumptions",
+                "D": "Inherent qualities"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-068",
+            "question": "Which theory has observable behaviours as its primary focus?",
+            "options": {
+                "A": "Trait Model",
+                "B": "Theory X and Y",
+                "C": "Fiedler's Model",
+                "D": "Ohio State Studies"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-069",
+            "question": "Which model emphasizes style-environment fit?",
+            "options": {
+                "A": "Fiedler's Contingency Model",
+                "B": "Trait Model",
+                "C": "Theory X and Y",
+                "D": "Ohio State Studies"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-070",
+            "question": "The managerial implication of Path-Goal Theory is to:",
+            "options": {
+                "A": "Focus only on recruitment",
+                "B": "Flex leadership style to remove obstacles",
+                "C": "Maintain one fixed leadership style",
+                "D": "Ignore task and follower characteristics"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-071",
+            "question": "Which leadership theory suggests that leaders should adapt their behaviour according to followers' ability and willingness?",
+            "options": {
+                "A": "Trait Model",
+                "B": "Ohio State Studies",
+                "C": "Hersey-Blanchard Situational Leadership Model",
+                "D": "Theory X"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-072",
+            "question": "Which theory is most directly concerned with the relationship between a leader's fixed style and situational favourability?",
+            "options": {
+                "A": "Path-Goal Theory",
+                "B": "Theory Y",
+                "C": "Trait Model",
+                "D": "Fiedler's Contingency Model"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-073",
+            "question": "A manager believes that employees are naturally motivated, can direct themselves and are willing to accept responsibility. Which theory supports this belief?",
+            "options": {
+                "A": "Theory Y",
+                "B": "Theory X",
+                "C": "Fiedler's Model",
+                "D": "Trait Model"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-074",
+            "question": "A manager who concentrates on staff schedules, work procedures and performance targets is demonstrating:",
+            "options": {
+                "A": "Consideration",
+                "B": "Initiating Structure",
+                "C": "Supportive leadership",
+                "D": "Participating leadership"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-075",
+            "question": "A leader who adapts by giving less task direction and more relationship support to capable but unwilling staff is using:",
+            "options": {
+                "A": "S1 Telling",
+                "B": "S2 Selling",
+                "C": "S3 Participating",
+                "D": "S4 Delegating"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-076",
+            "question": "Which of the following leadership models emphasizes the leader's personal characteristics as the basis for selection and recruitment?",
+            "options": {
+                "A": "Path-Goal Theory",
+                "B": "Ohio State Studies",
+                "C": "Theory X and Y",
+                "D": "Trait Model"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "CLT-077",
+            "question": "Which model suggests that employee assumptions about human nature shape leadership style and organizational climate?",
+            "options": {
+                "A": "McGregor's Theory X and Y",
+                "B": "Trait Model",
+                "C": "Fiedler's Model",
+                "D": "Hersey-Blanchard Model"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CLT-078",
+            "question": "Which leadership theory identifies task-oriented and people-oriented behaviours?",
+            "options": {
+                "A": "Trait Model",
+                "B": "Ohio State Leadership Studies",
+                "C": "Path-Goal Theory",
+                "D": "Theory X and Y"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CLT-079",
+            "question": "A leader who consults staff before making decisions is demonstrating which leadership approach under House's theory?",
+            "options": {
+                "A": "Directive",
+                "B": "Supportive",
+                "C": "Participative",
+                "D": "Achievement-oriented"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CLT-080",
+            "question": "The lecture's final discussion asks students to consider which leadership model best reflects:",
+            "options": {
+                "A": "Traditional military organizations",
+                "B": "Organizations with authoritarian managers only",
+                "C": "Organizations without technology",
+                "D": "Modern remote and hybrid organizational environments"
+            },
+            "answer": "D"
+        }
+    ]
+}

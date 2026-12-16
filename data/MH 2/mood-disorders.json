@@ -1,0 +1,999 @@
+{
+    "course": "mh-2",
+    "topic": "Mood Disorders",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "MD-001",
+            "question": "Mood disorders are primarily characterized by disturbances in:",
+            "options": {
+                "A": "Consciousness",
+                "B": "Emotional state and mood regulation",
+                "C": "Physical coordination",
+                "D": "Sensory perception"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-002",
+            "question": "Which of the following best describes mood?",
+            "options": {
+                "A": "A temporary facial expression",
+                "B": "A sustained emotional state experienced internally",
+                "C": "A person's level of intelligence",
+                "D": "An involuntary muscle movement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-003",
+            "question": "Affect refers to:",
+            "options": {
+                "A": "The internal emotional state only",
+                "B": "The outward expression of a person's emotional state",
+                "C": "The ability to remember information",
+                "D": "The speed of thought"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-004",
+            "question": "Which of the following is a major depressive disorder symptom?",
+            "options": {
+                "A": "Persistent elevated mood",
+                "B": "Loss of interest or pleasure",
+                "C": "Increased goal-directed activity",
+                "D": "Inflated self-esteem"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-005",
+            "question": "Anhedonia in depression refers to:",
+            "options": {
+                "A": "Excessive sleeping",
+                "B": "Inability to experience pleasure",
+                "C": "Excessive talking",
+                "D": "Increased appetite"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-006",
+            "question": "Which symptom is commonly associated with depression?",
+            "options": {
+                "A": "Grandiosity",
+                "B": "Persistent feelings of worthlessness or guilt",
+                "C": "Increased energy",
+                "D": "Flight of ideas"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-007",
+            "question": "Which sleep disturbance is commonly seen in depression?",
+            "options": {
+                "A": "Insomnia or hypersomnia",
+                "B": "Permanent absence of sleep",
+                "C": "Sleepwalking in every patient",
+                "D": "Increased need for sleep without fatigue as a defining feature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-008",
+            "question": "Psychomotor retardation refers to:",
+            "options": {
+                "A": "Excessive physical activity",
+                "B": "Slowed movement, speech, and responses",
+                "C": "Repeated involuntary facial movements",
+                "D": "Increased impulsive behaviour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-009",
+            "question": "Psychomotor agitation in depression may present as:",
+            "options": {
+                "A": "Repeated pacing and inability to remain still",
+                "B": "Complete absence of movement",
+                "C": "Increased pleasure",
+                "D": "Excessive confidence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-010",
+            "question": "Which cognitive symptom is commonly associated with depression?",
+            "options": {
+                "A": "Racing thoughts",
+                "B": "Difficulty concentrating and making decisions",
+                "C": "Grandiose thinking",
+                "D": "Increased distractibility from excessive energy only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-011",
+            "question": "Which statement about major depressive disorder is correct?",
+            "options": {
+                "A": "It always follows a traumatic event",
+                "B": "It involves a persistent depressive episode that significantly affects functioning",
+                "C": "It is simply ordinary sadness",
+                "D": "It always includes hallucinations"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-012",
+            "question": "For a diagnosis of a major depressive episode, symptoms generally must persist for at least:",
+            "options": {
+                "A": "Two days",
+                "B": "One week",
+                "C": "Two weeks",
+                "D": "Six months"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MD-013",
+            "question": "Which of the following is required for a major depressive episode?",
+            "options": {
+                "A": "Persistent elevated mood",
+                "B": "Depressed mood or loss of interest or pleasure",
+                "C": "Increased sexual activity",
+                "D": "Reduced need for sleep with high energy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-014",
+            "question": "Which symptom is especially important to assess in a patient with severe depression?",
+            "options": {
+                "A": "Increased appetite only",
+                "B": "Suicidal thoughts and intent",
+                "C": "Preference for solitude only",
+                "D": "Mild fatigue after exercise"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-015",
+            "question": "Which of the following is a biological factor associated with depression?",
+            "options": {
+                "A": "Changes in neurotransmitter systems",
+                "B": "Lack of discipline alone",
+                "C": "Poor handwriting",
+                "D": "Excessive intelligence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-016",
+            "question": "Which neurotransmitters are commonly implicated in the pathophysiology of depression?",
+            "options": {
+                "A": "Serotonin, norepinephrine, and dopamine",
+                "B": "Insulin, glucagon, and cortisol only",
+                "C": "Histamine and pepsin",
+                "D": "Calcium and sodium only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-017",
+            "question": "The monoamine hypothesis of depression suggests that depression may be associated with:",
+            "options": {
+                "A": "Excessive production of all hormones",
+                "B": "Altered activity of monoamine neurotransmitters",
+                "C": "Complete absence of brain activity",
+                "D": "Excessive acetylcholine activity in every case"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-018",
+            "question": "Which hormone is commonly associated with the body's stress response and may be dysregulated in depression?",
+            "options": {
+                "A": "Cortisol",
+                "B": "Insulin",
+                "C": "Thyroxine only",
+                "D": "Calcitonin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-019",
+            "question": "Which medical condition may produce depressive symptoms and should be considered during assessment?",
+            "options": {
+                "A": "Hypothyroidism",
+                "B": "Simple myopia",
+                "C": "Fractured fingernail",
+                "D": "Mild acne"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-020",
+            "question": "Which of the following is a psychosocial risk factor for depression?",
+            "options": {
+                "A": "Persistent interpersonal conflict and stressful life events",
+                "B": "Normal sleep patterns",
+                "C": "Strong social support",
+                "D": "Effective coping skills"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-021",
+            "question": "Which statement best describes persistent depressive disorder?",
+            "options": {
+                "A": "A short episode of intense happiness",
+                "B": "A chronic depressed mood lasting at least two years in adults",
+                "C": "A brief psychotic episode",
+                "D": "A condition involving only seasonal sleep changes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-022",
+            "question": "Seasonal affective disorder is characterized by:",
+            "options": {
+                "A": "Depressive episodes associated with particular seasons",
+                "B": "Mania occurring every morning",
+                "C": "Depression occurring only after meals",
+                "D": "Psychosis caused by excessive sunlight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-023",
+            "question": "Which feature is commonly associated with atypical depression?",
+            "options": {
+                "A": "Mood reactivity and increased appetite or sleep",
+                "B": "Complete inability to experience pleasure in every situation",
+                "C": "Persistent elevated mood",
+                "D": "Severe memory loss as the main symptom"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-024",
+            "question": "Which feature is associated with melancholic depression?",
+            "options": {
+                "A": "Mood reactivity to positive events",
+                "B": "Marked loss of pleasure and early morning awakening",
+                "C": "Excessive confidence",
+                "D": "Persistent grandiosity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-025",
+            "question": "Psychotic depression refers to depression accompanied by:",
+            "options": {
+                "A": "Delusions or hallucinations",
+                "B": "Increased physical strength",
+                "C": "Multiple personality states",
+                "D": "Normal emotional functioning"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-026",
+            "question": "Which statement best describes postpartum depression?",
+            "options": {
+                "A": "It is always a normal and harmless experience",
+                "B": "It is a depressive disorder occurring after childbirth that requires assessment and appropriate care",
+                "C": "It occurs only during pregnancy",
+                "D": "It is identical to ordinary postpartum fatigue"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-027",
+            "question": "Which condition involves severe mood disturbance after childbirth and may include psychotic symptoms?",
+            "options": {
+                "A": "Postpartum psychosis",
+                "B": "Premenstrual syndrome",
+                "C": "Seasonal depression",
+                "D": "Adjustment disorder only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-028",
+            "question": "Which symptom is more characteristic of mania than depression?",
+            "options": {
+                "A": "Reduced self-esteem",
+                "B": "Decreased need for sleep without feeling tired",
+                "C": "Psychomotor retardation",
+                "D": "Persistent hopelessness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-029",
+            "question": "Mania is characterized by:",
+            "options": {
+                "A": "Persistent low mood and loss of pleasure",
+                "B": "Abnormally elevated, expansive, or irritable mood with increased energy",
+                "C": "Memory impairment alone",
+                "D": "Fear of specific objects"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-030",
+            "question": "Which behaviour may be observed in a patient experiencing mania?",
+            "options": {
+                "A": "Excessive spending and risky decision-making",
+                "B": "Persistent withdrawal and inactivity",
+                "C": "Slow speech and movement",
+                "D": "Excessive guilt"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-031",
+            "question": "Flight of ideas refers to:",
+            "options": {
+                "A": "Complete absence of thought",
+                "B": "Rapid movement from one topic to another with understandable but loosely connected ideas",
+                "C": "Repetition of the same word",
+                "D": "Inability to recognize familiar people"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-032",
+            "question": "Pressured speech is best described as:",
+            "options": {
+                "A": "Slow speech with long pauses",
+                "B": "Rapid, excessive speech that is difficult to interrupt",
+                "C": "Speech consisting only of whispers",
+                "D": "Complete loss of speech"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-033",
+            "question": "Grandiosity in mania refers to:",
+            "options": {
+                "A": "Excessive feelings of guilt",
+                "B": "An exaggerated sense of importance, power, or ability",
+                "C": "Persistent fear of abandonment",
+                "D": "Loss of interest in activities"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-034",
+            "question": "Which statement best describes a decreased need for sleep in mania?",
+            "options": {
+                "A": "The patient sleeps poorly and feels exhausted",
+                "B": "The patient sleeps very little but still feels energetic",
+                "C": "The patient sleeps excessively during the day",
+                "D": "The patient is unable to wake up"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-035",
+            "question": "Which behaviour in mania creates a major risk of physical harm?",
+            "options": {
+                "A": "Excessive risk-taking and impulsive decisions",
+                "B": "Preference for quiet environments",
+                "C": "Reduced social interaction",
+                "D": "Mild tiredness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-036",
+            "question": "Which of the following is a common feature of hypomania?",
+            "options": {
+                "A": "A period of elevated or irritable mood with increased activity that is less severe than mania",
+                "B": "Severe psychosis and complete loss of functioning in every case",
+                "C": "Persistent depressed mood",
+                "D": "Progressive memory loss"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-037",
+            "question": "Which statement distinguishes mania from hypomania?",
+            "options": {
+                "A": "Mania is less severe than hypomania",
+                "B": "Mania causes marked functional impairment and may require hospitalization",
+                "C": "Hypomania always includes psychosis",
+                "D": "Mania lasts only a few hours"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-038",
+            "question": "A manic episode generally lasts at least:",
+            "options": {
+                "A": "One day",
+                "B": "Four days",
+                "C": "One week, or any duration if hospitalization is necessary",
+                "D": "Six months"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MD-039",
+            "question": "A hypomanic episode generally lasts at least:",
+            "options": {
+                "A": "One day",
+                "B": "Four consecutive days",
+                "C": "Two weeks",
+                "D": "One month"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-040",
+            "question": "Which condition involves episodes of mania and often major depression?",
+            "options": {
+                "A": "Bipolar I disorder",
+                "B": "Persistent depressive disorder",
+                "C": "Specific phobia",
+                "D": "Schizoid personality disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-041",
+            "question": "Bipolar I disorder requires at least one episode of:",
+            "options": {
+                "A": "Major depression",
+                "B": "Mania",
+                "C": "Hypomania only",
+                "D": "Panic disorder"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-042",
+            "question": "Bipolar II disorder is characterized by:",
+            "options": {
+                "A": "Mania and schizophrenia",
+                "B": "Hypomanic episodes and major depressive episodes, without a history of full mania",
+                "C": "Full mania without depression",
+                "D": "Persistent anxiety without mood changes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-043",
+            "question": "Cyclothymic disorder involves:",
+            "options": {
+                "A": "Chronic fluctuations between hypomanic and depressive symptoms that do not meet full episode criteria",
+                "B": "Severe mania and psychosis continuously",
+                "C": "One isolated depressive episode",
+                "D": "Sudden memory loss"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-044",
+            "question": "Which of the following best describes a mixed-features presentation?",
+            "options": {
+                "A": "Symptoms of depression and mania or hypomania occurring together within the same mood episode",
+                "B": "Depression occurring only in winter",
+                "C": "Mania occurring only during childhood",
+                "D": "Complete absence of emotional responses"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-045",
+            "question": "Rapid cycling in bipolar disorder refers to:",
+            "options": {
+                "A": "Mood changes occurring several times within a single hour",
+                "B": "Four or more mood episodes within one year",
+                "C": "A single manic episode lasting many years",
+                "D": "Alternating between happiness and sadness every day"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-046",
+            "question": "Which of the following is a potential trigger for a manic episode in a vulnerable individual?",
+            "options": {
+                "A": "Sleep deprivation",
+                "B": "Regular sleep routines",
+                "C": "Consistent medication adherence",
+                "D": "Effective stress management"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-047",
+            "question": "Which of the following may worsen bipolar disorder if used without appropriate supervision?",
+            "options": {
+                "A": "Antidepressant monotherapy in a patient with bipolar I disorder",
+                "B": "Mood stabilizer treatment",
+                "C": "Structured psychotherapy",
+                "D": "Sleep regulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-048",
+            "question": "Which medication is commonly used as a mood stabilizer in bipolar disorder?",
+            "options": {
+                "A": "Lithium",
+                "B": "Amoxicillin",
+                "C": "Omeprazole",
+                "D": "Loratadine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-049",
+            "question": "Lithium is primarily used to:",
+            "options": {
+                "A": "Treat bacterial infections",
+                "B": "Stabilize mood and reduce manic episodes",
+                "C": "Relieve acute pain",
+                "D": "Treat seizures exclusively"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MD-050",
+            "question": "Which blood level is important to monitor during lithium therapy?",
+            "options": {
+                "A": "Serum lithium concentration",
+                "B": "Serum bilirubin only",
+                "C": "Haemoglobin only",
+                "D": "Blood group"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-051",
+            "question": "Which adverse effect of lithium can indicate toxicity?",
+            "options": {
+                "A": "Coarse tremor, vomiting, diarrhoea, and confusion",
+                "B": "Mild thirst alone",
+                "C": "Increased hair growth",
+                "D": "Improved concentration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-052",
+            "question": "Which factor increases the risk of lithium toxicity?",
+            "options": {
+                "A": "Dehydration",
+                "B": "Adequate fluid intake",
+                "C": "Consistent sodium intake",
+                "D": "Regular monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-053",
+            "question": "Why should patients taking lithium maintain a consistent dietary sodium intake?",
+            "options": {
+                "A": "Sudden changes in sodium intake can alter lithium levels",
+                "B": "Sodium directly prevents depression",
+                "C": "Sodium eliminates all lithium adverse effects",
+                "D": "Sodium prevents kidney disease completely"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-054",
+            "question": "Which anticonvulsant may be used as a mood stabilizer in bipolar disorder?",
+            "options": {
+                "A": "Valproate",
+                "B": "Paracetamol",
+                "C": "Metformin",
+                "D": "Ceftriaxone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-055",
+            "question": "Which serious adverse effect is associated with valproate therapy?",
+            "options": {
+                "A": "Hepatotoxicity",
+                "B": "Permanent hearing loss in every patient",
+                "C": "Severe hypoglycaemia in every patient",
+                "D": "Cataracts in every patient"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-056",
+            "question": "Which medication is another anticonvulsant used in bipolar maintenance treatment, particularly for bipolar depression?",
+            "options": {
+                "A": "Lamotrigine",
+                "B": "Furosemide",
+                "C": "Digoxin",
+                "D": "Salbutamol"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-057",
+            "question": "Which adverse reaction requires urgent assessment in a patient taking lamotrigine?",
+            "options": {
+                "A": "Serious skin rash, including possible Stevens-Johnson syndrome",
+                "B": "Mild temporary thirst",
+                "C": "Increased appetite alone",
+                "D": "Occasional sneezing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-058",
+            "question": "Antidepressants primarily aim to:",
+            "options": {
+                "A": "Reduce depressive symptoms by modifying neurotransmitter activity",
+                "B": "Increase manic symptoms",
+                "C": "Produce immediate sedation in all patients",
+                "D": "Eliminate the need for psychotherapy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-059",
+            "question": "Which medication is a selective serotonin reuptake inhibitor (SSRI)?",
+            "options": {
+                "A": "Fluoxetine",
+                "B": "Amitriptyline",
+                "C": "Lithium",
+                "D": "Haloperidol"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-060",
+            "question": "SSRIs work mainly by:",
+            "options": {
+                "A": "Blocking serotonin reuptake into presynaptic neurons",
+                "B": "Increasing dopamine breakdown",
+                "C": "Blocking all neurotransmitter receptors",
+                "D": "Increasing acetylcholine destruction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-061",
+            "question": "Which of the following is a common adverse effect of SSRIs?",
+            "options": {
+                "A": "Nausea and sexual dysfunction",
+                "B": "Severe muscle rigidity in every patient",
+                "C": "Permanent blindness",
+                "D": "Immediate kidney failure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-062",
+            "question": "Which antidepressant class includes amitriptyline?",
+            "options": {
+                "A": "Tricyclic antidepressants",
+                "B": "SSRIs",
+                "C": "Mood stabilizers",
+                "D": "Antipsychotics"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-063",
+            "question": "Which serious adverse effect may occur with tricyclic antidepressant overdose?",
+            "options": {
+                "A": "Cardiac dysrhythmias",
+                "B": "Increased bone density",
+                "C": "Severe hair growth",
+                "D": "Permanent hearing improvement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-064",
+            "question": "Which antidepressant class includes phenelzine?",
+            "options": {
+                "A": "Monoamine oxidase inhibitors",
+                "B": "SSRIs",
+                "C": "Antipsychotics",
+                "D": "Benzodiazepines"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-065",
+            "question": "Why should patients taking monoamine oxidase inhibitors be educated about dietary restrictions?",
+            "options": {
+                "A": "Certain tyramine-rich foods may precipitate hypertensive crisis",
+                "B": "All foods cause serotonin syndrome",
+                "C": "Protein prevents medication absorption",
+                "D": "Carbohydrates cause lithium toxicity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-066",
+            "question": "Serotonin syndrome may occur due to:",
+            "options": {
+                "A": "Excessive serotonergic activity, particularly from interacting medications",
+                "B": "Reduced dopamine activity alone",
+                "C": "Low blood glucose",
+                "D": "Excessive sodium intake alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-067",
+            "question": "Which finding may indicate serotonin syndrome?",
+            "options": {
+                "A": "Agitation, hyperreflexia, sweating, and fever",
+                "B": "Slow pulse and cold skin only",
+                "C": "Isolated hair loss",
+                "D": "Persistent constipation alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-068",
+            "question": "Which intervention may be used for severe or treatment-resistant depression?",
+            "options": {
+                "A": "Electroconvulsive therapy",
+                "B": "Long-term physical restraint",
+                "C": "Sensory deprivation",
+                "D": "Unsupervised medication withdrawal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-069",
+            "question": "Electroconvulsive therapy involves:",
+            "options": {
+                "A": "Controlled electrical stimulation under general anaesthesia to induce a therapeutic seizure",
+                "B": "Permanent electrical damage to the brain",
+                "C": "Administration of an oral antidepressant",
+                "D": "Surgical removal of brain tissue"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-070",
+            "question": "Which adverse effect may occur after electroconvulsive therapy?",
+            "options": {
+                "A": "Temporary confusion and memory disturbance",
+                "B": "Permanent paralysis in all patients",
+                "C": "Complete loss of hearing",
+                "D": "Severe bone infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-071",
+            "question": "Which nursing action is appropriate before electroconvulsive therapy?",
+            "options": {
+                "A": "Verify informed consent, fasting instructions, and pre-procedure assessment",
+                "B": "Encourage a heavy meal immediately before treatment",
+                "C": "Administer all medications without checking instructions",
+                "D": "Avoid explaining the procedure"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-072",
+            "question": "Which nursing action is appropriate after electroconvulsive therapy?",
+            "options": {
+                "A": "Monitor airway, vital signs, orientation, and recovery from anaesthesia",
+                "B": "Allow immediate unassisted walking",
+                "C": "Encourage driving immediately",
+                "D": "Avoid assessing memory or confusion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-073",
+            "question": "Cognitive behavioural therapy for depression focuses on:",
+            "options": {
+                "A": "Identifying and modifying unhelpful thoughts and behaviours",
+                "B": "Eliminating all emotional experiences",
+                "C": "Increasing social isolation",
+                "D": "Replacing all medication in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-074",
+            "question": "Interpersonal therapy is particularly concerned with:",
+            "options": {
+                "A": "Relationship difficulties, grief, role transitions, and interpersonal conflicts",
+                "B": "Muscle strengthening",
+                "C": "Sensory stimulation",
+                "D": "Surgical rehabilitation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-075",
+            "question": "Which nursing intervention is most appropriate for a patient with severe depression and low energy?",
+            "options": {
+                "A": "Break activities into small, manageable steps",
+                "B": "Set several demanding daily tasks",
+                "C": "Criticize slow performance",
+                "D": "Expect immediate independent functioning"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-076",
+            "question": "Which nursing approach is most appropriate when caring for a severely depressed patient?",
+            "options": {
+                "A": "Use a calm, supportive, nonjudgmental approach",
+                "B": "Encourage the patient to stop expressing sadness",
+                "C": "Give false reassurance",
+                "D": "Avoid discussing feelings"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-077",
+            "question": "Why is suicide risk assessment essential in depression?",
+            "options": {
+                "A": "Depressive symptoms may include thoughts of death and self-harm",
+                "B": "All depressed patients will attempt suicide",
+                "C": "Suicide risk is unrelated to mood",
+                "D": "Assessment increases suicide risk"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-078",
+            "question": "Which nursing intervention is appropriate for a patient experiencing acute mania?",
+            "options": {
+                "A": "Reduce environmental stimulation and provide clear limits",
+                "B": "Encourage competitive activities",
+                "C": "Allow unlimited spending",
+                "D": "Encourage prolonged social stimulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-079",
+            "question": "Which nutritional intervention is appropriate for a patient experiencing severe mania who cannot sit still to eat?",
+            "options": {
+                "A": "Provide high-calorie, nutritious finger foods and fluids",
+                "B": "Insist on lengthy formal meals",
+                "C": "Restrict all snacks",
+                "D": "Delay meals until the patient becomes calm"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-080",
+            "question": "Which nursing goal is a priority during acute mania?",
+            "options": {
+                "A": "Maintain safety, hydration, nutrition, and adequate rest",
+                "B": "Encourage excessive activity",
+                "C": "Promote risky decision-making",
+                "D": "Increase environmental stimulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-081",
+            "question": "A patient with depression reports feeling worthless and believes their family would be better off without them. What is the nurse's priority?",
+            "options": {
+                "A": "Assess directly for suicidal thoughts, plans, and intent",
+                "B": "Reassure the patient that everything will be fine",
+                "C": "Change the subject",
+                "D": "Tell the patient to think positively"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-082",
+            "question": "A patient with bipolar disorder has slept only two hours nightly for several days, speaks rapidly, and has begun making expensive purchases. Which episode is most likely occurring?",
+            "options": {
+                "A": "Manic episode",
+                "B": "Major depressive episode",
+                "C": "Persistent depressive episode",
+                "D": "Panic attack"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-083",
+            "question": "A patient taking lithium develops severe diarrhoea, vomiting, coarse tremors, and confusion. What should the nurse suspect?",
+            "options": {
+                "A": "Lithium toxicity",
+                "B": "Normal therapeutic response",
+                "C": "Serotonin deficiency",
+                "D": "Antidepressant withdrawal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-084",
+            "question": "A patient with bipolar I disorder is prescribed an antidepressant. Which concern should the nurse consider?",
+            "options": {
+                "A": "Risk of triggering mania or mood destabilization if used without appropriate mood-stabilizing treatment",
+                "B": "Guaranteed permanent remission",
+                "C": "Development of dementia",
+                "D": "Immediate loss of all depressive symptoms"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-085",
+            "question": "A patient with severe depression refuses food and has become physically weak. Which nursing action is most appropriate?",
+            "options": {
+                "A": "Assess nutritional status and hydration and provide supported nutritional intake",
+                "B": "Wait until the patient requests food",
+                "C": "Focus exclusively on recreational activities",
+                "D": "Restrict food until mood improves"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-086",
+            "question": "A patient taking an SSRI becomes agitated, sweaty, febrile, and develops hyperreflexia after another serotonergic drug is added. Which complication is most likely?",
+            "options": {
+                "A": "Serotonin syndrome",
+                "B": "Lithium toxicity",
+                "C": "Neuroleptic malignant syndrome",
+                "D": "Tardive dyskinesia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-087",
+            "question": "A manic patient repeatedly interrupts others and makes unrealistic business plans. Which response is most therapeutic?",
+            "options": {
+                "A": "\"Let's focus on one activity at a time. I can help you work through the next step.\"",
+                "B": "\"Your plans are ridiculous.\"",
+                "C": "\"You should make as many decisions as possible now.\"",
+                "D": "\"Everyone should listen to you.\""
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-088",
+            "question": "A patient with bipolar disorder is stable on medication but reports stopping it whenever they feel normal. Which intervention is most appropriate?",
+            "options": {
+                "A": "Explain the importance of maintenance treatment and collaboratively address concerns about medication",
+                "B": "Advise stopping all medication when symptoms disappear",
+                "C": "Threaten the patient with hospitalization",
+                "D": "Avoid discussing adherence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-089",
+            "question": "A patient with severe depression has a specific suicide plan, access to the intended means, and expresses immediate intent. What is the priority nursing action?",
+            "options": {
+                "A": "Initiate urgent safety precautions and ensure continuous appropriate observation",
+                "B": "Arrange a routine appointment in one month",
+                "C": "Encourage the patient to stay alone",
+                "D": "Ask the patient to promise not to attempt suicide and end the assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MD-090",
+            "question": "A patient with bipolar disorder experiences repeated episodes after discontinuing medication and maintaining irregular sleep patterns. Which long-term approach is most appropriate?",
+            "options": {
+                "A": "Combine medication adherence, sleep regulation, psychoeducation, and relapse-prevention planning",
+                "B": "Use medication only during manic episodes",
+                "C": "Avoid follow-up once symptoms improve",
+                "D": "Encourage major lifestyle changes without clinical support"
+            },
+            "answer": "A"
+        }
+    ]
+}

@@ -1,0 +1,669 @@
+{
+    "course": "mh-2",
+    "topic": "Anxiety and Anxiety-Related Disorders",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "AAAD-001",
+            "question": "Anxiety is best described as:",
+            "options": {
+                "A": "A feeling of apprehension or uneasiness about an anticipated threat",
+                "B": "A complete loss of consciousness",
+                "C": "A permanent loss of memory",
+                "D": "A state of total emotional detachment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-002",
+            "question": "Which statement best distinguishes anxiety from fear?",
+            "options": {
+                "A": "Anxiety is always caused by an immediate danger",
+                "B": "Fear is usually a response to an identifiable immediate threat, while anxiety may concern an anticipated or uncertain threat",
+                "C": "Fear occurs only in psychiatric disorders",
+                "D": "Anxiety and fear are unrelated emotional responses"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AAAD-003",
+            "question": "Which is a common physiological response to anxiety?",
+            "options": {
+                "A": "Decreased heart rate in every case",
+                "B": "Increased heart rate and respiratory rate",
+                "C": "Complete cessation of sweating",
+                "D": "Permanent reduction in blood pressure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AAAD-004",
+            "question": "Which neurotransmitter is strongly involved in the regulation of anxiety?",
+            "options": {
+                "A": "GABA",
+                "B": "Insulin",
+                "C": "Acetylcholine only",
+                "D": "Melatonin only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-005",
+            "question": "GABA helps regulate anxiety mainly by:",
+            "options": {
+                "A": "Increasing excessive neuronal excitation",
+                "B": "Reducing neuronal excitability through inhibitory effects",
+                "C": "Increasing blood glucose",
+                "D": "Stimulating the release of thyroid hormones"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AAAD-006",
+            "question": "Which brain structure is particularly involved in processing fear and threat?",
+            "options": {
+                "A": "Amygdala",
+                "B": "Cerebellum",
+                "C": "Medulla only",
+                "D": "Spinal cord"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-007",
+            "question": "Which factor may contribute to the development of anxiety disorders?",
+            "options": {
+                "A": "Genetic vulnerability",
+                "B": "Environmental stress",
+                "C": "Traumatic experiences",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "AAAD-008",
+            "question": "Which of the following is a psychological manifestation of anxiety?",
+            "options": {
+                "A": "Excessive worry",
+                "B": "Tachycardia",
+                "C": "Sweating",
+                "D": "Muscle tension"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-009",
+            "question": "Which of the following is a physical manifestation of anxiety?",
+            "options": {
+                "A": "Difficulty concentrating",
+                "B": "Feelings of apprehension",
+                "C": "Palpitations",
+                "D": "Excessive worrying"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AAAD-010",
+            "question": "Mild anxiety is commonly associated with:",
+            "options": {
+                "A": "Improved alertness and increased awareness of the environment",
+                "B": "Complete inability to concentrate",
+                "C": "Severe disorganisation",
+                "D": "Loss of contact with reality"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-011",
+            "question": "Moderate anxiety is characterised by:",
+            "options": {
+                "A": "A narrowed perceptual field and reduced attention to the environment",
+                "B": "Complete loss of consciousness",
+                "C": "Total inability to communicate",
+                "D": "Permanent memory loss"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-012",
+            "question": "Severe anxiety commonly causes:",
+            "options": {
+                "A": "Increased ability to solve complex problems",
+                "B": "Markedly reduced perceptual field and difficulty processing information",
+                "C": "Improved concentration",
+                "D": "Complete emotional stability"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AAAD-013",
+            "question": "Panic-level anxiety is associated with:",
+            "options": {
+                "A": "Mild restlessness",
+                "B": "Extreme fear, disorganisation and possible inability to function effectively",
+                "C": "Improved problem-solving ability",
+                "D": "Normal perception and concentration"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AAAD-014",
+            "question": "Which intervention is most appropriate for a client experiencing severe anxiety?",
+            "options": {
+                "A": "Give several complex instructions",
+                "B": "Remain with the client and use short, simple statements",
+                "C": "Encourage the client to make major decisions immediately",
+                "D": "Leave the client alone without assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AAAD-015",
+            "question": "Generalised anxiety disorder (GAD) is characterised by:",
+            "options": {
+                "A": "Excessive anxiety and worry about multiple areas of life",
+                "B": "Fear of one specific object only",
+                "C": "Repeated intrusive thoughts about contamination only",
+                "D": "Recurrent episodes of elevated mood"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-016",
+            "question": "For a diagnosis of generalised anxiety disorder, excessive worry generally occurs more days than not for at least:",
+            "options": {
+                "A": "One week",
+                "B": "One month",
+                "C": "Six months",
+                "D": "Two years"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "AAAD-017",
+            "question": "Which symptom is commonly associated with GAD?",
+            "options": {
+                "A": "Restlessness",
+                "B": "Muscle tension",
+                "C": "Difficulty concentrating",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "AAAD-018",
+            "question": "A client with GAD is most likely to report:",
+            "options": {
+                "A": "Persistent worry about health, finances, family and everyday responsibilities",
+                "B": "Fear only when seeing blood",
+                "C": "Recurrent flashbacks following trauma only",
+                "D": "Sudden memory loss every evening"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-019",
+            "question": "Which treatment is commonly used for generalised anxiety disorder?",
+            "options": {
+                "A": "Cognitive behavioural therapy",
+                "B": "Exposure and response prevention only in every case",
+                "C": "Electroconvulsive therapy as the routine first-line treatment",
+                "D": "Long-term physical restraint"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-020",
+            "question": "Which medication class is commonly used for long-term pharmacological management of GAD?",
+            "options": {
+                "A": "Selective serotonin reuptake inhibitors (SSRIs)",
+                "B": "Anticoagulants",
+                "C": "Antimalarials",
+                "D": "Antacids"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-021",
+            "question": "Panic disorder is characterised by:",
+            "options": {
+                "A": "Recurrent unexpected panic attacks and persistent concern or behavioural changes related to further attacks",
+                "B": "Continuous hallucinations",
+                "C": "Fear of social interaction only",
+                "D": "Progressive cognitive decline"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-022",
+            "question": "A panic attack is best described as:",
+            "options": {
+                "A": "A sudden surge of intense fear or discomfort that reaches a peak within minutes",
+                "B": "A gradual decline in memory over several years",
+                "C": "A permanent change in personality",
+                "D": "A prolonged state of unconsciousness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-023",
+            "question": "Which symptom may occur during a panic attack?",
+            "options": {
+                "A": "Chest discomfort",
+                "B": "Shortness of breath",
+                "C": "Fear of dying",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "AAAD-024",
+            "question": "Which nursing action is appropriate during a panic attack?",
+            "options": {
+                "A": "Stay with the client and speak calmly",
+                "B": "Encourage the client to discuss several unrelated problems",
+                "C": "Leave the client alone immediately",
+                "D": "Tell the client that the symptoms are imaginary"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-025",
+            "question": "Agoraphobia involves fear or anxiety about situations where:",
+            "options": {
+                "A": "Escape may be difficult or help may not be available if panic-like symptoms occur",
+                "B": "The client must interact with animals",
+                "C": "The client sees blood",
+                "D": "The client is required to perform repetitive rituals"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-026",
+            "question": "Which situation may be avoided by a person with agoraphobia?",
+            "options": {
+                "A": "Crowded public transport",
+                "B": "Open or enclosed public spaces",
+                "C": "Being outside the home alone",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "AAAD-027",
+            "question": "Social anxiety disorder is primarily characterised by:",
+            "options": {
+                "A": "Fear of scrutiny, embarrassment or negative evaluation in social situations",
+                "B": "Fear of developing dementia",
+                "C": "Repeated intrusive thoughts about contamination",
+                "D": "Fear of being alone in an open space only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-028",
+            "question": "A student who avoids presentations because of intense fear of being judged may be experiencing:",
+            "options": {
+                "A": "Social anxiety disorder",
+                "B": "Agoraphobia",
+                "C": "Specific phobia of animals",
+                "D": "Delirium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-029",
+            "question": "Which treatment is particularly useful for social anxiety disorder?",
+            "options": {
+                "A": "Cognitive behavioural therapy with gradual exposure",
+                "B": "Complete avoidance of social situations",
+                "C": "Long-term isolation",
+                "D": "Punishment for avoiding social activities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-030",
+            "question": "Specific phobia involves:",
+            "options": {
+                "A": "Persistent, excessive fear of a particular object or situation",
+                "B": "Generalised worry about all areas of life",
+                "C": "Recurrent episodes of mania",
+                "D": "Progressive loss of memory"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-031",
+            "question": "Which is an example of a specific phobia?",
+            "options": {
+                "A": "Fear of heights",
+                "B": "Excessive worry about finances",
+                "C": "Fear of being judged during conversations",
+                "D": "Repeated checking of locks due to intrusive thoughts"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-032",
+            "question": "Which intervention is commonly used in the treatment of specific phobias?",
+            "options": {
+                "A": "Gradual exposure to the feared stimulus",
+                "B": "Permanent avoidance of all feared situations",
+                "C": "Encouraging the client to suppress every thought",
+                "D": "Restricting all social activities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-033",
+            "question": "Obsessive-compulsive disorder (OCD) involves:",
+            "options": {
+                "A": "Obsessions, compulsions or both",
+                "B": "Only persistent sadness",
+                "C": "Only fear of social embarrassment",
+                "D": "Progressive memory loss"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-034",
+            "question": "An obsession is best described as:",
+            "options": {
+                "A": "A repetitive behaviour performed to prevent harm",
+                "B": "An intrusive, unwanted thought, urge or image that causes distress",
+                "C": "A normal habit that provides enjoyment",
+                "D": "A sudden loss of consciousness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AAAD-035",
+            "question": "A compulsion is:",
+            "options": {
+                "A": "A repetitive behaviour or mental act performed in response to an obsession or rigid rule",
+                "B": "A sudden episode of intense happiness",
+                "C": "A persistent fear of public speaking",
+                "D": "A loss of interest in daily activities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-036",
+            "question": "A client repeatedly washes their hands because of intrusive fears of contamination. This behaviour is an example of:",
+            "options": {
+                "A": "Compulsion",
+                "B": "Hallucination",
+                "C": "Delusion",
+                "D": "Confabulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-037",
+            "question": "Which treatment is particularly effective for OCD?",
+            "options": {
+                "A": "Exposure and response prevention",
+                "B": "Punishment for repetitive behaviour",
+                "C": "Avoidance of all feared thoughts",
+                "D": "Restriction of communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-038",
+            "question": "Which medication group is commonly used in OCD treatment?",
+            "options": {
+                "A": "SSRIs",
+                "B": "Anticoagulants",
+                "C": "Antihistamines only",
+                "D": "Antimalarials"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-039",
+            "question": "Post-traumatic stress disorder (PTSD) may develop after exposure to:",
+            "options": {
+                "A": "Actual or threatened death, serious injury or sexual violence",
+                "B": "Ordinary daily inconvenience only",
+                "C": "Mild examination stress only",
+                "D": "Normal developmental changes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-040",
+            "question": "Which is a characteristic symptom cluster of PTSD?",
+            "options": {
+                "A": "Intrusion symptoms",
+                "B": "Avoidance",
+                "C": "Negative changes in mood and cognition, and altered arousal/reactivity",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "AAAD-041",
+            "question": "A flashback in PTSD refers to:",
+            "options": {
+                "A": "Reliving aspects of a traumatic event as though it were happening again",
+                "B": "Forgetting a person's name temporarily",
+                "C": "A normal dream unrelated to trauma",
+                "D": "A permanent loss of intelligence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-042",
+            "question": "Which behaviour may indicate avoidance in PTSD?",
+            "options": {
+                "A": "Refusing to visit places associated with the traumatic event",
+                "B": "Repeatedly describing the event without distress",
+                "C": "Increased interest in reminders of the trauma",
+                "D": "Seeking out situations that trigger memories"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-043",
+            "question": "Which nursing approach is central to trauma-informed care?",
+            "options": {
+                "A": "Promoting safety, trust, choice and collaboration",
+                "B": "Forcing clients to describe traumatic experiences",
+                "C": "Making decisions without involving clients",
+                "D": "Minimising the client's distress"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-044",
+            "question": "Acute stress disorder differs from PTSD mainly in that acute stress disorder occurs during the period:",
+            "options": {
+                "A": "From 3 days to 1 month after trauma exposure",
+                "B": "Only after 5 years",
+                "C": "Only before trauma exposure",
+                "D": "More than 10 years after trauma"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-045",
+            "question": "Which intervention may help a client experiencing anxiety-related muscle tension?",
+            "options": {
+                "A": "Relaxation and controlled breathing exercises",
+                "B": "Increased caffeine consumption",
+                "C": "Sleep deprivation",
+                "D": "Avoidance of all physical activity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-046",
+            "question": "Which behaviour may worsen anxiety symptoms in some individuals?",
+            "options": {
+                "A": "Excessive caffeine intake",
+                "B": "Regular physical activity",
+                "C": "Adequate sleep",
+                "D": "Relaxation practice"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-047",
+            "question": "Which is a possible adverse effect of benzodiazepines?",
+            "options": {
+                "A": "Sedation and impaired coordination",
+                "B": "Permanent improvement in memory",
+                "C": "Increased bone density",
+                "D": "Complete elimination of anxiety without risk"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-048",
+            "question": "Why should benzodiazepines generally be used cautiously and often for short periods?",
+            "options": {
+                "A": "They can cause tolerance, dependence and withdrawal",
+                "B": "They permanently cure anxiety disorders",
+                "C": "They have no effects on the central nervous system",
+                "D": "They prevent all future panic attacks"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-049",
+            "question": "Abrupt discontinuation of long-term benzodiazepine use may result in:",
+            "options": {
+                "A": "Withdrawal symptoms, including severe anxiety and seizures",
+                "B": "Immediate permanent recovery",
+                "C": "Improved sleep in every case",
+                "D": "Complete loss of appetite only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-050",
+            "question": "Which teaching is appropriate for a client taking an SSRI for anxiety?",
+            "options": {
+                "A": "Improvement may take several weeks, and the medication should not be stopped abruptly without advice",
+                "B": "The medication works fully after the first dose",
+                "C": "Alcohol should be used to improve its effects",
+                "D": "The medication should be doubled when anxiety increases"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-051",
+            "question": "Critical thinking: A client with GAD repeatedly seeks reassurance about minor health concerns. Which nursing response is most appropriate?",
+            "options": {
+                "A": "Provide reassurance every few minutes without exploring coping",
+                "B": "Help the client identify worry patterns and develop healthier coping strategies",
+                "C": "Tell the client the concerns are meaningless",
+                "D": "Avoid discussing the concerns"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AAAD-052",
+            "question": "Critical thinking: A client experiencing panic reports chest pain and difficulty breathing. What should the nurse do?",
+            "options": {
+                "A": "Assume the symptoms are psychological and provide no further assessment",
+                "B": "Assess the client promptly to exclude medical causes while providing calm support",
+                "C": "Tell the client to ignore the symptoms",
+                "D": "Encourage vigorous exercise immediately"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AAAD-053",
+            "question": "Critical thinking: A client with OCD spends several hours checking doors and windows. Which intervention is most appropriate?",
+            "options": {
+                "A": "Immediately prevent all rituals without preparation",
+                "B": "Collaborate on treatment using exposure and response prevention principles",
+                "C": "Reinforce every checking behaviour",
+                "D": "Encourage the client to avoid leaving home permanently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AAAD-054",
+            "question": "Critical thinking: A client with PTSD becomes distressed when asked to describe a traumatic experience. What is the best nursing response?",
+            "options": {
+                "A": "Insist that the client recount every detail",
+                "B": "Respect the client's readiness, restore a sense of safety and offer choice",
+                "C": "Tell the client to forget the experience",
+                "D": "End all therapeutic communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AAAD-055",
+            "question": "Critical thinking: A client with severe anxiety cannot concentrate on complex instructions. Which action best reflects appropriate nursing care?",
+            "options": {
+                "A": "Provide detailed written instructions immediately",
+                "B": "Reduce stimulation and give one simple instruction at a time",
+                "C": "Ask several questions simultaneously",
+                "D": "Expect the client to make complex decisions independently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AAAD-056",
+            "question": "Clinical scenario: A client experiences sudden episodes of intense fear, palpitations, sweating, trembling and fear of dying. The episodes occur unexpectedly, and the client worries about having another one. Which disorder is most likely?",
+            "options": {
+                "A": "Panic disorder",
+                "B": "Specific phobia",
+                "C": "Obsessive-compulsive disorder",
+                "D": "Persistent depressive disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-057",
+            "question": "Clinical scenario: A university student avoids speaking in class because they fear embarrassment and negative judgment by classmates. Which condition is most likely?",
+            "options": {
+                "A": "Agoraphobia",
+                "B": "Social anxiety disorder",
+                "C": "Generalised anxiety disorder",
+                "D": "PTSD"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "AAAD-058",
+            "question": "Clinical scenario: A client repeatedly experiences distressing memories of a violent incident, avoids reminders of it and remains excessively alert to possible danger. Which condition is most likely?",
+            "options": {
+                "A": "PTSD",
+                "B": "ADHD",
+                "C": "Schizoid personality disorder",
+                "D": "Alzheimer's disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-059",
+            "question": "Clinical scenario: A client refuses to use elevators because of an intense and persistent fear of becoming trapped. Which disorder is most consistent with this presentation?",
+            "options": {
+                "A": "Specific phobia",
+                "B": "Panic disorder",
+                "C": "Generalised anxiety disorder",
+                "D": "OCD"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "AAAD-060",
+            "question": "Clinical scenario: A client repeatedly checks the cooker because of intrusive thoughts that the house will burn down, even after confirming that it is switched off. Which condition is most likely?",
+            "options": {
+                "A": "Social anxiety disorder",
+                "B": "OCD",
+                "C": "Agoraphobia",
+                "D": "Acute stress disorder"
+            },
+            "answer": "B"
+        }
+    ]
+}

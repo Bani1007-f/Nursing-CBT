@@ -1,0 +1,889 @@
+{
+    "course": "mh-2",
+    "topic": "Personality Disorders",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "PD-001",
+            "question": "A personality disorder is best described as:",
+            "options": {
+                "A": "A temporary change in mood",
+                "B": "An enduring pattern of inner experience and behaviour that deviates from cultural expectations",
+                "C": "A short-term reaction to stress",
+                "D": "A disorder involving only impaired memory"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-002",
+            "question": "Which characteristic is common to most personality disorders?",
+            "options": {
+                "A": "Sudden onset and rapid recovery",
+                "B": "Persistent and inflexible patterns of behaviour",
+                "C": "Complete loss of consciousness",
+                "D": "Progressive loss of intellectual ability"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-003",
+            "question": "Personality disorder patterns usually become evident by:",
+            "options": {
+                "A": "Early adulthood",
+                "B": "Late old age only",
+                "C": "The neonatal period",
+                "D": "Immediately after a stressful event"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-004",
+            "question": "Which group of personality disorders is characterised by odd or eccentric behaviour?",
+            "options": {
+                "A": "Cluster A",
+                "B": "Cluster B",
+                "C": "Cluster C",
+                "D": "Cluster D"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-005",
+            "question": "Which group is characterised by dramatic, emotional or erratic behaviour?",
+            "options": {
+                "A": "Cluster A",
+                "B": "Cluster B",
+                "C": "Cluster C",
+                "D": "Cluster D"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-006",
+            "question": "Which group is associated with anxious or fearful behaviour?",
+            "options": {
+                "A": "Cluster A",
+                "B": "Cluster B",
+                "C": "Cluster C",
+                "D": "Cluster D"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PD-007",
+            "question": "A person who persistently suspects others of intending to harm or deceive them may have:",
+            "options": {
+                "A": "Schizoid personality disorder",
+                "B": "Paranoid personality disorder",
+                "C": "Histrionic personality disorder",
+                "D": "Dependent personality disorder"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-008",
+            "question": "Which behaviour is most characteristic of schizoid personality disorder?",
+            "options": {
+                "A": "Excessive need for admiration",
+                "B": "Preference for social isolation and limited emotional expression",
+                "C": "Repeated violation of others' rights",
+                "D": "Intense fear of abandonment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-009",
+            "question": "Schizotypal personality disorder is associated with:",
+            "options": {
+                "A": "Unusual beliefs, odd behaviour and eccentric speech",
+                "B": "Excessive orderliness only",
+                "C": "Persistent fear of separation",
+                "D": "Repeated deliberate self-injury in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-010",
+            "question": "Which personality disorder is most closely associated with disregard for the rights of others?",
+            "options": {
+                "A": "Avoidant",
+                "B": "Antisocial",
+                "C": "Dependent",
+                "D": "Schizoid"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-011",
+            "question": "A central feature of antisocial personality disorder is:",
+            "options": {
+                "A": "Excessive fear of criticism",
+                "B": "Lack of respect for social rules and others' rights",
+                "C": "Strong dependence on reassurance",
+                "D": "Social withdrawal due to shyness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-012",
+            "question": "Which behaviour is commonly associated with borderline personality disorder?",
+            "options": {
+                "A": "Stable relationships and self-image",
+                "B": "Intense fear of abandonment and unstable relationships",
+                "C": "Persistent preference for solitude",
+                "D": "Excessive concern with rules and perfection"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-013",
+            "question": "A person with borderline personality disorder may demonstrate:",
+            "options": {
+                "A": "Splitting",
+                "B": "Echolalia",
+                "C": "Aphasia",
+                "D": "Confabulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-014",
+            "question": "In borderline personality disorder, splitting refers to:",
+            "options": {
+                "A": "Difficulty remembering recent events",
+                "B": "Viewing people or situations as entirely good or entirely bad",
+                "C": "Loss of muscle coordination",
+                "D": "Inability to recognise familiar faces"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-015",
+            "question": "Which personality disorder is characterised by excessive attention-seeking and emotional expression?",
+            "options": {
+                "A": "Histrionic",
+                "B": "Schizoid",
+                "C": "Avoidant",
+                "D": "Paranoid"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-016",
+            "question": "A person with narcissistic personality disorder commonly demonstrates:",
+            "options": {
+                "A": "A persistent need for admiration and a sense of entitlement",
+                "B": "Fear of being separated from caregivers",
+                "C": "Extreme social withdrawal without interest in relationships",
+                "D": "Repeated compulsive handwashing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-017",
+            "question": "Which characteristic is associated with avoidant personality disorder?",
+            "options": {
+                "A": "Disregard for others' feelings",
+                "B": "Social inhibition due to fear of rejection or criticism",
+                "C": "Excessive attention-seeking",
+                "D": "Lack of remorse after harming others"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-018",
+            "question": "A person with dependent personality disorder is likely to:",
+            "options": {
+                "A": "Avoid all emotional relationships",
+                "B": "Rely excessively on others to make decisions",
+                "C": "Seek constant admiration from others",
+                "D": "Prefer rigid control over every activity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-019",
+            "question": "Obsessive-compulsive personality disorder is primarily characterised by:",
+            "options": {
+                "A": "Intrusive thoughts and repetitive rituals",
+                "B": "Preoccupation with orderliness, perfectionism and control",
+                "C": "Repeated disregard for laws",
+                "D": "Unstable identity and intense abandonment fears"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-020",
+            "question": "Which statement correctly distinguishes obsessive-compulsive personality disorder from obsessive-compulsive disorder?",
+            "options": {
+                "A": "They are exactly the same condition",
+                "B": "OCPD involves a pervasive personality pattern, while OCD involves obsessions and/or compulsions",
+                "C": "OCD is always a personality disorder",
+                "D": "OCPD occurs only during childhood"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-021",
+            "question": "Which personality disorder belongs to Cluster A?",
+            "options": {
+                "A": "Borderline",
+                "B": "Paranoid",
+                "C": "Histrionic",
+                "D": "Avoidant"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-022",
+            "question": "Which personality disorder belongs to Cluster B?",
+            "options": {
+                "A": "Schizotypal",
+                "B": "Dependent",
+                "C": "Antisocial",
+                "D": "Paranoid"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PD-023",
+            "question": "Which personality disorder belongs to Cluster C?",
+            "options": {
+                "A": "Narcissistic",
+                "B": "Schizoid",
+                "C": "Avoidant",
+                "D": "Antisocial"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PD-024",
+            "question": "Which of the following is NOT a Cluster A personality disorder?",
+            "options": {
+                "A": "Paranoid",
+                "B": "Schizoid",
+                "C": "Schizotypal",
+                "D": "Borderline"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PD-025",
+            "question": "Which of the following is NOT a Cluster B personality disorder?",
+            "options": {
+                "A": "Histrionic",
+                "B": "Narcissistic",
+                "C": "Antisocial",
+                "D": "Dependent"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PD-026",
+            "question": "Which of the following is NOT a Cluster C personality disorder?",
+            "options": {
+                "A": "Avoidant",
+                "B": "Dependent",
+                "C": "Obsessive-compulsive",
+                "D": "Schizotypal"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PD-027",
+            "question": "Personality disorders are believed to result from:",
+            "options": {
+                "A": "Biological factors alone",
+                "B": "Environmental factors alone",
+                "C": "An interaction of biological, psychological and environmental factors",
+                "D": "Infectious organisms alone"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "PD-028",
+            "question": "Which factor may contribute to the development of personality disorders?",
+            "options": {
+                "A": "Childhood adversity",
+                "B": "Genetic vulnerability",
+                "C": "Difficult early relationships",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PD-029",
+            "question": "Which assessment area is particularly important when evaluating a suspected personality disorder?",
+            "options": {
+                "A": "Only the person's current mood",
+                "B": "Long-term patterns of behaviour and relationships",
+                "C": "Only the person's blood pressure",
+                "D": "Only the person's educational level"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-030",
+            "question": "Which approach is most appropriate when assessing a client with a personality disorder?",
+            "options": {
+                "A": "Make conclusions from one isolated incident",
+                "B": "Obtain a comprehensive history and assess functioning across settings",
+                "C": "Avoid asking about relationships",
+                "D": "Assume all unusual behaviour indicates psychosis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-031",
+            "question": "Which nursing behaviour best supports a therapeutic relationship?",
+            "options": {
+                "A": "Maintaining consistency and clear boundaries",
+                "B": "Making personal promises to the client",
+                "C": "Allowing the client to control all clinical decisions",
+                "D": "Avoiding communication when the client becomes upset"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-032",
+            "question": "Professional boundaries are important because they:",
+            "options": {
+                "A": "Prevent all emotional expression",
+                "B": "Maintain a safe and therapeutic nurse-client relationship",
+                "C": "Allow nurses to become personal friends with clients",
+                "D": "Remove the need for documentation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-033",
+            "question": "A nurse caring for a client with a personality disorder should generally:",
+            "options": {
+                "A": "Use a consistent and non-judgmental approach",
+                "B": "Respond differently to identical behaviours each day",
+                "C": "Punish the client for emotional reactions",
+                "D": "Avoid setting limits"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-034",
+            "question": "Which intervention is most appropriate when a client repeatedly attempts to manipulate staff into changing established rules?",
+            "options": {
+                "A": "Allow different staff members to make separate exceptions",
+                "B": "Maintain consistent limits across the care team",
+                "C": "Argue with the client",
+                "D": "Threaten immediate discharge"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-035",
+            "question": "Which statement best describes dialectical behaviour therapy (DBT)?",
+            "options": {
+                "A": "A treatment focused exclusively on medication",
+                "B": "A therapy that combines acceptance and change strategies",
+                "C": "A therapy that avoids emotional regulation",
+                "D": "A treatment used only for psychotic disorders"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-036",
+            "question": "DBT is particularly associated with the treatment of:",
+            "options": {
+                "A": "Borderline personality disorder",
+                "B": "Schizoid personality disorder",
+                "C": "Delirium",
+                "D": "Alzheimer's disease"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-037",
+            "question": "Which skill is commonly taught in DBT?",
+            "options": {
+                "A": "Emotional regulation",
+                "B": "Mindfulness",
+                "C": "Distress tolerance",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PD-038",
+            "question": "Which intervention helps a client tolerate intense emotional distress without engaging in harmful behaviour?",
+            "options": {
+                "A": "Distress-tolerance skills",
+                "B": "Social punishment",
+                "C": "Avoidance of all feelings",
+                "D": "Reinforcement of impulsivity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-039",
+            "question": "Which is an appropriate nursing response to a client who expresses intense anger?",
+            "options": {
+                "A": "Respond with equal anger",
+                "B": "Remain calm, acknowledge feelings and maintain limits",
+                "C": "Ignore the client completely",
+                "D": "Immediately end all therapeutic contact"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-040",
+            "question": "Which statement about medication treatment for personality disorders is most accurate?",
+            "options": {
+                "A": "Medication cures all personality disorders",
+                "B": "Medication may target specific symptoms or co-occurring conditions",
+                "C": "Every client requires lifelong antipsychotics",
+                "D": "Medication replaces psychotherapy in all cases"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-041",
+            "question": "Which medication group may be used to manage severe impulsivity or mood instability in selected clients?",
+            "options": {
+                "A": "Mood stabilisers",
+                "B": "Antimalarials",
+                "C": "Antacids",
+                "D": "Anticoagulants"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-042",
+            "question": "Which nursing action is most important when a client with borderline personality disorder has a history of self-injury?",
+            "options": {
+                "A": "Ignore threats of self-harm",
+                "B": "Assess current risk and develop an appropriate safety plan",
+                "C": "Leave the client alone whenever distressed",
+                "D": "Promise that self-harm will never occur again"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-043",
+            "question": "Which statement about self-injury in borderline personality disorder is correct?",
+            "options": {
+                "A": "It always indicates an intention to die",
+                "B": "It may be used to regulate overwhelming emotional distress, but suicide risk must still be assessed",
+                "C": "It is always an attempt to manipulate nurses",
+                "D": "It does not require clinical assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-044",
+            "question": "Which behaviour may be seen in a client with paranoid personality disorder?",
+            "options": {
+                "A": "Interpreting neutral comments as threatening",
+                "B": "Seeking constant admiration",
+                "C": "Excessive dependence on others",
+                "D": "Fear of making decisions independently"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-045",
+            "question": "Which communication technique is most appropriate when caring for a client with paranoid personality disorder?",
+            "options": {
+                "A": "Whispering with other staff nearby",
+                "B": "Providing clear, honest and consistent information",
+                "C": "Making jokes about the client's suspicions",
+                "D": "Giving vague explanations"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-046",
+            "question": "Which approach is most appropriate for a client with schizoid personality disorder?",
+            "options": {
+                "A": "Forcing participation in large groups",
+                "B": "Respecting the client's preference for limited social interaction while encouraging appropriate engagement",
+                "C": "Demanding emotional disclosure",
+                "D": "Criticising the client for being withdrawn"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-047",
+            "question": "Which feature is more characteristic of schizotypal than schizoid personality disorder?",
+            "options": {
+                "A": "Odd beliefs and unusual perceptual experiences",
+                "B": "Limited interest in close relationships",
+                "C": "Preference for solitary activities",
+                "D": "Restricted emotional expression"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-048",
+            "question": "Which feature is most characteristic of antisocial personality disorder?",
+            "options": {
+                "A": "Repeated deceitfulness and lack of remorse",
+                "B": "Fear of social rejection",
+                "C": "Excessive need for reassurance",
+                "D": "Perfectionism and inflexibility"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-049",
+            "question": "Which term describes a pattern of violating rules and exploiting others without appropriate guilt?",
+            "options": {
+                "A": "Antisocial behaviour",
+                "B": "Social anxiety",
+                "C": "Dependent behaviour",
+                "D": "Avoidant behaviour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-050",
+            "question": "Which intervention is particularly important when caring for a client with antisocial personality disorder?",
+            "options": {
+                "A": "Establishing clear limits and addressing harmful behaviour consistently",
+                "B": "Giving unrestricted privileges",
+                "C": "Depending on emotional appeals alone",
+                "D": "Avoiding consequences for harmful actions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-051",
+            "question": "Which statement about personality disorders is correct?",
+            "options": {
+                "A": "They always involve hallucinations",
+                "B": "They are enduring patterns that can impair social and occupational functioning",
+                "C": "They occur only after age 65",
+                "D": "They are always caused by a single traumatic event"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-052",
+            "question": "Which condition is most strongly associated with fear of abandonment, unstable relationships and recurrent self-harm?",
+            "options": {
+                "A": "Borderline personality disorder",
+                "B": "Schizoid personality disorder",
+                "C": "Obsessive-compulsive personality disorder",
+                "D": "Paranoid personality disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-053",
+            "question": "A client consistently interprets other people's actions as attempts to exploit or deceive them, despite limited evidence. Which disorder is most likely?",
+            "options": {
+                "A": "Histrionic",
+                "B": "Paranoid",
+                "C": "Dependent",
+                "D": "Avoidant"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-054",
+            "question": "Which treatment principle is most important when working with a client who has difficulty maintaining stable relationships?",
+            "options": {
+                "A": "Avoiding all emotional interactions",
+                "B": "Establishing a predictable and consistent therapeutic relationship",
+                "C": "Frequently changing the care plan",
+                "D": "Encouraging dependence on one nurse"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-055",
+            "question": "Why should nurses avoid labelling a client with a personality disorder as \"difficult\"?",
+            "options": {
+                "A": "It may promote stigma and interfere with objective, therapeutic care",
+                "B": "It improves diagnostic accuracy",
+                "C": "It removes the need for assessment",
+                "D": "It is necessary for setting limits"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-056",
+            "question": "A client believes that colleagues are secretly plotting against them and repeatedly questions their loyalty. Which personality disorder is most consistent with this pattern?",
+            "options": {
+                "A": "Paranoid",
+                "B": "Histrionic",
+                "C": "Dependent",
+                "D": "Avoidant"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-057",
+            "question": "A client prefers solitary activities, has little desire for close relationships and appears emotionally detached. Which disorder is most likely?",
+            "options": {
+                "A": "Schizoid",
+                "B": "Borderline",
+                "C": "Narcissistic",
+                "D": "Antisocial"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-058",
+            "question": "A client displays unusual speech, magical thinking and suspiciousness but does not meet criteria for schizophrenia. Which disorder should be considered?",
+            "options": {
+                "A": "Schizotypal",
+                "B": "Dependent",
+                "C": "Histrionic",
+                "D": "Obsessive-compulsive"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-059",
+            "question": "A client repeatedly violates others' rights, lies for personal gain and shows little remorse. Which disorder is most likely?",
+            "options": {
+                "A": "Avoidant",
+                "B": "Antisocial",
+                "C": "Schizoid",
+                "D": "Dependent"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-060",
+            "question": "A client alternates between idealising and devaluing the same nurse and becomes extremely distressed when the nurse is unavailable. Which disorder is most consistent with this pattern?",
+            "options": {
+                "A": "Borderline",
+                "B": "Paranoid",
+                "C": "Schizoid",
+                "D": "Obsessive-compulsive"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-061",
+            "question": "A client frequently uses dramatic gestures and exaggerated emotional expressions to attract attention. Which disorder is most likely?",
+            "options": {
+                "A": "Histrionic",
+                "B": "Avoidant",
+                "C": "Dependent",
+                "D": "Schizotypal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-062",
+            "question": "A client believes they are exceptionally important, expects special treatment and reacts poorly to criticism. Which disorder is most likely?",
+            "options": {
+                "A": "Narcissistic",
+                "B": "Schizoid",
+                "C": "Paranoid",
+                "D": "Dependent"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-063",
+            "question": "A client wants friendships but avoids social situations because they fear embarrassment and rejection. Which disorder is most likely?",
+            "options": {
+                "A": "Antisocial",
+                "B": "Avoidant",
+                "C": "Histrionic",
+                "D": "Schizotypal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-064",
+            "question": "A client cannot make everyday decisions without repeated reassurance and fears being unable to care for themselves. Which disorder is most likely?",
+            "options": {
+                "A": "Dependent",
+                "B": "Paranoid",
+                "C": "Narcissistic",
+                "D": "Schizoid"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-065",
+            "question": "A client insists that tasks must be completed according to strict personal rules and becomes distressed when others do things differently. Which disorder is most likely?",
+            "options": {
+                "A": "Borderline",
+                "B": "Obsessive-compulsive personality disorder",
+                "C": "Histrionic",
+                "D": "Antisocial"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-066",
+            "question": "Which statement about borderline personality disorder is most accurate?",
+            "options": {
+                "A": "It is characterised by stable self-image and relationships",
+                "B": "Emotional instability and impulsivity may occur",
+                "C": "It is simply another name for bipolar disorder",
+                "D": "It always involves intellectual disability"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-067",
+            "question": "Which is a key difference between bipolar disorder and borderline personality disorder?",
+            "options": {
+                "A": "Bipolar disorder involves mood episodes, while borderline personality disorder involves a pervasive pattern of emotional and interpersonal instability",
+                "B": "Borderline personality disorder always involves mania",
+                "C": "Bipolar disorder is a personality disorder",
+                "D": "They are identical conditions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-068",
+            "question": "Which nursing response is best when a client with a personality disorder makes repeated demands for special treatment?",
+            "options": {
+                "A": "Maintain fairness and explain the established care plan",
+                "B": "Give special treatment to prevent anger",
+                "C": "Ignore the client's needs",
+                "D": "Allow the client to set staff policies"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-069",
+            "question": "Which action best supports continuity of care for clients with personality disorders?",
+            "options": {
+                "A": "Consistent communication among members of the healthcare team",
+                "B": "Keeping all observations private from the team",
+                "C": "Changing rules according to staff preference",
+                "D": "Avoiding written care plans"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PD-070",
+            "question": "Which outcome is a realistic goal of treatment for a person with a personality disorder?",
+            "options": {
+                "A": "Complete elimination of all personality traits",
+                "B": "Improved coping, relationships and daily functioning",
+                "C": "Guaranteed absence of future distress",
+                "D": "Dependence on healthcare professionals for all decisions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-071",
+            "question": "Critical thinking: A client with borderline personality disorder repeatedly tells different nurses that each of them has promised special privileges. What is the best team response?",
+            "options": {
+                "A": "Allow each nurse to decide independently",
+                "B": "Establish consistent limits and communicate the agreed care plan",
+                "C": "Accuse the client of lying in front of other clients",
+                "D": "Withdraw all privileges permanently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-072",
+            "question": "Critical thinking: A client with antisocial personality disorder appears charming and requests confidential information about another patient. What should the nurse do?",
+            "options": {
+                "A": "Provide the information to build rapport",
+                "B": "Maintain confidentiality and explain professional boundaries",
+                "C": "Share limited details as a reward",
+                "D": "Ask another patient to provide the information"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-073",
+            "question": "Critical thinking: A client with avoidant personality disorder wants to participate in group therapy but fears being criticised. Which intervention is most appropriate?",
+            "options": {
+                "A": "Force immediate participation",
+                "B": "Support gradual participation and reinforce small successes",
+                "C": "Recommend permanent social isolation",
+                "D": "Criticise the client's fear as irrational"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-074",
+            "question": "Critical thinking: A client with narcissistic personality disorder reacts angrily to feedback. Which response is most therapeutic?",
+            "options": {
+                "A": "Humiliate the client to encourage insight",
+                "B": "Give respectful, specific feedback while maintaining professional boundaries",
+                "C": "Avoid all feedback permanently",
+                "D": "Agree with every statement to prevent conflict"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-075",
+            "question": "Critical thinking: A client with obsessive-compulsive personality disorder spends excessive time organising supplies and delays essential care tasks. What should the nurse prioritise?",
+            "options": {
+                "A": "Allow the behaviour to continue without limits",
+                "B": "Set reasonable priorities and help the client balance accuracy with task completion",
+                "C": "Remove all choices from the client",
+                "D": "Punish the client for perfectionism"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-076",
+            "question": "Clinical scenario: A client tells the nurse, \"If you leave me, I will hurt myself.\" The client has a history of self-injury. What should the nurse do first?",
+            "options": {
+                "A": "Promise never to leave",
+                "B": "Assess immediate self-harm and suicide risk and initiate safety measures",
+                "C": "Tell the client they are being manipulative",
+                "D": "Leave the client alone to calm down"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-077",
+            "question": "Clinical scenario: During a shift, a client with borderline personality disorder becomes angry because a preferred nurse is unavailable. What is the best response?",
+            "options": {
+                "A": "Ask another nurse to make an exception to the care plan",
+                "B": "Acknowledge the client's feelings and explain the staffing arrangement consistently",
+                "C": "Tell the client to stop being demanding",
+                "D": "Avoid further contact"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-078",
+            "question": "Clinical scenario: A client with paranoid personality disorder refuses medication because they believe staff are poisoning them. What should the nurse do?",
+            "options": {
+                "A": "Force the medication immediately",
+                "B": "Explore the concern calmly, provide clear information and follow medication-refusal procedures",
+                "C": "Laugh at the belief",
+                "D": "Tell the client that the medication has no possible adverse effects"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-079",
+            "question": "Clinical scenario: A client with dependent personality disorder asks the nurse to make every personal decision, including what to eat and wear. What is the most appropriate intervention?",
+            "options": {
+                "A": "Make all decisions for the client",
+                "B": "Encourage the client to make manageable choices and gradually increase independence",
+                "C": "Refuse to assist with any decision",
+                "D": "Ask relatives to control all decisions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PD-080",
+            "question": "Clinical scenario: A client with antisocial personality disorder threatens another patient after being denied a request. What is the priority nursing action?",
+            "options": {
+                "A": "Focus on discussing childhood experiences",
+                "B": "Protect those at risk, de-escalate the situation and maintain clear limits",
+                "C": "Ignore the threat unless physical harm occurs",
+                "D": "Give the client the requested item"
+            },
+            "answer": "B"
+        }
+    ]
+}

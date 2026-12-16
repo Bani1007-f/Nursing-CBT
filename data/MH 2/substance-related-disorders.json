@@ -1,0 +1,724 @@
+{
+    "course": "mh-2",
+    "topic": "Substance-Related Disorders",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "SD-001",
+            "question": "A substance-related disorder involves:",
+            "options": {
+                "A": "Harmful patterns of substance use that cause clinically significant impairment or distress",
+                "B": "Any use of prescribed medication",
+                "C": "Normal consumption of food",
+                "D": "Any exposure to environmental chemicals"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-002",
+            "question": "Substance use disorder is characterized by:",
+            "options": {
+                "A": "An impaired pattern of substance use despite harmful consequences",
+                "B": "Complete absence of substance use",
+                "C": "Use of medication only under medical supervision",
+                "D": "Temporary fatigue after exercise"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-003",
+            "question": "Which term describes the physical or psychological adaptation that may develop after repeated substance exposure?",
+            "options": {
+                "A": "Dependence",
+                "B": "Hallucination",
+                "C": "Amnesia",
+                "D": "Regression"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-004",
+            "question": "Tolerance occurs when:",
+            "options": {
+                "A": "The same amount of a substance produces a stronger effect over time",
+                "B": "Increasing amounts are required to produce the previous effect",
+                "C": "A person immediately develops an allergy",
+                "D": "The substance has no effect on the body"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SD-005",
+            "question": "Withdrawal refers to:",
+            "options": {
+                "A": "Symptoms occurring when prolonged or heavy substance use is reduced or stopped",
+                "B": "The first experience of taking a substance",
+                "C": "A permanent increase in tolerance",
+                "D": "A normal emotional response to exercise"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-006",
+            "question": "Intoxication is best described as:",
+            "options": {
+                "A": "A reversible substance-specific syndrome following recent use",
+                "B": "A condition caused only by stopping substance use",
+                "C": "Permanent brain damage in every user",
+                "D": "A psychological disorder unrelated to substances"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-007",
+            "question": "Which of the following is a central nervous system depressant?",
+            "options": {
+                "A": "Alcohol",
+                "B": "Cocaine",
+                "C": "Amphetamine",
+                "D": "Nicotine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-008",
+            "question": "Which substance is classified as a central nervous system stimulant?",
+            "options": {
+                "A": "Cocaine",
+                "B": "Alcohol",
+                "C": "Diazepam",
+                "D": "Heroin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-009",
+            "question": "Opioids primarily act by:",
+            "options": {
+                "A": "Activating opioid receptors to reduce pain and produce other effects",
+                "B": "Blocking all serotonin receptors",
+                "C": "Increasing skeletal muscle strength",
+                "D": "Preventing glucose absorption"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-010",
+            "question": "Which of the following is an opioid?",
+            "options": {
+                "A": "Morphine",
+                "B": "Caffeine",
+                "C": "Nicotine",
+                "D": "Cannabis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-011",
+            "question": "Which substance is most strongly associated with respiratory depression in overdose?",
+            "options": {
+                "A": "Opioids",
+                "B": "Caffeine",
+                "C": "Nicotine",
+                "D": "Cocaine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-012",
+            "question": "Which medication is used to reverse opioid overdose?",
+            "options": {
+                "A": "Naloxone",
+                "B": "Flumazenil",
+                "C": "Atropine",
+                "D": "Haloperidol"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-013",
+            "question": "Which clinical finding is characteristic of opioid intoxication?",
+            "options": {
+                "A": "Pinpoint pupils and respiratory depression",
+                "B": "Dilated pupils and severe agitation in every case",
+                "C": "Hyperreflexia and fever",
+                "D": "Increased respiratory rate and alertness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-014",
+            "question": "Which of the following is commonly associated with opioid withdrawal?",
+            "options": {
+                "A": "Muscle aches, diarrhoea, sweating, and restlessness",
+                "B": "Severe respiratory depression",
+                "C": "Pinpoint pupils with unconsciousness",
+                "D": "Persistent bradycardia in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-015",
+            "question": "Which substance is associated with an increased risk of severe withdrawal complications, including seizures and delirium tremens?",
+            "options": {
+                "A": "Alcohol",
+                "B": "Cannabis",
+                "C": "Nicotine",
+                "D": "Caffeine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-016",
+            "question": "Delirium tremens is a severe complication of:",
+            "options": {
+                "A": "Alcohol withdrawal",
+                "B": "Cannabis intoxication",
+                "C": "Nicotine withdrawal",
+                "D": "Caffeine withdrawal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-017",
+            "question": "Which symptom may occur during alcohol withdrawal?",
+            "options": {
+                "A": "Tremors and autonomic hyperactivity",
+                "B": "Persistent pinpoint pupils",
+                "C": "Reduced heart rate in every case",
+                "D": "Improved concentration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-018",
+            "question": "Which medication class is commonly used under medical supervision to manage alcohol withdrawal?",
+            "options": {
+                "A": "Benzodiazepines",
+                "B": "Antipsychotics only",
+                "C": "Antacids",
+                "D": "Antimalarials"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-019",
+            "question": "Which vitamin deficiency is particularly associated with chronic alcohol misuse?",
+            "options": {
+                "A": "Thiamine deficiency",
+                "B": "Vitamin C deficiency only",
+                "C": "Vitamin K excess",
+                "D": "Vitamin D excess"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-020",
+            "question": "Wernicke encephalopathy is associated with deficiency of:",
+            "options": {
+                "A": "Thiamine",
+                "B": "Vitamin A",
+                "C": "Vitamin C",
+                "D": "Vitamin E"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-021",
+            "question": "Which group of symptoms is classically associated with Wernicke encephalopathy?",
+            "options": {
+                "A": "Confusion, ataxia, and ophthalmoplegia",
+                "B": "Fever, cough, and chest pain",
+                "C": "Paralysis, rash, and diarrhoea",
+                "D": "Hypertension, obesity, and polyuria"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-022",
+            "question": "Which substance is associated with stimulation of the central nervous system and increased alertness?",
+            "options": {
+                "A": "Amphetamine",
+                "B": "Heroin",
+                "C": "Alcohol",
+                "D": "Diazepam"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-023",
+            "question": "Cocaine intoxication may produce:",
+            "options": {
+                "A": "Euphoria, agitation, tachycardia, and hypertension",
+                "B": "Respiratory depression and pinpoint pupils as the typical presentation",
+                "C": "Severe sedation only",
+                "D": "Reduced blood pressure in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-024",
+            "question": "Which serious complication may occur with cocaine use?",
+            "options": {
+                "A": "Myocardial infarction",
+                "B": "Improved cardiac function",
+                "C": "Permanent protection against stroke",
+                "D": "Reduced risk of arrhythmias"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-025",
+            "question": "Which substance is associated with hallucinations and altered perception?",
+            "options": {
+                "A": "Lysergic acid diethylamide (LSD)",
+                "B": "Paracetamol",
+                "C": "Oral rehydration solution",
+                "D": "Amoxicillin"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-026",
+            "question": "Cannabis primarily acts on the endocannabinoid system through:",
+            "options": {
+                "A": "CB1 and CB2 cannabinoid receptors",
+                "B": "Dopamine D2 receptors exclusively",
+                "C": "Insulin receptors",
+                "D": "Opioid receptors exclusively"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-027",
+            "question": "Which of the following may occur with cannabis intoxication?",
+            "options": {
+                "A": "Altered perception, impaired coordination, and impaired short-term memory",
+                "B": "Guaranteed improved concentration",
+                "C": "Permanent increased intelligence",
+                "D": "Complete absence of anxiety"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-028",
+            "question": "Which substance in tobacco is primarily responsible for dependence?",
+            "options": {
+                "A": "Nicotine",
+                "B": "Tar",
+                "C": "Carbon monoxide",
+                "D": "Benzene"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-029",
+            "question": "Nicotine is classified as:",
+            "options": {
+                "A": "A stimulant",
+                "B": "An opioid",
+                "C": "A hallucinogen",
+                "D": "A dissociative anaesthetic"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-030",
+            "question": "Which of the following is a common nicotine withdrawal symptom?",
+            "options": {
+                "A": "Irritability and difficulty concentrating",
+                "B": "Severe respiratory depression",
+                "C": "Delirium tremens",
+                "D": "Complete loss of consciousness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-031",
+            "question": "Which medication may be used as nicotine replacement therapy?",
+            "options": {
+                "A": "Nicotine gum",
+                "B": "Naloxone",
+                "C": "Lithium",
+                "D": "Haloperidol"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-032",
+            "question": "Which of the following is a sedative-hypnotic medication class?",
+            "options": {
+                "A": "Benzodiazepines",
+                "B": "Stimulants",
+                "C": "Hallucinogens",
+                "D": "Opioid antagonists"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-033",
+            "question": "Benzodiazepines enhance the action of which neurotransmitter?",
+            "options": {
+                "A": "GABA",
+                "B": "Dopamine",
+                "C": "Glutamate",
+                "D": "Acetylcholine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-034",
+            "question": "Which medication can reverse the effects of benzodiazepines in selected cases?",
+            "options": {
+                "A": "Flumazenil",
+                "B": "Naloxone",
+                "C": "Thiamine",
+                "D": "Disulfiram"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-035",
+            "question": "Combining alcohol with benzodiazepines is dangerous because it may cause:",
+            "options": {
+                "A": "Additive CNS and respiratory depression",
+                "B": "Increased alertness",
+                "C": "Improved memory",
+                "D": "Reduced sedation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-036",
+            "question": "Which term describes a strong desire or urge to use a substance?",
+            "options": {
+                "A": "Craving",
+                "B": "Tolerance",
+                "C": "Intoxication",
+                "D": "Withdrawal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-037",
+            "question": "Which behaviour suggests loss of control over substance use?",
+            "options": {
+                "A": "Repeated unsuccessful attempts to reduce or stop use",
+                "B": "Taking medication as prescribed",
+                "C": "Avoiding substance-related situations",
+                "D": "Maintaining a stable treatment plan"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-038",
+            "question": "Which of the following is a possible social consequence of substance use disorder?",
+            "options": {
+                "A": "Family conflict and occupational difficulties",
+                "B": "Guaranteed improved relationships",
+                "C": "Increased academic performance in every case",
+                "D": "Complete social stability"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-039",
+            "question": "Which assessment tool may be used to identify risky alcohol consumption?",
+            "options": {
+                "A": "AUDIT",
+                "B": "Glasgow Coma Scale only",
+                "C": "Apgar score",
+                "D": "Braden scale"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-040",
+            "question": "Which nursing assessment is essential in a patient presenting with suspected substance intoxication?",
+            "options": {
+                "A": "Airway, breathing, circulation, consciousness, and vital signs",
+                "B": "Educational background only",
+                "C": "Family income only",
+                "D": "Occupational history only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-041",
+            "question": "Which nursing action is most appropriate for an unconscious patient with suspected opioid overdose?",
+            "options": {
+                "A": "Support airway and ventilation and administer naloxone as indicated",
+                "B": "Encourage oral fluids",
+                "C": "Allow the patient to sleep without observation",
+                "D": "Give alcohol to stimulate breathing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-042",
+            "question": "Why should patients with substance use disorders be assessed for co-occurring mental health conditions?",
+            "options": {
+                "A": "Mental disorders and substance use disorders may occur together and influence each other",
+                "B": "Substance use excludes all psychiatric diagnoses",
+                "C": "Mental illness is always caused by substance use",
+                "D": "Assessment is unnecessary after detoxification"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-043",
+            "question": "Which intervention is important during medically supervised alcohol withdrawal?",
+            "options": {
+                "A": "Monitoring vital signs, neurological status, and withdrawal severity",
+                "B": "Leaving the patient without observation",
+                "C": "Encouraging abrupt unsupervised cessation",
+                "D": "Restricting all fluid intake"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-044",
+            "question": "Which medication is used as part of relapse prevention in some patients with alcohol use disorder?",
+            "options": {
+                "A": "Naltrexone",
+                "B": "Naloxone as a routine long-term alcohol treatment",
+                "C": "Haloperidol",
+                "D": "Atropine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-045",
+            "question": "Disulfiram helps treat alcohol use disorder by:",
+            "options": {
+                "A": "Producing an unpleasant reaction when alcohol is consumed",
+                "B": "Reversing opioid overdose",
+                "C": "Preventing nicotine absorption",
+                "D": "Increasing alcohol tolerance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-046",
+            "question": "Which statement about detoxification is correct?",
+            "options": {
+                "A": "It manages acute withdrawal but does not by itself resolve the underlying substance use disorder",
+                "B": "It guarantees permanent recovery",
+                "C": "It replaces all psychosocial treatment",
+                "D": "It is required for every type of substance use disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-047",
+            "question": "Which treatment approach helps patients identify and change thoughts and behaviours that contribute to substance use?",
+            "options": {
+                "A": "Cognitive behavioural therapy",
+                "B": "Electroconvulsive therapy",
+                "C": "Physical restraint",
+                "D": "Sensory deprivation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-048",
+            "question": "Motivational interviewing is primarily used to:",
+            "options": {
+                "A": "Explore ambivalence and strengthen motivation for behaviour change",
+                "B": "Force patients to accept treatment",
+                "C": "Punish patients for relapse",
+                "D": "Replace all medical assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-049",
+            "question": "Which principle is important in relapse prevention?",
+            "options": {
+                "A": "Identifying triggers and developing coping strategies",
+                "B": "Avoiding all follow-up appointments",
+                "C": "Relying only on willpower",
+                "D": "Discontinuing treatment when cravings occur"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-050",
+            "question": "Which approach is most appropriate when a patient experiences a relapse?",
+            "options": {
+                "A": "Reassess the treatment plan and identify factors contributing to relapse",
+                "B": "Treat relapse as proof that recovery is impossible",
+                "C": "Withdraw all support",
+                "D": "Shame the patient"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-051",
+            "question": "Which service may support long-term recovery from substance use disorder?",
+            "options": {
+                "A": "Rehabilitation and structured aftercare",
+                "B": "Isolation without treatment",
+                "C": "Punitive detention as the only intervention",
+                "D": "Avoidance of family and community support"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-052",
+            "question": "Which of the following is a harm-reduction strategy?",
+            "options": {
+                "A": "Providing evidence-based interventions that reduce health risks associated with substance use",
+                "B": "Refusing treatment until the patient stops using substances",
+                "C": "Encouraging unsafe consumption",
+                "D": "Avoiding overdose education"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-053",
+            "question": "Which statement about substance use disorder is correct?",
+            "options": {
+                "A": "It is a treatable condition that may involve recurrence and require long-term support",
+                "B": "It always reflects moral weakness",
+                "C": "It cannot occur in people with employment",
+                "D": "It is never associated with physical illness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-054",
+            "question": "Which nursing attitude promotes therapeutic engagement with patients who misuse substances?",
+            "options": {
+                "A": "Nonjudgmental and respectful communication",
+                "B": "Stigmatizing language",
+                "C": "Threatening and humiliating patients",
+                "D": "Refusing to listen to patients"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-055",
+            "question": "Critical thinking: A patient with chronic alcohol use presents with confusion, unsteady gait, and abnormal eye movements. Which intervention should the nurse anticipate?",
+            "options": {
+                "A": "Urgent assessment and thiamine administration as clinically indicated",
+                "B": "Restricting all vitamin intake",
+                "C": "Encouraging alcohol consumption",
+                "D": "Discharging the patient without evaluation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-056",
+            "question": "Critical thinking: A patient with suspected opioid overdose has very slow breathing and reduced consciousness. Which clinical priority takes precedence?",
+            "options": {
+                "A": "Supporting ventilation and airway management",
+                "B": "Obtaining a detailed family history first",
+                "C": "Assessing long-term occupational goals",
+                "D": "Discussing rehabilitation options before stabilization"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-057",
+            "question": "Critical thinking: Why should a patient undergoing alcohol withdrawal be closely monitored even when initial symptoms appear mild?",
+            "options": {
+                "A": "Withdrawal can progress to seizures or delirium tremens",
+                "B": "Alcohol withdrawal always resolves within minutes",
+                "C": "Mild symptoms exclude serious complications",
+                "D": "Monitoring increases the risk of seizures"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-058",
+            "question": "Critical thinking: A patient repeatedly relapses after treatment because they return to environments associated with substance use. Which intervention is most appropriate?",
+            "options": {
+                "A": "Develop a relapse-prevention plan addressing triggers, coping strategies, and supportive environments",
+                "B": "Recommend stopping all social contact permanently",
+                "C": "Discontinue treatment",
+                "D": "Use punishment to discourage relapse"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-059",
+            "question": "Critical thinking: Why is it important to assess for depression and suicide risk in a patient with substance use disorder?",
+            "options": {
+                "A": "Substance-related problems may coexist with depression and increase suicide risk",
+                "B": "Substance use protects against suicide",
+                "C": "Depression cannot occur during substance use",
+                "D": "Suicide risk is unrelated to intoxication or withdrawal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-060",
+            "question": "A patient arrives at the emergency department after suspected opioid overdose. They are unconscious, breathing inadequately, and have pinpoint pupils. What should the nurse prioritize?",
+            "options": {
+                "A": "Immediate airway and breathing support, emergency response, and naloxone as indicated",
+                "B": "Oral medication administration",
+                "C": "Detailed counselling",
+                "D": "Routine discharge assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-061",
+            "question": "A patient who has consumed a large amount of alcohol becomes confused, tremulous, sweaty, and agitated after admission. Which complication should the nurse suspect?",
+            "options": {
+                "A": "Alcohol withdrawal",
+                "B": "Cannabis intoxication",
+                "C": "Nicotine withdrawal",
+                "D": "Opioid intoxication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-062",
+            "question": "A patient with long-term opioid use presents with pinpoint pupils, unconsciousness, and slow respirations. Which medication should the nurse anticipate?",
+            "options": {
+                "A": "Naloxone",
+                "B": "Disulfiram",
+                "C": "Lithium",
+                "D": "Fluoxetine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-063",
+            "question": "A patient undergoing alcohol detoxification develops severe confusion, fever, agitation, and visual disturbances. Which complication is most likely?",
+            "options": {
+                "A": "Delirium tremens",
+                "B": "Nicotine withdrawal",
+                "C": "Cannabis withdrawal",
+                "D": "Opioid intoxication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-064",
+            "question": "A patient reports that they continue using cocaine despite repeated episodes of chest pain and family conflict. Which nursing intervention is most appropriate?",
+            "options": {
+                "A": "Assess immediate cardiovascular safety and support engagement in substance use treatment",
+                "B": "Reassure the patient that cocaine is harmless",
+                "C": "Focus only on family conflict",
+                "D": "Advise the patient to increase consumption gradually"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SD-065",
+            "question": "A patient who smokes heavily becomes irritable, restless, and unable to concentrate after stopping cigarettes. Which explanation is most likely?",
+            "options": {
+                "A": "Nicotine withdrawal",
+                "B": "Opioid intoxication",
+                "C": "Alcohol withdrawal",
+                "D": "Serotonin syndrome"
+            },
+            "answer": "A"
+        }
+    ]
+}

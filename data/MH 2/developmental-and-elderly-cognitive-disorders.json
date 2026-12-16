@@ -1,0 +1,669 @@
+{
+    "course": "mh-2",
+    "topic": "Developmental and Elderly Cognitive Disorders",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "DAECD-001",
+            "question": "Neurodevelopmental disorders generally begin during:",
+            "options": {
+                "A": "The developmental period",
+                "B": "Late adulthood only",
+                "C": "Middle age",
+                "D": "The final stage of dementia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-002",
+            "question": "Intellectual disability involves significant limitations in:",
+            "options": {
+                "A": "Intellectual functioning and adaptive functioning",
+                "B": "Physical strength only",
+                "C": "Hearing and vision only",
+                "D": "Emotional expression only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-003",
+            "question": "Adaptive functioning refers to a person's ability to:",
+            "options": {
+                "A": "Perform everyday activities and meet age-appropriate social demands",
+                "B": "Memorise complex information only",
+                "C": "Maintain a high IQ score",
+                "D": "Avoid all social interactions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-004",
+            "question": "Which is a common characteristic of autism spectrum disorder (ASD)?",
+            "options": {
+                "A": "Persistent difficulties with social communication and interaction",
+                "B": "Progressive memory loss in old age",
+                "C": "Repeated episodes of mania",
+                "D": "Sudden loss of consciousness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-005",
+            "question": "Autism spectrum disorder may also involve:",
+            "options": {
+                "A": "Restricted or repetitive behaviours and interests",
+                "B": "Persistent elevated mood",
+                "C": "Loss of previously acquired language in every case",
+                "D": "Hallucinations as a defining feature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-006",
+            "question": "Which statement about autism spectrum disorder is correct?",
+            "options": {
+                "A": "Every autistic person has intellectual disability",
+                "B": "It is a spectrum, and support needs vary",
+                "C": "It is caused by poor parenting",
+                "D": "It develops only in adolescence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "DAECD-007",
+            "question": "Which nursing approach is most appropriate when communicating with a child with autism?",
+            "options": {
+                "A": "Use clear, concrete language and allow processing time",
+                "B": "Use figurative language frequently",
+                "C": "Change routines without explanation",
+                "D": "Demand eye contact during every interaction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-008",
+            "question": "A child with autism becomes distressed by loud sounds and bright lights. This may indicate:",
+            "options": {
+                "A": "Sensory sensitivity",
+                "B": "Delirium",
+                "C": "Mania",
+                "D": "Antisocial behaviour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-009",
+            "question": "Attention-deficit/hyperactivity disorder (ADHD) is characterised by persistent patterns of:",
+            "options": {
+                "A": "Inattention and/or hyperactivity-impulsivity",
+                "B": "Memory loss and disorientation",
+                "C": "Hallucinations and delusions",
+                "D": "Social withdrawal and emotional detachment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-010",
+            "question": "Which behaviour is most associated with the inattentive presentation of ADHD?",
+            "options": {
+                "A": "Frequently losing necessary items and difficulty sustaining attention",
+                "B": "Constantly speaking and interrupting",
+                "C": "Repeatedly violating others' rights",
+                "D": "Persistent fear of abandonment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-011",
+            "question": "Which behaviour is most associated with hyperactivity-impulsivity in ADHD?",
+            "options": {
+                "A": "Difficulty remaining seated and interrupting others",
+                "B": "Gradual loss of memory",
+                "C": "Persistent social isolation",
+                "D": "Repetitive checking due to intrusive thoughts"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-012",
+            "question": "ADHD symptoms must generally be present in:",
+            "options": {
+                "A": "More than one setting and cause functional impairment",
+                "B": "Only one classroom",
+                "C": "Only during stressful examinations",
+                "D": "Only during sleep"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-013",
+            "question": "Which medication class is commonly used to treat ADHD?",
+            "options": {
+                "A": "Stimulants",
+                "B": "Anticoagulants",
+                "C": "Antimalarials",
+                "D": "Antacids"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-014",
+            "question": "A specific learning disorder primarily affects:",
+            "options": {
+                "A": "The acquisition and use of particular academic skills",
+                "B": "General physical development",
+                "C": "Consciousness and orientation",
+                "D": "Emotional expression alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-015",
+            "question": "Dyslexia is primarily associated with difficulty in:",
+            "options": {
+                "A": "Reading and word recognition",
+                "B": "Mathematical calculation only",
+                "C": "Coordinated movement",
+                "D": "Expressive speech only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-016",
+            "question": "Dyscalculia refers to difficulty with:",
+            "options": {
+                "A": "Mathematical skills and number processing",
+                "B": "Reading comprehension",
+                "C": "Social communication",
+                "D": "Fine motor coordination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-017",
+            "question": "A communication disorder may affect a person's ability to:",
+            "options": {
+                "A": "Understand or produce language and speech effectively",
+                "B": "Regulate blood glucose",
+                "C": "Maintain blood pressure",
+                "D": "Recognise all familiar faces"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-018",
+            "question": "Which nursing intervention is appropriate for a child with intellectual disability?",
+            "options": {
+                "A": "Adapt instructions to the child's developmental level",
+                "B": "Assume the child cannot learn",
+                "C": "Perform every task without encouraging participation",
+                "D": "Use complex instructions to improve intelligence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-019",
+            "question": "Early identification of neurodevelopmental disorders is important because it:",
+            "options": {
+                "A": "Allows timely intervention and support",
+                "B": "Guarantees complete recovery",
+                "C": "Prevents all future difficulties",
+                "D": "Removes the need for family involvement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-020",
+            "question": "Which approach best supports the family of a child with a neurodevelopmental disorder?",
+            "options": {
+                "A": "Education, emotional support and connection to appropriate services",
+                "B": "Blaming parents for the child's condition",
+                "C": "Advising the family to avoid professional help",
+                "D": "Discouraging the child from attending school"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-021",
+            "question": "Delirium is best described as:",
+            "options": {
+                "A": "An acute disturbance in attention and awareness",
+                "B": "A normal part of ageing",
+                "C": "A gradual and inevitable decline in memory",
+                "D": "A lifelong personality trait"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-022",
+            "question": "Which feature is most characteristic of delirium?",
+            "options": {
+                "A": "Acute onset with fluctuating symptoms",
+                "B": "Slow progression over many years",
+                "C": "Stable symptoms without changes in awareness",
+                "D": "Symptoms limited to childhood"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-023",
+            "question": "Which cognitive function is particularly impaired in delirium?",
+            "options": {
+                "A": "Attention",
+                "B": "Long-term personality traits",
+                "C": "Physical strength",
+                "D": "Hearing in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-024",
+            "question": "Which condition can precipitate delirium in an older adult?",
+            "options": {
+                "A": "Infection",
+                "B": "Dehydration",
+                "C": "Medication toxicity",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "DAECD-025",
+            "question": "Which is an important first step when delirium is suspected?",
+            "options": {
+                "A": "Identify and treat the underlying cause",
+                "B": "Assume it is permanent dementia",
+                "C": "Begin long-term institutionalisation immediately",
+                "D": "Restrict all family visits"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-026",
+            "question": "Which statement distinguishes delirium from dementia?",
+            "options": {
+                "A": "Delirium usually develops acutely, while many dementias develop gradually",
+                "B": "Delirium is always permanent",
+                "C": "Dementia always develops within hours",
+                "D": "Both conditions have identical onset and course"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-027",
+            "question": "Which feature is more suggestive of delirium than a typical progressive dementia?",
+            "options": {
+                "A": "Fluctuating attention and level of awareness",
+                "B": "Gradual decline in memory over years",
+                "C": "Progressive difficulty with daily activities",
+                "D": "Long-standing impairment of multiple cognitive domains"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-028",
+            "question": "Major neurocognitive disorder is characterised by:",
+            "options": {
+                "A": "Significant cognitive decline that interferes with independence",
+                "B": "Mild forgetfulness without functional impairment",
+                "C": "Temporary anxiety during examinations",
+                "D": "A lifelong difficulty with reading only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-029",
+            "question": "Mild neurocognitive disorder differs from major neurocognitive disorder because the person:",
+            "options": {
+                "A": "Generally retains independence in everyday activities, though tasks may require more effort or strategies",
+                "B": "Has no cognitive difficulties",
+                "C": "Always requires full-time nursing care",
+                "D": "Experiences acute loss of consciousness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-030",
+            "question": "Dementia is best understood as:",
+            "options": {
+                "A": "A syndrome involving acquired decline in cognitive abilities",
+                "B": "A normal and unavoidable part of ageing",
+                "C": "A single disease with one cause",
+                "D": "A temporary emotional reaction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-031",
+            "question": "Alzheimer's disease is commonly associated with:",
+            "options": {
+                "A": "Progressive decline in memory and other cognitive functions",
+                "B": "Sudden and fully reversible confusion in every case",
+                "C": "Recurrent episodes of elevated mood",
+                "D": "Early loss of consciousness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-032",
+            "question": "Which is often an early symptom of Alzheimer's disease?",
+            "options": {
+                "A": "Difficulty remembering recently learned information",
+                "B": "Sudden paralysis of both legs",
+                "C": "Severe loss of hearing",
+                "D": "Persistent hyperactivity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-033",
+            "question": "Which brain changes are associated with Alzheimer's disease?",
+            "options": {
+                "A": "Amyloid plaques and neurofibrillary tangles",
+                "B": "Bacterial abscesses only",
+                "C": "Loss of red blood cells",
+                "D": "Excessive production of cerebrospinal fluid only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-034",
+            "question": "Which statement about Alzheimer's disease is correct?",
+            "options": {
+                "A": "It is a progressive neurodegenerative condition",
+                "B": "It is always caused by a single infection",
+                "C": "It affects only movement",
+                "D": "It is always reversible with antibiotics"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-035",
+            "question": "Vascular neurocognitive disorder is associated with:",
+            "options": {
+                "A": "Reduced or disrupted blood supply to the brain",
+                "B": "Excessive thyroid hormone in every case",
+                "C": "Childhood trauma alone",
+                "D": "Increased hearing sensitivity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-036",
+            "question": "Which history increases the risk of vascular neurocognitive disorder?",
+            "options": {
+                "A": "Stroke and cerebrovascular disease",
+                "B": "Seasonal allergies",
+                "C": "Near-sightedness",
+                "D": "Childhood vaccination"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-037",
+            "question": "Dementia with Lewy bodies is commonly associated with:",
+            "options": {
+                "A": "Visual hallucinations, cognitive fluctuations and parkinsonism",
+                "B": "Isolated language impairment only",
+                "C": "Persistent elevated mood",
+                "D": "Sudden loss of all autobiographical memory"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-038",
+            "question": "Which feature may help distinguish dementia with Lewy bodies from Alzheimer's disease?",
+            "options": {
+                "A": "Recurrent, well-formed visual hallucinations may occur relatively early",
+                "B": "It never affects attention",
+                "C": "It always begins with complete loss of language",
+                "D": "It causes only physical weakness"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-039",
+            "question": "Frontotemporal dementia often affects which functions early in the illness?",
+            "options": {
+                "A": "Behaviour, personality or language",
+                "B": "Vision and hearing only",
+                "C": "Kidney and liver function",
+                "D": "Blood clotting"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-040",
+            "question": "Which change may occur in behavioural-variant frontotemporal dementia?",
+            "options": {
+                "A": "Disinhibition and reduced social judgment",
+                "B": "Sudden improvement in memory",
+                "C": "Increased ability to interpret social cues",
+                "D": "Recurrent acute infections as the defining feature"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-041",
+            "question": "Parkinson's disease dementia is associated with:",
+            "options": {
+                "A": "Cognitive decline occurring in the context of established Parkinson's disease",
+                "B": "Intellectual disability from birth",
+                "C": "Acute confusion caused only by dehydration",
+                "D": "A personality disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-042",
+            "question": "Which motor feature is commonly associated with Parkinson's disease?",
+            "options": {
+                "A": "Bradykinesia",
+                "B": "Hyperreflexia as the defining feature",
+                "C": "Sudden paralysis of all limbs",
+                "D": "Involuntary loss of hearing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-043",
+            "question": "The term sundowning refers to:",
+            "options": {
+                "A": "Increased confusion or behavioural disturbance later in the day or evening",
+                "B": "Permanent improvement in memory at night",
+                "C": "Excessive sleep during the morning",
+                "D": "Complete reversal of dementia symptoms"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-044",
+            "question": "Which nursing intervention may help reduce sundowning?",
+            "options": {
+                "A": "Maintaining a regular routine and reducing evening overstimulation",
+                "B": "Frequently changing the client's environment",
+                "C": "Keeping the client awake throughout the day",
+                "D": "Increasing noise and bright stimulation at night"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-045",
+            "question": "Which assessment is especially important when an older adult develops new confusion?",
+            "options": {
+                "A": "Review for acute illness, medication effects and changes from baseline",
+                "B": "Assume the person has Alzheimer's disease",
+                "C": "Assess personality traits only",
+                "D": "Delay assessment until the next routine appointment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-046",
+            "question": "Which practice supports safety in a person with dementia?",
+            "options": {
+                "A": "Providing a familiar, uncluttered environment",
+                "B": "Frequently rearranging furniture",
+                "C": "Leaving hazardous objects accessible",
+                "D": "Removing all orientation cues"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-047",
+            "question": "Which communication approach is most appropriate for a person with moderate dementia?",
+            "options": {
+                "A": "Use short, simple sentences and allow time for responses",
+                "B": "Ask several complex questions at once",
+                "C": "Frequently correct every minor error",
+                "D": "Speak only to the caregiver"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-048",
+            "question": "Why is person-centred care important in dementia nursing?",
+            "options": {
+                "A": "It respects the person's identity, preferences, abilities and dignity",
+                "B": "It focuses only on the diagnosis",
+                "C": "It removes the need for individual assessment",
+                "D": "It encourages unnecessary dependence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-049",
+            "question": "Which intervention may help a person with dementia maintain orientation?",
+            "options": {
+                "A": "Clocks, calendars and familiar objects",
+                "B": "Constantly changing room arrangements",
+                "C": "Removing personal belongings",
+                "D": "Avoiding all reminders of time and place"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-050",
+            "question": "Caregiver burden in dementia care may involve:",
+            "options": {
+                "A": "Physical exhaustion, emotional stress and financial strain",
+                "B": "Only temporary boredom",
+                "C": "Improved sleep in every caregiver",
+                "D": "No impact on family relationships"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-051",
+            "question": "Critical thinking: An older adult who was previously alert develops confusion and cannot maintain attention over a few hours. What should the nurse suspect first?",
+            "options": {
+                "A": "Normal ageing",
+                "B": "Delirium requiring urgent assessment",
+                "C": "A stable personality disorder",
+                "D": "Typical long-standing Alzheimer's disease"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "DAECD-052",
+            "question": "Critical thinking: An older adult with dementia becomes suddenly more confused after starting a new medication. What is the best interpretation?",
+            "options": {
+                "A": "The dementia has necessarily reached its final stage",
+                "B": "Medication-related delirium or another acute cause should be investigated",
+                "C": "Sudden confusion is always expected in dementia",
+                "D": "The medication should automatically be doubled"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "DAECD-053",
+            "question": "Critical thinking: A client with dementia can still dress independently but needs reminders about the order of tasks. What is the best nursing approach?",
+            "options": {
+                "A": "Complete dressing for the client every day",
+                "B": "Provide cues and allow the client to perform tasks independently where possible",
+                "C": "Stop encouraging self-care",
+                "D": "Restrict the client's clothing choices"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "DAECD-054",
+            "question": "Critical thinking: A client with dementia has a history of wandering. Which plan best balances safety and independence?",
+            "options": {
+                "A": "Use appropriate supervision and environmental safety measures while supporting safe mobility",
+                "B": "Keep the client restrained at all times",
+                "C": "Prevent all movement",
+                "D": "Ignore wandering because it is unavoidable"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-055",
+            "question": "Critical thinking: An older adult with suspected delirium has a fever, reduced fluid intake and fluctuating attention. Which action is most appropriate?",
+            "options": {
+                "A": "Focus only on memory training",
+                "B": "Arrange prompt clinical assessment for an underlying illness, including possible infection and dehydration",
+                "C": "Assume the changes are caused by ageing",
+                "D": "Wait several weeks to see whether symptoms resolve"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "DAECD-056",
+            "question": "Clinical scenario: A 78-year-old admitted with a urinary tract infection becomes disoriented and repeatedly loses attention during conversation. The family reports that this is a sudden change. What is the most likely condition?",
+            "options": {
+                "A": "Alzheimer's disease",
+                "B": "Delirium",
+                "C": "Autism spectrum disorder",
+                "D": "Obsessive-compulsive disorder"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "DAECD-057",
+            "question": "Clinical scenario: A 72-year-old has experienced progressive memory loss over several years, repeatedly forgets recent conversations and increasingly struggles with daily activities. Which condition is most likely?",
+            "options": {
+                "A": "Delirium",
+                "B": "Alzheimer's disease",
+                "C": "Acute stress reaction",
+                "D": "ADHD"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "DAECD-058",
+            "question": "Clinical scenario: A client with dementia becomes restless and confused every evening. The nurse notices that the ward is noisy and brightly lit. What is the best intervention?",
+            "options": {
+                "A": "Increase stimulation to keep the client occupied",
+                "B": "Reduce environmental stimulation and maintain a predictable evening routine",
+                "C": "Frequently move the client to different rooms",
+                "D": "Prevent the client from sleeping at night"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "DAECD-059",
+            "question": "Clinical scenario: A child has persistent difficulty sustaining attention, frequently interrupts others and struggles to remain seated at school and at home. Which condition should be considered?",
+            "options": {
+                "A": "ADHD",
+                "B": "Alzheimer's disease",
+                "C": "Delirium",
+                "D": "Vascular neurocognitive disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "DAECD-060",
+            "question": "Clinical scenario: A child rarely responds to social interaction, has difficulty with reciprocal communication and displays repetitive behaviours. Which condition is most consistent with these findings?",
+            "options": {
+                "A": "Conduct disorder",
+                "B": "Autism spectrum disorder",
+                "C": "Dependent personality disorder",
+                "D": "Major neurocognitive disorder"
+            },
+            "answer": "B"
+        }
+    ]
+}

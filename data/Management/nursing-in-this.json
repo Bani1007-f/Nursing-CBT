@@ -1,0 +1,1329 @@
+{
+    "course": "management",
+    "topic": "Nursing in This",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "NIT-001",
+            "question": "In early civilizations, the care of sick and injured people was mainly the responsibility of:",
+            "options": {
+                "A": "Government officials",
+                "B": "Families and communities",
+                "C": "Professional nursing councils",
+                "D": "Medical researchers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-002",
+            "question": "In early societies, nursing care within the home was commonly provided by:",
+            "options": {
+                "A": "Soldiers",
+                "B": "Religious leaders only",
+                "C": "Family members, mainly women",
+                "D": "Government employees"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-003",
+            "question": "Which ancient cultures particularly valued individuals with knowledge of herbal remedies and healing practices?",
+            "options": {
+                "A": "Chinese and American Indian cultures",
+                "B": "Roman and Egyptian cultures only",
+                "C": "Greek and British cultures",
+                "D": "French and German cultures"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-004",
+            "question": "Individuals who used medicinal plants and traditional healing knowledge in early communities were commonly known as:",
+            "options": {
+                "A": "Surgeons",
+                "B": "Herbalists",
+                "C": "Pharmacists",
+                "D": "Physiotherapists"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-005",
+            "question": "During the Middle Ages, nursing duties in Western societies were largely performed by:",
+            "options": {
+                "A": "Military officers",
+                "B": "Government officials",
+                "C": "Monks and nuns",
+                "D": "Professional associations"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-006",
+            "question": "Where did monks and nuns provide care for sick people during the Middle Ages?",
+            "options": {
+                "A": "Universities and factories",
+                "B": "Monasteries and convents",
+                "C": "Government offices",
+                "D": "Military training schools"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-007",
+            "question": "One major limitation of nursing care during the Middle Ages was that it was:",
+            "options": {
+                "A": "Based entirely on scientific research",
+                "B": "Fully regulated by professional councils",
+                "C": "Not formalized or regulated, with varying quality",
+                "D": "Restricted to trained physicians"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-008",
+            "question": "The Renaissance period began in Europe in the:",
+            "options": {
+                "A": "Twelfth century",
+                "B": "Fourteenth century",
+                "C": "Seventeenth century",
+                "D": "Nineteenth century"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-009",
+            "question": "Which development during the Renaissance began influencing medical practices?",
+            "options": {
+                "A": "The disappearance of hospitals",
+                "B": "The emergence of the scientific method and greater understanding of anatomy and physiology",
+                "C": "The introduction of professional nursing councils",
+                "D": "The development of telehealth"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-010",
+            "question": "Before the professionalization of nursing, nursing was generally considered:",
+            "options": {
+                "A": "A highly regulated profession",
+                "B": "An informal and often undervalued occupation",
+                "C": "A specialized university discipline",
+                "D": "A government-controlled occupation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-011",
+            "question": "The early development of nursing was strongly connected with the human instinct to:",
+            "options": {
+                "A": "Preserve and protect the family",
+                "B": "Establish professional associations",
+                "C": "Develop medical technology",
+                "D": "Introduce hospital regulations"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-012",
+            "question": "According to the lecture, nursing is as old as:",
+            "options": {
+                "A": "Pharmacy",
+                "B": "Medicine",
+                "C": "Physiotherapy",
+                "D": "Public administration"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-013",
+            "question": "Who is recognized as the founder of modern nursing?",
+            "options": {
+                "A": "Virginia Henderson",
+                "B": "Mary Seacole",
+                "C": "Florence Nightingale",
+                "D": "Linda Richards"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-014",
+            "question": "Florence Nightingale was a:",
+            "options": {
+                "A": "British nurse",
+                "B": "American physician",
+                "C": "French pharmacist",
+                "D": "Nigerian midwife"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-015",
+            "question": "Florence Nightingale made a major contribution to nursing during the:",
+            "options": {
+                "A": "First World War",
+                "B": "Crimean War",
+                "C": "Second World War",
+                "D": "Nigerian Civil War"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-016",
+            "question": "According to the lecture, the Crimean War took place between:",
+            "options": {
+                "A": "1845–1849",
+                "B": "1850–1852",
+                "C": "1854–1856",
+                "D": "1860–1865"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-017",
+            "question": "Nightingale led a team of nurses to improve conditions in:",
+            "options": {
+                "A": "Community schools",
+                "B": "Military hospitals",
+                "C": "Pharmaceutical industries",
+                "D": "Government ministries"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-018",
+            "question": "Which of the following was NOT a major focus of Florence Nightingale's hospital reforms?",
+            "options": {
+                "A": "Sanitation",
+                "B": "Hygiene",
+                "C": "Proper ventilation",
+                "D": "Excessive overcrowding"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NIT-019",
+            "question": "Florence Nightingale helped reduce infectious diseases through cleanliness, proper ventilation and:",
+            "options": {
+                "A": "Statistical analysis of patient outcomes",
+                "B": "Elimination of nursing education",
+                "C": "Restriction of patient movement",
+                "D": "Replacement of all medical staff"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-020",
+            "question": "Florence Nightingale's training school opened in:",
+            "options": {
+                "A": "1849",
+                "B": "1854",
+                "C": "1860",
+                "D": "1879"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-021",
+            "question": "The opening of Nightingale's training school was important because it:",
+            "options": {
+                "A": "Introduced informal family nursing",
+                "B": "Helped establish standards for professional nursing education",
+                "C": "Replaced all religious hospitals",
+                "D": "Ended the need for clinical training"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-022",
+            "question": "Which two pioneers are mentioned in the lecture as contributing to the expansion of formal nursing training?",
+            "options": {
+                "A": "Mary Seacole and Linda Richards",
+                "B": "Virginia Henderson and Dorothea Orem",
+                "C": "Florence Nightingale and Jean Watson",
+                "D": "Clara Barton and Martha Rogers"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-023",
+            "question": "Which of the following was a major development in nursing between the nineteenth and twenty-first centuries?",
+            "options": {
+                "A": "Reduced nursing autonomy",
+                "B": "Increased autonomy and leadership roles for nurses",
+                "C": "Elimination of nursing research",
+                "D": "Return to exclusively informal nursing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-024",
+            "question": "The recognition of nurse practitioners as primary care providers demonstrates the growth of nursing:",
+            "options": {
+                "A": "Dependence",
+                "B": "Autonomy and professional responsibility",
+                "C": "Informal practice",
+                "D": "Religious influence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-025",
+            "question": "Nurses have played important roles in responding to public health crises such as:",
+            "options": {
+                "A": "HIV epidemics and Ebola outbreaks",
+                "B": "Only road traffic accidents",
+                "C": "Industrial strikes only",
+                "D": "Agricultural shortages"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-026",
+            "question": "Which of the following is identified as a current trend in nursing?",
+            "options": {
+                "A": "Elimination of higher education",
+                "B": "Nursing shortage",
+                "C": "Removal of technology from healthcare",
+                "D": "Reduction in online learning"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-027",
+            "question": "Which of the following is another current trend in nursing education?",
+            "options": {
+                "A": "Decreased educational requirements",
+                "B": "Increased online nursing education programmes",
+                "C": "Abolition of formal nursing education",
+                "D": "Elimination of professional examinations"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-028",
+            "question": "The increased use of telehealth in nursing is associated with:",
+            "options": {
+                "A": "Technological advancement in healthcare",
+                "B": "Reduced communication",
+                "C": "Elimination of patient education",
+                "D": "Removal of clinical assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-029",
+            "question": "The increased emphasis on nurses' self-care is important because:",
+            "options": {
+                "A": "Nurses do not experience workplace challenges",
+                "B": "It supports nurses' well-being and ability to meet healthcare demands",
+                "C": "It eliminates the need for patient care",
+                "D": "It replaces professional development"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-030",
+            "question": "Florence Nightingale's book mentioned in the lecture is titled:",
+            "options": {
+                "A": "The Science of Nursing",
+                "B": "Notes on Nursing: What It Is and What It Is Not",
+                "C": "Principles of Clinical Medicine",
+                "D": "Nursing and Society"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-031",
+            "question": "According to Florence Nightingale, the goal of nursing is to:",
+            "options": {
+                "A": "Replace the work of physicians",
+                "B": "Discover and use nature's laws governing health in the service of humanity",
+                "C": "Focus only on administering medication",
+                "D": "Provide care without scientific education"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-032",
+            "question": "Nightingale described the role of nursing as putting the patient in the best condition for:",
+            "options": {
+                "A": "The hospital administrator to act",
+                "B": "Nature to act upon the patient",
+                "C": "The family to make all decisions",
+                "D": "Medication to replace nursing care"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-033",
+            "question": "Virginia Henderson defined the unique function of nursing as assisting:",
+            "options": {
+                "A": "Only patients with terminal illnesses",
+                "B": "Individuals, sick or well, with activities contributing to health, recovery or peaceful death",
+                "C": "Only individuals who cannot communicate",
+                "D": "Physicians in performing surgical procedures"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-034",
+            "question": "According to Virginia Henderson, a nurse helps individuals perform activities they would normally do themselves if they had sufficient:",
+            "options": {
+                "A": "Money, family and social status",
+                "B": "Strength, will and knowledge",
+                "C": "Authority, power and experience",
+                "D": "Equipment, medication and accommodation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-035",
+            "question": "The ultimate goal of Virginia Henderson's nursing concept is to help the individual achieve:",
+            "options": {
+                "A": "Dependence on the nurse",
+                "B": "Independence as rapidly as possible",
+                "C": "Permanent hospital admission",
+                "D": "Complete withdrawal from healthcare"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-036",
+            "question": "Virginia Henderson's nursing model outlines how many fundamental human needs?",
+            "options": {
+                "A": "10",
+                "B": "12",
+                "C": "14",
+                "D": "16"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-037",
+            "question": "The 2025 International Council of Nurses (ICN) definition emphasizes:",
+            "options": {
+                "A": "Equitable health standards, culturally safe and people-centred care, and health advocacy",
+                "B": "Hospital administration alone",
+                "C": "Nursing as an informal family responsibility",
+                "D": "The replacement of scientific knowledge with tradition"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-038",
+            "question": "According to the lecture, nursing as an art mainly involves:",
+            "options": {
+                "A": "Financial management and budgeting",
+                "B": "Humanistic care, communication and compassion",
+                "C": "Laboratory research alone",
+                "D": "Medical diagnosis without patient interaction"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-039",
+            "question": "Which of the following best demonstrates nursing as an art?",
+            "options": {
+                "A": "Understanding pharmacology",
+                "B": "Connecting with patients, providing emotional support and showing empathy",
+                "C": "Calculating medication dosages only",
+                "D": "Interpreting laboratory results only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-040",
+            "question": "The development of a therapeutic relationship between a nurse and patient depends greatly on:",
+            "options": {
+                "A": "Intimidation and strict control",
+                "B": "Effective communication and empathy",
+                "C": "Avoiding patient interaction",
+                "D": "Limiting emotional support"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-041",
+            "question": "Nursing as a science is based mainly on:",
+            "options": {
+                "A": "Personal opinions and traditions",
+                "B": "Evidence-based knowledge, clinical skills and technical expertise",
+                "C": "Emotional reactions alone",
+                "D": "Informal community practices"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-042",
+            "question": "Which of the following is part of the scientific knowledge required in nursing?",
+            "options": {
+                "A": "Anatomy, physiology and pharmacology",
+                "B": "Accounting and marketing",
+                "C": "Political science and economics",
+                "D": "Architecture and engineering"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-043",
+            "question": "Which sequence correctly represents the systematic nursing care activities described in the lecture?",
+            "options": {
+                "A": "Diagnose, assess, evaluate, plan, implement",
+                "B": "Assess, diagnose, plan, implement, evaluate",
+                "C": "Plan, implement, diagnose, assess, evaluate",
+                "D": "Evaluate, plan, assess, diagnose, implement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-044",
+            "question": "Soft skills in nursing refer to:",
+            "options": {
+                "A": "Technical procedures performed in the hospital",
+                "B": "Interpersonal abilities and personal attributes that support effective interaction",
+                "C": "The use of medical equipment",
+                "D": "Medication calculation techniques only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-045",
+            "question": "Which of the following is an example of a nursing soft skill?",
+            "options": {
+                "A": "Inserting a urinary catheter",
+                "B": "Administering intravenous medication",
+                "C": "Empathy",
+                "D": "Operating a defibrillator"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-046",
+            "question": "Cultural competence in nursing means the ability to:",
+            "options": {
+                "A": "Provide identical care without considering cultural differences",
+                "B": "Respect and navigate different cultural backgrounds and beliefs",
+                "C": "Avoid patients from unfamiliar cultures",
+                "D": "Force patients to adopt the nurse's beliefs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-047",
+            "question": "Resilience and adaptability are important nursing soft skills because they enable nurses to:",
+            "options": {
+                "A": "Avoid professional responsibilities",
+                "B": "Navigate challenges in an evolving healthcare environment",
+                "C": "Refuse changes in clinical practice",
+                "D": "Work without communicating with colleagues"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-048",
+            "question": "Hard skills in nursing are best described as:",
+            "options": {
+                "A": "Personal qualities and interpersonal relationships",
+                "B": "Technical and clinical competencies required for safe and effective patient care",
+                "C": "Religious beliefs and personal values",
+                "D": "Social activities outside the hospital"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-049",
+            "question": "Which of the following is an example of a nursing hard skill?",
+            "options": {
+                "A": "Active listening",
+                "B": "Cultural competence",
+                "C": "Medication administration",
+                "D": "Empathy"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-050",
+            "question": "Accurate charting and documentation are important hard skills because they help maintain:",
+            "options": {
+                "A": "Informal conversations among staff",
+                "B": "Accurate and comprehensive patient records",
+                "C": "Personal opinions about patients",
+                "D": "Unofficial hospital reports"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-051",
+            "question": "Advanced life support and emergency response skills are particularly important when nurses are:",
+            "options": {
+                "A": "Handling critical situations",
+                "B": "Preparing staff duty rosters",
+                "C": "Conducting financial audits",
+                "D": "Organizing social events"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-052",
+            "question": "According to Etzioni (1961), which of the following is a characteristic of a profession?",
+            "options": {
+                "A": "No formal education is required",
+                "B": "Extended education and a theoretical body of knowledge",
+                "C": "Complete absence of professional standards",
+                "D": "Dependence on personal opinions alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-053",
+            "question": "Which of the following is NOT listed as a characteristic of a profession in the lecture?",
+            "options": {
+                "A": "A specific service",
+                "B": "Autonomy in decision-making and practice",
+                "C": "A code of ethics",
+                "D": "Absence of specialized education"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "NIT-054",
+            "question": "The theoretical body of knowledge in nursing is important because it:",
+            "options": {
+                "A": "Replaces clinical experience entirely",
+                "B": "Provides a foundation for defined skills, abilities and professional norms",
+                "C": "Eliminates the need for research",
+                "D": "Prevents nurses from making decisions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-055",
+            "question": "Which of the following supports professionalism in nursing?",
+            "options": {
+                "A": "Standardized education and continuous development of nursing knowledge",
+                "B": "Avoiding scientific and technological advances",
+                "C": "Practising without accountability",
+                "D": "Ignoring professional standards"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-056",
+            "question": "Nursing theories contribute to professional nursing by:",
+            "options": {
+                "A": "Replacing the need for nursing education",
+                "B": "Providing frameworks for nursing curricula, clinical practice and research",
+                "C": "Eliminating the scientific basis of nursing",
+                "D": "Restricting nurses to routine tasks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-057",
+            "question": "A nursing theory is generally a way of:",
+            "options": {
+                "A": "Understanding a reality through an organized structure of ideas",
+                "B": "Replacing professional ethics",
+                "C": "Avoiding systematic investigation",
+                "D": "Controlling patient behaviour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-058",
+            "question": "The purpose of a professional nursing code of ethics is to:",
+            "options": {
+                "A": "Define the principles and values that guide nurses' professional conduct",
+                "B": "Determine nurses' salaries only",
+                "C": "Replace clinical guidelines",
+                "D": "Establish hospital construction standards"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-059",
+            "question": "Which of the following is a primary ethical principle in nursing?",
+            "options": {
+                "A": "Veracity",
+                "B": "Confidentiality",
+                "C": "Autonomy",
+                "D": "Fidelity"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-060",
+            "question": "Respecting a patient's right to make decisions about their own care demonstrates:",
+            "options": {
+                "A": "Justice",
+                "B": "Autonomy",
+                "C": "Non-maleficence",
+                "D": "Fidelity"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-061",
+            "question": "The ethical principle of non-maleficence means:",
+            "options": {
+                "A": "Doing good",
+                "B": "Treating everyone equally",
+                "C": "Doing no harm",
+                "D": "Keeping promises"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-062",
+            "question": "Beneficence requires nurses to:",
+            "options": {
+                "A": "Avoid all patient interaction",
+                "B": "Actively do good and promote the patient's well-being",
+                "C": "Disclose confidential information",
+                "D": "Ignore patients' preferences"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-063",
+            "question": "The principle of justice in nursing ethics refers to:",
+            "options": {
+                "A": "Truthfulness",
+                "B": "Fairness and equitable treatment",
+                "C": "Keeping promises",
+                "D": "Avoiding harm only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-064",
+            "question": "Which ethical principle requires nurses to tell the truth?",
+            "options": {
+                "A": "Fidelity",
+                "B": "Veracity",
+                "C": "Autonomy",
+                "D": "Beneficence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-065",
+            "question": "Maintaining the privacy of a patient's personal and medical information demonstrates:",
+            "options": {
+                "A": "Justice",
+                "B": "Confidentiality",
+                "C": "Non-maleficence",
+                "D": "Autonomy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-066",
+            "question": "Fidelity in nursing ethics means:",
+            "options": {
+                "A": "Telling the truth at all times",
+                "B": "Keeping promises and fulfilling professional commitments",
+                "C": "Providing equal treatment only",
+                "D": "Avoiding every clinical procedure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-067",
+            "question": "Which organization represents nurses and midwives at the national professional association level in Nigeria, according to the lecture?",
+            "options": {
+                "A": "NMCN",
+                "B": "NANNM",
+                "C": "ICN",
+                "D": "WHO"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-068",
+            "question": "One major mandate of the National Association of Nigerian Nurses and Midwives (NANNM) is to:",
+            "options": {
+                "A": "Regulate all nursing schools directly",
+                "B": "Improve nursing education and practice standards and promote nurses' welfare",
+                "C": "Conduct all professional qualifying examinations",
+                "D": "Issue government nursing licences"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-069",
+            "question": "NANNM is affiliated with which international professional organization?",
+            "options": {
+                "A": "UNICEF",
+                "B": "WHO",
+                "C": "International Council of Nurses",
+                "D": "United Nations Development Programme"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-070",
+            "question": "One aim of the International Council of Nurses (ICN) is to:",
+            "options": {
+                "A": "Eliminate national nursing associations",
+                "B": "Improve nursing practice standards and promote the status of nurses internationally",
+                "C": "Replace national regulatory councils",
+                "D": "Conduct hospital accreditation in Nigeria"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-071",
+            "question": "Which philosophical perspective emphasizes human dignity and treating patients as whole persons rather than medical conditions?",
+            "options": {
+                "A": "Pragmatism",
+                "B": "Humanism",
+                "C": "Realism",
+                "D": "Critical theory"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-072",
+            "question": "Pragmatism in nursing focuses on:",
+            "options": {
+                "A": "Understanding illness only through past experiences",
+                "B": "Practical, patient-centred problem-solving and flexible adaptation",
+                "C": "Biological realities alone",
+                "D": "Social inequalities only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-073",
+            "question": "Which philosophical perspective seeks to understand illness and healing through the patient's unique lived experiences?",
+            "options": {
+                "A": "Phenomenology",
+                "B": "Humanism",
+                "C": "Realism",
+                "D": "Naturalism"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-074",
+            "question": "Realism and naturalism emphasize:",
+            "options": {
+                "A": "Emotional experiences alone",
+                "B": "Objective biological realities and natural laws governing health and disease",
+                "C": "Political systems alone",
+                "D": "Personal beliefs without scientific evidence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-075",
+            "question": "Critical theory examines how which factors affect health disparities and patient well-being?",
+            "options": {
+                "A": "Only biological age",
+                "B": "Societal structures, inequalities and cultural backgrounds",
+                "C": "Medication costs alone",
+                "D": "Hospital equipment only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-076",
+            "question": "Why is philosophy important in nursing practice?",
+            "options": {
+                "A": "It prevents nurses from using scientific knowledge",
+                "B": "It guides clinical reasoning, knowledge development and ethical obligations",
+                "C": "It eliminates the need for patient assessment",
+                "D": "It replaces professional standards"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-077",
+            "question": "A nurse who delivers continuous physical and emotional clinical support is performing which healthcare role?",
+            "options": {
+                "A": "Health educator",
+                "B": "Direct caregiver",
+                "C": "Patient advocate",
+                "D": "Hospital accountant"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-078",
+            "question": "A nurse who helps coordinate communication between patients, doctors, specialists and family members is acting as a:",
+            "options": {
+                "A": "Care coordinator",
+                "B": "Pharmacist",
+                "C": "Hospital administrator only",
+                "D": "Legal adviser"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-079",
+            "question": "Teaching patients about wellness, chronic disease management and preventive health habits represents the role of a:",
+            "options": {
+                "A": "Patient advocate",
+                "B": "Health educator",
+                "C": "Care coordinator",
+                "D": "Clinical auditor"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-080",
+            "question": "Protecting patients' rights, safety and comfort is the responsibility of the nurse as a:",
+            "options": {
+                "A": "Direct caregiver only",
+                "B": "Patient advocate",
+                "C": "Financial manager",
+                "D": "Hospital registrar"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-081",
+            "question": "Which body is the primary regulatory authority for nursing and midwifery practice in Nigeria?",
+            "options": {
+                "A": "NANNM",
+                "B": "ICN",
+                "C": "NMCN",
+                "D": "WHO"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-082",
+            "question": "The Nursing and Midwifery Council of Nigeria was established by Decree No. 89 in:",
+            "options": {
+                "A": "1949",
+                "B": "1966",
+                "C": "1979",
+                "D": "1989"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-083",
+            "question": "The NMCN was re-established as a parastatal under:",
+            "options": {
+                "A": "Cap. N143, Laws of the Federation of Nigeria, 2004",
+                "B": "The Midwives Ordinance of 1930",
+                "C": "The Nurses Act of 1947 only",
+                "D": "The National Health Act of 1966"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-084",
+            "question": "According to the lecture, the NMCN reports to the:",
+            "options": {
+                "A": "Federal Ministry of Education",
+                "B": "Federal Ministry of Health",
+                "C": "Federal Ministry of Finance",
+                "D": "Ministry of Labour"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-085",
+            "question": "Who was identified in the lecture as the first registrar of the Nursing and Midwifery Council of Nigeria?",
+            "options": {
+                "A": "Florence Nightingale",
+                "B": "Mary Seacole",
+                "C": "Adetoun Bailey",
+                "D": "Linda Richards"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-086",
+            "question": "The Midwives Ordinance of 1930 established the pioneer:",
+            "options": {
+                "A": "Nursing and Midwifery Council",
+                "B": "Midwives Board",
+                "C": "International Council of Nurses",
+                "D": "Nurses and Midwives Tribunal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-087",
+            "question": "The Registration of Nurses Ordinance was introduced in:",
+            "options": {
+                "A": "1930",
+                "B": "1947",
+                "C": "1966",
+                "D": "1979"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-088",
+            "question": "The original Nursing Council of Nigeria was founded in:",
+            "options": {
+                "A": "1930",
+                "B": "1947",
+                "C": "1949",
+                "D": "1974"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-089",
+            "question": "Which legislation was introduced in 1966?",
+            "options": {
+                "A": "Midwives Act",
+                "B": "Nurses Amendment Act No. 30",
+                "C": "Decree No. 89",
+                "D": "Act No. 18"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-090",
+            "question": "The Nurses Act No. 2 was introduced in:",
+            "options": {
+                "A": "1947",
+                "B": "1966",
+                "C": "1970",
+                "D": "1988"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-091",
+            "question": "The Nurses Amendment Act No. 30 was introduced in:",
+            "options": {
+                "A": "1957",
+                "B": "1966",
+                "C": "1974",
+                "D": "1989"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-092",
+            "question": "What was the major effect of Decree No. 89 of 1979?",
+            "options": {
+                "A": "It established the International Council of Nurses",
+                "B": "It merged the Nursing Council and Midwives Board into the NMCN",
+                "C": "It abolished nursing registration",
+                "D": "It established the first nursing training school"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-093",
+            "question": "Which legislation is associated with the expansion of the council's disciplinary enforcement and professional mandates?",
+            "options": {
+                "A": "Amendment Decree No. 54 of 1988 and Act No. 18 of 1989",
+                "B": "Midwives Ordinance of 1930",
+                "C": "Nurses Act No. 2 of 1970 only",
+                "D": "Registration of Nurses Ordinance of 1947"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-094",
+            "question": "The NMCN's student indexing function involves:",
+            "options": {
+                "A": "Registering only nurses who have completed their training",
+                "B": "Indexing nursing and midwifery students when they begin their training programmes",
+                "C": "Issuing licences to hospital administrators",
+                "D": "Accrediting only foreign-trained nurses"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-095",
+            "question": "Which NMCN function involves creating and periodically updating nursing and midwifery educational programmes?",
+            "options": {
+                "A": "Disciplinary enforcement",
+                "B": "Curriculum development",
+                "C": "Patient advocacy",
+                "D": "Foreign-trained nurse assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-096",
+            "question": "Institutional accreditation by the NMCN involves accrediting:",
+            "options": {
+                "A": "Only private hospitals",
+                "B": "Training schools and clinical practice placement areas",
+                "C": "All government ministries",
+                "D": "International nursing associations"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-097",
+            "question": "The professional qualifying examinations conducted by the NMCN are intended for:",
+            "options": {
+                "A": "Hospital administrators",
+                "B": "Student nurses and midwives",
+                "C": "Patients and their relatives",
+                "D": "Medical equipment suppliers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-098",
+            "question": "The NMCN performs certification and registration by:",
+            "options": {
+                "A": "Issuing professional certificates and maintaining official registers of qualified practitioners",
+                "B": "Issuing university admission letters",
+                "C": "Employing all registered nurses",
+                "D": "Managing hospital finances"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-099",
+            "question": "According to the lecture, professional practising licences for nurses and midwives must be renewed every:",
+            "options": {
+                "A": "One year",
+                "B": "Two years",
+                "C": "Three years",
+                "D": "Five years"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "NIT-100",
+            "question": "Renewal of professional licences is linked to evidence of:",
+            "options": {
+                "A": "Hospital employment only",
+                "B": "Continuing Professional Development (CPD)",
+                "C": "Membership of a political organization",
+                "D": "Completion of a postgraduate degree"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-101",
+            "question": "Nurses and midwives trained outside Nigeria undergo which process before registration?",
+            "options": {
+                "A": "Automatic registration without assessment",
+                "B": "Registration interviews and assessments",
+                "C": "Only a hospital employment interview",
+                "D": "A compulsory period of retirement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-102",
+            "question": "The NMCN maintains professional discipline through the:",
+            "options": {
+                "A": "International Council of Nurses",
+                "B": "Nurses and Midwives Tribunal",
+                "C": "National Assembly",
+                "D": "Federal Ministry of Finance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-103",
+            "question": "Which disciplinary power is available to the Nurses and Midwives Tribunal, according to the lecture?",
+            "options": {
+                "A": "Awarding university degrees",
+                "B": "Revoking or restoring professional certificates",
+                "C": "Building nursing schools",
+                "D": "Appointing all hospital directors"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-104",
+            "question": "A Nurse Practice Act (NPA) is a law that primarily:",
+            "options": {
+                "A": "Defines the legal scope of nursing practice and protects the public",
+                "B": "Determines the personal beliefs of nurses",
+                "C": "Controls hospital food services",
+                "D": "Establishes nurses' private businesses"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-105",
+            "question": "Which of the following is a key element covered by a Nurse Practice Act?",
+            "options": {
+                "A": "Licensure requirements",
+                "B": "Hospital catering arrangements",
+                "C": "Staff recreational activities",
+                "D": "Private family agreements"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-106",
+            "question": "The scope of practice section of a Nurse Practice Act explains:",
+            "options": {
+                "A": "The salary of every healthcare worker",
+                "B": "The activities different categories of nurses are legally permitted to perform",
+                "C": "The number of patients in a hospital",
+                "D": "The personal preferences of patients"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-107",
+            "question": "Under the Nurse Practice Act described in the lecture, the Board of Nursing is responsible for:",
+            "options": {
+                "A": "Enforcing the Act and investigating complaints",
+                "B": "Managing all hospital construction",
+                "C": "Providing free medication to patients",
+                "D": "Employing every nurse in the country"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-108",
+            "question": "Which of the following may constitute a violation under a Nurse Practice Act?",
+            "options": {
+                "A": "Safe and competent practice",
+                "B": "Professional misconduct, negligence or unsafe practice",
+                "C": "Continuing professional education",
+                "D": "Respecting patient rights"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-109",
+            "question": "Nursing licensure is best described as:",
+            "options": {
+                "A": "A voluntary professional award",
+                "B": "An official legal permit granted by a regulatory body to practise nursing",
+                "C": "A certificate of hospital attendance",
+                "D": "A private agreement between a nurse and patient"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-110",
+            "question": "The main purpose of nursing licensure is to:",
+            "options": {
+                "A": "Increase competition between nurses",
+                "B": "Protect public health by ensuring minimum educational and competency requirements",
+                "C": "Eliminate professional examinations",
+                "D": "Replace nursing education with work experience"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-111",
+            "question": "Which of the following is required before a person is granted nursing licensure under the framework described in the lecture?",
+            "options": {
+                "A": "Meeting minimum educational and examination requirements",
+                "B": "Having a family member who is a nurse",
+                "C": "Working without supervision for several years",
+                "D": "Membership of a hospital social club"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-112",
+            "question": "Which statement best distinguishes registration from licensure?",
+            "options": {
+                "A": "Registration maintains a practitioner's name on the official professional register, while licensure provides legal permission to practise",
+                "B": "Registration and licensure both mean hospital employment",
+                "C": "Registration is only for patients, while licensure is for doctors",
+                "D": "Licensure is voluntary, while registration is always informal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-113",
+            "question": "In the context of nursing regulation, accreditation refers to:",
+            "options": {
+                "A": "Approval of educational institutions or programmes against required standards",
+                "B": "Permission for patients to leave hospital",
+                "C": "A nurse's personal decision to change jobs",
+                "D": "The payment of professional salaries"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-114",
+            "question": "Which of the following best explains why the NMCN is important to nursing practice in Nigeria?",
+            "options": {
+                "A": "It replaces all healthcare institutions",
+                "B": "It regulates education, registration, licensure, standards and professional discipline",
+                "C": "It manages only nurses' social activities",
+                "D": "It provides all clinical care in hospitals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-115",
+            "question": "Which of the following statements correctly reflects the relationship between nursing education and professional practice?",
+            "options": {
+                "A": "Nursing education is unrelated to safe practice",
+                "B": "Education provides the knowledge and skills needed for competent professional nursing practice",
+                "C": "Professional practice requires no theoretical foundation",
+                "D": "Nursing education should not respond to technological advances"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-116",
+            "question": "The lecture explains that nursing education must respond to changes in healthcare created by:",
+            "options": {
+                "A": "Scientific and technological advances",
+                "B": "Changes in fashion",
+                "C": "Political campaigns only",
+                "D": "Social events outside healthcare"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-117",
+            "question": "According to the lecture, theoretical models are useful because they:",
+            "options": {
+                "A": "Serve as frameworks for nursing curricula and clinical practice",
+                "B": "Replace all professional examinations",
+                "C": "Prevent the development of nursing research",
+                "D": "Remove the need for clinical skills"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "NIT-118",
+            "question": "Which statement best describes the relationship between nursing theories and research?",
+            "options": {
+                "A": "Nursing theories discourage research",
+                "B": "Nursing theories can lead to further research and strengthen the scientific basis of nursing practice",
+                "C": "Research has no connection with nursing knowledge",
+                "D": "Nursing theories are used only in classroom examinations"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-119",
+            "question": "Which of the following best represents the dual nature of nursing?",
+            "options": {
+                "A": "Nursing as administration and finance",
+                "B": "Nursing as an art and a science",
+                "C": "Nursing as religion and politics",
+                "D": "Nursing as theory without practice"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "NIT-120",
+            "question": "A nurse who combines scientific clinical knowledge with compassion, empathy and understanding of a patient's unique experiences is demonstrating:",
+            "options": {
+                "A": "Only nursing as a science",
+                "B": "Only nursing as an art",
+                "C": "Both the art and science of nursing",
+                "D": "Neither art nor science"
+            },
+            "answer": "C"
+        }
+    ]
+}

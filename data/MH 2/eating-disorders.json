@@ -1,0 +1,669 @@
+{
+    "course": "mh-2",
+    "topic": "Eating Disorders",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "ED-001",
+            "question": "Eating disorders are best described as:",
+            "options": {
+                "A": "Conditions involving disturbed eating behaviours and associated thoughts, emotions, and physical consequences",
+                "B": "Conditions involving only digestive infections",
+                "C": "Normal variations in appetite",
+                "D": "Disorders affecting only body weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-002",
+            "question": "Which of the following is a recognized eating disorder?",
+            "options": {
+                "A": "Anorexia nervosa",
+                "B": "Schizophrenia",
+                "C": "Panic disorder",
+                "D": "Delirium"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-003",
+            "question": "Anorexia nervosa is primarily characterized by:",
+            "options": {
+                "A": "Restriction of energy intake leading to significantly low body weight, with fear of weight gain or disturbance in body image",
+                "B": "Recurrent binge eating without compensatory behaviour",
+                "C": "Excessive appetite without weight concerns",
+                "D": "Loss of memory following meals"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-004",
+            "question": "Which psychological feature is commonly associated with anorexia nervosa?",
+            "options": {
+                "A": "Intense fear of gaining weight",
+                "B": "Persistent grandiosity",
+                "C": "Fear of social interaction only",
+                "D": "Hallucinations in every patient"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-005",
+            "question": "A patient with anorexia nervosa may continue to perceive themselves as overweight despite being severely underweight. This is an example of:",
+            "options": {
+                "A": "Disturbed body image",
+                "B": "Thought broadcasting",
+                "C": "Delirium",
+                "D": "Flight of ideas"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-006",
+            "question": "Which behaviour is commonly associated with the restricting type of anorexia nervosa?",
+            "options": {
+                "A": "Severe dietary restriction and excessive exercise",
+                "B": "Recurrent binge eating followed by purging",
+                "C": "Uncontrolled eating without restriction",
+                "D": "Increased alcohol consumption"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-007",
+            "question": "Which of the following is a physical manifestation of anorexia nervosa?",
+            "options": {
+                "A": "Bradycardia",
+                "B": "Persistent tachycardia in every patient",
+                "C": "Increased body temperature",
+                "D": "Severe obesity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-008",
+            "question": "Which endocrine change may occur in anorexia nervosa?",
+            "options": {
+                "A": "Amenorrhoea or menstrual disturbance",
+                "B": "Increased fertility in every patient",
+                "C": "Persistent hyperthyroidism",
+                "D": "Increased reproductive hormone activity"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-009",
+            "question": "Lanugo in severe anorexia nervosa refers to:",
+            "options": {
+                "A": "Fine, soft hair growth on the body",
+                "B": "Loss of fingernails",
+                "C": "Swelling of the joints",
+                "D": "Yellow discoloration of the eyes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-010",
+            "question": "Which of the following may occur due to severe malnutrition in anorexia nervosa?",
+            "options": {
+                "A": "Muscle wasting and weakness",
+                "B": "Increased muscle mass",
+                "C": "Improved bone density",
+                "D": "Increased immune function"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-011",
+            "question": "Which complication may result from prolonged malnutrition in anorexia nervosa?",
+            "options": {
+                "A": "Osteoporosis",
+                "B": "Increased bone strength",
+                "C": "Improved cardiac output",
+                "D": "Increased fertility"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-012",
+            "question": "Which cardiac complication may occur in severe anorexia nervosa?",
+            "options": {
+                "A": "Bradycardia and cardiac dysrhythmias",
+                "B": "Permanent hypertension in every case",
+                "C": "Increased cardiac muscle strength",
+                "D": "Increased circulating blood volume"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-013",
+            "question": "Which electrolyte disturbance may occur in patients with eating disorders who frequently purge?",
+            "options": {
+                "A": "Hypokalaemia",
+                "B": "Hypercalcaemia in every case",
+                "C": "Hypernatraemia in every case",
+                "D": "Increased magnesium levels in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-014",
+            "question": "Bulimia nervosa is characterized by:",
+            "options": {
+                "A": "Recurrent binge eating followed by inappropriate compensatory behaviours",
+                "B": "Severe food restriction without binge eating",
+                "C": "Loss of appetite caused by infection",
+                "D": "Excessive exercise without eating concerns"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-015",
+            "question": "A binge-eating episode involves:",
+            "options": {
+                "A": "Consuming an unusually large amount of food with a sense of loss of control",
+                "B": "Eating a small meal slowly",
+                "C": "Skipping breakfast",
+                "D": "Eating only vegetables"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-016",
+            "question": "Which behaviour is a common compensatory mechanism in bulimia nervosa?",
+            "options": {
+                "A": "Self-induced vomiting",
+                "B": "Drinking water after meals",
+                "C": "Eating regular balanced meals",
+                "D": "Taking prescribed vitamins"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-017",
+            "question": "Which of the following may also be used as a compensatory behaviour in bulimia nervosa?",
+            "options": {
+                "A": "Misuse of laxatives or diuretics",
+                "B": "Regular hydration",
+                "C": "Appropriate meal planning",
+                "D": "Taking medication as prescribed"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-018",
+            "question": "Which physical sign may suggest recurrent self-induced vomiting?",
+            "options": {
+                "A": "Enlarged parotid glands",
+                "B": "Increased bone density",
+                "C": "Improved dental enamel",
+                "D": "Increased muscle strength"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-019",
+            "question": "Dental erosion in bulimia nervosa is commonly caused by:",
+            "options": {
+                "A": "Repeated exposure of teeth to gastric acid",
+                "B": "Excessive calcium intake",
+                "C": "Regular brushing alone",
+                "D": "Low carbohydrate intake"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-020",
+            "question": "Which finding may be associated with repeated vomiting?",
+            "options": {
+                "A": "Metabolic alkalosis",
+                "B": "Metabolic acidosis in every case",
+                "C": "Increased blood potassium",
+                "D": "Increased body fluid volume"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-021",
+            "question": "Which condition involves recurrent binge-eating episodes without regular inappropriate compensatory behaviours?",
+            "options": {
+                "A": "Binge-eating disorder",
+                "B": "Bulimia nervosa",
+                "C": "Anorexia nervosa, restricting type",
+                "D": "Avoidant personality disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-022",
+            "question": "Which emotional experience commonly follows binge-eating episodes?",
+            "options": {
+                "A": "Shame, guilt, or distress",
+                "B": "Complete emotional indifference in every patient",
+                "C": "Persistent grandiosity",
+                "D": "Increased self-confidence in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-023",
+            "question": "Which statement distinguishes binge-eating disorder from bulimia nervosa?",
+            "options": {
+                "A": "Binge-eating disorder does not involve regular compensatory behaviours",
+                "B": "Binge-eating disorder always involves vomiting",
+                "C": "Bulimia nervosa never involves binge eating",
+                "D": "Both disorders require low body weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-024",
+            "question": "Which of the following may contribute to the development of eating disorders?",
+            "options": {
+                "A": "Genetic, psychological, social, and environmental factors",
+                "B": "A single cause in every patient",
+                "C": "Poor hygiene alone",
+                "D": "Excessive intelligence"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-025",
+            "question": "Which psychological factor may increase vulnerability to eating disorders?",
+            "options": {
+                "A": "Perfectionism and low self-esteem",
+                "B": "Healthy body acceptance",
+                "C": "Strong emotional regulation",
+                "D": "Positive self-image"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-026",
+            "question": "Which sociocultural influence may contribute to disordered eating?",
+            "options": {
+                "A": "Unrealistic cultural ideals about body shape and weight",
+                "B": "Acceptance of diverse body sizes",
+                "C": "Supportive family relationships",
+                "D": "Positive health education"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-027",
+            "question": "Which mental health condition commonly coexists with eating disorders?",
+            "options": {
+                "A": "Depression",
+                "B": "Appendicitis",
+                "C": "Cataracts",
+                "D": "Otitis media"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-028",
+            "question": "Which condition may coexist with bulimia nervosa?",
+            "options": {
+                "A": "Anxiety disorders",
+                "B": "Fractured bones only",
+                "C": "Asthma only",
+                "D": "Cataracts only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-029",
+            "question": "Which of the following is a risk associated with untreated eating disorders?",
+            "options": {
+                "A": "Severe medical instability and psychological complications",
+                "B": "Guaranteed weight normalization",
+                "C": "Improved cardiac function",
+                "D": "Elimination of anxiety"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-030",
+            "question": "Which assessment is particularly important in a patient with suspected anorexia nervosa?",
+            "options": {
+                "A": "Weight history, nutritional status, vital signs, and body-image concerns",
+                "B": "Educational level alone",
+                "C": "Family occupation alone",
+                "D": "Preferred clothing style"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-031",
+            "question": "Which investigation is particularly important when assessing medical complications of an eating disorder?",
+            "options": {
+                "A": "Electrolyte levels",
+                "B": "Blood group only",
+                "C": "Visual acuity only",
+                "D": "Skin allergy testing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-032",
+            "question": "Which vital-sign finding may indicate medical instability in anorexia nervosa?",
+            "options": {
+                "A": "Significant bradycardia and hypotension",
+                "B": "Normal pulse and blood pressure",
+                "C": "Mild seasonal sneezing",
+                "D": "Normal respiratory rate alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-033",
+            "question": "Which nursing intervention is appropriate for a patient with anorexia nervosa?",
+            "options": {
+                "A": "Support structured nutritional rehabilitation and monitor physical stability",
+                "B": "Encourage further weight loss",
+                "C": "Reinforce excessive exercise",
+                "D": "Ignore abnormal vital signs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-034",
+            "question": "Why should nutritional rehabilitation be carefully monitored in severely malnourished patients?",
+            "options": {
+                "A": "To prevent and detect refeeding syndrome",
+                "B": "To prevent all emotional responses",
+                "C": "To guarantee immediate weight gain",
+                "D": "To eliminate the need for electrolyte assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-035",
+            "question": "Refeeding syndrome is associated with:",
+            "options": {
+                "A": "Dangerous electrolyte and fluid shifts after nutrition is reintroduced",
+                "B": "Excessive vitamin intake in healthy individuals",
+                "C": "Complete absence of hunger",
+                "D": "Increased blood glucose alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-036",
+            "question": "Which electrolyte disturbance is particularly associated with refeeding syndrome?",
+            "options": {
+                "A": "Hypophosphataemia",
+                "B": "Hyperphosphataemia in every case",
+                "C": "Hypercalcaemia",
+                "D": "Increased sodium in every case"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-037",
+            "question": "Which vitamin is important in preventing complications during refeeding in severely malnourished patients?",
+            "options": {
+                "A": "Thiamine",
+                "B": "Vitamin K only",
+                "C": "Vitamin A only",
+                "D": "Vitamin E only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-038",
+            "question": "Which intervention is appropriate when caring for a patient with bulimia nervosa?",
+            "options": {
+                "A": "Address binge-purge cycles and develop healthier eating patterns",
+                "B": "Encourage purging after meals",
+                "C": "Restrict all food access permanently",
+                "D": "Focus only on body weight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-039",
+            "question": "Which psychotherapy is commonly used in the treatment of bulimia nervosa?",
+            "options": {
+                "A": "Cognitive behavioural therapy",
+                "B": "Electroconvulsive therapy as routine first-line treatment",
+                "C": "Psychoanalysis only",
+                "D": "Sensory deprivation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-040",
+            "question": "Which medication may be used in the treatment of bulimia nervosa in appropriate patients?",
+            "options": {
+                "A": "Fluoxetine",
+                "B": "Lithium as the only treatment",
+                "C": "Naloxone",
+                "D": "Haloperidol as routine first-line treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-041",
+            "question": "Which nursing approach is most appropriate for a patient with an eating disorder?",
+            "options": {
+                "A": "Nonjudgmental, supportive, and collaborative care",
+                "B": "Criticism of eating habits",
+                "C": "Humiliation about body weight",
+                "D": "Threatening the patient to eat"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-042",
+            "question": "Which statement best describes therapeutic communication with a patient who has anorexia nervosa?",
+            "options": {
+                "A": "Explore feelings about food and body image without judgment",
+                "B": "Argue about the patient's appearance",
+                "C": "Tell the patient they are being irrational",
+                "D": "Avoid discussing nutritional concerns"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-043",
+            "question": "Which intervention may help reduce anxiety around meals?",
+            "options": {
+                "A": "Establish predictable meal routines and provide appropriate support",
+                "B": "Make sudden changes to meal arrangements",
+                "C": "Encourage isolation during meals",
+                "D": "Use food as punishment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-044",
+            "question": "Which approach is appropriate when monitoring meals in an inpatient eating-disorder programme?",
+            "options": {
+                "A": "Follow the prescribed meal plan and monitor according to the individualized care plan",
+                "B": "Allow unlimited compensatory exercise immediately after meals",
+                "C": "Encourage purging if the patient feels uncomfortable",
+                "D": "Ignore food intake"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-045",
+            "question": "Why might post-meal observation be necessary for some patients with bulimia nervosa?",
+            "options": {
+                "A": "To reduce opportunities for purging and support treatment goals",
+                "B": "To punish the patient for eating",
+                "C": "To prevent normal digestion",
+                "D": "To encourage excessive exercise"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-046",
+            "question": "Which family-based intervention may be particularly useful for adolescents with anorexia nervosa?",
+            "options": {
+                "A": "Family-based treatment",
+                "B": "Punitive isolation",
+                "C": "Unsupervised fasting",
+                "D": "Avoidance of parental involvement in all cases"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-047",
+            "question": "Which treatment goal is most appropriate for a patient with anorexia nervosa?",
+            "options": {
+                "A": "Achieve medical stability and restore adequate nutrition while addressing psychological factors",
+                "B": "Achieve the lowest possible weight",
+                "C": "Eliminate all social relationships",
+                "D": "Encourage permanent food restriction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-048",
+            "question": "Which treatment goal is most appropriate for a patient with binge-eating disorder?",
+            "options": {
+                "A": "Reduce binge episodes and improve the relationship with food",
+                "B": "Encourage compensatory vomiting",
+                "C": "Promote extreme dieting",
+                "D": "Increase shame about eating"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-049",
+            "question": "Which of the following is an important long-term treatment consideration for eating disorders?",
+            "options": {
+                "A": "Relapse prevention and ongoing psychological and nutritional support",
+                "B": "Discontinuing care once weight improves",
+                "C": "Avoiding family education",
+                "D": "Focusing only on body measurements"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-050",
+            "question": "Which statement about eating disorders is correct?",
+            "options": {
+                "A": "They can affect people of different genders, ages, and body sizes",
+                "B": "They occur only in young women",
+                "C": "They always involve visibly low body weight",
+                "D": "They are simply lifestyle choices"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-051",
+            "question": "Critical thinking: A severely malnourished patient begins nutritional rehabilitation and develops weakness and cardiac irregularities. Which complication should the nurse suspect?",
+            "options": {
+                "A": "Refeeding syndrome",
+                "B": "Simple dehydration only",
+                "C": "Normal adjustment to eating",
+                "D": "Seasonal affective disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-052",
+            "question": "Critical thinking: Why is a patient's body weight alone insufficient for determining the severity of an eating disorder?",
+            "options": {
+                "A": "Serious medical and psychological complications can occur at different body weights",
+                "B": "Body weight has no clinical relevance",
+                "C": "Eating disorders are diagnosed only by appearance",
+                "D": "A normal weight excludes all eating disorders"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-053",
+            "question": "Critical thinking: A patient with bulimia nervosa has normal body weight but recurrent vomiting and severe electrolyte abnormalities. Which conclusion is most appropriate?",
+            "options": {
+                "A": "Normal body weight does not exclude serious medical complications",
+                "B": "The patient cannot have bulimia nervosa",
+                "C": "Electrolyte monitoring is unnecessary",
+                "D": "The condition is not clinically significant"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-054",
+            "question": "Critical thinking: Why should nurses avoid using shame or criticism when managing eating disorders?",
+            "options": {
+                "A": "Shame may worsen distress, secrecy, and disordered eating behaviours",
+                "B": "Shame always improves treatment adherence",
+                "C": "Criticism removes body-image concerns",
+                "D": "Patients with eating disorders do not experience emotional distress"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-055",
+            "question": "Critical thinking: A patient with anorexia nervosa is medically unstable and insists on continuing excessive exercise. Which concern should guide nursing priorities?",
+            "options": {
+                "A": "Immediate medical safety and prevention of further nutritional and cardiovascular deterioration",
+                "B": "The patient's exercise preference should always take priority",
+                "C": "Weight loss should continue until the patient is satisfied",
+                "D": "Medical monitoring is unnecessary if the patient feels well"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-056",
+            "question": "A 17-year-old patient has significant weight loss, intense fear of gaining weight, and continues to restrict food despite being underweight. Which disorder is most likely?",
+            "options": {
+                "A": "Anorexia nervosa",
+                "B": "Bulimia nervosa",
+                "C": "Binge-eating disorder",
+                "D": "Pica"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-057",
+            "question": "A patient reports repeated episodes of consuming large quantities of food, followed by self-induced vomiting because of fear of weight gain. Which disorder is most likely?",
+            "options": {
+                "A": "Bulimia nervosa",
+                "B": "Binge-eating disorder",
+                "C": "Anorexia nervosa, restricting type",
+                "D": "Rumination disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-058",
+            "question": "A patient reports recurrent episodes of uncontrolled overeating accompanied by guilt and distress but denies vomiting, fasting, or excessive exercise afterward. Which disorder should be considered?",
+            "options": {
+                "A": "Binge-eating disorder",
+                "B": "Bulimia nervosa",
+                "C": "Anorexia nervosa",
+                "D": "Avoidant/restrictive food intake disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-059",
+            "question": "A severely malnourished patient develops oedema, weakness, and cardiac irregularities shortly after nutritional intake is increased. Which complication should the nurse suspect?",
+            "options": {
+                "A": "Refeeding syndrome",
+                "B": "Panic disorder",
+                "C": "Acute mania",
+                "D": "Nicotine withdrawal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "ED-060",
+            "question": "A patient with bulimia nervosa presents with dental erosion, swollen parotid glands, and weakness. Which investigation is particularly important?",
+            "options": {
+                "A": "Serum electrolyte assessment, especially potassium",
+                "B": "Visual acuity test",
+                "C": "Blood group test",
+                "D": "Hearing assessment"
+            },
+            "answer": "A"
+        }
+    ]
+}

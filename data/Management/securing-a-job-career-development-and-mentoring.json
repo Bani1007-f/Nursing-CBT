@@ -1,0 +1,449 @@
+{
+    "course": "management",
+    "topic": "SECURING A JOB, CAREER DEVELOPMENT AND MENTORING",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "SAJCD-001",
+            "question": "Securing a job means:",
+            "options": {
+                "A": "Obtaining employment after meeting an employer's requirements",
+                "B": "Completing a professional course",
+                "C": "Receiving advice from a mentor",
+                "D": "Starting any form of training"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SAJCD-002",
+            "question": "Which activity should come first when preparing to secure a job?",
+            "options": {
+                "A": "Attending an interview",
+                "B": "Self-assessment",
+                "C": "Sending a thank-you message",
+                "D": "Negotiating salary"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SAJCD-003",
+            "question": "Self-assessment involves identifying one's:",
+            "options": {
+                "A": "Employer's financial position",
+                "B": "Organisational structure",
+                "C": "Qualifications, skills, interests, strengths and weaknesses",
+                "D": "Expected salary alone"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SAJCD-004",
+            "question": "A graduate investigates available nursing positions and their requirements before applying. This is:",
+            "options": {
+                "A": "Career growth",
+                "B": "Job entry",
+                "C": "Mentoring",
+                "D": "Career research"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "SAJCD-005",
+            "question": "Which of the following is an application document?",
+            "options": {
+                "A": "Curriculum vitae",
+                "B": "Attendance register",
+                "C": "Duty roster",
+                "D": "Meeting minutes"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SAJCD-006",
+            "question": "A cover letter is generally prepared to:",
+            "options": {
+                "A": "Replace all academic certificates",
+                "B": "Introduce the applicant and explain their suitability for the position",
+                "C": "Guarantee employment",
+                "D": "Describe the organisation's history"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SAJCD-007",
+            "question": "Which is a suitable source for finding job vacancies?",
+            "options": {
+                "A": "Personal gossip alone",
+                "B": "Unverified rumours",
+                "C": "Company websites and job portals",
+                "D": "Hospital patient records"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SAJCD-008",
+            "question": "An applicant submits an application after the stated deadline. Which step did the applicant fail to follow correctly?",
+            "options": {
+                "A": "Self-assessment",
+                "B": "Career exploration",
+                "C": "Interview preparation",
+                "D": "Applying according to the advertisement's instructions"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "SAJCD-009",
+            "question": "Which action is appropriate when preparing for an interview?",
+            "options": {
+                "A": "Practising common questions and dressing professionally",
+                "B": "Arriving late to avoid waiting",
+                "C": "Memorising unrelated information",
+                "D": "Avoiding all questions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SAJCD-010",
+            "question": "During an interview, an applicant is asked about teamwork. The best response should:",
+            "options": {
+                "A": "Criticise previous colleagues",
+                "B": "Give a relevant example of working successfully with others",
+                "C": "Discuss an unrelated personal problem",
+                "D": "Refuse to answer"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SAJCD-011",
+            "question": "What is an appropriate action after attending an interview?",
+            "options": {
+                "A": "Repeatedly calling the employer every hour",
+                "B": "Demanding an immediate decision",
+                "C": "Sending a polite thank-you message and waiting for feedback",
+                "D": "Withdrawing the application automatically"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SAJCD-012",
+            "question": "Which quality is commonly sought by employers?",
+            "options": {
+                "A": "Refusal to learn new skills",
+                "B": "Avoidance of responsibility",
+                "C": "Poor time management",
+                "D": "Honesty, discipline and reliability"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "SAJCD-013",
+            "question": "A hospital is recruiting a nurse. Which quality would most directly demonstrate the applicant's ability to work with colleagues?",
+            "options": {
+                "A": "Teamwork and interpersonal skills",
+                "B": "Personal popularity",
+                "C": "Financial status",
+                "D": "Social media following"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SAJCD-014",
+            "question": "An applicant cannot use basic digital tools required for the advertised role. This represents a possible:",
+            "options": {
+                "A": "Career promotion",
+                "B": "Barrier to securing a job",
+                "C": "Mentoring benefit",
+                "D": "Professional association"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SAJCD-015",
+            "question": "Which of the following is a barrier to securing a job?",
+            "options": {
+                "A": "Relevant work experience",
+                "B": "A well-prepared CV",
+                "C": "High competition for limited vacancies",
+                "D": "Good interview skills"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SAJCD-016",
+            "question": "A candidate repeatedly submits poorly organised application documents. Which barrier is being demonstrated?",
+            "options": {
+                "A": "Lack of professional networks",
+                "B": "High competition",
+                "C": "Lack of confidence",
+                "D": "Poorly prepared CV or cover letter"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "SAJCD-017",
+            "question": "Career development is best described as:",
+            "options": {
+                "A": "A lifelong process of managing and improving one's professional life",
+                "B": "A one-time job interview",
+                "C": "The process of changing employers every year",
+                "D": "A programme that ends after graduation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SAJCD-018",
+            "question": "Which is an important benefit of career development?",
+            "options": {
+                "A": "Preventing further learning",
+                "B": "Improving skills, confidence and opportunities for advancement",
+                "C": "Guaranteeing immediate promotion",
+                "D": "Removing the need for experience"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SAJCD-019",
+            "question": "A student begins learning about different occupations and the opportunities available in each. Which stage is this?",
+            "options": {
+                "A": "Career maintenance",
+                "B": "Career growth",
+                "C": "Career awareness",
+                "D": "Job entry"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SAJCD-020",
+            "question": "A student compares nursing, public health and midwifery programmes to understand their requirements. This is:",
+            "options": {
+                "A": "Career growth",
+                "B": "Career maintenance",
+                "C": "Job entry",
+                "D": "Career exploration"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "SAJCD-021",
+            "question": "After investigating several career options, a learner chooses nursing because it matches their interests and abilities. This is:",
+            "options": {
+                "A": "Career decision-making",
+                "B": "Career awareness",
+                "C": "Career maintenance",
+                "D": "Job entry"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SAJCD-022",
+            "question": "A learner enrols in a professional programme and obtains practical experience to prepare for a chosen occupation. This is:",
+            "options": {
+                "A": "Career growth",
+                "B": "Career preparation",
+                "C": "Career maintenance",
+                "D": "Career awareness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SAJCD-023",
+            "question": "A graduate obtains employment for the first time. Which career stage does this represent?",
+            "options": {
+                "A": "Career exploration",
+                "B": "Career awareness",
+                "C": "Job entry",
+                "D": "Career maintenance"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SAJCD-024",
+            "question": "An employed nurse attends additional training, gains experience and seeks promotion. This represents:",
+            "options": {
+                "A": "Career awareness",
+                "B": "Career exploration",
+                "C": "Job entry",
+                "D": "Career growth"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "SAJCD-025",
+            "question": "An experienced professional continues in their field but also considers moving into another specialisation. This is:",
+            "options": {
+                "A": "Career maintenance or change",
+                "B": "Career awareness",
+                "C": "Career preparation",
+                "D": "Initial job entry"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SAJCD-026",
+            "question": "Which activity supports career development?",
+            "options": {
+                "A": "Avoiding professional updates",
+                "B": "Attending workshops, seminars and conferences",
+                "C": "Refusing feedback",
+                "D": "Depending only on initial qualifications"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SAJCD-027",
+            "question": "Why is joining a professional association useful for career development?",
+            "options": {
+                "A": "It removes the need for further training",
+                "B": "It guarantees promotion",
+                "C": "It can provide professional connections and development opportunities",
+                "D": "It replaces work experience"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SAJCD-028",
+            "question": "A nurse wants to improve performance after receiving constructive feedback. This is an example of:",
+            "options": {
+                "A": "Avoiding career responsibility",
+                "B": "Job withdrawal",
+                "C": "Career stagnation",
+                "D": "Continuous professional development"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "SAJCD-029",
+            "question": "Mentoring is a professional relationship in which:",
+            "options": {
+                "A": "An experienced person guides and supports a less experienced person",
+                "B": "A manager gives punishment to an employee",
+                "C": "Two employers compete for a vacancy",
+                "D": "A mentee makes decisions for the mentor"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SAJCD-030",
+            "question": "In a mentoring relationship, the experienced person is called the:",
+            "options": {
+                "A": "Mentee",
+                "B": "Mentor",
+                "C": "Employer",
+                "D": "Supervisor only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SAJCD-031",
+            "question": "The less experienced person receiving guidance is called the:",
+            "options": {
+                "A": "Manager",
+                "B": "Trainer",
+                "C": "Mentee",
+                "D": "Recruiter"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SAJCD-032",
+            "question": "Which is an important role of a mentor?",
+            "options": {
+                "A": "Making every decision for the mentee",
+                "B": "Guaranteeing the mentee a job",
+                "C": "Preventing the mentee from asking questions",
+                "D": "Providing guidance and constructive feedback"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "SAJCD-033",
+            "question": "A mentor introduces a mentee to professional contacts and possible job opportunities. Which mentor role is demonstrated?",
+            "options": {
+                "A": "Helping the mentee build professional networks",
+                "B": "Taking over the mentee's responsibilities",
+                "C": "Evaluating the employer",
+                "D": "Replacing the mentee's qualifications"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SAJCD-034",
+            "question": "Which behaviour is expected of a mentee?",
+            "options": {
+                "A": "Ignoring advice",
+                "B": "Accepting feedback and acting on it",
+                "C": "Avoiding mentoring sessions",
+                "D": "Refusing to set goals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SAJCD-035",
+            "question": "A mentee regularly attends sessions, asks relevant questions and takes responsibility for personal growth. This demonstrates:",
+            "options": {
+                "A": "Dependence on the mentor",
+                "B": "Poor professional boundaries",
+                "C": "Appropriate mentee responsibility",
+                "D": "Lack of career direction"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SAJCD-036",
+            "question": "A hospital assigns experienced nurses to newly employed nurses through an organised programme. This is:",
+            "options": {
+                "A": "Informal mentoring",
+                "B": "Peer mentoring",
+                "C": "E-mentoring",
+                "D": "Formal mentoring"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "SAJCD-037",
+            "question": "An experienced nurse naturally offers guidance to a junior colleague through their professional relationship. This is:",
+            "options": {
+                "A": "Informal mentoring",
+                "B": "Formal mentoring",
+                "C": "Group mentoring",
+                "D": "E-mentoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "SAJCD-038",
+            "question": "One experienced professional guides several less experienced staff members at the same time. This is:",
+            "options": {
+                "A": "One-to-one mentoring",
+                "B": "Group mentoring",
+                "C": "Peer mentoring",
+                "D": "Individual counselling"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "SAJCD-039",
+            "question": "Two professionals with similar levels of experience support each other's learning and development. This is:",
+            "options": {
+                "A": "Formal mentoring",
+                "B": "E-mentoring",
+                "C": "Peer mentoring",
+                "D": "One-to-one mentoring"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "SAJCD-040",
+            "question": "A mentee depends entirely on the mentor to make career decisions and take action. Which limitation of mentoring is demonstrated?",
+            "options": {
+                "A": "Improved self-esteem",
+                "B": "Better networking",
+                "C": "Professional growth",
+                "D": "Excessive dependence on the mentor"
+            },
+            "answer": "D"
+        }
+    ]
+}

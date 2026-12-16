@@ -1,0 +1,339 @@
+{
+    "course": "mh-2",
+    "topic": "The Health Care System and Mental Health/Psychiatric nursing",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "THCSA-001",
+            "question": "Which statement best describes the primary goal of psychiatric-mental health nursing?",
+            "options": {
+                "A": "To control all unusual behaviours",
+                "B": "To promote mental health, prevent illness, and support recovery",
+                "C": "To provide medication without psychotherapy",
+                "D": "To isolate individuals with mental disorders"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-002",
+            "question": "Which component of the healthcare system is primarily concerned with health promotion and disease prevention?",
+            "options": {
+                "A": "Primary healthcare",
+                "B": "Tertiary healthcare",
+                "C": "Intensive care",
+                "D": "Rehabilitation care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THCSA-003",
+            "question": "The central nervous system consists of which structures?",
+            "options": {
+                "A": "Brain and spinal cord",
+                "B": "Brain and cranial nerves",
+                "C": "Spinal cord and peripheral nerves",
+                "D": "Cranial and spinal nerves"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THCSA-004",
+            "question": "Which part of the nervous system is responsible for coordinating voluntary movement, posture, and balance?",
+            "options": {
+                "A": "Hypothalamus",
+                "B": "Cerebellum",
+                "C": "Medulla oblongata",
+                "D": "Thalamus"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-005",
+            "question": "Which brain structure plays a major role in regulating emotions, memory, and motivation?",
+            "options": {
+                "A": "Limbic system",
+                "B": "Cerebellum",
+                "C": "Occipital lobe",
+                "D": "Spinal cord"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THCSA-006",
+            "question": "The hypothalamus contributes to mental and physical functioning mainly by regulating:",
+            "options": {
+                "A": "Visual interpretation",
+                "B": "Body temperature, hunger, thirst, and endocrine activity",
+                "C": "Language comprehension",
+                "D": "Voluntary skeletal movement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-007",
+            "question": "Which neurotransmitter is strongly associated with reward, motivation, and movement?",
+            "options": {
+                "A": "Dopamine",
+                "B": "Acetylcholine",
+                "C": "Melatonin",
+                "D": "Histamine"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THCSA-008",
+            "question": "The relationship between mental and physical health is best explained by which statement?",
+            "options": {
+                "A": "Mental health is independent of physical health",
+                "B": "Physical illness cannot affect emotional functioning",
+                "C": "Mental and physical health influence each other",
+                "D": "Mental disorders are always caused by physical diseases"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "THCSA-009",
+            "question": "A patient with a chronic physical illness develops anxiety and depression. This best illustrates:",
+            "options": {
+                "A": "The mind-body relationship",
+                "B": "Complete psychological independence",
+                "C": "Primary prevention",
+                "D": "Behavioural extinction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THCSA-010",
+            "question": "Which activity is an example of primary prevention in mental healthcare?",
+            "options": {
+                "A": "Early treatment of schizophrenia",
+                "B": "Rehabilitation following a suicide attempt",
+                "C": "Teaching stress management and coping skills to healthy individuals",
+                "D": "Managing complications of long-term mental illness"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "THCSA-011",
+            "question": "Secondary prevention in psychiatric nursing focuses primarily on:",
+            "options": {
+                "A": "Preventing the initial occurrence of mental illness",
+                "B": "Early identification and prompt treatment of mental disorders",
+                "C": "Long-term rehabilitation",
+                "D": "Preventing disability after recovery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-012",
+            "question": "Which intervention is an example of tertiary prevention?",
+            "options": {
+                "A": "Public education about stress",
+                "B": "Screening for depression",
+                "C": "Rehabilitation and relapse prevention for a person with schizophrenia",
+                "D": "Teaching children about emotional development"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "THCSA-013",
+            "question": "A nurse conducts depression screening in a community clinic to identify affected individuals early. This is an example of:",
+            "options": {
+                "A": "Primary prevention",
+                "B": "Secondary prevention",
+                "C": "Tertiary prevention",
+                "D": "Palliative care"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-014",
+            "question": "Which development best represents a current trend in psychiatric-mental health nursing?",
+            "options": {
+                "A": "Increased reliance on institutionalization",
+                "B": "Greater emphasis on community-based and recovery-oriented care",
+                "C": "Elimination of family participation",
+                "D": "Restriction of mental healthcare to psychiatric hospitals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-015",
+            "question": "Recovery-oriented psychiatric care emphasizes:",
+            "options": {
+                "A": "Complete elimination of every symptom before discharge",
+                "B": "The individual's ability to pursue a meaningful life despite possible ongoing symptoms",
+                "C": "Dependence on healthcare professionals for all decisions",
+                "D": "Long-term separation from the community"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-016",
+            "question": "Which approach best supports patient-centred psychiatric care?",
+            "options": {
+                "A": "Making all decisions without consulting the patient",
+                "B": "Respecting the patient's preferences and involving them in care planning",
+                "C": "Giving identical treatment to every patient",
+                "D": "Prioritizing institutional convenience"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-017",
+            "question": "The main purpose of a multidisciplinary team in psychiatric care is to:",
+            "options": {
+                "A": "Transfer all responsibility to the psychiatrist",
+                "B": "Provide coordinated care using different professional skills",
+                "C": "Reduce communication with patients",
+                "D": "Replace nursing responsibilities"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-018",
+            "question": "Which professional is primarily responsible for diagnosing mental disorders and prescribing psychiatric medication within their scope of practice?",
+            "options": {
+                "A": "Psychiatrist",
+                "B": "Social worker",
+                "C": "Occupational therapist",
+                "D": "Community health worker"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THCSA-019",
+            "question": "What is a major responsibility of the psychiatric nurse within the healthcare team?",
+            "options": {
+                "A": "Independently determining all medical diagnoses",
+                "B": "Providing nursing assessment, therapeutic communication, medication care, and patient education",
+                "C": "Performing all psychological testing",
+                "D": "Replacing the work of the social worker"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-020",
+            "question": "Which professional primarily helps patients develop practical skills and participate in meaningful daily activities?",
+            "options": {
+                "A": "Occupational therapist",
+                "B": "Psychiatrist",
+                "C": "Pharmacist",
+                "D": "Laboratory scientist"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THCSA-021",
+            "question": "Which service provides psychiatric treatment while allowing the patient to continue living at home?",
+            "options": {
+                "A": "Inpatient psychiatric admission",
+                "B": "Outpatient psychiatric care",
+                "C": "Residential institutional care",
+                "D": "Intensive care admission"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-022",
+            "question": "A patient attends a mental health facility several days a week for structured treatment but returns home each evening. This arrangement is best described as:",
+            "options": {
+                "A": "Full inpatient hospitalization",
+                "B": "Partial hospitalization",
+                "C": "Long-term residential care",
+                "D": "Emergency detention"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-023",
+            "question": "What is the major advantage of outpatient psychiatric treatment for suitable patients?",
+            "options": {
+                "A": "It eliminates the need for follow-up",
+                "B": "It allows treatment while maintaining many usual family and community activities",
+                "C": "It provides continuous hospital supervision",
+                "D": "It is appropriate for every psychiatric emergency"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-024",
+            "question": "Outreach psychiatric services are designed primarily to:",
+            "options": {
+                "A": "Bring mental healthcare services closer to people in their communities",
+                "B": "Restrict psychiatric care to hospitals",
+                "C": "Replace all forms of inpatient treatment",
+                "D": "Provide treatment only to people who can travel to specialist centres"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "THCSA-025",
+            "question": "Which nursing activity is particularly important when providing psychiatric care in a patient's home?",
+            "options": {
+                "A": "Ignoring the family's living conditions",
+                "B": "Assessing the home environment, safety, support systems, and treatment needs",
+                "C": "Avoiding communication with caregivers",
+                "D": "Discontinuing prescribed treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-026",
+            "question": "Which patient is most likely to be suitable for outpatient psychiatric management?",
+            "options": {
+                "A": "A patient with severe suicidal intent requiring constant observation",
+                "B": "A patient with stable symptoms who can safely follow a treatment plan at home",
+                "C": "A patient with severe agitation and immediate risk of violence",
+                "D": "A patient who requires continuous medical monitoring"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-027",
+            "question": "A major reason for developing community-based psychiatric services is to:",
+            "options": {
+                "A": "Increase unnecessary hospital admissions",
+                "B": "Promote continuity of care and social reintegration",
+                "C": "Separate individuals with mental illness from society",
+                "D": "Eliminate family involvement in treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-028",
+            "question": "Which situation best demonstrates continuity of psychiatric care?",
+            "options": {
+                "A": "Discharging a patient without follow-up arrangements",
+                "B": "Coordinating inpatient treatment, outpatient appointments, and community support",
+                "C": "Providing medication only during hospitalization",
+                "D": "Referring patients without communicating relevant information"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-029",
+            "question": "A patient with a history of repeated psychiatric admissions is stable enough to return home. Which intervention would best reduce the likelihood of relapse?",
+            "options": {
+                "A": "Ending all contact with the healthcare team",
+                "B": "Developing a follow-up plan that includes medication support, education, and early identification of warning signs",
+                "C": "Advising the patient to avoid all social activities",
+                "D": "Withholding information about the illness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "THCSA-030",
+            "question": "Which statement best distinguishes hospitalization from community-based psychiatric care?",
+            "options": {
+                "A": "Hospitalization is always preferable to community treatment",
+                "B": "Hospitalization provides intensive supervised care, while community care supports treatment within the person's usual environment",
+                "C": "Community care does not involve professional nurses",
+                "D": "Hospitalization is used only for physical illnesses"
+            },
+            "answer": "B"
+        }
+    ]
+}

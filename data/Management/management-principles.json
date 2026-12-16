@@ -1,0 +1,889 @@
+{
+    "course": "management",
+    "topic": "Management Principles",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "MP-001",
+            "question": "Management is primarily concerned with:",
+            "options": {
+                "A": "Working independently",
+                "B": "Coordinating people's efforts to achieve organizational objectives",
+                "C": "Avoiding responsibility",
+                "D": "Reducing communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-002",
+            "question": "A manager is an individual who is primarily responsible for:",
+            "options": {
+                "A": "Achieving organizational goals",
+                "B": "Providing personal services to employees",
+                "C": "Working without supervision",
+                "D": "Avoiding organizational decisions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-003",
+            "question": "According to the lecture, management involves how many major steps?",
+            "options": {
+                "A": "Three",
+                "B": "Four",
+                "C": "Five",
+                "D": "Six"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-004",
+            "question": "Which of the following is NOT one of the five management functions listed in the lecture?",
+            "options": {
+                "A": "Planning",
+                "B": "Organizing",
+                "C": "Coordinating",
+                "D": "Recruiting"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-005",
+            "question": "The five management functions include planning, organizing, directing, coordinating and:",
+            "options": {
+                "A": "Controlling",
+                "B": "Recruiting",
+                "C": "Evaluating patients",
+                "D": "Budgeting only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-006",
+            "question": "The essence of management is:",
+            "options": {
+                "A": "Working without assistance",
+                "B": "Getting work done through others",
+                "C": "Avoiding delegation",
+                "D": "Performing every task personally"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-007",
+            "question": "Management takes place within:",
+            "options": {
+                "A": "An unstructured environment",
+                "B": "A setting without defined roles",
+                "C": "A structured organizational setting with prescribed roles",
+                "D": "An environment without objectives"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-008",
+            "question": "Henri Fayol's classic definition of management identifies planning, organizing, commanding, coordinating and:",
+            "options": {
+                "A": "Supervising",
+                "B": "Evaluating",
+                "C": "Staffing",
+                "D": "Controlling"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-009",
+            "question": "Which statement correctly describes the relationship between management and leadership?",
+            "options": {
+                "A": "They are related but not the same",
+                "B": "They are exactly the same",
+                "C": "Leadership always requires a management position",
+                "D": "Management does not involve people"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-010",
+            "question": "Which of the following statements about managers and leaders is correct?",
+            "options": {
+                "A": "Every manager is automatically a leader",
+                "B": "Not everyone in a management position is necessarily a leader",
+                "C": "Leadership can only be exercised by senior managers",
+                "D": "Only managers can influence others"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-011",
+            "question": "Leadership can be exercised by:",
+            "options": {
+                "A": "Hospital directors only",
+                "B": "Senior nurses only",
+                "C": "Anyone, including students, regardless of formal authority",
+                "D": "People with management degrees only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-012",
+            "question": "According to the lecture, leaders are generally more:",
+            "options": {
+                "A": "Resistant to change",
+                "B": "Concerned only with maintaining the status quo",
+                "C": "Focused on short-term results",
+                "D": "Creative, innovative and willing to take risks"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-013",
+            "question": "Managers are often more concerned with:",
+            "options": {
+                "A": "Maintaining the status quo and taking fewer risks",
+                "B": "Developing long-term visions only",
+                "C": "Introducing constant changes",
+                "D": "Challenging every organizational rule"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-014",
+            "question": "Which statement best distinguishes managers from leaders in terms of perspective?",
+            "options": {
+                "A": "Managers have a long-term perspective, while leaders have a short-term perspective",
+                "B": "Managers often have a short-term perspective, while leaders have a long-term visionary perspective",
+                "C": "Both have only short-term perspectives",
+                "D": "Neither is concerned with organizational goals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-015",
+            "question": "Organizational culture is best described as:",
+            "options": {
+                "A": "A collection of hospital equipment",
+                "B": "The formal job descriptions of employees",
+                "C": "Shared values, beliefs and assumptions within an organization",
+                "D": "The financial records of an organization"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-016",
+            "question": "Which scholars are associated with describing organizational culture as an enduring set of shared values, beliefs and assumptions?",
+            "options": {
+                "A": "Fayol and Taylor",
+                "B": "Nightingale and Henderson",
+                "C": "Smith and Hibberd",
+                "D": "Cameron and Quinn"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-017",
+            "question": "Organizational culture is often passed to new employees through:",
+            "options": {
+                "A": "Informal and formal teaching of the organization's accepted way of doing things",
+                "B": "Financial rewards alone",
+                "C": "Punishment only",
+                "D": "Written examinations only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-018",
+            "question": "Who divided organizational culture into three levels?",
+            "options": {
+                "A": "Henri Fayol",
+                "B": "Edgar Schein",
+                "C": "William Williamson",
+                "D": "Jack Welch"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-019",
+            "question": "Which of the following is NOT one of Edgar Schein's three levels of organizational culture?",
+            "options": {
+                "A": "Artifacts",
+                "B": "Espoused beliefs",
+                "C": "Organizational hierarchy",
+                "D": "Underlying assumptions"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-020",
+            "question": "The artifact level of organizational culture refers to:",
+            "options": {
+                "A": "Unconscious beliefs",
+                "B": "Written organizational goals",
+                "C": "Personal feelings of employees",
+                "D": "Visible characteristics of an organization"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-021",
+            "question": "Which of the following is an example of an artifact in a hospital?",
+            "options": {
+                "A": "Patient room layout and patient record forms",
+                "B": "An unconscious belief about patient care",
+                "C": "An unwritten commitment to cure patients",
+                "D": "The personal values of a nurse"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-022",
+            "question": "Espoused beliefs refer to:",
+            "options": {
+                "A": "Unconscious assumptions",
+                "B": "Stated or written goals and organizational philosophy",
+                "C": "Visible hospital equipment",
+                "D": "Informal relationships only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-023",
+            "question": "Underlying assumptions are best described as:",
+            "options": {
+                "A": "Written rules displayed on the hospital wall",
+                "B": "Visible organizational structures",
+                "C": "Unconscious but powerful beliefs and feelings",
+                "D": "Formal job titles"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-024",
+            "question": "The primary formal relationships involved in organizing are:",
+            "options": {
+                "A": "Leadership, motivation and communication",
+                "B": "Planning, budgeting and staffing",
+                "C": "Recruitment, selection and training",
+                "D": "Responsibility, authority and accountability"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-025",
+            "question": "Organizational structure provides a framework for clarifying:",
+            "options": {
+                "A": "Lines of responsibility, authority and accountability",
+                "B": "Employees' personal interests",
+                "C": "Patients' medical diagnoses",
+                "D": "The organization's financial income only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-026",
+            "question": "Which organizational structure is considered the simplest?",
+            "options": {
+                "A": "Committee organization",
+                "B": "Line organization",
+                "C": "Line and staff organization",
+                "D": "Plural organization"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-027",
+            "question": "Line organization is also described as the:",
+            "options": {
+                "A": "Advisory organization",
+                "B": "Temporary organization",
+                "C": "Doing organization",
+                "D": "Support organization"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-028",
+            "question": "One major feature of line organization is:",
+            "options": {
+                "A": "Absence of authority",
+                "B": "Multiple reporting lines without structure",
+                "C": "Dependence on temporary committees",
+                "D": "Direct vertical links between organizational levels"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-029",
+            "question": "Which organizational structure involves adding specialists to advise, serve or support line managers?",
+            "options": {
+                "A": "Line and staff organization",
+                "B": "Committee organization",
+                "C": "Plural organization",
+                "D": "Informal organization"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-030",
+            "question": "In a line and staff organization, the authority of staff specialists is generally limited to:",
+            "options": {
+                "A": "Giving compulsory orders to all departments",
+                "B": "Making recommendations to the line organization",
+                "C": "Replacing line managers",
+                "D": "Controlling the entire organization"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-031",
+            "question": "Which of the following is an example of a staff function?",
+            "options": {
+                "A": "Direct patient feeding",
+                "B": "Routine ward cleaning",
+                "C": "Human resources management",
+                "D": "Administering medication"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-032",
+            "question": "One possible problem in a line and staff organization is:",
+            "options": {
+                "A": "Lack of any specialist advice",
+                "B": "Absence of organizational goals",
+                "C": "Elimination of communication",
+                "D": "Conflict between staff specialists and line managers"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-033",
+            "question": "A committee organization involves:",
+            "options": {
+                "A": "A formally appointed group of people who consider or decide certain matters",
+                "B": "One individual making every decision",
+                "C": "Employees working without supervision",
+                "D": "A temporary reporting arrangement only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-034",
+            "question": "A standing committee is a committee that is:",
+            "options": {
+                "A": "Formed only for one emergency",
+                "B": "Permanent",
+                "C": "Dissolved immediately after every meeting",
+                "D": "Established without formal appointment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-035",
+            "question": "An ad hoc committee is established to:",
+            "options": {
+                "A": "Manage all departments permanently",
+                "B": "Replace the board of directors",
+                "C": "Deal with a specific problem or purpose",
+                "D": "Control all organizational activities"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-036",
+            "question": "What happens to an ad hoc committee after it completes its assigned task and makes recommendations?",
+            "options": {
+                "A": "It becomes a permanent committee automatically",
+                "B": "It takes over the line organization",
+                "C": "It becomes the board of directors",
+                "D": "It is dissolved"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-037",
+            "question": "Plural committees differ from ordinary advisory committees because they have authority to:",
+            "options": {
+                "A": "Order or make decisions rather than only recommend",
+                "B": "Employ every member of staff",
+                "C": "Conduct all nursing examinations",
+                "D": "Replace the organization's mission"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-038",
+            "question": "Which of the following is an example of a plural committee?",
+            "options": {
+                "A": "Ward cleaning committee",
+                "B": "Executive committee of the board",
+                "C": "Temporary event committee",
+                "D": "Staff welfare discussion group"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-039",
+            "question": "An organization's vision describes:",
+            "options": {
+                "A": "Why the organization was established in the past",
+                "B": "Its current financial position",
+                "C": "What the organization hopes to become in the future",
+                "D": "The daily duties of employees"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-040",
+            "question": "A mission statement explains:",
+            "options": {
+                "A": "What the organization hopes to become in the distant future",
+                "B": "The personal ambitions of the manager",
+                "C": "The organization's future competitors",
+                "D": "The reason for the organization's existence"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-041",
+            "question": "Which question does an organization's mission statement primarily answer?",
+            "options": {
+                "A": "Who are we?",
+                "B": "Where will we be in 50 years?",
+                "C": "How much profit will we make?",
+                "D": "Who is the oldest employee?"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-042",
+            "question": "Which statement correctly differentiates vision from mission?",
+            "options": {
+                "A": "Both describe only the future",
+                "B": "Vision looks to the future, while mission captures the organization's purpose and identity",
+                "C": "Mission describes only future ambitions",
+                "D": "Vision explains only the organization's past"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-043",
+            "question": "According to Jack Welch, effective business leaders should:",
+            "options": {
+                "A": "Avoid communicating their vision",
+                "B": "Allow employees to determine all organizational goals independently",
+                "C": "Create, communicate, own and drive their vision to completion",
+                "D": "Focus only on short-term profits"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-044",
+            "question": "Henri Fayol proposed how many principles of management?",
+            "options": {
+                "A": "5",
+                "B": "8",
+                "C": "10",
+                "D": "14"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-045",
+            "question": "Division of Work means:",
+            "options": {
+                "A": "Breaking jobs into smaller tasks to encourage specialization and efficiency",
+                "B": "Giving every worker several unrelated jobs",
+                "C": "Preventing employees from developing skills",
+                "D": "Allowing workers to ignore assigned duties"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-046",
+            "question": "The principle of Authority and Responsibility states that:",
+            "options": {
+                "A": "Managers should have authority without responsibility",
+                "B": "Managers' power to give orders should be accompanied by responsibility for results",
+                "C": "Employees should have no authority",
+                "D": "Responsibility should be given without accountability"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-047",
+            "question": "Discipline in Fayol's principles requires employees to:",
+            "options": {
+                "A": "Work without supervision",
+                "B": "Ignore organizational agreements",
+                "C": "Respect the rules and agreements governing the organization",
+                "D": "Follow personal rules instead of organizational rules"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-048",
+            "question": "Unity of Command means that an employee should:",
+            "options": {
+                "A": "Receive instructions from several supervisors",
+                "B": "Report to every manager in the organization",
+                "C": "Work without a supervisor",
+                "D": "Receive orders from and report to only one direct supervisor"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-049",
+            "question": "Unity of Direction means that activities with the same objective should be:",
+            "options": {
+                "A": "Managed by one manager using one plan",
+                "B": "Managed by different supervisors using separate plans",
+                "C": "Performed without coordination",
+                "D": "Controlled only by junior employees"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-050",
+            "question": "Subordination of Individual Interest means:",
+            "options": {
+                "A": "Employees should always put personal goals first",
+                "B": "Organizational interests should take priority over individual interests",
+                "C": "Managers should ignore organizational goals",
+                "D": "Personal interests should replace organizational objectives"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-051",
+            "question": "Remuneration refers to:",
+            "options": {
+                "A": "Giving employees more responsibilities without rewards",
+                "B": "Punishing employees for poor performance",
+                "C": "Providing fair financial and non-financial compensation",
+                "D": "Reducing employees' salaries without reason"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-052",
+            "question": "Centralization refers to:",
+            "options": {
+                "A": "Giving all decision-making powers to junior staff",
+                "B": "Removing authority from senior management",
+                "C": "Eliminating organizational hierarchy",
+                "D": "Balancing top-level decision-making with appropriate lower-level input"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-053",
+            "question": "The Scalar Chain principle emphasizes:",
+            "options": {
+                "A": "A clear and unbroken line of authority from top management to the lowest rank",
+                "B": "Equal authority for every employee",
+                "C": "The elimination of supervisors",
+                "D": "Informal communication only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-054",
+            "question": "The principle of Order requires:",
+            "options": {
+                "A": "Employees to work without assigned positions",
+                "B": "People, materials and equipment to be in their correct places",
+                "C": "Managers to control every personal activity",
+                "D": "Employees to report to several supervisors"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-055",
+            "question": "Equity in management means:",
+            "options": {
+                "A": "Giving special treatment to selected employees",
+                "B": "Rewarding only senior employees",
+                "C": "Treating employees with fairness, kindness and equal respect",
+                "D": "Avoiding communication with staff"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-056",
+            "question": "Stability of Tenure of Personnel encourages organizations to:",
+            "options": {
+                "A": "Frequently replace experienced employees",
+                "B": "Reduce job security",
+                "C": "Discourage staff development",
+                "D": "Minimize employee turnover and promote job security"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-057",
+            "question": "The principle of Initiative encourages employees to:",
+            "options": {
+                "A": "Create and carry out plans independently",
+                "B": "Avoid making suggestions",
+                "C": "Depend entirely on managers for every action",
+                "D": "Refuse additional responsibilities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-058",
+            "question": "Esprit de Corps emphasizes:",
+            "options": {
+                "A": "Competition and division among workers",
+                "B": "Team spirit, harmony and unity among personnel",
+                "C": "Individual achievement at all costs",
+                "D": "Strict punishment for mistakes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-059",
+            "question": "Williamson (1962) defined quality assurance as measuring the actual level of service and:",
+            "options": {
+                "A": "Comparing staff salaries",
+                "B": "Increasing the number of patients",
+                "C": "Modifying services when necessary based on measurement results",
+                "D": "Eliminating service evaluation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-060",
+            "question": "According to Smith and Hibberd (1998), quality assurance involves:",
+            "options": {
+                "A": "Informal opinions about patient care",
+                "B": "Staff meetings without evaluation",
+                "C": "Measuring hospital income",
+                "D": "Systematic, data-based appraisal of care followed by improvement"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-061",
+            "question": "Quality assurance involves comparing actual practice with:",
+            "options": {
+                "A": "Established standards",
+                "B": "Personal opinions",
+                "C": "Financial targets only",
+                "D": "Staff preferences"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-062",
+            "question": "Why is assessment without improvement not considered a complete quality assurance activity?",
+            "options": {
+                "A": "Assessment is not necessary",
+                "B": "Quality assurance requires action to improve identified deficiencies",
+                "C": "Improvement is unrelated to assessment",
+                "D": "Standards should not be changed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-063",
+            "question": "Which of the following is one of the four principal elements affecting the quality of patient care?",
+            "options": {
+                "A": "Hospital advertising",
+                "B": "Staff uniforms",
+                "C": "The care provider",
+                "D": "Hospital location only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-064",
+            "question": "Which of the following is NOT one of the four principal elements of quality assurance listed in the lecture?",
+            "options": {
+                "A": "Provider",
+                "B": "Standards",
+                "C": "Environment",
+                "D": "Hospital profit"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-065",
+            "question": "The provider element of quality assurance considers the caregiver's:",
+            "options": {
+                "A": "Education, intelligence and experience",
+                "B": "Personal wealth",
+                "C": "Political affiliation",
+                "D": "Family background"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-066",
+            "question": "The standards element of quality assurance refers to:",
+            "options": {
+                "A": "The patient's personal beliefs",
+                "B": "Standards maintained by the agency providing care",
+                "C": "The nurse's personal preferences",
+                "D": "The number of hospital visitors"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-067",
+            "question": "The environment element of quality assurance refers to:",
+            "options": {
+                "A": "The qualifications of the nurse",
+                "B": "The patient's income",
+                "C": "The setting in which care is provided",
+                "D": "The number of hospital managers"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-068",
+            "question": "The recipient of care in quality assurance refers to:",
+            "options": {
+                "A": "The nurse",
+                "B": "The hospital administrator",
+                "C": "The professional association",
+                "D": "The patient"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-069",
+            "question": "Modern quality assurance approaches consist of three interrelated components:",
+            "options": {
+                "A": "Quality design, quality control and quality improvement",
+                "B": "Planning, staffing and recruitment",
+                "C": "Authority, responsibility and discipline",
+                "D": "Vision, mission and objectives"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-070",
+            "question": "Quality design is primarily concerned with:",
+            "options": {
+                "A": "Punishing staff for poor performance",
+                "B": "Planning goals, allocating resources and setting service delivery standards",
+                "C": "Recording patients' complaints only",
+                "D": "Replacing the quality control process"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-071",
+            "question": "Quality control involves:",
+            "options": {
+                "A": "Setting organizational vision only",
+                "B": "Recruiting additional employees",
+                "C": "Monitoring, supervision and evaluation to ensure standards are met",
+                "D": "Preparing the hospital budget only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-072",
+            "question": "One important purpose of quality control is to:",
+            "options": {
+                "A": "Eliminate patient feedback",
+                "B": "Prevent all changes in clinical practice",
+                "C": "Reduce the need for supervision",
+                "D": "Identify flaws in service delivery and support improvements"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-073",
+            "question": "Quality improvement is best described as:",
+            "options": {
+                "A": "A formal approach to analysing performance and making systematic efforts to improve it",
+                "B": "A process of increasing staff numbers only",
+                "C": "A method of reducing patient records",
+                "D": "An informal discussion among employees"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-074",
+            "question": "Which historical figure is associated with early quality improvement activities in nursing through evaluating the care of soldiers during the Crimean War?",
+            "options": {
+                "A": "Virginia Henderson",
+                "B": "Florence Nightingale",
+                "C": "Mary Seacole",
+                "D": "Linda Richards"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-075",
+            "question": "Quality improvement activities use which approach to gather data and achieve desired results?",
+            "options": {
+                "A": "Personal opinions",
+                "B": "Unverified assumptions",
+                "C": "Evidence-based methods",
+                "D": "Informal conversations only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-076",
+            "question": "Which of the following is a common characteristic of quality improvement?",
+            "options": {
+                "A": "Excluding senior leadership",
+                "B": "Avoiding staff training",
+                "C": "Preventing employees from participating",
+                "D": "Linking improvement activities to the organization's strategic plan"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "MP-077",
+            "question": "A quality council in an organization usually consists of:",
+            "options": {
+                "A": "The institution's top leadership",
+                "B": "Patients' relatives only",
+                "C": "Junior employees only",
+                "D": "External visitors"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "MP-078",
+            "question": "Training programmes in quality improvement should be provided for:",
+            "options": {
+                "A": "Senior managers only",
+                "B": "All levels of personnel",
+                "C": "Nurses alone",
+                "D": "Newly employed staff only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "MP-079",
+            "question": "Which of the following supports the selection of quality improvement opportunities?",
+            "options": {
+                "A": "Discouraging staff participation",
+                "B": "Avoiding process analysis",
+                "C": "Mechanisms for identifying areas requiring improvement",
+                "D": "Preventing teams from redesigning processes"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "MP-080",
+            "question": "Which of the following is necessary for effective quality control?",
+            "options": {
+                "A": "Personal opinions, assumptions and punishment",
+                "B": "Informal meetings only",
+                "C": "Patient satisfaction without measurement",
+                "D": "Measurable indicators, timely data collection and analysis, and effective supervision"
+            },
+            "answer": "D"
+        }
+    ]
+}

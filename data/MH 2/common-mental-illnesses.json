@@ -1,0 +1,339 @@
+{
+    "course": "mh-2",
+    "topic": "Common Mental Illnesses",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "CMI-001",
+            "question": "Which professional is primarily responsible for the medical diagnosis and pharmacological treatment of mental disorders?",
+            "options": {
+                "A": "Psychiatrist",
+                "B": "Psychiatric nurse",
+                "C": "Social worker",
+                "D": "Occupational therapist"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CMI-002",
+            "question": "Which member of the mental healthcare team primarily assists patients with social adjustment, family problems, and access to community resources?",
+            "options": {
+                "A": "Pharmacist",
+                "B": "Medical laboratory scientist",
+                "C": "Social worker",
+                "D": "Psychiatrist"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMI-003",
+            "question": "The primary contribution of a clinical psychologist to mental healthcare is:",
+            "options": {
+                "A": "Prescribing medication independently",
+                "B": "Psychological assessment and psychotherapy",
+                "C": "Performing surgical procedures",
+                "D": "Managing hospital finances"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMI-004",
+            "question": "Which team member helps patients regain independence in daily activities and develop functional skills?",
+            "options": {
+                "A": "Occupational therapist",
+                "B": "Psychiatrist",
+                "C": "Pharmacist",
+                "D": "Radiographer"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CMI-005",
+            "question": "Effective multidisciplinary psychiatric care depends most on:",
+            "options": {
+                "A": "Independent decision-making without consultation",
+                "B": "Clear communication and coordinated treatment planning",
+                "C": "Restricting family participation",
+                "D": "Assigning every patient to one professional"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMI-006",
+            "question": "Which statement best describes psychosis?",
+            "options": {
+                "A": "A temporary feeling of sadness",
+                "B": "A condition involving impaired reality testing",
+                "C": "A personality trait involving shyness",
+                "D": "A normal response to everyday stress"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMI-007",
+            "question": "Which of the following is a positive symptom of psychosis?",
+            "options": {
+                "A": "Social withdrawal",
+                "B": "Auditory hallucinations",
+                "C": "Reduced emotional expression",
+                "D": "Lack of motivation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMI-008",
+            "question": "A patient firmly believes that neighbours are monitoring their thoughts despite evidence to the contrary. This is an example of:",
+            "options": {
+                "A": "Obsession",
+                "B": "Delusion",
+                "C": "Illusion",
+                "D": "Phobia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMI-009",
+            "question": "Which feature most clearly distinguishes hallucinations from illusions?",
+            "options": {
+                "A": "Hallucinations occur only during sleep",
+                "B": "Hallucinations involve perception without an external stimulus",
+                "C": "Illusions are always associated with schizophrenia",
+                "D": "Illusions involve false beliefs rather than perception"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMI-010",
+            "question": "A patient hears voices commenting on their actions when nobody is present. Which symptom is demonstrated?",
+            "options": {
+                "A": "Auditory hallucination",
+                "B": "Visual illusion",
+                "C": "Delusion of grandeur",
+                "D": "Thought blocking"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CMI-011",
+            "question": "Which statement best describes neurosis as a traditional psychiatric term?",
+            "options": {
+                "A": "Severe loss of contact with reality",
+                "B": "Emotional distress or maladaptive anxiety without the characteristic loss of reality testing seen in psychosis",
+                "C": "Complete loss of memory",
+                "D": "A condition involving intellectual disability"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMI-012",
+            "question": "Which of the following is commonly associated with anxiety-related neurosis in traditional classifications?",
+            "options": {
+                "A": "Delusions",
+                "B": "Hallucinations",
+                "C": "Excessive worry and fear",
+                "D": "Disorganized speech"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMI-013",
+            "question": "A patient repeatedly worries about contamination and performs excessive handwashing to reduce distress. This pattern is most consistent with:",
+            "options": {
+                "A": "Obsessive-compulsive symptoms",
+                "B": "Delirium",
+                "C": "Schizophrenia",
+                "D": "Mania"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CMI-014",
+            "question": "Which feature is most characteristic of a psychotic disorder rather than a neurotic disorder?",
+            "options": {
+                "A": "Excessive worrying",
+                "B": "Preserved reality testing",
+                "C": "Delusions and hallucinations",
+                "D": "Awareness that fears may be exaggerated"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMI-015",
+            "question": "Which group of disorders is primarily characterized by persistent disturbances in mood?",
+            "options": {
+                "A": "Mood disorders",
+                "B": "Personality disorders",
+                "C": "Neurodevelopmental disorders",
+                "D": "Somatic symptom disorders"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CMI-016",
+            "question": "Which condition is characterized by an elevated or irritable mood, increased energy, and reduced need for sleep?",
+            "options": {
+                "A": "Major depressive disorder",
+                "B": "Mania",
+                "C": "Specific phobia",
+                "D": "Dissociative amnesia"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMI-017",
+            "question": "Which symptom is commonly associated with major depressive disorder?",
+            "options": {
+                "A": "Persistent elevated mood",
+                "B": "Excessive energy",
+                "C": "Loss of interest or pleasure",
+                "D": "Grandiose delusions in every case"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMI-018",
+            "question": "Which disorder is characterized by disturbances in perception, thinking, emotions, and behaviour that may impair reality testing?",
+            "options": {
+                "A": "Schizophrenia",
+                "B": "Specific phobia",
+                "C": "Adjustment disorder",
+                "D": "Insomnia disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CMI-019",
+            "question": "A patient experiences recurrent episodes of sudden intense fear accompanied by palpitations, sweating, and breathlessness. Which disorder should be considered?",
+            "options": {
+                "A": "Panic disorder",
+                "B": "Schizoid personality disorder",
+                "C": "Delirium",
+                "D": "Anorexia nervosa"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CMI-020",
+            "question": "Which condition involves excessive fear of a specific object or situation?",
+            "options": {
+                "A": "Phobia",
+                "B": "Mania",
+                "C": "Schizophrenia",
+                "D": "Dementia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CMI-021",
+            "question": "Which disorder is characterized by a persistent pattern of disregarding the rights of others and violating social norms?",
+            "options": {
+                "A": "Antisocial personality disorder",
+                "B": "Avoidant personality disorder",
+                "C": "Dependent personality disorder",
+                "D": "Obsessive-compulsive personality disorder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CMI-022",
+            "question": "Which condition involves progressive deterioration in cognitive functioning, including memory and other intellectual abilities?",
+            "options": {
+                "A": "Dementia",
+                "B": "Panic disorder",
+                "C": "Acute stress reaction",
+                "D": "Specific phobia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CMI-023",
+            "question": "Which of the following is a major risk associated with untreated substance use disorders?",
+            "options": {
+                "A": "Improved impulse control",
+                "B": "Physical, psychological, and social complications",
+                "C": "Guaranteed emotional stability",
+                "D": "Increased occupational functioning"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMI-024",
+            "question": "Which behaviour should prompt immediate assessment of a patient's safety in a psychiatric setting?",
+            "options": {
+                "A": "Mild nervousness before an examination",
+                "B": "Expressing an intention to harm oneself",
+                "C": "Asking questions about medication",
+                "D": "Requesting a family visit"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMI-025",
+            "question": "A patient becomes increasingly agitated, clenches their fists, and makes threats toward another patient. What is the nurse's immediate priority?",
+            "options": {
+                "A": "Ignore the behaviour",
+                "B": "Assess immediate danger and initiate appropriate safety measures",
+                "C": "Challenge the patient aggressively",
+                "D": "Leave the patient alone without observation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMI-026",
+            "question": "Which nursing intervention is most appropriate when caring for a patient experiencing severe anxiety?",
+            "options": {
+                "A": "Give lengthy explanations rapidly",
+                "B": "Use calm communication and reduce environmental stimulation",
+                "C": "Encourage confrontation with the feared situation immediately",
+                "D": "Ignore the patient's distress"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMI-027",
+            "question": "Which action best demonstrates therapeutic communication with a patient experiencing delusions?",
+            "options": {
+                "A": "Agreeing that the delusion is true",
+                "B": "Arguing until the patient changes their belief",
+                "C": "Acknowledging the patient's feelings while gently presenting reality",
+                "D": "Laughing at the patient's statements"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMI-028",
+            "question": "A patient with depression refuses to participate in activities. Which nursing approach is most appropriate initially?",
+            "options": {
+                "A": "Force participation in demanding activities",
+                "B": "Offer simple, manageable activities and provide encouragement",
+                "C": "Criticize the patient's lack of motivation",
+                "D": "Withdraw all social contact"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMI-029",
+            "question": "Which assessment is particularly important when caring for a patient with a suspected mood disorder?",
+            "options": {
+                "A": "Hair colour and clothing preference only",
+                "B": "Mood, sleep, energy, appetite, functioning, and suicide risk",
+                "C": "Blood group alone",
+                "D": "Family income only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMI-030",
+            "question": "Which principle should guide nursing interventions across different psychiatric disorders?",
+            "options": {
+                "A": "Every disorder requires identical interventions",
+                "B": "Care should be individualized according to assessment, safety, and patient needs",
+                "C": "Medication is the only meaningful intervention",
+                "D": "Patients should be excluded from treatment decisions"
+            },
+            "answer": "B"
+        }
+    ]
+}

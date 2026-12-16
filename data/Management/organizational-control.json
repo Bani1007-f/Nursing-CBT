@@ -1,0 +1,2209 @@
+{
+    "course": "management",
+    "topic": "Organizational Control",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "OC-001",
+            "question": "Organizational control is the process by which an organization ensures that its members:",
+            "options": {
+                "A": "Work independently",
+                "B": "Act in ways that achieve organizational goals",
+                "C": "Avoid organizational policies",
+                "D": "Focus only on personal interests"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-002",
+            "question": "Organizational control is mainly concerned with:",
+            "options": {
+                "A": "Influencing behaviour and performance",
+                "B": "Recruiting new employees",
+                "C": "Increasing salaries",
+                "D": "Eliminating departments"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-003",
+            "question": "Which of the following is a major purpose of organizational control?",
+            "options": {
+                "A": "Preventing communication",
+                "B": "Aligning activities with organizational objectives",
+                "C": "Reducing employee participation",
+                "D": "Eliminating supervision"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-004",
+            "question": "Organizational control helps managers identify deviations from:",
+            "options": {
+                "A": "Employee preferences",
+                "B": "Established standards",
+                "C": "Personal opinions",
+                "D": "Informal relationships"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-005",
+            "question": "Which of the following is the first step in organizational control?",
+            "options": {
+                "A": "Measuring performance",
+                "B": "Comparing performance",
+                "C": "Establishing standards",
+                "D": "Taking corrective action"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-006",
+            "question": "Establishing standards involves:",
+            "options": {
+                "A": "Defining expected performance levels",
+                "B": "Punishing employees",
+                "C": "Measuring actual results",
+                "D": "Changing organizational goals"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-007",
+            "question": "Collecting information about actual performance is known as:",
+            "options": {
+                "A": "Corrective action",
+                "B": "Performance measurement",
+                "C": "Standard setting",
+                "D": "Clan control"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-008",
+            "question": "The third step in organizational control involves:",
+            "options": {
+                "A": "Establishing standards",
+                "B": "Taking corrective action",
+                "C": "Comparing actual performance with standards",
+                "D": "Allocating resources"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-009",
+            "question": "Identifying differences between expected and actual performance is called:",
+            "options": {
+                "A": "Performance comparison",
+                "B": "Budget preparation",
+                "C": "Employee recruitment",
+                "D": "Resource allocation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-010",
+            "question": "What is the final step in the organizational control process?",
+            "options": {
+                "A": "Establishing standards",
+                "B": "Measuring performance",
+                "C": "Comparing performance",
+                "D": "Taking corrective action"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "OC-011",
+            "question": "Corrective action is taken when:",
+            "options": {
+                "A": "Performance meets every standard",
+                "B": "Performance deviates from established standards",
+                "C": "Employees request promotion",
+                "D": "A budget is prepared"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-012",
+            "question": "Which type of organizational control focuses on measurable results?",
+            "options": {
+                "A": "Clan control",
+                "B": "Behavioural control",
+                "C": "Output control",
+                "D": "Informal control"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-013",
+            "question": "Sales targets, production quotas and customer service measurements are examples of:",
+            "options": {
+                "A": "Output control",
+                "B": "Clan control",
+                "C": "Behavioural control",
+                "D": "Social control"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-014",
+            "question": "Output control places more emphasis on:",
+            "options": {
+                "A": "The process used to perform a task",
+                "B": "The final results achieved",
+                "C": "Employee relationships",
+                "D": "Organizational beliefs"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-015",
+            "question": "Which type of control regulates employees' actions through rules and procedures?",
+            "options": {
+                "A": "Output control",
+                "B": "Clan control",
+                "C": "Behavioural control",
+                "D": "Cultural control"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-016",
+            "question": "Ensuring that nurses follow established infection prevention procedures is an example of:",
+            "options": {
+                "A": "Clan control",
+                "B": "Behavioural control",
+                "C": "Output control",
+                "D": "Financial control"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-017",
+            "question": "Clan control relies mainly on:",
+            "options": {
+                "A": "Strict punishment",
+                "B": "Financial rewards",
+                "C": "Shared values, norms and organizational culture",
+                "D": "Production quotas"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-018",
+            "question": "A hospital encourages staff to follow shared values of respect, teamwork and compassion. This demonstrates:",
+            "options": {
+                "A": "Output control",
+                "B": "Behavioural control",
+                "C": "Clan control",
+                "D": "Financial control"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-019",
+            "question": "Which type of control is often useful in self-managed teams and networked organizations?",
+            "options": {
+                "A": "Clan control",
+                "B": "Output control",
+                "C": "Behavioural control",
+                "D": "Financial control"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-020",
+            "question": "Which of the following is a benefit of organizational control?",
+            "options": {
+                "A": "Reduced accountability",
+                "B": "Improved strategy execution",
+                "C": "Increased confusion",
+                "D": "Poor coordination"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-021",
+            "question": "Organizational control promotes accountability by:",
+            "options": {
+                "A": "Removing performance standards",
+                "B": "Making employees answerable for their performance",
+                "C": "Preventing supervision",
+                "D": "Eliminating responsibilities"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-022",
+            "question": "Organizational control reassures external stakeholders such as:",
+            "options": {
+                "A": "Patients only",
+                "B": "Investors and regulators",
+                "C": "New employees only",
+                "D": "Competitors only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-023",
+            "question": "Which of the following is a possible financial cost of organizational control?",
+            "options": {
+                "A": "Improved productivity",
+                "B": "Expenses involved in implementing control systems",
+                "C": "Better accountability",
+                "D": "Improved decision-making"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-024",
+            "question": "Excessive organizational control may reduce:",
+            "options": {
+                "A": "Organizational objectives",
+                "B": "Employee flexibility",
+                "C": "Performance standards",
+                "D": "Financial accountability"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-025",
+            "question": "One possible effect of excessive control on organizational culture is:",
+            "options": {
+                "A": "Improved creativity in every situation",
+                "B": "Damage to workplace culture",
+                "C": "Increased independence",
+                "D": "Better employee freedom"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-026",
+            "question": "Modern perspectives on organizational control emphasize:",
+            "options": {
+                "A": "Rigid supervision only",
+                "B": "Coordination and empowerment",
+                "C": "Punishment and coercion",
+                "D": "Complete employee independence without guidance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-027",
+            "question": "Self-organizing teams are associated with modern approaches because they:",
+            "options": {
+                "A": "Allow teams to coordinate their work",
+                "B": "Eliminate organizational objectives",
+                "C": "Prevent employee participation",
+                "D": "Depend entirely on strict supervision"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-028",
+            "question": "Adaptive management practices help organizations to:",
+            "options": {
+                "A": "Avoid all organizational changes",
+                "B": "Respond effectively to change",
+                "C": "Eliminate communication",
+                "D": "Maintain rigid procedures at all times"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-029",
+            "question": "Some scholars argue that excessive control can be:",
+            "options": {
+                "A": "Always beneficial",
+                "B": "Counterproductive",
+                "C": "Necessary in every situation",
+                "D": "Unrelated to performance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-030",
+            "question": "Modern organizational control encourages a balance between:",
+            "options": {
+                "A": "Punishment and reward only",
+                "B": "Guidance and autonomy",
+                "C": "Salary and promotion",
+                "D": "Recruitment and dismissal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-031",
+            "question": "Organizational control is described as inherently communicative because it involves:",
+            "options": {
+                "A": "Only financial transactions",
+                "B": "Instructions, written directives and social reinforcement",
+                "C": "Only employee recruitment",
+                "D": "Avoiding discussions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-032",
+            "question": "Verbal instructions and written directives are examples of:",
+            "options": {
+                "A": "Communication used in organizational control",
+                "B": "Capital expenditure",
+                "C": "Output measurement",
+                "D": "Resource levelling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-033",
+            "question": "Social reinforcement helps managers to:",
+            "options": {
+                "A": "Influence employees' behaviour",
+                "B": "Eliminate organizational values",
+                "C": "Prevent teamwork",
+                "D": "Avoid performance evaluation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-034",
+            "question": "Managers and employees negotiate expectations in order to:",
+            "options": {
+                "A": "Eliminate organizational objectives",
+                "B": "Balance efficiency with individual autonomy",
+                "C": "Avoid accountability",
+                "D": "Remove all workplace rules"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-035",
+            "question": "Which of the following best describes performance deviation?",
+            "options": {
+                "A": "Actual performance differs from the expected standard",
+                "B": "Employees complete tasks correctly",
+                "C": "All organizational goals are achieved",
+                "D": "Employees receive financial rewards"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-036",
+            "question": "A manager checks the number of patients attended to against a predetermined target. Which control process is being used?",
+            "options": {
+                "A": "Establishing standards only",
+                "B": "Measuring and comparing performance",
+                "C": "Clan control only",
+                "D": "Corrective action only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-037",
+            "question": "A nurse manager discovers that staff are not following the hospital's documentation procedure and provides additional training. This is an example of:",
+            "options": {
+                "A": "Corrective action",
+                "B": "Standard setting",
+                "C": "Budgeting",
+                "D": "Clan control only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-038",
+            "question": "Which combination correctly represents the four steps of organizational control?",
+            "options": {
+                "A": "Plan, organize, direct, coordinate",
+                "B": "Establish standards, measure performance, compare results, take corrective action",
+                "C": "Recruit, train, promote, dismiss",
+                "D": "Budget, schedule, recruit, reward"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-039",
+            "question": "Which of the following statements about organizational control is correct?",
+            "options": {
+                "A": "It focuses only on employee punishment",
+                "B": "It monitors performance and helps achieve organizational objectives",
+                "C": "It eliminates the need for communication",
+                "D": "It prevents corrective action"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-040",
+            "question": "The overall aim of organizational control is to ensure that:",
+            "options": {
+                "A": "Employees work without direction",
+                "B": "Organizational activities remain aligned with desired goals",
+                "C": "Managers avoid making decisions",
+                "D": "All employees perform identical duties"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-041",
+            "question": "Collaboration in management refers to:",
+            "options": {
+                "A": "Managers working without employees",
+                "B": "Coordinated efforts between managers, supervisors and employees to achieve common goals",
+                "C": "Employees working without supervision",
+                "D": "Individual decision-making"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-042",
+            "question": "Collaborative management encourages organizations to achieve goals through:",
+            "options": {
+                "A": "Competition and isolation",
+                "B": "Open communication, teamwork and shared decision-making",
+                "C": "Strict control only",
+                "D": "Individual responsibility only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-043",
+            "question": "Which of the following is a major characteristic of collaborative management?",
+            "options": {
+                "A": "Active participation",
+                "B": "Limited communication",
+                "C": "Centralized decisions only",
+                "D": "Employee isolation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-044",
+            "question": "Active participation means that:",
+            "options": {
+                "A": "Only senior managers contribute",
+                "B": "Members at different organizational levels contribute ideas and opinions",
+                "C": "Employees are excluded from planning",
+                "D": "Decisions are made without consultation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-045",
+            "question": "Which of the following activities may involve active participation?",
+            "options": {
+                "A": "Planning and monitoring projects",
+                "B": "Avoiding organizational decisions",
+                "C": "Preventing communication",
+                "D": "Eliminating employee feedback"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-046",
+            "question": "Honest communication in collaborative management helps to build:",
+            "options": {
+                "A": "Distrust",
+                "B": "Fear",
+                "C": "Trust and positive relationships",
+                "D": "Workplace isolation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-047",
+            "question": "Mutual decision-making means that:",
+            "options": {
+                "A": "Managers make all decisions alone",
+                "B": "Employees are prevented from contributing",
+                "C": "Managers and employees contribute to organizational decisions",
+                "D": "Decisions are made without evidence"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-048",
+            "question": "Team-based solutions involve:",
+            "options": {
+                "A": "One person solving every problem",
+                "B": "The entire team contributing to solutions",
+                "C": "Avoiding workplace discussions",
+                "D": "Assigning blame to employees"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-049",
+            "question": "Continuous feedback allows managers and employees to:",
+            "options": {
+                "A": "Wait until annual reviews before making improvements",
+                "B": "Identify areas for improvement regularly",
+                "C": "Avoid discussing performance",
+                "D": "Eliminate performance evaluation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-050",
+            "question": "Which of the following is an advantage of collaborative management?",
+            "options": {
+                "A": "Reduced innovation",
+                "B": "Enhanced creativity and innovation",
+                "C": "Increased isolation",
+                "D": "Poor decision-making"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-051",
+            "question": "Collaboration enhances innovation because:",
+            "options": {
+                "A": "Employees are discouraged from sharing ideas",
+                "B": "Team members brainstorm and develop ideas together",
+                "C": "Only managers can suggest solutions",
+                "D": "All decisions are made individually"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-052",
+            "question": "Collaborative management improves productivity by:",
+            "options": {
+                "A": "Increasing duplication of work",
+                "B": "Reducing coordination",
+                "C": "Coordinating efforts and reducing duplicated activities",
+                "D": "Preventing teamwork"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-053",
+            "question": "Employee engagement improves when workers:",
+            "options": {
+                "A": "Feel valued and included in organizational activities",
+                "B": "Are excluded from decision-making",
+                "C": "Receive no feedback",
+                "D": "Work without support"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-054",
+            "question": "Collective input improves decision-making because it:",
+            "options": {
+                "A": "Removes different perspectives",
+                "B": "Provides more informed and balanced decisions",
+                "C": "Prevents employees from expressing opinions",
+                "D": "Encourages individual competition"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-055",
+            "question": "Collaboration helps distributed or cross-functional teams remain:",
+            "options": {
+                "A": "Isolated",
+                "B": "Uncoordinated",
+                "C": "Connected and aligned",
+                "D": "Unaccountable"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-056",
+            "question": "Which strategy involves assigning duties according to team members' strengths?",
+            "options": {
+                "A": "Defining clear goals and roles",
+                "B": "Avoiding participation",
+                "C": "Limiting communication",
+                "D": "Eliminating feedback"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-057",
+            "question": "Promoting transparency and regular feedback is a way of encouraging:",
+            "options": {
+                "A": "Open communication",
+                "B": "Strict centralization",
+                "C": "Employee isolation",
+                "D": "Financial control"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-058",
+            "question": "Project management software, instant messaging and video conferencing are examples of:",
+            "options": {
+                "A": "Collaboration tools",
+                "B": "Output control",
+                "C": "Capital budgets",
+                "D": "Performance standards"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-059",
+            "question": "Encouraging employees to participate in decision-making helps to increase:",
+            "options": {
+                "A": "Confusion",
+                "B": "Ownership and engagement",
+                "C": "Workplace isolation",
+                "D": "Employee resistance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-060",
+            "question": "A purpose-driven culture emphasizes:",
+            "options": {
+                "A": "The reason or meaning behind tasks",
+                "B": "Financial rewards alone",
+                "C": "Strict supervision",
+                "D": "Avoiding organizational values"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-061",
+            "question": "Mentorship programmes are useful because they:",
+            "options": {
+                "A": "Prevent knowledge sharing",
+                "B": "Improve interpersonal relationships and team cohesion",
+                "C": "Eliminate teamwork",
+                "D": "Discourage new employees"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-062",
+            "question": "Which of the following is a habit of effective collaborative managers?",
+            "options": {
+                "A": "Communicating frequently and clearly",
+                "B": "Avoiding team discussions",
+                "C": "Preventing knowledge sharing",
+                "D": "Assigning unclear responsibilities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-063",
+            "question": "Effective collaborative managers balance:",
+            "options": {
+                "A": "Team personalities and skills",
+                "B": "Employee salaries only",
+                "C": "Organizational punishments",
+                "D": "Departmental conflicts"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-064",
+            "question": "Knowledge sharing and collective problem-solving help to:",
+            "options": {
+                "A": "Improve teamwork and organizational performance",
+                "B": "Prevent innovation",
+                "C": "Increase duplication",
+                "D": "Reduce employee participation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-065",
+            "question": "Collaborative management can strengthen workplace relationships by providing opportunities for:",
+            "options": {
+                "A": "Isolation",
+                "B": "Team interaction and connection",
+                "C": "Unnecessary competition",
+                "D": "Reduced communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-066",
+            "question": "A collaborative work environment helps new employees integrate because:",
+            "options": {
+                "A": "Existing workers refuse to assist them",
+                "B": "Team members support one another",
+                "C": "New employees work without training",
+                "D": "Managers avoid communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-067",
+            "question": "Collaborative management can shorten delivery times because employees:",
+            "options": {
+                "A": "Spend more time compensating for weaknesses",
+                "B": "Focus on tasks suited to their talents and strengths",
+                "C": "Avoid completing assigned tasks",
+                "D": "Work without coordination"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-068",
+            "question": "Thoughtful decisions in collaborative management consider:",
+            "options": {
+                "A": "Only the manager's opinion",
+                "B": "The opinions and well-being of team members",
+                "C": "Only financial costs",
+                "D": "Only senior employees"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-069",
+            "question": "Improved workplace morale may lead to:",
+            "options": {
+                "A": "Increased employee turnover",
+                "B": "Reduced productivity",
+                "C": "Lower employee turnover and better productivity",
+                "D": "Poor workplace relationships"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-070",
+            "question": "Equal responsibility in collaborative management means:",
+            "options": {
+                "A": "One employee performs all duties",
+                "B": "Workload is shared among team members",
+                "C": "Managers avoid assigning duties",
+                "D": "Employees work without resources"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-071",
+            "question": "Management by Objectives (MBO) involves:",
+            "options": {
+                "A": "Setting goals without employee involvement",
+                "B": "Managers and employees agreeing on objectives",
+                "C": "Eliminating organizational goals",
+                "D": "Avoiding performance evaluation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-072",
+            "question": "What is the first step in the MBO process?",
+            "options": {
+                "A": "Set employee objectives",
+                "B": "Monitor progress",
+                "C": "Review organizational objectives",
+                "D": "Reward success"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-073",
+            "question": "Reviewing organizational objectives involves:",
+            "options": {
+                "A": "Identifying what the organization wants to achieve",
+                "B": "Punishing employees",
+                "C": "Avoiding strategic planning",
+                "D": "Assigning duties without goals"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-074",
+            "question": "After reviewing organizational objectives, the next step is to:",
+            "options": {
+                "A": "Reward success",
+                "B": "Set employee objectives",
+                "C": "Evaluate performance",
+                "D": "End the process"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-075",
+            "question": "When setting employee objectives, managers should consider:",
+            "options": {
+                "A": "Employees' strengths and talents",
+                "B": "Only the manager's personal interests",
+                "C": "Unrelated activities",
+                "D": "Unavailable resources only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-076",
+            "question": "Discussing the resources employees need to achieve their goals is part of:",
+            "options": {
+                "A": "Setting employee objectives",
+                "B": "Rewarding success",
+                "C": "Corrective action",
+                "D": "Clan control"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-077",
+            "question": "Monitoring progress involves:",
+            "options": {
+                "A": "Checking employee performance at important milestones",
+                "B": "Waiting until the organization closes",
+                "C": "Avoiding feedback",
+                "D": "Removing employee goals"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-078",
+            "question": "One-on-one meetings during MBO are useful for:",
+            "options": {
+                "A": "Discussing progress and identifying support needs",
+                "B": "Preventing communication",
+                "C": "Avoiding employee participation",
+                "D": "Eliminating performance targets"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-079",
+            "question": "Continuous performance evaluation allows employees to:",
+            "options": {
+                "A": "Apply feedback immediately",
+                "B": "Wait until the end of the year",
+                "C": "Avoid making improvements",
+                "D": "Ignore their performance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-080",
+            "question": "Which of the following is the final step in the MBO process?",
+            "options": {
+                "A": "Set employee objectives",
+                "B": "Monitor progress",
+                "C": "Evaluate performance",
+                "D": "Reward success"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "OC-081",
+            "question": "Budgeting in management is the process of:",
+            "options": {
+                "A": "Planning, allocating and controlling financial resources",
+                "B": "Assigning employees to shifts",
+                "C": "Measuring employee attitudes",
+                "D": "Developing organizational culture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-082",
+            "question": "A budget is best described as a:",
+            "options": {
+                "A": "Financial roadmap for an organization",
+                "B": "List of employee qualifications",
+                "C": "Hospital duty roster",
+                "D": "Patient assessment form"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-083",
+            "question": "The main purpose of budgeting is to ensure that:",
+            "options": {
+                "A": "Money is spent without planning",
+                "B": "Organizational resources are used efficiently to achieve goals",
+                "C": "All departments spend equal amounts",
+                "D": "Financial records are ignored"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-084",
+            "question": "Budgeting helps an organization maintain:",
+            "options": {
+                "A": "Financial instability",
+                "B": "Financial stability",
+                "C": "Poor accountability",
+                "D": "Uncontrolled expenditure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-085",
+            "question": "Which of the following is an important purpose of budgeting?",
+            "options": {
+                "A": "Increasing unnecessary expenditure",
+                "B": "Aligning resources with organizational goals",
+                "C": "Preventing decision-making",
+                "D": "Eliminating financial planning"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-086",
+            "question": "Budgeting helps managers mitigate financial risks by:",
+            "options": {
+                "A": "Avoiding all financial records",
+                "B": "Planning and monitoring financial resources",
+                "C": "Spending without approval",
+                "D": "Ignoring unexpected expenses"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-087",
+            "question": "Comparing actual performance with budgeted targets helps managers to:",
+            "options": {
+                "A": "Evaluate efficiency",
+                "B": "Eliminate planning",
+                "C": "Prevent accountability",
+                "D": "Avoid financial decisions"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-088",
+            "question": "Which function of budgeting involves estimating future revenues and expenses?",
+            "options": {
+                "A": "Controlling",
+                "B": "Planning",
+                "C": "Performance evaluation",
+                "D": "Decision support"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-089",
+            "question": "Budgets are usually prepared:",
+            "options": {
+                "A": "After the budgeted period has ended",
+                "B": "Before the budgeted period",
+                "C": "Only during emergencies",
+                "D": "Without considering previous information"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-090",
+            "question": "Historical data is useful in budgeting because it helps managers to:",
+            "options": {
+                "A": "Estimate future revenues and expenses",
+                "B": "Avoid financial planning",
+                "C": "Eliminate all risks",
+                "D": "Increase unnecessary spending"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-091",
+            "question": "Planning in budgeting may help managers to schedule production and:",
+            "options": {
+                "A": "Purchase materials",
+                "B": "Eliminate organizational goals",
+                "C": "Avoid resource allocation",
+                "D": "Prevent investment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-092",
+            "question": "Which budgeting function sets spending limits?",
+            "options": {
+                "A": "Planning",
+                "B": "Controlling",
+                "C": "Performance evaluation",
+                "D": "Recruitment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-093",
+            "question": "Ensuring that expenditure remains within approved guidelines is part of:",
+            "options": {
+                "A": "Budget control",
+                "B": "Employee recruitment",
+                "C": "Clan control",
+                "D": "Scheduling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-094",
+            "question": "Performance evaluation in budgeting involves comparing:",
+            "options": {
+                "A": "Employee personalities",
+                "B": "Actual results with budgeted figures",
+                "C": "Organizational culture with policies",
+                "D": "Patient records with duty rosters"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-095",
+            "question": "Budgeting can improve accountability by allowing managers to:",
+            "options": {
+                "A": "Avoid monitoring expenditure",
+                "B": "Assess departmental and individual performance",
+                "C": "Prevent financial reporting",
+                "D": "Eliminate performance targets"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-096",
+            "question": "Which function of budgeting helps leaders prioritize spending and plan for contingencies?",
+            "options": {
+                "A": "Planning",
+                "B": "Decision support",
+                "C": "Clan control",
+                "D": "Resource levelling"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-097",
+            "question": "Which type of budget focuses on day-to-day revenues and expenses?",
+            "options": {
+                "A": "Capital expenditure budget",
+                "B": "Cash budget",
+                "C": "Operating budget",
+                "D": "Zero-based budget"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-098",
+            "question": "Salaries, electricity bills and routine supplies are examples of items covered by:",
+            "options": {
+                "A": "Operating budget",
+                "B": "Capital expenditure budget",
+                "C": "Cash budget only",
+                "D": "Zero-based budget only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-099",
+            "question": "A budget prepared for the purchase of long-term assets is known as:",
+            "options": {
+                "A": "Operating budget",
+                "B": "Capital expenditure budget",
+                "C": "Cash budget",
+                "D": "Departmental duty budget"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-100",
+            "question": "Purchasing a new hospital building is an example of expenditure covered by:",
+            "options": {
+                "A": "Operating budget",
+                "B": "Capital expenditure budget",
+                "C": "Cash budget",
+                "D": "Zero-based budget"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-101",
+            "question": "Which budget monitors cash inflows and outflows?",
+            "options": {
+                "A": "Operating budget",
+                "B": "Capital expenditure budget",
+                "C": "Cash budget",
+                "D": "Production budget"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-102",
+            "question": "The main purpose of a cash budget is to ensure:",
+            "options": {
+                "A": "Adequate cash availability",
+                "B": "Increased employee supervision",
+                "C": "Better duty allocation",
+                "D": "Higher production quotas"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-103",
+            "question": "Zero-based budgeting requires:",
+            "options": {
+                "A": "Automatic approval of previous expenses",
+                "B": "Justification of all expenses from scratch",
+                "C": "Spending without reviewing needs",
+                "D": "Repeating the previous budget exactly"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-104",
+            "question": "Zero-based budgeting promotes:",
+            "options": {
+                "A": "Uncontrolled expenditure",
+                "B": "Cost efficiency",
+                "C": "Unnecessary duplication",
+                "D": "Poor accountability"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-105",
+            "question": "Which of the following is a best practice in budget management?",
+            "options": {
+                "A": "Using inaccurate information",
+                "B": "Aligning budgets with organizational goals",
+                "C": "Avoiding monitoring",
+                "D": "Excluding stakeholders"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-106",
+            "question": "Accurate budgeting estimates should be based on:",
+            "options": {
+                "A": "Personal assumptions only",
+                "B": "Reliable historical and operational information",
+                "C": "Unverified reports",
+                "D": "Employee rumours"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-107",
+            "question": "Regularly tracking expenditure and revising budgets when necessary is known as:",
+            "options": {
+                "A": "Monitoring and adjusting",
+                "B": "Resource isolation",
+                "C": "Clan control",
+                "D": "Output control"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-108",
+            "question": "Involving managers and employees in the budgeting process promotes:",
+            "options": {
+                "A": "Secrecy",
+                "B": "Transparency and accountability",
+                "C": "Uncontrolled expenditure",
+                "D": "Financial confusion"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-109",
+            "question": "Budgeting software can be used for:",
+            "options": {
+                "A": "Tracking, reporting and scenario analysis",
+                "B": "Preventing financial records",
+                "C": "Eliminating resource allocation",
+                "D": "Avoiding performance evaluation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-110",
+            "question": "Effective budgeting can enhance:",
+            "options": {
+                "A": "Operational efficiency",
+                "B": "Financial waste",
+                "C": "Organizational confusion",
+                "D": "Unplanned spending"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-111",
+            "question": "Budgeting can support organizational growth and innovation by:",
+            "options": {
+                "A": "Preventing investment",
+                "B": "Allocating resources to important priorities",
+                "C": "Eliminating strategic planning",
+                "D": "Avoiding collaboration"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-112",
+            "question": "Stakeholder confidence may improve when an organization:",
+            "options": {
+                "A": "Has no financial records",
+                "B": "Uses effective budgeting and accountability",
+                "C": "Spends without approval",
+                "D": "Avoids monitoring"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-113",
+            "question": "Budgeting encourages collaboration across departments because:",
+            "options": {
+                "A": "Departments compete for all resources",
+                "B": "Resource allocation and planning require coordination",
+                "C": "Departments avoid communication",
+                "D": "Only one department prepares all plans"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-114",
+            "question": "Which of the following is NOT a key function of budgeting?",
+            "options": {
+                "A": "Planning",
+                "B": "Controlling",
+                "C": "Performance evaluation",
+                "D": "Patient diagnosis"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "OC-115",
+            "question": "A hospital estimates the amount needed for drugs, gloves and other supplies for the coming year. This is an example of:",
+            "options": {
+                "A": "Budget planning",
+                "B": "Resource levelling",
+                "C": "Clan control",
+                "D": "Critical path analysis"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-116",
+            "question": "If actual expenditure is higher than the approved budget, managers should:",
+            "options": {
+                "A": "Ignore the difference",
+                "B": "Review the variance and take appropriate action",
+                "C": "Stop all organizational activities",
+                "D": "Automatically increase all budgets"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-117",
+            "question": "Which type of budget would best help a hospital monitor money received and money paid out?",
+            "options": {
+                "A": "Cash budget",
+                "B": "Operating budget",
+                "C": "Capital expenditure budget",
+                "D": "Zero-based budget"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-118",
+            "question": "Which statement about budgeting is correct?",
+            "options": {
+                "A": "Budgeting is only about reducing costs",
+                "B": "Budgeting combines planning, resource allocation and performance evaluation",
+                "C": "Budgeting eliminates the need for managers",
+                "D": "Budgeting is unrelated to organizational objectives"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-119",
+            "question": "A department reviews its previous expenditure before preparing estimates for the next period. This demonstrates the use of:",
+            "options": {
+                "A": "Historical data",
+                "B": "Clan control",
+                "C": "Critical path analysis",
+                "D": "Employee advocacy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-120",
+            "question": "The overall aim of budgeting is to ensure that an organization:",
+            "options": {
+                "A": "Uses financial resources efficiently and achieves its objectives",
+                "B": "Spends all available money",
+                "C": "Avoids evaluating performance",
+                "D": "Operates without financial plans"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-121",
+            "question": "Scheduling in management refers to:",
+            "options": {
+                "A": "Planning and arranging tasks according to time and resources",
+                "B": "Preparing financial statements",
+                "C": "Recruiting employees",
+                "D": "Establishing organizational culture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-122",
+            "question": "Scheduling converts organizational goals into:",
+            "options": {
+                "A": "Unplanned activities",
+                "B": "An actionable timeline",
+                "C": "Financial penalties",
+                "D": "Employee complaints"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-123",
+            "question": "A management schedule outlines:",
+            "options": {
+                "A": "What tasks should be done, when, in what order and by whom",
+                "B": "Only the total project cost",
+                "C": "Only employee salaries",
+                "D": "Only organizational rules"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-124",
+            "question": "Which of the following is an important element of a management schedule?",
+            "options": {
+                "A": "Task duration",
+                "B": "Employee religion",
+                "C": "Personal preferences",
+                "D": "Informal relationships"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-125",
+            "question": "In scheduling, a task refers to:",
+            "options": {
+                "A": "An activity that must be completed",
+                "B": "A financial reward",
+                "C": "An employee's personal interest",
+                "D": "A workplace culture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-126",
+            "question": "Task duration refers to:",
+            "options": {
+                "A": "The number of employees in an organization",
+                "B": "The time required to complete an activity",
+                "C": "The cost of a hospital building",
+                "D": "The number of departments"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-127",
+            "question": "Dependencies in scheduling refer to:",
+            "options": {
+                "A": "Activities that have no relationship",
+                "B": "Tasks that rely on the completion of other tasks",
+                "C": "Employee salaries",
+                "D": "Financial investments"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-128",
+            "question": "Resource assignments involve:",
+            "options": {
+                "A": "Allocating people and materials to specific tasks",
+                "B": "Avoiding task responsibilities",
+                "C": "Removing deadlines",
+                "D": "Cancelling milestones"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-129",
+            "question": "Milestones are:",
+            "options": {
+                "A": "Important stages or points in a project",
+                "B": "Unnecessary activities",
+                "C": "Employee complaints",
+                "D": "Financial penalties"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-130",
+            "question": "Deadlines indicate:",
+            "options": {
+                "A": "The expected time by which tasks should be completed",
+                "B": "The total number of workers",
+                "C": "The amount of money available",
+                "D": "The quality of employee relationships"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-131",
+            "question": "A well-prepared schedule helps prevent:",
+            "options": {
+                "A": "Coordination",
+                "B": "Bottlenecks",
+                "C": "Timely completion",
+                "D": "Proper resource allocation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-132",
+            "question": "Which of the following is a benefit of effective scheduling?",
+            "options": {
+                "A": "Increased project delays",
+                "B": "Improved resource utilization",
+                "C": "Poor team coordination",
+                "D": "Increased cost overruns"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-133",
+            "question": "Scheduling helps organizations deliver projects:",
+            "options": {
+                "A": "Without deadlines",
+                "B": "On time",
+                "C": "Without resources",
+                "D": "Without planning"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-134",
+            "question": "Scheduling can reduce cost overruns by:",
+            "options": {
+                "A": "Improving time and resource planning",
+                "B": "Ignoring project activities",
+                "C": "Increasing unnecessary expenses",
+                "D": "Preventing communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-135",
+            "question": "A Gantt chart is a:",
+            "options": {
+                "A": "Financial statement",
+                "B": "Visual timeline of tasks and their durations",
+                "C": "Method of employee recruitment",
+                "D": "Budgeting technique"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-136",
+            "question": "Gantt charts are particularly useful for:",
+            "options": {
+                "A": "Tracking progress and task dependencies",
+                "B": "Measuring employee emotions",
+                "C": "Preparing cash budgets",
+                "D": "Determining staff qualifications"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-137",
+            "question": "In a Gantt chart, overlapping activities indicate that:",
+            "options": {
+                "A": "Some tasks are occurring during the same period",
+                "B": "All activities have ended",
+                "C": "No task has started",
+                "D": "The project has no deadline"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-138",
+            "question": "Which scheduling technique identifies the longest sequence of dependent tasks?",
+            "options": {
+                "A": "PERT",
+                "B": "Gantt chart",
+                "C": "Critical Path Method",
+                "D": "Resource levelling"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-139",
+            "question": "The Critical Path Method helps determine:",
+            "options": {
+                "A": "The minimum time required to complete a project",
+                "B": "The number of employees to recruit",
+                "C": "The total salary of workers",
+                "D": "The organizational culture"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-140",
+            "question": "PERT stands for:",
+            "options": {
+                "A": "Programme Evaluation and Review Technique",
+                "B": "Project Employment and Resource Training",
+                "C": "Performance Evaluation and Review Timing",
+                "D": "Programme Efficiency and Resource Tracking"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-141",
+            "question": "PERT is useful when:",
+            "options": {
+                "A": "Task durations involve uncertainty",
+                "B": "All tasks have no deadlines",
+                "C": "Resources are unlimited",
+                "D": "Projects require no planning"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-142",
+            "question": "PERT uses how many time estimates for activity duration?",
+            "options": {
+                "A": "One",
+                "B": "Two",
+                "C": "Three",
+                "D": "Four"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-143",
+            "question": "The optimistic time estimate refers to:",
+            "options": {
+                "A": "The longest possible time",
+                "B": "The shortest possible time",
+                "C": "The average salary",
+                "D": "The total project cost"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-144",
+            "question": "The pessimistic time estimate refers to:",
+            "options": {
+                "A": "The shortest possible time",
+                "B": "The most likely time",
+                "C": "The longest possible time",
+                "D": "The planned budget"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "OC-145",
+            "question": "The most likely time estimate refers to:",
+            "options": {
+                "A": "The expected duration under normal conditions",
+                "B": "The shortest possible duration",
+                "C": "The longest possible duration",
+                "D": "The time after project completion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-146",
+            "question": "Which scheduling technique adjusts work schedules to prevent overloading resources?",
+            "options": {
+                "A": "Fast tracking",
+                "B": "Resource levelling",
+                "C": "Crashing",
+                "D": "Output control"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-147",
+            "question": "Resource levelling aims to:",
+            "options": {
+                "A": "Balance workloads and resource use",
+                "B": "Increase employee overload",
+                "C": "Eliminate project activities",
+                "D": "Remove all deadlines"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-148",
+            "question": "Fast tracking is a technique used to:",
+            "options": {
+                "A": "Extend project duration",
+                "B": "Shorten project completion time by overlapping activities",
+                "C": "Eliminate all resources",
+                "D": "Increase the number of project stages"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-149",
+            "question": "Crashing is a schedule compression technique that involves:",
+            "options": {
+                "A": "Adding resources to shorten activity duration",
+                "B": "Removing all project deadlines",
+                "C": "Delaying dependent tasks",
+                "D": "Avoiding resource allocation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-150",
+            "question": "Which of the following correctly distinguishes fast tracking from crashing?",
+            "options": {
+                "A": "Fast tracking overlaps tasks, while crashing adds resources",
+                "B": "Fast tracking adds money, while crashing removes tasks",
+                "C": "Both techniques increase project duration",
+                "D": "Both techniques eliminate dependencies"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-151",
+            "question": "What is the first step in building a management schedule?",
+            "options": {
+                "A": "Identify the critical path",
+                "B": "Define project scope",
+                "C": "Assign resources",
+                "D": "Set milestones"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-152",
+            "question": "Breaking a project into smaller tasks is known as:",
+            "options": {
+                "A": "Work Breakdown Structure",
+                "B": "Resource levelling",
+                "C": "Output control",
+                "D": "Budget evaluation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-153",
+            "question": "After breaking work into tasks, the manager should:",
+            "options": {
+                "A": "Sequence the tasks",
+                "B": "Reward employees",
+                "C": "Close the project",
+                "D": "Remove dependencies"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-154",
+            "question": "Identifying dependencies helps managers to understand:",
+            "options": {
+                "A": "Which tasks must be completed before others",
+                "B": "Which employees deserve promotion",
+                "C": "The total hospital budget",
+                "D": "Employee personality differences"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-155",
+            "question": "Estimating durations involves determining:",
+            "options": {
+                "A": "How long each task is expected to take",
+                "B": "How much employees should be paid",
+                "C": "How many departments exist",
+                "D": "How many patients attend the hospital"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-156",
+            "question": "Determining the critical path helps managers to:",
+            "options": {
+                "A": "Identify activities that determine project duration",
+                "B": "Eliminate the need for a schedule",
+                "C": "Avoid setting deadlines",
+                "D": "Prevent resource allocation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-157",
+            "question": "Assigning resources in a schedule involves:",
+            "options": {
+                "A": "Allocating the required people and materials",
+                "B": "Removing all employees",
+                "C": "Avoiding task responsibilities",
+                "D": "Cancelling project milestones"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-158",
+            "question": "Setting milestones and calendars helps to:",
+            "options": {
+                "A": "Establish important stages and timeframes",
+                "B": "Eliminate project monitoring",
+                "C": "Prevent coordination",
+                "D": "Avoid task sequencing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-159",
+            "question": "Which of the following is a common scheduling challenge?",
+            "options": {
+                "A": "Accurate time estimates",
+                "B": "Inaccurate time estimates",
+                "C": "Clear task dependencies",
+                "D": "Regular schedule reviews"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-160",
+            "question": "Scope changes may create scheduling problems because they can:",
+            "options": {
+                "A": "Alter the tasks and time required for a project",
+                "B": "Eliminate all project costs",
+                "C": "Guarantee early completion",
+                "D": "Prevent all resource conflicts"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-161",
+            "question": "The critical path in management refers to:",
+            "options": {
+                "A": "The shortest individual task",
+                "B": "The sequence of dependent tasks that determines the project's completion time",
+                "C": "Activities that can be ignored",
+                "D": "The total number of workers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-162",
+            "question": "The Critical Path Method is commonly abbreviated as:",
+            "options": {
+                "A": "PERT",
+                "B": "CPM",
+                "C": "MBO",
+                "D": "WBS"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-163",
+            "question": "CPM is a technique used in:",
+            "options": {
+                "A": "Project management",
+                "B": "Employee counselling",
+                "C": "Patient diagnosis",
+                "D": "Financial auditing only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-164",
+            "question": "The main purpose of the Critical Path Method is to:",
+            "options": {
+                "A": "Identify critical activities and determine minimum project duration",
+                "B": "Recruit more employees",
+                "C": "Prepare organizational policies",
+                "D": "Measure employee satisfaction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-165",
+            "question": "The critical path is the:",
+            "options": {
+                "A": "Shortest sequence of unrelated activities",
+                "B": "Longest sequence of dependent activities",
+                "C": "Sequence of optional tasks",
+                "D": "List of completed activities only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-166",
+            "question": "The minimum project completion time is determined by:",
+            "options": {
+                "A": "The shortest activity",
+                "B": "The critical path",
+                "C": "The number of employees",
+                "D": "The total number of departments"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-167",
+            "question": "Activities on the critical path are important because:",
+            "options": {
+                "A": "They can always be delayed",
+                "B": "Delaying them may affect the overall project completion date",
+                "C": "They do not affect project duration",
+                "D": "They can be removed without consequences"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-168",
+            "question": "A delay in a critical activity may result in:",
+            "options": {
+                "A": "Early project completion",
+                "B": "Delay of the entire project",
+                "C": "Automatic cost reduction",
+                "D": "Elimination of other tasks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-169",
+            "question": "Which of the following is a major benefit of CPM?",
+            "options": {
+                "A": "It helps managers prioritize critical activities",
+                "B": "It eliminates the need for project planning",
+                "C": "It prevents all project risks",
+                "D": "It removes the need for deadlines"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-170",
+            "question": "CPM helps project managers allocate resources:",
+            "options": {
+                "A": "Without considering priorities",
+                "B": "More effectively to important activities",
+                "C": "Only to completed activities",
+                "D": "Without identifying tasks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-171",
+            "question": "One benefit of CPM is that it helps managers to measure:",
+            "options": {
+                "A": "Project performance",
+                "B": "Employee personality",
+                "C": "Workplace culture",
+                "D": "Patient satisfaction only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-172",
+            "question": "CPM supports project risk management by:",
+            "options": {
+                "A": "Identifying activities that may affect project completion",
+                "B": "Ignoring task dependencies",
+                "C": "Removing all project estimates",
+                "D": "Avoiding monitoring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-173",
+            "question": "Which of the following is involved in implementing CPM?",
+            "options": {
+                "A": "Defining project tasks",
+                "B": "Avoiding activity estimates",
+                "C": "Ignoring task sequences",
+                "D": "Removing network diagrams"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-174",
+            "question": "After defining project tasks, the manager should estimate:",
+            "options": {
+                "A": "Employee salaries only",
+                "B": "The duration of each activity",
+                "C": "The number of hospital patients",
+                "D": "Staff personal preferences"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-175",
+            "question": "A network diagram is used in CPM to:",
+            "options": {
+                "A": "Visualize the sequence of project activities",
+                "B": "Record employee attendance",
+                "C": "Prepare financial statements",
+                "D": "Measure staff motivation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-176",
+            "question": "In CPM, dependent activities are those that:",
+            "options": {
+                "A": "Must follow a particular sequence",
+                "B": "Can never affect one another",
+                "C": "Are always performed at the same time",
+                "D": "Have no connection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-177",
+            "question": "Which of the following best describes a project activity?",
+            "options": {
+                "A": "A task that must be performed as part of a project",
+                "B": "A personal opinion",
+                "C": "An organizational belief",
+                "D": "A financial penalty"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-178",
+            "question": "A project manager identifies the sequence of tasks that cannot be delayed without affecting the completion date. The manager is identifying the:",
+            "options": {
+                "A": "Operating budget",
+                "B": "Critical path",
+                "C": "Clan control system",
+                "D": "Employee schedule"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-179",
+            "question": "Which of the following is NOT a stated benefit of CPM?",
+            "options": {
+                "A": "Measuring project performance",
+                "B": "Managing risks",
+                "C": "Enhancing project timelines",
+                "D": "Eliminating the need to define tasks"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "OC-180",
+            "question": "The critical path helps managers focus attention on:",
+            "options": {
+                "A": "Activities that determine the overall project duration",
+                "B": "Activities unrelated to the project",
+                "C": "Tasks that have already been cancelled",
+                "D": "Employee personal interests"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-181",
+            "question": "In a hospital construction project, laying the foundation must occur before building the walls. This is an example of:",
+            "options": {
+                "A": "Task dependency",
+                "B": "Clan control",
+                "C": "Budget control",
+                "D": "Employee empowerment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-182",
+            "question": "If building the walls is delayed because the foundation is incomplete, this demonstrates:",
+            "options": {
+                "A": "Task dependency",
+                "B": "Output control",
+                "C": "Zero-based budgeting",
+                "D": "Mutual decision-making"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-183",
+            "question": "A project consists of several activities that must be completed in sequence. Which method is suitable for identifying the critical sequence?",
+            "options": {
+                "A": "CPM",
+                "B": "Cash budgeting",
+                "C": "Clan control",
+                "D": "MBO"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-184",
+            "question": "Why is the critical path described as the longest sequence of dependent activities?",
+            "options": {
+                "A": "It determines the minimum time required to complete the entire project",
+                "B": "It contains the most expensive activities",
+                "C": "It contains only optional activities",
+                "D": "It is always the shortest route"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-185",
+            "question": "Which statement about the critical path is correct?",
+            "options": {
+                "A": "All activities can be delayed without consequences",
+                "B": "Delays in critical activities can affect the project end date",
+                "C": "Critical activities are not important",
+                "D": "Critical activities are completed after the project ends"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-186",
+            "question": "The first major step in implementing CPM is to:",
+            "options": {
+                "A": "Define the project activities",
+                "B": "Reward employees",
+                "C": "Close the project",
+                "D": "Prepare the final report"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-187",
+            "question": "Estimating activity duration is important in CPM because it helps managers:",
+            "options": {
+                "A": "Determine the time required for project completion",
+                "B": "Avoid identifying dependencies",
+                "C": "Eliminate project planning",
+                "D": "Prevent resource allocation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-188",
+            "question": "Creating a network diagram allows project managers to understand:",
+            "options": {
+                "A": "How activities are connected and arranged",
+                "B": "How employees communicate socially",
+                "C": "How salaries are calculated",
+                "D": "How budgets are approved"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-189",
+            "question": "Which of the following best explains the relationship between CPM and scheduling?",
+            "options": {
+                "A": "CPM helps identify activities that determine the project schedule",
+                "B": "CPM replaces all scheduling activities",
+                "C": "Scheduling does not involve time",
+                "D": "CPM is used only for employee recruitment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-190",
+            "question": "A manager uses CPM to identify which tasks require close attention because their delay may affect the project. This demonstrates:",
+            "options": {
+                "A": "Activity prioritization",
+                "B": "Employee punishment",
+                "C": "Clan control",
+                "D": "Zero-based budgeting"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-191",
+            "question": "Which of the following would most likely affect the overall project timeline?",
+            "options": {
+                "A": "Delay in a critical activity",
+                "B": "Completion of an unrelated optional activity",
+                "C": "Employee lunch break outside the project schedule",
+                "D": "A task that has no dependency or effect on completion"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-192",
+            "question": "The critical path is useful for managing risks because it helps identify:",
+            "options": {
+                "A": "Activities that are important to project completion",
+                "B": "Employees who dislike teamwork",
+                "C": "Unnecessary organizational values",
+                "D": "Departments with no responsibilities"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-193",
+            "question": "A project manager wants to know the shortest possible time needed to complete a construction project. Which method should be used?",
+            "options": {
+                "A": "CPM",
+                "B": "Clan control",
+                "C": "MBO",
+                "D": "Cash budgeting"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-194",
+            "question": "Which of the following is necessary before creating a CPM network diagram?",
+            "options": {
+                "A": "Defining the activities involved in the project",
+                "B": "Rewarding all employees",
+                "C": "Completing the project",
+                "D": "Eliminating all deadlines"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-195",
+            "question": "A project has a critical activity that takes longer than expected. What should the manager consider?",
+            "options": {
+                "A": "The effect of the delay on the overall project completion time",
+                "B": "Ignoring the activity",
+                "C": "Cancelling all project goals",
+                "D": "Removing all resources"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-196",
+            "question": "CPM can improve project timelines by helping managers:",
+            "options": {
+                "A": "Focus on key activities",
+                "B": "Avoid monitoring",
+                "C": "Ignore activity duration",
+                "D": "Eliminate project sequencing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-197",
+            "question": "Which of the following statements best describes a critical activity?",
+            "options": {
+                "A": "An activity that can be delayed without affecting the project",
+                "B": "An activity that may delay the whole project if not completed on time",
+                "C": "An activity that is not part of the project",
+                "D": "An activity that requires no resources"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "OC-198",
+            "question": "The critical path is determined through the analysis of:",
+            "options": {
+                "A": "Project activities, their durations and dependencies",
+                "B": "Employee opinions only",
+                "C": "Financial records only",
+                "D": "Organizational culture only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-199",
+            "question": "Which of the following is the correct relationship between project activities and the critical path?",
+            "options": {
+                "A": "The critical path is made up of dependent activities that determine project duration",
+                "B": "The critical path contains only unrelated activities",
+                "C": "Project activities have no effect on the critical path",
+                "D": "The critical path is unrelated to task duration"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "OC-200",
+            "question": "The overall importance of CPM is that it enables project managers to:",
+            "options": {
+                "A": "Plan, prioritize and monitor activities that determine project completion",
+                "B": "Avoid estimating time",
+                "C": "Eliminate all project resources",
+                "D": "Complete projects without defining activities"
+            },
+            "answer": "A"
+        }
+    ]
+}

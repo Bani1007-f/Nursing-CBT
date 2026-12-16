@@ -1,0 +1,1659 @@
+{
+    "course": "mh-2",
+    "topic": "Treatment of Mental Ilness",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "TOMI-001",
+            "question": "Who introduced the Biopsychosocial Model in 1977?",
+            "options": {
+                "A": "Sigmund Freud",
+                "B": "George L. Engel",
+                "C": "Hildegard Peplau",
+                "D": "B. F. Skinner"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-002",
+            "question": "The Biopsychosocial Model views mental illness as resulting from interactions among which three domains?",
+            "options": {
+                "A": "Physical, spiritual and emotional",
+                "B": "Biological, psychological and social",
+                "C": "Cognitive, behavioural and cultural",
+                "D": "Genetic, environmental and economic"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-003",
+            "question": "Which traditional model did Engel's Biopsychosocial Model challenge?",
+            "options": {
+                "A": "Humanistic model",
+                "B": "Behavioural model",
+                "C": "Biomedical model",
+                "D": "Interpersonal model"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-004",
+            "question": "What does the term holistic mean in biopsychosocial care?",
+            "options": {
+                "A": "Treating only the disease",
+                "B": "Treating the whole person",
+                "C": "Treating only physical symptoms",
+                "D": "Using medication alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-005",
+            "question": "Which of the following is a biological factor?",
+            "options": {
+                "A": "Family conflict",
+                "B": "Housing insecurity",
+                "C": "Neurotransmitter dysregulation",
+                "D": "Social isolation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-006",
+            "question": "Which intervention belongs primarily to the biological domain?",
+            "options": {
+                "A": "Family therapy",
+                "B": "Pharmacotherapy",
+                "C": "Cognitive restructuring",
+                "D": "Social skills training"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-007",
+            "question": "Which of the following is a psychological factor?",
+            "options": {
+                "A": "Genetic vulnerability",
+                "B": "Housing security",
+                "C": "Cognitive patterns",
+                "D": "Socioeconomic status"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-008",
+            "question": "Which intervention is primarily psychological?",
+            "options": {
+                "A": "CBT",
+                "B": "ECT",
+                "C": "Community rehabilitation",
+                "D": "Medication management"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-009",
+            "question": "Which of the following belongs to the social domain?",
+            "options": {
+                "A": "Neuroplasticity",
+                "B": "Automatic thoughts",
+                "C": "Family dynamics",
+                "D": "Neuroendocrine dysfunction"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-010",
+            "question": "Which intervention is associated with the social domain?",
+            "options": {
+                "A": "Antidepressant medication",
+                "B": "Family therapy",
+                "C": "Cognitive restructuring",
+                "D": "ECT"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-011",
+            "question": "What is the primary purpose of integrating biological, psychological and social interventions?",
+            "options": {
+                "A": "To focus exclusively on symptoms",
+                "B": "To provide comprehensive, individualized care",
+                "C": "To eliminate the need for assessment",
+                "D": "To avoid medication use"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-012",
+            "question": "Which of the following is an example of a social barrier identified during nursing assessment?",
+            "options": {
+                "A": "Neurotransmitter imbalance",
+                "B": "Negative automatic thoughts",
+                "C": "Financial instability",
+                "D": "Genetic vulnerability"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-013",
+            "question": "What is psychotherapy?",
+            "options": {
+                "A": "Surgical treatment of mental illness",
+                "B": "Structured psychological interventions to modify maladaptive thoughts, feelings and behaviours",
+                "C": "Administration of psychotropic medication",
+                "D": "Social rehabilitation alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-014",
+            "question": "Which of the following is a core purpose of psychotherapy?",
+            "options": {
+                "A": "Increasing emotional distress",
+                "B": "Identifying and modifying maladaptive thoughts and behaviours",
+                "C": "Suppressing all emotions",
+                "D": "Replacing all medication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-015",
+            "question": "Which psychotherapy model focuses on unconscious conflicts and defense mechanisms?",
+            "options": {
+                "A": "Behavioural",
+                "B": "Humanistic",
+                "C": "Psychoanalytic",
+                "D": "Cognitive"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-016",
+            "question": "Who is associated with the psychoanalytic approach?",
+            "options": {
+                "A": "Freud",
+                "B": "Skinner",
+                "C": "Beck",
+                "D": "Yalom"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-017",
+            "question": "The behavioural model explains maladaptive behaviours primarily as behaviours that are:",
+            "options": {
+                "A": "Genetically predetermined",
+                "B": "Learned through conditioning",
+                "C": "Caused only by unconscious conflicts",
+                "D": "Caused only by family structure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-018",
+            "question": "Which theorists are associated with the behavioural model?",
+            "options": {
+                "A": "Sullivan and Peplau",
+                "B": "Skinner and Pavlov",
+                "C": "Freud and Erikson",
+                "D": "Beck and Yalom"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-019",
+            "question": "Which of the following is a behavioural therapy technique?",
+            "options": {
+                "A": "Imagery rescripting",
+                "B": "Systematic desensitization",
+                "C": "Detriangulation",
+                "D": "Transference"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-020",
+            "question": "The Cognitive-Behavioural Model is associated with which theorist?",
+            "options": {
+                "A": "Aaron Beck",
+                "B": "George Engel",
+                "C": "Minuchin",
+                "D": "Bowen"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-021",
+            "question": "What is the primary goal of cognitive restructuring?",
+            "options": {
+                "A": "Strengthening defense mechanisms",
+                "B": "Challenging and reframing irrational thoughts",
+                "C": "Increasing dependency",
+                "D": "Avoiding emotional expression"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-022",
+            "question": "The interpersonal model mainly focuses on:",
+            "options": {
+                "A": "Neurotransmitter levels",
+                "B": "Interpersonal relationships and communication patterns",
+                "C": "Genetic inheritance",
+                "D": "Surgical interventions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-023",
+            "question": "Which theorist adapted interpersonal theory into the therapeutic nurse-patient relationship framework?",
+            "options": {
+                "A": "Freud",
+                "B": "Hildegard Peplau",
+                "C": "Skinner",
+                "D": "Minuchin"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-024",
+            "question": "Which approach emphasizes empathetic and non-judgmental care?",
+            "options": {
+                "A": "Humanistic",
+                "B": "Psychoanalytic",
+                "C": "Behavioural",
+                "D": "Biomedical"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-025",
+            "question": "What is transference?",
+            "options": {
+                "A": "The nurse transferring medication to a patient",
+                "B": "A patient directing feelings from previous relationships towards the nurse",
+                "C": "A patient refusing all treatment",
+                "D": "The nurse setting boundaries"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-026",
+            "question": "What is countertransference?",
+            "options": {
+                "A": "A patient's unconscious defense mechanism",
+                "B": "The nurse's emotional reactions towards a patient",
+                "C": "A patient's improvement after therapy",
+                "D": "A family's refusal to communicate"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-027",
+            "question": "What is a crisis intervention pathway designed to provide?",
+            "options": {
+                "A": "Long-term personality restructuring",
+                "B": "Rapid assessment, de-escalation and referral during acute distress",
+                "C": "Only medication administration",
+                "D": "Routine health education"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-028",
+            "question": "In the 988 Crisis Continuum, what does “Someone to Contact” represent?",
+            "options": {
+                "A": "A psychiatric surgical unit",
+                "B": "Crisis call hubs",
+                "C": "A residential care home",
+                "D": "A rehabilitation centre"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-029",
+            "question": "What does MCRT stand for?",
+            "options": {
+                "A": "Mental Care Rehabilitation Treatment",
+                "B": "Mobile Crisis Response Teams",
+                "C": "Medical Crisis Referral Therapy",
+                "D": "Mental Clinical Recovery Team"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-030",
+            "question": "What is the purpose of Crisis Receiving and Stabilization Facilities?",
+            "options": {
+                "A": "To provide a safe place for crisis stabilization",
+                "B": "To provide only long-term psychotherapy",
+                "C": "To replace all outpatient services",
+                "D": "To provide surgical treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-031",
+            "question": "What is the primary priority when a nurse assesses a patient experiencing an acute psychiatric crisis?",
+            "options": {
+                "A": "Family therapy",
+                "B": "Immediate safety assessment",
+                "C": "Personality restructuring",
+                "D": "Occupational rehabilitation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-032",
+            "question": "Which of the following must be assessed during an immediate safety assessment?",
+            "options": {
+                "A": "Suicide and homicide risk",
+                "B": "Educational achievement",
+                "C": "Employment history only",
+                "D": "Dietary preferences only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-033",
+            "question": "What is the main purpose of verbal de-escalation?",
+            "options": {
+                "A": "To increase confrontation",
+                "B": "To reduce severe distress and promote safety",
+                "C": "To punish aggressive behaviour",
+                "D": "To encourage social isolation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-034",
+            "question": "What is a collaborative safety plan?",
+            "options": {
+                "A": "A plan made without the patient's involvement",
+                "B": "A personalized plan identifying triggers, coping mechanisms and emergency contacts",
+                "C": "A medication prescription only",
+                "D": "A hospital discharge form only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-035",
+            "question": "What is the target timeframe for warm hand-off linkage to community or outpatient care in the lecture?",
+            "options": {
+                "A": "Within 1–2 weeks",
+                "B": "Within 24–72 hours",
+                "C": "Within 6 months",
+                "D": "Within 1 year"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-036",
+            "question": "Brief therapy is typically conducted over how many sessions?",
+            "options": {
+                "A": "1–12 sessions",
+                "B": "20–30 sessions",
+                "C": "6–12 months",
+                "D": "Multiple years"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-037",
+            "question": "Which is the main focus of brief therapy?",
+            "options": {
+                "A": "Global personality restructuring",
+                "B": "A specific presenting problem or symptom",
+                "C": "Unconscious childhood conflicts only",
+                "D": "Family system restructuring only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-038",
+            "question": "In brief therapy, the nurse or therapist is generally:",
+            "options": {
+                "A": "Passive and non-directive",
+                "B": "Highly active, directive and collaborative",
+                "C": "Completely uninvolved",
+                "D": "Focused only on medication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-039",
+            "question": "What is the primary mechanism of brief therapy?",
+            "options": {
+                "A": "Insight-focused and exploratory",
+                "B": "Solution-focused and action-oriented",
+                "C": "Surgery-focused",
+                "D": "Medication-focused"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-040",
+            "question": "What is the purpose of time-consciousness in brief therapy?",
+            "options": {
+                "A": "To create therapeutic dependency",
+                "B": "To mobilize participation and prevent therapeutic dependency",
+                "C": "To avoid goal-setting",
+                "D": "To prolong treatment unnecessarily"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-041",
+            "question": "What does the Miracle Question help a patient do?",
+            "options": {
+                "A": "Recall childhood trauma only",
+                "B": "Visualize a preferred future",
+                "C": "Identify medication side effects",
+                "D": "Assess family boundaries"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-042",
+            "question": "Scaling questions in Solution-Focused Brief Therapy commonly use which range?",
+            "options": {
+                "A": "1–5",
+                "B": "0–10",
+                "C": "10–20",
+                "D": "20–100"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-043",
+            "question": "What is exception finding?",
+            "options": {
+                "A": "Identifying times when the problem was absent or less severe",
+                "B": "Identifying all family conflicts",
+                "C": "Identifying medication allergies",
+                "D": "Identifying unconscious resistance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-044",
+            "question": "Intermediate therapy generally lasts:",
+            "options": {
+                "A": "1–12 sessions",
+                "B": "12 weeks to 6 months",
+                "C": "6–12 years",
+                "D": "Less than 24 hours"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-045",
+            "question": "Intermediate therapy is appropriate when:",
+            "options": {
+                "A": "Brief therapy is insufficient",
+                "B": "No psychological intervention is required",
+                "C": "The patient requires only emergency first aid",
+                "D": "The patient has no symptoms"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-046",
+            "question": "Which condition is listed as a target presentation for intermediate therapy?",
+            "options": {
+                "A": "Moderate-to-severe Major Depressive Disorder",
+                "B": "Simple seasonal tiredness",
+                "C": "Minor physical injury",
+                "D": "Uncomplicated common cold"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-047",
+            "question": "What is a major objective of intermediate therapy?",
+            "options": {
+                "A": "Immediate crisis stabilization only",
+                "B": "Sustained symptom remission and functional rehabilitation",
+                "C": "Complete social isolation",
+                "D": "Permanent dependence on the therapist"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-048",
+            "question": "What does relapse prevention planning involve?",
+            "options": {
+                "A": "Ignoring early warning signs",
+                "B": "Identifying prodromal symptoms and establishing coping protocols",
+                "C": "Stopping all medication immediately",
+                "D": "Avoiding follow-up care"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-049",
+            "question": "Long-term therapy generally lasts:",
+            "options": {
+                "A": "1–12 sessions",
+                "B": "12 weeks to 6 months",
+                "C": "6 months to multiple years",
+                "D": "Less than one week"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-050",
+            "question": "What is the main focus of long-term therapy?",
+            "options": {
+                "A": "Rapid symptom suppression only",
+                "B": "Deep structural psychological changes",
+                "C": "Immediate crisis referral only",
+                "D": "Short-term coping alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-051",
+            "question": "Which of the following is an indication for long-term therapy?",
+            "options": {
+                "A": "A brief episode of mild distress",
+                "B": "Complex trauma and PTSD",
+                "C": "A minor headache",
+                "D": "Temporary examination anxiety only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-052",
+            "question": "Early Maladaptive Schemas (EMS) are best described as:",
+            "options": {
+                "A": "Flexible positive thinking patterns",
+                "B": "Inflexible, self-defeating cognitive and emotional patterns formed in childhood",
+                "C": "Temporary medication reactions",
+                "D": "Healthy communication skills"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-053",
+            "question": "Which of the following is an example of an Early Maladaptive Schema?",
+            "options": {
+                "A": "Abandonment",
+                "B": "Cohesiveness",
+                "C": "Universality",
+                "D": "Altruism"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-054",
+            "question": "Young's Schema Therapy focuses on:",
+            "options": {
+                "A": "Replacing maladaptive coping modes with a Healthy Adult schema",
+                "B": "Increasing family triangulation",
+                "C": "Avoiding emotional regulation",
+                "D": "Reinforcing negative automatic thoughts"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-055",
+            "question": "Which intervention is associated with schema modification?",
+            "options": {
+                "A": "Imagery rescripting",
+                "B": "Operant conditioning only",
+                "C": "Crisis call referral",
+                "D": "Medication withdrawal"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-056",
+            "question": "How many phases are included in Peplau's nurse-patient relationship theory?",
+            "options": {
+                "A": "Two",
+                "B": "Three",
+                "C": "Four",
+                "D": "Five"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-057",
+            "question": "What is the first phase of Peplau's nurse-patient relationship?",
+            "options": {
+                "A": "Identification",
+                "B": "Orientation",
+                "C": "Exploitation",
+                "D": "Resolution"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-058",
+            "question": "Which activity takes place during the orientation phase?",
+            "options": {
+                "A": "Terminating the relationship",
+                "B": "Establishing trust and identifying needs",
+                "C": "Evaluating final growth",
+                "D": "Preventing all communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-059",
+            "question": "During which phase does the patient express feelings and participate in collaborative goal-setting?",
+            "options": {
+                "A": "Orientation",
+                "B": "Identification",
+                "C": "Resolution",
+                "D": "Termination"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-060",
+            "question": "Which phase involves active problem-solving and testing new coping mechanisms?",
+            "options": {
+                "A": "Identification",
+                "B": "Orientation",
+                "C": "Exploitation/Working",
+                "D": "Resolution"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-061",
+            "question": "What is the major responsibility during Peplau's resolution phase?",
+            "options": {
+                "A": "Establishing initial trust",
+                "B": "Identifying the patient's needs for the first time",
+                "C": "Evaluating growth and preventing dependence",
+                "D": "Beginning medication administration"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-062",
+            "question": "Which theorist is associated with the five curative factors of group therapy?",
+            "options": {
+                "A": "Yalom",
+                "B": "Engel",
+                "C": "Beck",
+                "D": "Pavlov"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-063",
+            "question": "What does universality mean in group therapy?",
+            "options": {
+                "A": "Feeling superior to other members",
+                "B": "Realizing that one is not alone in suffering",
+                "C": "Avoiding group participation",
+                "D": "Depending entirely on the nurse"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-064",
+            "question": "Instillation of hope occurs when group members:",
+            "options": {
+                "A": "Observe others overcoming similar challenges",
+                "B": "Hide their progress from others",
+                "C": "Compete to become the group leader",
+                "D": "Avoid sharing experiences"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-065",
+            "question": "Altruism in group therapy refers to:",
+            "options": {
+                "A": "Receiving medication from other members",
+                "B": "Gaining self-worth by supporting fellow group members",
+                "C": "Avoiding responsibility",
+                "D": "Refusing to help others"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-066",
+            "question": "Corrective recapitulation involves:",
+            "options": {
+                "A": "Re-experiencing family dynamics safely within the group",
+                "B": "Avoiding all interpersonal relationships",
+                "C": "Repeating medication errors",
+                "D": "Encouraging family conflict"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-067",
+            "question": "Cohesiveness in group therapy promotes:",
+            "options": {
+                "A": "Isolation and competition",
+                "B": "Belonging and mutual acceptance",
+                "C": "Emotional withdrawal",
+                "D": "Dependence on one member"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-068",
+            "question": "Which of the following is a non-functional group role that a nurse may need to manage?",
+            "options": {
+                "A": "Supportive member",
+                "B": "Monopolizer",
+                "C": "Cooperative member",
+                "D": "Active listener"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-069",
+            "question": "Systemic family dynamics views the family as:",
+            "options": {
+                "A": "Separate individuals with no influence on each other",
+                "B": "An interconnected unit",
+                "C": "A collection of unrelated people",
+                "D": "A group controlled only by the nurse"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-070",
+            "question": "In systemic family therapy, the member whose symptoms reflect a possible family system imbalance is called the:",
+            "options": {
+                "A": "Group facilitator",
+                "B": "Identified Patient",
+                "C": "Healthy Adult",
+                "D": "Mobile responder"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-071",
+            "question": "Which theorist is associated with Structural Family Therapy?",
+            "options": {
+                "A": "Bowen",
+                "B": "Minuchin",
+                "C": "Yalom",
+                "D": "Beck"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-072",
+            "question": "Rigid family boundaries are associated with:",
+            "options": {
+                "A": "Enmeshment",
+                "B": "Disengagement",
+                "C": "Healthy flexibility",
+                "D": "Cohesiveness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-073",
+            "question": "Clear family boundaries are generally considered:",
+            "options": {
+                "A": "Unhealthy",
+                "B": "Healthy",
+                "C": "Diffuse",
+                "D": "Disengaged"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-074",
+            "question": "Diffuse family boundaries may lead to:",
+            "options": {
+                "A": "Disengagement",
+                "B": "Enmeshment",
+                "C": "Independence in every situation",
+                "D": "Social isolation only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-075",
+            "question": "What is triangulation according to Bowen?",
+            "options": {
+                "A": "Two family members resolving conflict directly",
+                "B": "Two family members pulling a third person into their conflict to reduce anxiety",
+                "C": "A nurse refusing to communicate",
+                "D": "A patient withdrawing from therapy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-076",
+            "question": "A patient with depression receives antidepressant medication, CBT and community case management. Which model of care is being applied?",
+            "options": {
+                "A": "Biomedical model alone",
+                "B": "Biopsychosocial model",
+                "C": "Psychoanalytic model alone",
+                "D": "Behavioural model alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-077",
+            "question": "A patient tells the psychiatric nurse, “You remind me of my mother, who never listened to me.” The patient becomes angry whenever the nurse sets limits. Which concept best explains this?",
+            "options": {
+                "A": "Altruism",
+                "B": "Transference",
+                "C": "Universality",
+                "D": "Counterconditioning"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-078",
+            "question": "A patient with a phobia is gradually exposed to the feared situation in a controlled manner to reduce the fear response. Which technique is being used?",
+            "options": {
+                "A": "Detriangulation",
+                "B": "Systematic desensitization",
+                "C": "Imagery rescripting",
+                "D": "Cognitive avoidance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-079",
+            "question": "A patient repeatedly says, “I am a complete failure because I made one mistake.” The therapist helps the patient challenge and reframe this thought. Which intervention is being used?",
+            "options": {
+                "A": "Cognitive restructuring",
+                "B": "Operant conditioning",
+                "C": "Crisis stabilization",
+                "D": "Triangulation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-080",
+            "question": "A patient experiencing severe emotional distress is assessed for suicide risk, receives verbal de-escalation and is connected with a crisis service. Which intervention is being demonstrated?",
+            "options": {
+                "A": "Long-term schema therapy",
+                "B": "Crisis intervention",
+                "C": "Family restructuring",
+                "D": "Intermediate therapy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-081",
+            "question": "A patient rates their distress as 9/10 at the beginning of therapy and 5/10 at a later session. Which brief therapy technique is being used?",
+            "options": {
+                "A": "Miracle Question",
+                "B": "Scaling Questions",
+                "C": "Exception Finding",
+                "D": "Transference"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-082",
+            "question": "During therapy, a patient says, “I noticed I felt much better on the days I went walking with my sister.” The therapist explores these occasions when symptoms were less severe. Which technique is being used?",
+            "options": {
+                "A": "Exception Finding",
+                "B": "Countertransference",
+                "C": "Triangulation",
+                "D": "Resolution"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-083",
+            "question": "A patient with moderate-to-severe depression requires medication optimization, 12–16 CBT sessions and relapse prevention planning. Which type of therapy is most appropriate according to the lecture?",
+            "options": {
+                "A": "Brief therapy",
+                "B": "Intermediate therapy",
+                "C": "Crisis-only intervention",
+                "D": "Long-term therapy in every case"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-084",
+            "question": "A patient with a history of childhood trauma repeatedly experiences abandonment fears and maladaptive relationship patterns. The treatment plan focuses on schema modification and deep psychological change. Which therapy duration is most consistent with this approach?",
+            "options": {
+                "A": "One emergency session",
+                "B": "1–12 sessions only",
+                "C": "Long-term therapy",
+                "D": "A single crisis call"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-085",
+            "question": "During a family session, two parents argue and repeatedly ask their child to agree with one parent against the other. What should the nurse aim to promote?",
+            "options": {
+                "A": "Triangulation",
+                "B": "Detriangulation",
+                "C": "Enmeshment",
+                "D": "Disengagement"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-086",
+            "question": "A patient has persistent psychiatric symptoms despite receiving medication alone. Which clinical reasoning best supports adding psychological and social interventions?",
+            "options": {
+                "A": "Medication should always be discontinued",
+                "B": "Mental health is influenced by interacting biological, psychological and social factors",
+                "C": "Social factors never affect mental illness",
+                "D": "Psychotherapy is only useful for physical illness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-087",
+            "question": "A patient has completed brief therapy, but continues to experience significant symptoms and impaired daily functioning. Which decision is most consistent with the lecture?",
+            "options": {
+                "A": "End all treatment immediately",
+                "B": "Consider intermediate therapy for sustained remission and rehabilitation",
+                "C": "Refer every such patient directly for surgery",
+                "D": "Ignore the remaining symptoms"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-088",
+            "question": "A group therapy member speaks continuously and prevents others from participating. What is the most appropriate nursing response?",
+            "options": {
+                "A": "Allow the behaviour to continue",
+                "B": "Manage the monopolizing behaviour while maintaining group safety",
+                "C": "Remove every other member",
+                "D": "End the group permanently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-089",
+            "question": "A nurse is caring for a patient whose family members have diffuse boundaries and excessive involvement in the patient's personal decisions. Which issue should the nurse recognize?",
+            "options": {
+                "A": "Disengagement",
+                "B": "Enmeshment",
+                "C": "Universality",
+                "D": "Altruism"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-090",
+            "question": "Why is it important to prevent dependence during the resolution phase of Peplau's relationship?",
+            "options": {
+                "A": "To make the patient avoid future healthcare",
+                "B": "To support the patient's independence and ability to function beyond the therapeutic relationship",
+                "C": "To prevent the patient from expressing feelings",
+                "D": "To stop all future communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-091",
+            "question": "What is the mechanism of action of SSRIs and SNRIs as stated in the lecture?",
+            "options": {
+                "A": "They increase dopamine breakdown",
+                "B": "They block serotonin and/or norepinephrine reuptake",
+                "C": "They destroy serotonin receptors",
+                "D": "They block all neurotransmitter production"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-092",
+            "question": "A patient taking Lithium becomes dehydrated and also takes over-the-counter Ibuprofen. What is the major concern?",
+            "options": {
+                "A": "Lithium levels may increase and cause toxicity",
+                "B": "Lithium will become ineffective immediately",
+                "C": "Lithium will stop affecting the kidneys",
+                "D": "The patient will develop hypoglycaemia"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-093",
+            "question": "Which blood test is particularly important for monitoring patients taking Clozapine?",
+            "options": {
+                "A": "INR",
+                "B": "ANC",
+                "C": "PHQ-9",
+                "D": "HAM-D"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-094",
+            "question": "Which of the following is a medical emergency that nurses should recognize in patients receiving antipsychotic medication?",
+            "options": {
+                "A": "Universality",
+                "B": "Neuroleptic Malignant Syndrome (NMS)",
+                "C": "Exception finding",
+                "D": "Cohesiveness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-095",
+            "question": "Which therapeutic range for Lithium is stated in the lecture?",
+            "options": {
+                "A": "0.1–0.5 mEq/L",
+                "B": "0.6–1.2 mEq/L",
+                "C": "2.0–3.0 mEq/L",
+                "D": "4–12 mEq/L"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-096",
+            "question": "What happens during Electroconvulsive Therapy (ECT)?",
+            "options": {
+                "A": "Magnetic pulses are applied without anesthesia",
+                "B": "A brief seizure is induced under anesthesia",
+                "C": "A nasal medication is administered",
+                "D": "A pulse generator is implanted in the brain"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-097",
+            "question": "Which nursing preparation is associated with ECT?",
+            "options": {
+                "A": "Encourage a full meal immediately before treatment",
+                "B": "Maintain NPO status before treatment",
+                "C": "Avoid monitoring the airway",
+                "D": "Encourage strenuous exercise before treatment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-098",
+            "question": "Which statement correctly describes Transcranial Magnetic Stimulation (TMS)?",
+            "options": {
+                "A": "It induces a seizure under general anesthesia",
+                "B": "It uses non-invasive magnetic pulses directed at the prefrontal cortex",
+                "C": "It is an NMDA antagonist nasal spray",
+                "D": "It requires implantation of a pulse generator"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-099",
+            "question": "A patient receives Esketamine (Spravato) in a certified clinic. Which monitoring is required by the lecture's REMS protocol?",
+            "options": {
+                "A": "No monitoring after administration",
+                "B": "Two-hour monitoring for sedation, blood pressure spike and dissociation",
+                "C": "Monitoring only after one month",
+                "D": "Monitoring only for blood glucose"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-100",
+            "question": "Which nursing responsibility is important for patients receiving VNS or DBS?",
+            "options": {
+                "A": "Monitor surgical sites and pulse generator settings",
+                "B": "Monitor only body temperature",
+                "C": "Encourage the patient to adjust the generator independently",
+                "D": "Discontinue all psychiatric follow-up"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-101",
+            "question": "The biopsychosocial model was introduced by which theorist?",
+            "options": {
+                "A": "Sigmund Freud",
+                "B": "George Engel",
+                "C": "B.F. Skinner",
+                "D": "Aaron Beck"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-102",
+            "question": "The biopsychosocial model rejects the idea that mental illness is caused solely by:",
+            "options": {
+                "A": "Biological factors",
+                "B": "Psychological factors",
+                "C": "Neurochemical or genetic dysfunction",
+                "D": "Social factors"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-103",
+            "question": "Which of the following is an example of a biological intervention?",
+            "options": {
+                "A": "Family therapy",
+                "B": "Cognitive restructuring",
+                "C": "Psychopharmacological treatment",
+                "D": "Community reintegration"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-104",
+            "question": "A patient's negative automatic thoughts and difficulty regulating emotions belong mainly to which biopsychosocial domain?",
+            "options": {
+                "A": "Biological",
+                "B": "Psychological",
+                "C": "Social",
+                "D": "Environmental"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-105",
+            "question": "Housing insecurity, stigma, and poor social support are primarily assessed under which domain?",
+            "options": {
+                "A": "Biological",
+                "B": "Psychological",
+                "C": "Social",
+                "D": "Neurological"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-106",
+            "question": "Which statement best explains why biopsychosocial care is integrated?",
+            "options": {
+                "A": "Each domain should be treated separately",
+                "B": "Biological treatment is always sufficient",
+                "C": "Biological, psychological, and social factors influence one another",
+                "D": "Social factors are more important than biological factors"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-107",
+            "question": "A psychiatric nurse assesses a patient's family history, recent trauma, and financial difficulties. Which approach is being applied?",
+            "options": {
+                "A": "Biomedical assessment",
+                "B": "Biopsychosocial assessment",
+                "C": "Psychoanalytic assessment only",
+                "D": "Behavioural assessment only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-108",
+            "question": "Which of the following is an example of person-centred empowerment?",
+            "options": {
+                "A": "Making all treatment decisions without the patient",
+                "B": "Ignoring the patient's beliefs",
+                "C": "Involving the patient in collaborative treatment decisions",
+                "D": "Allowing the family to decide everything"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-109",
+            "question": "Psychoanalytic therapy primarily explores:",
+            "options": {
+                "A": "Observable behaviours",
+                "B": "Unconscious conflicts and early experiences",
+                "C": "Social support networks",
+                "D": "Medication adherence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-110",
+            "question": "In psychoanalytic theory, when a patient unconsciously transfers feelings from an important person in their past onto the nurse, this is called:",
+            "options": {
+                "A": "Countertransference",
+                "B": "Resistance",
+                "C": "Transference",
+                "D": "Projection"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-111",
+            "question": "Countertransference occurs when:",
+            "options": {
+                "A": "The patient transfers past feelings onto the nurse",
+                "B": "The nurse develops emotional reactions influenced by the patient",
+                "C": "The patient refuses medication",
+                "D": "The nurse uses exposure therapy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-112",
+            "question": "A patient repeatedly avoids discussing a painful childhood experience during therapy. In psychoanalytic practice, this may be described as:",
+            "options": {
+                "A": "Resistance",
+                "B": "Cohesiveness",
+                "C": "Altruism",
+                "D": "Cognitive restructuring"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-113",
+            "question": "Which theorists are associated with the behavioural model?",
+            "options": {
+                "A": "Freud and Erikson",
+                "B": "Skinner and Pavlov",
+                "C": "Sullivan and Peplau",
+                "D": "Beck and Young"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-114",
+            "question": "Systematic desensitization is a technique associated with:",
+            "options": {
+                "A": "Behavioural therapy",
+                "B": "Family therapy",
+                "C": "Humanistic therapy",
+                "D": "Psychoanalytic therapy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-115",
+            "question": "A therapist helps a patient identify the thought \"I failed once, so I will always fail\" and replace it with a more balanced thought. This is:",
+            "options": {
+                "A": "Transference",
+                "B": "Cognitive restructuring",
+                "C": "Operant conditioning",
+                "D": "Triangulation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-116",
+            "question": "The humanistic approach in psychiatric nursing emphasizes:",
+            "options": {
+                "A": "Punishment and reinforcement",
+                "B": "Unconscious childhood conflicts",
+                "C": "Empathy, acceptance, and personal growth",
+                "D": "Medication monitoring alone"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-117",
+            "question": "The interpersonal model mainly focuses on:",
+            "options": {
+                "A": "Neurochemical regulation",
+                "B": "Relationships, communication patterns, and social roles",
+                "C": "Surgical treatment",
+                "D": "Genetic inheritance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-118",
+            "question": "The therapeutic nurse-patient relationship is especially associated with the work of:",
+            "options": {
+                "A": "Hildegard Peplau",
+                "B": "George Engel",
+                "C": "B.F. Skinner",
+                "D": "Aaron Beck"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-119",
+            "question": "A patient is experiencing severe emotional distress. The nurse first assesses suicide risk, possible harm to others, and acute psychosis. What is the priority?",
+            "options": {
+                "A": "Long-term personality assessment",
+                "B": "Immediate safety assessment",
+                "C": "Family role restructuring",
+                "D": "Cognitive homework"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-120",
+            "question": "In the crisis-care continuum presented in the lecture, \"Someone to Respond\" refers to:",
+            "options": {
+                "A": "Crisis call hubs",
+                "B": "Mobile Crisis Response Teams",
+                "C": "Long-term residential institutions",
+                "D": "Routine outpatient appointments"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-121",
+            "question": "In the crisis-care continuum, \"A Safe Place to Go\" refers to:",
+            "options": {
+                "A": "A social media support group",
+                "B": "A police station",
+                "C": "Crisis receiving and stabilization facilities",
+                "D": "A patient's workplace"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-122",
+            "question": "The main purpose of a warm hand-off after crisis stabilization is to:",
+            "options": {
+                "A": "End treatment immediately",
+                "B": "Connect the patient directly to continuing community or outpatient care",
+                "C": "Transfer all responsibility to the family",
+                "D": "Avoid further assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-123",
+            "question": "A collaborative safety plan should identify:",
+            "options": {
+                "A": "Only the patient's diagnosis",
+                "B": "Triggers, internal coping strategies, and emergency contacts",
+                "C": "Only the prescribed medication",
+                "D": "The patient's childhood achievements"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-124",
+            "question": "Which statement best distinguishes brief therapy from long-term therapy?",
+            "options": {
+                "A": "Brief therapy focuses on specific current problems, while long-term therapy may address deeper structural patterns",
+                "B": "Brief therapy always requires medication",
+                "C": "Long-term therapy is limited to one session",
+                "D": "Brief therapy focuses exclusively on childhood experiences"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-125",
+            "question": "In the lecture, brief therapy typically lasts:",
+            "options": {
+                "A": "1–12 sessions",
+                "B": "12 weeks–6 months",
+                "C": "6 months–5 years",
+                "D": "More than 10 years"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-126",
+            "question": "Which technique asks a patient to imagine that their problem has disappeared overnight and describe the first small sign of improvement?",
+            "options": {
+                "A": "Scaling question",
+                "B": "Miracle question",
+                "C": "Exception finding",
+                "D": "Cognitive exposure"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-127",
+            "question": "A therapist asks a patient to rate their distress from 0 to 10. Which SFBT technique is being used?",
+            "options": {
+                "A": "Miracle question",
+                "B": "Exception finding",
+                "C": "Scaling question",
+                "D": "Imagery rescripting"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-128",
+            "question": "Exception finding in Solution-Focused Brief Therapy involves:",
+            "options": {
+                "A": "Identifying when the problem was absent or less severe",
+                "B": "Exploring unconscious childhood conflicts",
+                "C": "Increasing medication dosage",
+                "D": "Identifying family boundaries"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-129",
+            "question": "Intermediate therapy is generally described in the lecture as lasting:",
+            "options": {
+                "A": "1–12 sessions",
+                "B": "12 weeks–6 months",
+                "C": "6 months to multiple years",
+                "D": "Less than one week"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-130",
+            "question": "Which is an important goal of intermediate therapy?",
+            "options": {
+                "A": "Immediate discharge without follow-up",
+                "B": "Complete symptom remission and restoration of functioning",
+                "C": "Avoiding all medication",
+                "D": "Changing every aspect of personality"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-131",
+            "question": "Long-term therapy is particularly relevant for patients with:",
+            "options": {
+                "A": "A brief episode of everyday stress only",
+                "B": "Complex trauma, BPD, or chronic mood disorders",
+                "C": "A single mild headache",
+                "D": "Temporary tiredness"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-132",
+            "question": "Early Maladaptive Schemas are best described as:",
+            "options": {
+                "A": "Short-term physical symptoms",
+                "B": "Inflexible, self-defeating cognitive and emotional patterns formed in childhood",
+                "C": "Normal changes in blood pressure",
+                "D": "Temporary medication reactions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-133",
+            "question": "In Young's Schema Therapy, one intervention goal is to replace maladaptive coping modes with the:",
+            "options": {
+                "A": "Dependent Child",
+                "B": "Healthy Adult",
+                "C": "Identified Patient",
+                "D": "Silent Member"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-134",
+            "question": "During Peplau's orientation phase, the nurse primarily:",
+            "options": {
+                "A": "Terminates the relationship",
+                "B": "Establishes trust, sets boundaries, and identifies needs",
+                "C": "Tests all coping mechanisms",
+                "D": "Encourages patient independence without assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-135",
+            "question": "During which Peplau phase does the patient actively work on problems and test coping mechanisms?",
+            "options": {
+                "A": "Orientation",
+                "B": "Identification",
+                "C": "Exploitation/Working",
+                "D": "Resolution"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-136",
+            "question": "Which of Yalom's curative factors occurs when group members realize that others have similar problems?",
+            "options": {
+                "A": "Altruism",
+                "B": "Universality",
+                "C": "Cohesiveness",
+                "D": "Instillation of hope"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-137",
+            "question": "A group member gains self-worth by helping another member cope with a similar difficulty. Which Yalom factor is demonstrated?",
+            "options": {
+                "A": "Altruism",
+                "B": "Resistance",
+                "C": "Triangulation",
+                "D": "Transference"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-138",
+            "question": "In structural family therapy, diffuse boundaries are associated with:",
+            "options": {
+                "A": "Disengagement",
+                "B": "Enmeshment",
+                "C": "Healthy independence",
+                "D": "Complete separation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-139",
+            "question": "In Bowen's family systems theory, triangulation occurs when:",
+            "options": {
+                "A": "A family member refuses to communicate",
+                "B": "Two people in conflict involve a third person to reduce tension",
+                "C": "Every family member has clear boundaries",
+                "D": "The family works independently of one another"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-140",
+            "question": "A nurse notices that two family members are arguing and both are trying to make the nurse take sides. What is the most appropriate response?",
+            "options": {
+                "A": "Agree with the person who speaks first",
+                "B": "Take the side of the older family member",
+                "C": "Avoid taking sides and encourage healthier communication",
+                "D": "End all family involvement"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-141",
+            "question": "A patient in acute distress is shouting, pacing, and expressing hopelessness. Which nursing action is most appropriate initially?",
+            "options": {
+                "A": "Argue with the patient about their behaviour",
+                "B": "Use calm, trauma-informed verbal de-escalation and assess immediate safety",
+                "C": "Begin long-term schema therapy immediately",
+                "D": "Leave the patient alone without assessment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-142",
+            "question": "A patient has improved after crisis intervention but still needs help rebuilding occupational and interpersonal functioning. Which approach is most appropriate?",
+            "options": {
+                "A": "Crisis intervention alone indefinitely",
+                "B": "Intermediate therapy",
+                "C": "Immediate termination of care",
+                "D": "No further intervention"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-143",
+            "question": "A patient says, \"I am worthless because I made one mistake.\" Which intervention best addresses this statement using CBT?",
+            "options": {
+                "A": "Reinforce the statement",
+                "B": "Explore family triangulation",
+                "C": "Help the patient identify and challenge the distorted thought",
+                "D": "Use surgical neuromodulation immediately"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-144",
+            "question": "During a group session, one member dominates every discussion while another remains silent. What should the nurse do?",
+            "options": {
+                "A": "Allow both behaviours to continue without intervention",
+                "B": "Establish group ground rules and encourage balanced participation",
+                "C": "Remove all members from the group",
+                "D": "Focus only on the dominant member"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-145",
+            "question": "A patient is preparing to end individual therapy. Which action best reflects Peplau's resolution phase?",
+            "options": {
+                "A": "Establishing the first therapeutic contract",
+                "B": "Identifying the patient's immediate needs",
+                "C": "Evaluating progress and encouraging independence",
+                "D": "Beginning the initial assessment"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "TOMI-146",
+            "question": "A family blames one child for all the family's problems. The nurse recognizes that the child's symptoms may reflect wider family dysfunction. Which concept best explains this?",
+            "options": {
+                "A": "Identified Patient",
+                "B": "Universality",
+                "C": "Countertransference",
+                "D": "Scaling"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "TOMI-147",
+            "question": "A patient taking lithium becomes dehydrated and begins using ibuprofen regularly. What is the nurse most concerned about?",
+            "options": {
+                "A": "Reduced risk of lithium toxicity",
+                "B": "Increased lithium level and possible toxicity",
+                "C": "Immediate improvement in mood",
+                "D": "Reduced need for monitoring"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-148",
+            "question": "A patient receiving esketamine nasal spray in a certified clinic reports feeling detached and dizzy after administration. What should the nurse do?",
+            "options": {
+                "A": "Allow the patient to leave immediately",
+                "B": "Continue the required post-dose monitoring, including for dissociation and blood pressure changes",
+                "C": "Encourage the patient to drive home",
+                "D": "Discontinue all future psychiatric care"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-149",
+            "question": "A patient is scheduled for ECT. Which preparation is consistent with the lecture?",
+            "options": {
+                "A": "Encourage a heavy meal immediately before treatment",
+                "B": "Maintain NPO status as instructed and prepare for the procedure",
+                "C": "Avoid monitoring the airway afterward",
+                "D": "Explain that anesthesia is never used"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "TOMI-150",
+            "question": "A patient receiving TMS asks whether general anesthesia is required. Which response is most appropriate?",
+            "options": {
+                "A": "\"Yes, it is always required.\"",
+                "B": "\"No, TMS is non-invasive and does not require anesthesia.\"",
+                "C": "\"Only spinal anesthesia is used.\"",
+                "D": "\"TMS is performed only during surgery.\""
+            },
+            "answer": "B"
+        }
+    ]
+}

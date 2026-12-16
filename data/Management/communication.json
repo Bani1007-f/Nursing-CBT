@@ -1,0 +1,911 @@
+{
+    "course": "management",
+    "topic": "Communication",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "COMM-001",
+            "question": "Communication patterns refer to the:",
+            "options": {
+                "A": "Different types of organizational structures",
+                "B": "Consistent and structured ways information is exchanged",
+                "C": "Methods of financial management",
+                "D": "Rules for disciplining employees"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-002",
+            "question": "Communication patterns may be:",
+            "options": {
+                "A": "Verbal only",
+                "B": "Written only",
+                "C": "Verbal or non-verbal",
+                "D": "Formal only"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-003",
+            "question": "One major importance of understanding communication patterns is to improve:",
+            "options": {
+                "A": "Staff punishment",
+                "B": "Conflict resolution and relationship building",
+                "C": "Financial control",
+                "D": "Employee recruitment"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-004",
+            "question": "Which communication pattern involves information flowing in a straight line from sender to receiver with little or no feedback?",
+            "options": {
+                "A": "Circular",
+                "B": "Interactive",
+                "C": "Network",
+                "D": "Linear"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-005",
+            "question": "A teacher lectures while students listen without asking questions. Which communication pattern is demonstrated?",
+            "options": {
+                "A": "Linear",
+                "B": "Circular",
+                "C": "Interactive",
+                "D": "Network"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-006",
+            "question": "Which communication pattern makes feedback from the receiver an important part of communication?",
+            "options": {
+                "A": "Linear",
+                "B": "Circular",
+                "C": "One-way",
+                "D": "Authoritarian"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-007",
+            "question": "During a question-and-answer session, students ask questions and the teacher responds. This is an example of:",
+            "options": {
+                "A": "Linear communication",
+                "B": "Circular communication",
+                "C": "Network communication",
+                "D": "One-way communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-008",
+            "question": "Which communication pattern involves multiple feedback loops and continuous exchanges?",
+            "options": {
+                "A": "Linear",
+                "B": "Circular",
+                "C": "Interactive",
+                "D": "One-way"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-009",
+            "question": "Students working on a group project, sharing ideas and continuously receiving feedback, demonstrate:",
+            "options": {
+                "A": "Linear communication",
+                "B": "Interactive communication",
+                "C": "One-way communication",
+                "D": "Circular communication only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-010",
+            "question": "Which communication pattern involves multiple senders and receivers, resembling a web?",
+            "options": {
+                "A": "Linear",
+                "B": "Circular",
+                "C": "Interactive",
+                "D": "Network"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-011",
+            "question": "In collectivist cultures, communication often prioritizes:",
+            "options": {
+                "A": "Individual competition",
+                "B": "Personal expression only",
+                "C": "Group harmony",
+                "D": "Strict one-way communication"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-012",
+            "question": "Individualist cultures are more likely to emphasize:",
+            "options": {
+                "A": "Group harmony above all else",
+                "B": "Direct communication and personal expression",
+                "C": "Avoiding personal opinions",
+                "D": "Indirect communication only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-013",
+            "question": "The development of technology has affected communication patterns by:",
+            "options": {
+                "A": "Preventing global interaction",
+                "B": "Limiting communication to face-to-face meetings",
+                "C": "Diversifying communication and allowing global interactions",
+                "D": "Eliminating feedback"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-014",
+            "question": "A news anchor delivering stories with minimal interaction from viewers is an example of:",
+            "options": {
+                "A": "Linear communication",
+                "B": "Circular communication",
+                "C": "Interactive communication",
+                "D": "Network communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-015",
+            "question": "A live television interview in which the host asks questions and the guest responds demonstrates:",
+            "options": {
+                "A": "Linear communication",
+                "B": "Circular communication",
+                "C": "One-way communication",
+                "D": "No communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-016",
+            "question": "Message framing refers to:",
+            "options": {
+                "A": "Selecting the number of workers in a team",
+                "B": "How information is presented to shape perception",
+                "C": "Recording employee attendance",
+                "D": "Allowing unlimited feedback"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-017",
+            "question": "Audience engagement involves techniques used to:",
+            "options": {
+                "A": "Discourage participation",
+                "B": "Capture and maintain the audience's interest",
+                "C": "Prevent communication",
+                "D": "Restrict the flow of information"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-018",
+            "question": "In communication themes, interactivity refers to the:",
+            "options": {
+                "A": "Cost of communication",
+                "B": "Degree of feedback and participation allowed",
+                "C": "Length of a written message",
+                "D": "Number of communication channels available"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-019",
+            "question": "Channel selection means:",
+            "options": {
+                "A": "Choosing the most suitable medium for delivering a message",
+                "B": "Selecting the sender of a message",
+                "C": "Preventing feedback",
+                "D": "Changing the meaning of information"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-020",
+            "question": "A company uses social media to promote a new product, emphasizes its benefits and allows customer feedback. This demonstrates:",
+            "options": {
+                "A": "Only linear communication",
+                "B": "Message framing, channel selection, audience engagement and interactivity",
+                "C": "Only written communication",
+                "D": "Organizational control alone"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-021",
+            "question": "Problem-solving is the process of:",
+            "options": {
+                "A": "Avoiding difficult situations",
+                "B": "Identifying the root cause of a problem and developing an effective solution",
+                "C": "Choosing workers for promotion",
+                "D": "Giving instructions without investigation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-022",
+            "question": "Problem-solving and decision-making are both mental processes that involve:",
+            "options": {
+                "A": "Ignoring available information",
+                "B": "Using information to determine an action",
+                "C": "Avoiding evaluation",
+                "D": "Depending entirely on emotions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-023",
+            "question": "Which statement correctly describes the relationship between problem-solving and decision-making?",
+            "options": {
+                "A": "They are completely unrelated",
+                "B": "Decision-making may form part of problem-solving, and vice versa",
+                "C": "Problem-solving never involves decisions",
+                "D": "Decision-making always comes before identifying a problem"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-024",
+            "question": "The major initial challenge in problem-solving may be:",
+            "options": {
+                "A": "Rewarding employees",
+                "B": "Identifying what the actual problem is",
+                "C": "Selecting a communication channel",
+                "D": "Implementing the final solution"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-025",
+            "question": "Compared with problem-solving, decision-making is often clearer at the beginning because:",
+            "options": {
+                "A": "Decisions never require information",
+                "B": "Available choices are often already clearly presented",
+                "C": "Problems do not require solutions",
+                "D": "Decisions have no possible risks"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-026",
+            "question": "Which of the following is an example of problem-solving from the lecture?",
+            "options": {
+                "A": "A judge determining bail",
+                "B": "A detective solving a case",
+                "C": "A manager approving leave",
+                "D": "A nurse selecting a duty shift"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-027",
+            "question": "Which of the following is an example of decision-making from the lecture?",
+            "options": {
+                "A": "A detective investigating a case",
+                "B": "Identifying the cause of a problem",
+                "C": "A judge determining bail or sentencing",
+                "D": "Researching the root cause of an error"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-028",
+            "question": "What is the first step in the problem-solving process?",
+            "options": {
+                "A": "Analyze the problem",
+                "B": "Formulate solutions",
+                "C": "Specify the problem",
+                "D": "Evaluate the outcome"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-029",
+            "question": "In specifying a problem, the person should determine:",
+            "options": {
+                "A": "The number of available workers",
+                "B": "The ideal goal state and how it differs from the present state",
+                "C": "The final reward for solving the problem",
+                "D": "The cost of every possible solution"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-030",
+            "question": "Which step in problem-solving involves investigating possible causes and collecting relevant information?",
+            "options": {
+                "A": "Choosing a solution",
+                "B": "Analyzing the problem",
+                "C": "Evaluating the outcome",
+                "D": "Formulating solutions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-031",
+            "question": "Brainstorming as many possible solutions and being creative belong to which step?",
+            "options": {
+                "A": "Specify the problem",
+                "B": "Analyze the problem",
+                "C": "Formulate solutions",
+                "D": "Evaluate the outcome"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-032",
+            "question": "Considering the advantages, disadvantages and possible outcomes of each proposed solution is called:",
+            "options": {
+                "A": "Evaluating solutions",
+                "B": "Specifying the problem",
+                "C": "Taking action",
+                "D": "Identifying alternatives"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-033",
+            "question": "In problem-solving, insight refers to:",
+            "options": {
+                "A": "Rejecting all possible solutions",
+                "B": "The sudden realization of a solution to a problem",
+                "C": "Collecting financial information",
+                "D": "Delaying the final decision"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-034",
+            "question": "The final step in problem-solving is to:",
+            "options": {
+                "A": "Specify the problem",
+                "B": "Formulate solutions",
+                "C": "Choose a solution",
+                "D": "Evaluate the outcome"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "COMM-035",
+            "question": "Why is evaluating the outcome important after implementing a solution?",
+            "options": {
+                "A": "It guarantees that the solution was perfect",
+                "B": "It helps determine whether the solution worked and what can be learned",
+                "C": "It prevents future assessment",
+                "D": "It removes the need for corrective action"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-036",
+            "question": "What is the first step in decision-making?",
+            "options": {
+                "A": "Gather information",
+                "B": "Identify the decision or goal",
+                "C": "Choose among alternatives",
+                "D": "Take action"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-037",
+            "question": "The purpose of gathering information during decision-making is to:",
+            "options": {
+                "A": "Avoid consulting others",
+                "B": "Understand the situation before making a choice",
+                "C": "Delay the decision indefinitely",
+                "D": "Eliminate all alternatives"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-038",
+            "question": "Identifying alternatives means:",
+            "options": {
+                "A": "Immediately selecting the final option",
+                "B": "Recognizing the different available choices",
+                "C": "Implementing the chosen solution",
+                "D": "Evaluating the final outcome"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-039",
+            "question": "Which decision-making step involves using a pros-and-cons list to examine possible effects?",
+            "options": {
+                "A": "Taking action",
+                "B": "Identifying the goal",
+                "C": "Weighing the evidence",
+                "D": "Evaluating the outcome"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-040",
+            "question": "Before choosing among alternatives, a decision-maker should consider whether the option is practical, compatible with priorities and:",
+            "options": {
+                "A": "Completely free of effort",
+                "B": "Worth the risks involved",
+                "C": "Popular with everyone",
+                "D": "The easiest regardless of consequences"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-041",
+            "question": "Which step follows choosing among alternatives in the decision-making process?",
+            "options": {
+                "A": "Identify alternatives",
+                "B": "Take action",
+                "C": "Gather information",
+                "D": "Weigh the evidence"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-042",
+            "question": "The final step in decision-making involves:",
+            "options": {
+                "A": "Identifying the goal",
+                "B": "Gathering information",
+                "C": "Evaluating the outcome and consequences",
+                "D": "Formulating alternatives"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-043",
+            "question": "According to the lecture, the criteria for decision-making and problem-solving include:",
+            "options": {
+                "A": "Physical strength and speed only",
+                "B": "Abstract thinking, reasoning and the ability to use relevant methods and skills",
+                "C": "Financial resources alone",
+                "D": "Authority and position only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-044",
+            "question": "Critical thinking is best defined as the ability to make:",
+            "options": {
+                "A": "Emotional judgments based on personal feelings",
+                "B": "Clear and reasoned judgments based on evidence",
+                "C": "Decisions without collecting information",
+                "D": "Judgments based only on tradition"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-045",
+            "question": "According to Burns and Sinfield (2022), critical thinking involves interpreting, understanding, applying and:",
+            "options": {
+                "A": "Ignoring evidence",
+                "B": "Synthesizing evidence",
+                "C": "Rejecting all opinions",
+                "D": "Memorizing information only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-046",
+            "question": "Critical thinking depends mainly on:",
+            "options": {
+                "A": "Guesswork",
+                "B": "Reasoning and logical judgment",
+                "C": "Emotional reactions",
+                "D": "Blind acceptance of information"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-047",
+            "question": "Healthy skepticism in critical thinking means:",
+            "options": {
+                "A": "Rejecting every new idea",
+                "B": "Accepting everything from an authority",
+                "C": "Questioning information and examining its source",
+                "D": "Avoiding further investigation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-048",
+            "question": "Which of the following is a component of critical thinking?",
+            "options": {
+                "A": "Refusing to consider other opinions",
+                "B": "Understanding one's own biases",
+                "C": "Making decisions based on anger",
+                "D": "Accepting information without checking"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-049",
+            "question": "A critical thinker should approach decisions using:",
+            "options": {
+                "A": "Emotions rather than facts",
+                "B": "Logic and evidence rather than emotions",
+                "C": "Personal preference alone",
+                "D": "Rumours and assumptions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-050",
+            "question": "Which statement best describes a critical thinker?",
+            "options": {
+                "A": "Sees every situation as simply right or wrong",
+                "B": "Recognizes complexity and considers different perspectives",
+                "C": "Accepts only their own opinion",
+                "D": "Avoids questioning information"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-051",
+            "question": "Unlike non-critical thinkers, critical thinkers:",
+            "options": {
+                "A": "Fail to recognize patterns",
+                "B": "Accept only yes-or-no answers",
+                "C": "Recognize patterns and connections between ideas",
+                "D": "Seek only information that supports their beliefs"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-052",
+            "question": "A critical thinker demonstrates open-mindedness by:",
+            "options": {
+                "A": "Rejecting all opposing opinions",
+                "B": "Seeking information that may challenge existing beliefs",
+                "C": "Accepting only familiar ideas",
+                "D": "Avoiding discussions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-053",
+            "question": "The World Economic Forum (2023) identified which of the following as an important workplace skill?",
+            "options": {
+                "A": "Analytical thinking",
+                "B": "Avoidance of responsibility",
+                "C": "Blind obedience",
+                "D": "Refusal to learn"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-054",
+            "question": "Which of the following was listed under self-efficacy in the World Economic Forum (2023) workplace skills?",
+            "options": {
+                "A": "Technological literacy",
+                "B": "Empathy and active listening",
+                "C": "Resilience, flexibility and agility",
+                "D": "Quality control"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-055",
+            "question": "Which of the following was identified as a technological skill in the lecture?",
+            "options": {
+                "A": "Creative thinking",
+                "B": "Technological literacy",
+                "C": "Leadership and social influence",
+                "D": "Empathy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-056",
+            "question": "Which of the following was identified as a skill involving working with others?",
+            "options": {
+                "A": "Empathy and active listening",
+                "B": "Quality control",
+                "C": "Technological literacy",
+                "D": "Attention to detail"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-057",
+            "question": "Which of the following is a habit that helps develop critical thinking?",
+            "options": {
+                "A": "Accepting information at face value",
+                "B": "Avoiding new knowledge",
+                "C": "Verifying information and asking questions",
+                "D": "Rejecting all opposing views"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-058",
+            "question": "The lecture's statement that critical thinkers are made, not born, means that critical thinking:",
+            "options": {
+                "A": "Is an inherited ability that cannot change",
+                "B": "Can be developed and improved through practice",
+                "C": "Is only for highly educated people",
+                "D": "Does not require learning"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-059",
+            "question": "Which of the following is a benefit of critical thinking?",
+            "options": {
+                "A": "Encourages unquestioned assumptions",
+                "B": "Prevents creativity",
+                "C": "Supports evidence-based decisions and complex problem-solving",
+                "D": "Discourages consideration of different perspectives"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-060",
+            "question": "In the paramedic scenario, critical thinking is used mainly to:",
+            "options": {
+                "A": "Avoid assessing injured victims",
+                "B": "Prioritize multiple injured victims for the best possible outcome",
+                "C": "Allow patients to choose their own treatment order",
+                "D": "Delay emergency care until all information is available"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-061",
+            "question": "Power in leadership refers to the:",
+            "options": {
+                "A": "Legal right attached to a position only",
+                "B": "Ability or potential to influence others and control their behaviour",
+                "C": "Responsibility to obey organizational rules",
+                "D": "Duty to evaluate employee performance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-062",
+            "question": "Authority is best described as the:",
+            "options": {
+                "A": "Personal ability to influence others through expertise",
+                "B": "Informal influence among colleagues",
+                "C": "Legal and formal right to give commands and make decisions",
+                "D": "Ability to persuade without a position"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-063",
+            "question": "What is the major difference between the source of power and authority?",
+            "options": {
+                "A": "Power is always given by an organization, while authority is acquired through experience",
+                "B": "Power is generally acquired, while authority is granted by an organization and attached to a position",
+                "C": "Both are acquired only through education",
+                "D": "Both come only from seniority"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-064",
+            "question": "Which statement correctly describes the hierarchy of power and authority?",
+            "options": {
+                "A": "Both always flow downward",
+                "B": "Power is hierarchical, while authority is not",
+                "C": "Power can flow upward and downward, while authority generally flows downward",
+                "D": "Neither can exist within an organization"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-065",
+            "question": "An individual may lose authority when:",
+            "options": {
+                "A": "They share knowledge with colleagues",
+                "B": "They are removed from their position or the authority attached to that position is withdrawn",
+                "C": "They become more experienced",
+                "D": "They communicate with junior employees"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-066",
+            "question": "Which statement about formality is correct?",
+            "options": {
+                "A": "Power is always formal, while authority is informal",
+                "B": "Both power and authority are always informal",
+                "C": "Power may be formal or informal, while authority is always formal",
+                "D": "Neither power nor authority can be formal"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-067",
+            "question": "Why may power be considered less legitimate than authority?",
+            "options": {
+                "A": "Power can sometimes be obtained through illegitimate means and abused",
+                "B": "Power is always granted by government",
+                "C": "Authority cannot be abused",
+                "D": "Power is always attached to an official position"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-068",
+            "question": "Assertiveness involves:",
+            "options": {
+                "A": "Forcing personal opinions on others",
+                "B": "Communicating goals clearly and confidently while respecting others",
+                "C": "Ignoring feedback from employees",
+                "D": "Using threats to achieve goals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-069",
+            "question": "Which behaviour is associated with assertive leadership?",
+            "options": {
+                "A": "Intimidating employees",
+                "B": "Ignoring team members' opinions",
+                "C": "Listening to feedback and encouraging open dialogue",
+                "D": "Putting personal goals above everyone's rights"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-070",
+            "question": "Aggressiveness in leadership is characterized by:",
+            "options": {
+                "A": "Respecting employees' rights",
+                "B": "Encouraging teamwork",
+                "C": "Using intimidation, hostility or personal attacks",
+                "D": "Promoting open communication"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-071",
+            "question": "One possible effect of aggressive leadership is:",
+            "options": {
+                "A": "Improved trust and teamwork",
+                "B": "Increased staff morale",
+                "C": "Damage to morale and reduced long-term resilience",
+                "D": "Better employee participation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-072",
+            "question": "According to the World Health Organization, advocacy is a process of:",
+            "options": {
+                "A": "Influencing people to create change",
+                "B": "Preventing public participation",
+                "C": "Maintaining existing policies without review",
+                "D": "Restricting information"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "COMM-073",
+            "question": "The United Nations Development Programme (UNDP) describes advocacy as strategically managing information and knowledge to influence:",
+            "options": {
+                "A": "Personal relationships only",
+                "B": "Policies and practices affecting people's lives, particularly disadvantaged groups",
+                "C": "Hospital attendance records only",
+                "D": "Private financial decisions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-074",
+            "question": "Which of the following is the main purpose of advocacy?",
+            "options": {
+                "A": "To silence disadvantaged people",
+                "B": "To ensure people's voices, needs and rights are heard and influence positive change",
+                "C": "To prevent communities from participating in decisions",
+                "D": "To protect only the interests of leaders"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-075",
+            "question": "Which of the following represents the six core principles of advocacy?",
+            "options": {
+                "A": "Authority, discipline, punishment, supervision, control and delegation",
+                "B": "Participation and inclusion, empowerment, accountability and transparency, equity and justice, evidence and integrity, sustainability",
+                "C": "Planning, budgeting, scheduling, monitoring, staffing and evaluation",
+                "D": "Leadership, authority, power, control, discipline and reward"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-076",
+            "question": "The advocacy principle of participation and inclusion ensures that:",
+            "options": {
+                "A": "Only government officials make decisions",
+                "B": "People affected by policies are involved in shaping solutions and their voices are represented",
+                "C": "Communities are excluded from policy discussions",
+                "D": "Decisions are made without public consultation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-077",
+            "question": "Empowerment in advocacy focuses on:",
+            "options": {
+                "A": "Making communities dependent on outside organizations",
+                "B": "Strengthening people's ability to speak and act on their own behalf",
+                "C": "Preventing people from participating in decisions",
+                "D": "Giving decision-making power only to professionals"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-078",
+            "question": "Which advocacy principle requires decision-makers to be responsible for their actions and processes to remain open?",
+            "options": {
+                "A": "Sustainability",
+                "B": "Empowerment",
+                "C": "Accountability and transparency",
+                "D": "Participation and inclusion"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "COMM-079",
+            "question": "Equity and justice in advocacy mainly focus on:",
+            "options": {
+                "A": "Protecting only wealthy groups",
+                "B": "Protecting vulnerable people and challenging unfair systems",
+                "C": "Preventing equal access to services",
+                "D": "Maintaining existing inequalities"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-080",
+            "question": "The principle of evidence and integrity requires advocates to rely on:",
+            "options": {
+                "A": "Rumours and personal assumptions",
+                "B": "Research, facts and ethical practices",
+                "C": "Political influence alone",
+                "D": "Unverified information"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-081",
+            "question": "Sustainability in advocacy aims to achieve:",
+            "options": {
+                "A": "Temporary solutions that end after a campaign",
+                "B": "Lasting changes and systems that continue beyond a single intervention",
+                "C": "Short-term publicity without action",
+                "D": "Immediate results without long-term planning"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "COMM-082",
+            "question": "An advocate who uses research and expert knowledge to influence health policies is practising:",
+            "options": {
+                "A": "Community advocacy",
+                "B": "Legal advocacy",
+                "C": "Professional advocacy",
+                "D": "Individual advocacy"
+            },
+            "answer": "C"
+        }
+    ]
+}

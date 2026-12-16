@@ -1,0 +1,449 @@
+{
+    "course": "mh-2",
+    "topic": "Psychosocial Aspects of Medically Compromised Clients",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "PAOMC-001",
+            "question": "Psychosocial aspects of medically compromised clients refer to:",
+            "options": {
+                "A": "The psychological, social and emotional effects of illness and treatment",
+                "B": "Only the physical symptoms of disease",
+                "C": "The financial cost of hospital equipment alone",
+                "D": "The medical diagnosis without considering the individual"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-002",
+            "question": "A medically compromised client may experience:",
+            "options": {
+                "A": "Anxiety",
+                "B": "Depression",
+                "C": "Social isolation",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PAOMC-003",
+            "question": "Which factor may influence how a person copes with chronic illness?",
+            "options": {
+                "A": "Family support",
+                "B": "Financial resources",
+                "C": "Personal coping strategies",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PAOMC-004",
+            "question": "Chronic illness is generally defined as a condition that:",
+            "options": {
+                "A": "Persists over a long period and may require ongoing management",
+                "B": "Always resolves within 24 hours",
+                "C": "Occurs only in older adults",
+                "D": "Is always caused by an infection"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-005",
+            "question": "Which psychological response may occur following diagnosis of a chronic illness?",
+            "options": {
+                "A": "Fear and uncertainty",
+                "B": "Grief over changes in health or independence",
+                "C": "Anxiety about the future",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PAOMC-006",
+            "question": "Which nursing intervention is appropriate for a client adjusting to a chronic illness?",
+            "options": {
+                "A": "Encourage participation in care and realistic goal-setting",
+                "B": "Make all decisions without involving the client",
+                "C": "Discourage questions about the illness",
+                "D": "Focus only on physical symptoms"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-007",
+            "question": "Which statement best describes stigma associated with illness?",
+            "options": {
+                "A": "Negative attitudes, stereotypes or discrimination directed toward a person because of a condition",
+                "B": "A type of medication side effect",
+                "C": "A normal stage of physical recovery",
+                "D": "A method of clinical assessment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-008",
+            "question": "Stigma may lead to:",
+            "options": {
+                "A": "Social exclusion",
+                "B": "Delayed healthcare-seeking",
+                "C": "Reduced self-esteem",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PAOMC-009",
+            "question": "Which nursing behaviour helps reduce stigma?",
+            "options": {
+                "A": "Using respectful, person-first and non-judgmental language",
+                "B": "Describing clients only by their diagnosis",
+                "C": "Avoiding clients with complex illnesses",
+                "D": "Discussing private health information publicly"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-010",
+            "question": "Which is an important psychosocial need of a person living with HIV?",
+            "options": {
+                "A": "Confidentiality and protection from discrimination",
+                "B": "Public disclosure of their status",
+                "C": "Social isolation",
+                "D": "Avoidance of routine healthcare"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-011",
+            "question": "HIV primarily affects which component of the immune system?",
+            "options": {
+                "A": "CD4 T lymphocytes",
+                "B": "Red blood cells",
+                "C": "Platelets",
+                "D": "Neutrophils only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-012",
+            "question": "AIDS is best described as:",
+            "options": {
+                "A": "The most advanced stage of HIV infection, defined by severe immune suppression or specified clinical conditions",
+                "B": "Another name for every HIV infection",
+                "C": "A condition caused by all sexually transmitted infections",
+                "D": "A temporary reaction to antiretroviral therapy"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-013",
+            "question": "Which psychosocial problem may affect a person living with HIV?",
+            "options": {
+                "A": "Fear of disclosure",
+                "B": "Stigma and discrimination",
+                "C": "Anxiety about relationships",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PAOMC-014",
+            "question": "Which nursing action is essential when caring for a client living with HIV?",
+            "options": {
+                "A": "Maintain confidentiality and provide non-discriminatory care",
+                "B": "Isolate the client from all other patients",
+                "C": "Use separate routine clinical equipment solely because of HIV status",
+                "D": "Refuse ordinary social interaction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-015",
+            "question": "Standard precautions when caring for a person with HIV are intended to:",
+            "options": {
+                "A": "Prevent exposure to potentially infectious body fluids",
+                "B": "Prevent all physical contact",
+                "C": "Replace the need for hand hygiene",
+                "D": "Apply only when the patient's HIV status is unknown"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-016",
+            "question": "Which statement about HIV transmission is correct?",
+            "options": {
+                "A": "It can be transmitted through certain body fluids, including blood, semen and vaginal fluids",
+                "B": "It spreads through ordinary handshakes",
+                "C": "It spreads through sharing food",
+                "D": "It spreads through casual conversation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-017",
+            "question": "Which is an important nursing responsibility for a client receiving antiretroviral therapy (ART)?",
+            "options": {
+                "A": "Support adherence and monitor for adverse effects",
+                "B": "Encourage irregular medication use",
+                "C": "Advise stopping treatment when symptoms improve",
+                "D": "Recommend sharing medication with family members"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-018",
+            "question": "Why is adherence to ART important?",
+            "options": {
+                "A": "It suppresses viral replication and helps preserve immune function",
+                "B": "It immediately eliminates HIV from the body",
+                "C": "It prevents every possible infection",
+                "D": "It removes the need for follow-up care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-019",
+            "question": "Which response is appropriate when a client living with HIV expresses fear of rejection by family members?",
+            "options": {
+                "A": "Listen without judgment and explore available emotional and social support",
+                "B": "Tell the client that rejection is inevitable",
+                "C": "Encourage immediate public disclosure",
+                "D": "Dismiss the concern as unimportant"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-020",
+            "question": "Which is an important component of psychosocial support for clients with HIV?",
+            "options": {
+                "A": "Counselling and appropriate support-group referrals",
+                "B": "Blaming the client for infection",
+                "C": "Avoiding discussion of relationships",
+                "D": "Discouraging follow-up care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-021",
+            "question": "Mental illness and homelessness may be related because:",
+            "options": {
+                "A": "Mental illness may contribute to housing instability, while homelessness may worsen mental health",
+                "B": "Homelessness always causes schizophrenia",
+                "C": "Mental illness prevents every person from maintaining housing",
+                "D": "There is no relationship between the two"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-022",
+            "question": "Which factor may contribute to homelessness among people living with mental illness?",
+            "options": {
+                "A": "Poverty",
+                "B": "Unemployment",
+                "C": "Lack of social support",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PAOMC-023",
+            "question": "Which is a common challenge faced by people experiencing homelessness and mental illness?",
+            "options": {
+                "A": "Limited access to consistent healthcare",
+                "B": "Difficulty maintaining medication routines",
+                "C": "Exposure to unsafe living conditions",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PAOMC-024",
+            "question": "Which nursing approach is most appropriate when caring for a person experiencing homelessness?",
+            "options": {
+                "A": "Provide respectful, non-judgmental care and assess immediate needs",
+                "B": "Assume the person is unwilling to cooperate",
+                "C": "Refuse treatment until permanent housing is obtained",
+                "D": "Focus only on the person's housing status"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-025",
+            "question": "Which is an essential first consideration when assessing a homeless client with psychiatric symptoms?",
+            "options": {
+                "A": "Immediate safety, urgent medical needs and mental state",
+                "B": "Whether the client owns a mobile phone",
+                "C": "Whether the client has a permanent job",
+                "D": "Whether the client can pay for private treatment"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-026",
+            "question": "Which intervention may improve continuity of care for a person experiencing homelessness?",
+            "options": {
+                "A": "Linking the client with community mental health and housing support services",
+                "B": "Providing a single discharge instruction without follow-up",
+                "C": "Discontinuing medication after discharge",
+                "D": "Avoiding referrals"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-027",
+            "question": "Poverty may worsen mental health through:",
+            "options": {
+                "A": "Chronic stress",
+                "B": "Limited access to treatment",
+                "C": "Food and housing insecurity",
+                "D": "All of the above"
+            },
+            "answer": "D"
+        },
+        {
+            "id": "PAOMC-028",
+            "question": "Which statement best describes the relationship between poverty and mental illness?",
+            "options": {
+                "A": "The relationship can be bidirectional, with poverty increasing mental health risks and illness worsening financial hardship",
+                "B": "Poverty has no effect on mental health",
+                "C": "Mental illness always results from poverty",
+                "D": "Only people in poverty develop psychiatric disorders"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-029",
+            "question": "Which service is most useful in supporting a client with serious mental illness who lacks stable accommodation?",
+            "options": {
+                "A": "Coordinated housing, social welfare and mental healthcare support",
+                "B": "Emergency medication alone without follow-up",
+                "C": "Social isolation",
+                "D": "Punitive institutional care"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-030",
+            "question": "Which is an important principle when planning discharge for a medically compromised client with limited resources?",
+            "options": {
+                "A": "Consider access to medication, follow-up, transport and social support",
+                "B": "Assume the client can afford all prescribed treatment",
+                "C": "Ignore the client's living conditions",
+                "D": "Provide instructions without assessing understanding"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-031",
+            "question": "Which statement best describes social support?",
+            "options": {
+                "A": "Assistance received from family, friends, community groups or services",
+                "B": "A form of psychiatric medication",
+                "C": "A laboratory diagnostic test",
+                "D": "A method of physical restraint"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-032",
+            "question": "Which factor can improve adjustment to chronic illness?",
+            "options": {
+                "A": "Effective coping skills and supportive relationships",
+                "B": "Social rejection",
+                "C": "Poor communication with healthcare workers",
+                "D": "Lack of information"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-033",
+            "question": "Which nursing action promotes autonomy in a medically compromised client?",
+            "options": {
+                "A": "Involving the client in decisions about their care",
+                "B": "Making all decisions without consultation",
+                "C": "Withholding information about treatment",
+                "D": "Ignoring the client's preferences"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-034",
+            "question": "Which is an appropriate response to a client expressing grief about loss of independence?",
+            "options": {
+                "A": "Acknowledge the loss and support adaptation to achievable levels of independence",
+                "B": "Tell the client not to feel sad",
+                "C": "Compare the client negatively with others",
+                "D": "Avoid discussing the issue"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "PAOMC-035",
+            "question": "Critical thinking: A client living with HIV refuses to attend follow-up appointments because they fear being recognised at the clinic. What is the best nursing response?",
+            "options": {
+                "A": "Label the client as non-compliant",
+                "B": "Explore confidentiality concerns and discuss acceptable ways to access care",
+                "C": "Tell the client to disclose their status publicly",
+                "D": "Stop offering follow-up services"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PAOMC-036",
+            "question": "Critical thinking: A client with chronic mental illness is repeatedly admitted because they cannot afford prescribed medication. Which intervention is most appropriate?",
+            "options": {
+                "A": "Repeatedly discharge the client without a plan",
+                "B": "Assess financial barriers and connect the client with affordable medication and community support",
+                "C": "Advise the client to stop treatment",
+                "D": "Blame the client for repeated admissions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PAOMC-037",
+            "question": "Critical thinking: A homeless client with psychiatric symptoms is brought to the hospital. Which approach best reflects holistic nursing care?",
+            "options": {
+                "A": "Treat only the psychiatric symptoms",
+                "B": "Assess physical and mental health, immediate safety, housing needs and social support",
+                "C": "Refuse care until accommodation is secured",
+                "D": "Focus only on the client's appearance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PAOMC-038",
+            "question": "Clinical scenario: A client newly diagnosed with HIV says, \"My family will reject me if they find out.\" Which nursing response is most appropriate?",
+            "options": {
+                "A": "\"You should tell everyone immediately.\"",
+                "B": "\"Your concerns are important. We can discuss your support needs and options for safe, confidential care.\"",
+                "C": "\"There is no reason to be worried.\"",
+                "D": "\"You should avoid your family permanently.\""
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PAOMC-039",
+            "question": "Clinical scenario: A client with schizophrenia has been living on the streets, has stopped taking medication and has no reliable support. What should the nurse prioritise as part of the care plan?",
+            "options": {
+                "A": "Discharge the client immediately",
+                "B": "Coordinate psychiatric treatment, social support and appropriate housing or community services",
+                "C": "Focus exclusively on medication administration",
+                "D": "Advise the client to return only when symptoms worsen"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "PAOMC-040",
+            "question": "Clinical scenario: A client with chronic kidney disease becomes withdrawn and says they feel like a burden because they depend on family members for daily care. What is the best nursing intervention?",
+            "options": {
+                "A": "Ignore the emotional concern and focus on laboratory results",
+                "B": "Explore the client's feelings, assess for depression and support coping and family involvement",
+                "C": "Tell the client to become fully independent immediately",
+                "D": "Discourage family participation"
+            },
+            "answer": "B"
+        }
+    ]
+}

@@ -1,0 +1,669 @@
+{
+    "course": "management",
+    "topic": "Contemporary Management  Theory",
+    "testSettings": {
+        "questionCount": 20
+    },
+    "questions": [
+        {
+            "id": "CMT-001",
+            "question": "Contemporary management theories became prominent from which period?",
+            "options": {
+                "A": "1900–1920s",
+                "B": "1930–1940s",
+                "C": "1960s to present",
+                "D": "1850–1900"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-002",
+            "question": "Which of the following best describes classical management theories?",
+            "options": {
+                "A": "Flexibility and adaptability",
+                "B": "Efficiency, hierarchy and standard processes",
+                "C": "Continuous environmental interaction",
+                "D": "Employee autonomy and innovation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-003",
+            "question": "Contemporary management theories view organisations as:",
+            "options": {
+                "A": "Closed and predictable machines",
+                "B": "Independent departments",
+                "C": "Complex, open and interconnected systems",
+                "D": "Structures that never change"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-004",
+            "question": "What is the major difference between classical and contemporary management approaches?",
+            "options": {
+                "A": "Classical management focuses on adaptability",
+                "B": "Contemporary management rejects efficiency",
+                "C": "Classical management focuses on static optimisation, while contemporary management emphasises adaptability",
+                "D": "Both approaches view organisations as closed systems"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-005",
+            "question": "Systems Management Theory views an organisation as:",
+            "options": {
+                "A": "A collection of unrelated workers",
+                "B": "An open system of interconnected parts",
+                "C": "A system that does not interact with its environment",
+                "D": "A structure controlled by one manager"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-006",
+            "question": "Which of the following is an example of an input in Systems Management Theory?",
+            "options": {
+                "A": "Patient recovery",
+                "B": "Financial performance",
+                "C": "Human resources and equipment",
+                "D": "Customer satisfaction"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-007",
+            "question": "In Systems Management Theory, transformation refers to:",
+            "options": {
+                "A": "Resources entering the organisation",
+                "B": "Activities that convert resources into results",
+                "C": "The final products and services",
+                "D": "Information received from customers"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-008",
+            "question": "Which of the following represents an output of an organisation?",
+            "options": {
+                "A": "Raw materials",
+                "B": "Employee skills before employment",
+                "C": "Financial performance and services produced",
+                "D": "Capital invested"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-009",
+            "question": "What is the major purpose of feedback in an organisational system?",
+            "options": {
+                "A": "To eliminate all management activities",
+                "B": "To help the organisation evaluate and adjust its performance",
+                "C": "To prevent interaction with the environment",
+                "D": "To increase organisational hierarchy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-010",
+            "question": "A hospital receives medical equipment, employs nurses and uses these resources to provide patient care. The resources received represent:",
+            "options": {
+                "A": "Inputs",
+                "B": "Outputs",
+                "C": "Feedback",
+                "D": "Transformation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CMT-011",
+            "question": "A hospital uses its staff, equipment and technology to provide treatment to patients. This process represents:",
+            "options": {
+                "A": "Feedback",
+                "B": "Transformation",
+                "C": "Output",
+                "D": "Input"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-012",
+            "question": "Patient satisfaction surveys and clinical audit reports are examples of:",
+            "options": {
+                "A": "Inputs",
+                "B": "Transformation",
+                "C": "Feedback",
+                "D": "Organisational structure"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-013",
+            "question": "Which theory emphasises that different parts of an organisation depend on one another?",
+            "options": {
+                "A": "Systems Management Theory",
+                "B": "Theory Z",
+                "C": "Classical Management Theory",
+                "D": "Chaos Theory only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CMT-014",
+            "question": "The major principle of Contingency Theory is that:",
+            "options": {
+                "A": "Every organisation must use the same management method",
+                "B": "There is no single best way to manage every organisation",
+                "C": "Managers should avoid changing organisational structures",
+                "D": "Employees should make all decisions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-015",
+            "question": "According to Contingency Theory, the best management approach depends on:",
+            "options": {
+                "A": "The manager's age",
+                "B": "The organisation's uniform policies alone",
+                "C": "The situation and environmental conditions",
+                "D": "The number of employees alone"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-016",
+            "question": "Which of the following is a factor affecting managerial decisions under Contingency Theory?",
+            "options": {
+                "A": "Environmental uncertainty",
+                "B": "Employee clothing",
+                "C": "Office decoration",
+                "D": "Organisational history alone"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CMT-017",
+            "question": "A stable organisational environment generally favours:",
+            "options": {
+                "A": "Flexible and constantly changing structures",
+                "B": "Mechanistic structures with formal procedures",
+                "C": "Unpredictable decision-making",
+                "D": "Complete absence of rules"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-018",
+            "question": "A volatile environment requires an organisation to adopt:",
+            "options": {
+                "A": "Rigid procedures only",
+                "B": "Highly centralised decisions in every situation",
+                "C": "Flexible and adaptable structures",
+                "D": "Unchanging staffing arrangements"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-019",
+            "question": "How does organisational size affect management?",
+            "options": {
+                "A": "It has no influence on management",
+                "B": "It determines the manager's personality",
+                "C": "It influences structural complexity and coordination requirements",
+                "D": "It eliminates the need for formalisation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-020",
+            "question": "Operational technology influences management because it affects:",
+            "options": {
+                "A": "The organisation's name",
+                "B": "Workflow routines, span of control and decision-making",
+                "C": "The personal interests of employees only",
+                "D": "The organisation's geographical location"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-021",
+            "question": "Total Quality Management (TQM) is primarily concerned with:",
+            "options": {
+                "A": "Increasing organisational hierarchy",
+                "B": "Maintaining quality and continuously improving processes",
+                "C": "Reducing employee participation",
+                "D": "Avoiding customer feedback"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-022",
+            "question": "The word \"total\" in Total Quality Management emphasises that:",
+            "options": {
+                "A": "Only the quality control department is responsible for quality",
+                "B": "Only managers are responsible for quality",
+                "C": "Quality is everyone's responsibility throughout the organisation",
+                "D": "Quality is only important during production"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-023",
+            "question": "Which concept is associated with continuous, gradual improvement in TQM?",
+            "options": {
+                "A": "Butterfly effect",
+                "B": "Kaizen",
+                "C": "Personal mastery",
+                "D": "Consensus management"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-024",
+            "question": "Kaizen encourages organisations to:",
+            "options": {
+                "A": "Make small, continuous improvements",
+                "B": "Avoid changes to established procedures",
+                "C": "Focus only on major organisational restructuring",
+                "D": "Reduce employee involvement"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CMT-025",
+            "question": "Customer centricity means that an organisation should:",
+            "options": {
+                "A": "Focus only on its financial performance",
+                "B": "Place customer needs and satisfaction at the centre of its activities",
+                "C": "Ignore customer complaints",
+                "D": "Concentrate only on internal management"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-026",
+            "question": "Which of the following is an example of an internal customer?",
+            "options": {
+                "A": "A patient receiving treatment",
+                "B": "A visitor to the hospital",
+                "C": "A department within an organisation that depends on another department",
+                "D": "A supplier outside the organisation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-027",
+            "question": "Which of the following best represents an external customer in healthcare?",
+            "options": {
+                "A": "A nurse working in the ward",
+                "B": "A hospital administrator",
+                "C": "A patient receiving healthcare services",
+                "D": "A laboratory department"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-028",
+            "question": "Fact-based decision-making in TQM means that managers should:",
+            "options": {
+                "A": "Depend mainly on personal opinions",
+                "B": "Make decisions using reliable information and evidence",
+                "C": "Avoid collecting performance information",
+                "D": "Follow decisions without evaluating their outcomes"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-029",
+            "question": "Statistical process control is associated with:",
+            "options": {
+                "A": "Monitoring and improving processes using statistical information",
+                "B": "Increasing organisational authority",
+                "C": "Employee recruitment",
+                "D": "Informal communication"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CMT-030",
+            "question": "A hospital manager examines infection rates before and after introducing a handwashing programme. This demonstrates:",
+            "options": {
+                "A": "Consensus decision-making",
+                "B": "Fact-based decision-making",
+                "C": "Long-term employment",
+                "D": "Mental modelling"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-031",
+            "question": "Chaos and Complexity Theory explains that organisations operate in environments that are:",
+            "options": {
+                "A": "Completely predictable",
+                "B": "Simple and unchanging",
+                "C": "Complicated and sometimes unpredictable",
+                "D": "Independent of external influences"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-032",
+            "question": "The butterfly effect refers to the idea that:",
+            "options": {
+                "A": "Large changes always produce small effects",
+                "B": "Small changes can produce major effects",
+                "C": "Organisational changes have no consequences",
+                "D": "Managers can predict every outcome"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-033",
+            "question": "Which of the following best demonstrates the butterfly effect in a hospital?",
+            "options": {
+                "A": "A nurse attends a training programme",
+                "B": "A minor delay in ordering supplies eventually disrupts patient treatment",
+                "C": "A hospital introduces a new uniform",
+                "D": "A manager holds a routine meeting"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-034",
+            "question": "According to Chaos and Complexity Theory, organisations should prioritise:",
+            "options": {
+                "A": "Rigid long-term forecasting",
+                "B": "Avoiding all uncertainty",
+                "C": "Building resilience and adaptability",
+                "D": "Eliminating feedback"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-035",
+            "question": "Organisational resilience refers to the ability to:",
+            "options": {
+                "A": "Prevent employees from making decisions",
+                "B": "Withstand difficulties, adapt and continue functioning",
+                "C": "Avoid all organisational changes",
+                "D": "Maintain the same procedures regardless of circumstances"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-036",
+            "question": "Who is associated with the Learning Organization concept in the presentation?",
+            "options": {
+                "A": "W. Edwards Deming",
+                "B": "Henri Fayol",
+                "C": "Peter Senge",
+                "D": "William Ouchi"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-037",
+            "question": "A learning organisation encourages employees to:",
+            "options": {
+                "A": "Avoid sharing knowledge",
+                "B": "Continuously learn, develop skills and improve performance",
+                "C": "Depend entirely on senior managers",
+                "D": "Maintain outdated practices"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-038",
+            "question": "How many disciplines are associated with Peter Senge's Learning Organization?",
+            "options": {
+                "A": "Three",
+                "B": "Four",
+                "C": "Five",
+                "D": "Six"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-039",
+            "question": "Systems thinking involves:",
+            "options": {
+                "A": "Examining each department without considering others",
+                "B": "Viewing the organisation as a whole and understanding how its parts interact",
+                "C": "Focusing only on individual performance",
+                "D": "Avoiding organisational feedback"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-040",
+            "question": "Personal mastery refers to:",
+            "options": {
+                "A": "Developing an organisation's financial resources",
+                "B": "Continuous individual development of knowledge and skills",
+                "C": "Controlling other employees",
+                "D": "Following established assumptions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-041",
+            "question": "Mental models refer to:",
+            "options": {
+                "A": "Organisational equipment and technology",
+                "B": "Employees' beliefs, assumptions and ways of thinking",
+                "C": "The organisation's financial reports",
+                "D": "Formal management structures"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-042",
+            "question": "In a learning organisation, challenging mental models means:",
+            "options": {
+                "A": "Rejecting all previous knowledge",
+                "B": "Questioning existing assumptions and being open to better ideas",
+                "C": "Avoiding new information",
+                "D": "Preventing employees from expressing opinions"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-043",
+            "question": "Shared vision means that:",
+            "options": {
+                "A": "Each employee pursues a completely different goal",
+                "B": "Managers alone determine organisational success",
+                "C": "Members work towards a common organisational goal",
+                "D": "Employees avoid participating in planning"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-044",
+            "question": "Team learning involves:",
+            "options": {
+                "A": "Individual competition only",
+                "B": "Employees learning through collaboration and shared experiences",
+                "C": "Preventing communication between departments",
+                "D": "Managers making all decisions independently"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-045",
+            "question": "Nurses meet regularly to discuss difficult cases and share experiences. This is an example of:",
+            "options": {
+                "A": "Personal mastery",
+                "B": "Team learning",
+                "C": "Mental modelling",
+                "D": "Mechanistic management"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-046",
+            "question": "A nurse attends professional training to improve clinical competence. Which discipline does this demonstrate?",
+            "options": {
+                "A": "Shared vision",
+                "B": "Systems thinking",
+                "C": "Personal mastery",
+                "D": "Team learning"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-047",
+            "question": "A hospital manager investigates delays across registration, laboratory and pharmacy departments instead of blaming one department. This demonstrates:",
+            "options": {
+                "A": "Mental models",
+                "B": "Systems thinking",
+                "C": "Personal mastery",
+                "D": "Theory Z"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-048",
+            "question": "Agile Management primarily emphasises:",
+            "options": {
+                "A": "Rigid procedures and fixed plans",
+                "B": "Flexibility, rapid adjustments and continuous feedback",
+                "C": "Long-term employment only",
+                "D": "Centralised decision-making"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-049",
+            "question": "In Agile Management, a sprint refers to:",
+            "options": {
+                "A": "A long-term employment agreement",
+                "B": "A short, planned period for completing specific tasks",
+                "C": "A method of employee punishment",
+                "D": "A financial audit"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-050",
+            "question": "Cross-functional teams are made up of:",
+            "options": {
+                "A": "Employees from only one department",
+                "B": "Managers from different organisations only",
+                "C": "People from different departments or areas of expertise working together",
+                "D": "Employees who work without a common goal"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-051",
+            "question": "Rapid prototyping involves:",
+            "options": {
+                "A": "Producing a final product without testing",
+                "B": "Developing and testing an early version of an idea or solution",
+                "C": "Avoiding customer feedback",
+                "D": "Delaying all organisational improvements"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-052",
+            "question": "Ouchi's Theory Z is primarily associated with:",
+            "options": {
+                "A": "Employee commitment and humanistic management",
+                "B": "Statistical quality control",
+                "C": "Butterfly effects",
+                "D": "Mechanistic organisational structures"
+            },
+            "answer": "A"
+        },
+        {
+            "id": "CMT-053",
+            "question": "Which of the following is a feature of Theory Z?",
+            "options": {
+                "A": "Short-term employment and individual decisions only",
+                "B": "Long-term employment and consensus decision-making",
+                "C": "Complete absence of employee participation",
+                "D": "Strictly individual performance management"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-054",
+            "question": "Holistic worker well-being in Theory Z means that management considers:",
+            "options": {
+                "A": "Only employee productivity",
+                "B": "Only financial rewards",
+                "C": "Employees' overall personal, social and professional well-being",
+                "D": "Only organisational profits"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-055",
+            "question": "Who is identified in the presentation as a pioneer of statistical quality control and modern management science?",
+            "options": {
+                "A": "Peter Senge",
+                "B": "William Ouchi",
+                "C": "W. Edwards Deming",
+                "D": "Frederick Taylor"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-056",
+            "question": "A hospital manager uses patient waiting-time records to identify delays and improve service delivery. This demonstrates:",
+            "options": {
+                "A": "Theory Z",
+                "B": "Management Science and Analytics",
+                "C": "Chaos Theory",
+                "D": "Classical hierarchy"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-057",
+            "question": "The statement \"In God we trust. All others must bring data\" emphasises the importance of:",
+            "options": {
+                "A": "Personal opinions in decision-making",
+                "B": "Employee seniority",
+                "C": "Evidence-based and data-driven decisions",
+                "D": "Avoiding statistical analysis"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-058",
+            "question": "Contemporary managers should apply management theories by:",
+            "options": {
+                "A": "Selecting one theory and rejecting all others",
+                "B": "Combining relevant theories according to organisational needs",
+                "C": "Following classical management methods only",
+                "D": "Avoiding changes in management practice"
+            },
+            "answer": "B"
+        },
+        {
+            "id": "CMT-059",
+            "question": "The lecturer's idea of human-systems balance means that managers should:",
+            "options": {
+                "A": "Focus only on technology and performance data",
+                "B": "Ignore employee welfare when improving quality",
+                "C": "Combine quantitative analysis with employee well-being and psychological safety",
+                "D": "Allow employees to work without organisational goals"
+            },
+            "answer": "C"
+        },
+        {
+            "id": "CMT-060",
+            "question": "Which statement best summarises contemporary management?",
+            "options": {
+                "A": "Organisations should remain closed and predictable",
+                "B": "One management method is suitable for all situations",
+                "C": "Organisations should combine adaptability, systems thinking, quality improvement and continuous learning",
+                "D": "Management should focus exclusively on hierarchy and control"
+            },
+            "answer": "C"
+        }
+    ]
+}
